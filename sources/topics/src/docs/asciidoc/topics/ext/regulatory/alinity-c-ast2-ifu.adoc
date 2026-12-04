@@ -1,0 +1,2422 @@
+// ext-abbott-alinity-c-ast2-ifu-g93264r03
+// Topic: Alinity c Aspartate Aminotransferase2 (AST2) Instructions for Use
+// Type: reference
+// Status: review
+:topic-id: ext-abbott-alinity-c-ast2-ifu-g93264r03
+:topic-type: reference
+:topic-status: review
+:topic-keywords: Abbott, Alinity c, Aspartate Aminotransferase2, AST2, aspartate aminotransferase, instructions for use, reagent kit 04T86, 04T8620, 04T8630, G93264R03
+:topic-summary: Whole-document copy of the Abbott Instructions for Use for the Aspartate Aminotransferase2 (AST2) reagent kit 04T86 (catalogs 04T8620 and 04T8630), document G93264R03, revised July 2021: intended use, test principle, reagents, specimens, calibration, quality control, results, limitations and performance data for quantitation of aspartate aminotransferase in serum or plasma on the Alinity c system.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records and the other IFUs: the full Instructions for Use text, tables and pictures are reproduced as converted from the Abbott PDF (file AST2.pdf, 7 pages, retrieved December 4, 2026). Full reproduction is a project decision, confirmed for this document; the standard's default for copyrighted material is a fair-use summary, and reuse beyond this repository needs the holder's permission. The document asserts "Alinity, ARCHITECT and related brand marks are trademarks of Abbott. Other trademarks are the property of their respective owners." No durable URL for the PDF could be established: the document names https://www.corelaboratory.abbott, which is the Abbott Core Laboratory site, but /AST2.pdf on it is a 404, and the site's package-insert library is probably Abbott's Lab Central portal, which needs a login, so the citation gives the site root and the file name and the exact document address remains unconfirmed. The PDF has a two-column page layout with a two-column warnings table, so the converter's default layout engine interleaved the columns and dropped letters; the Docling engine was used instead (document_to_asciidoc.py --engine docling --no-ocr, with the Windows file:/// picture-reference prefix removed so the converter's own picture step could place the 18 pictures). Left as converted, to be fixed or accepted by the reviewer: the fidelity script fails the text gate (content recall 99.4% against 99.5%, in-order recall 46.7% against 99.0%, the latter because the PDF's word order interleaves its two columns while the AsciiDoc reads in column order) and the tables gate (21 tables found against 2 tagged in the PDF); page images were not compared because pdftoppm is not installed. Known conversion defects: the converter's first-line title "AST2" is replaced by the title above, but the page-1 banner is left as plain headings ("Aspartate Aminotransferase2", "Alinity C"); every section heading keeps the PDF's bullet glyph as a leading "l" (for example "lNAME"); all headings are level 2 with no hierarchy; the two merged-cell warnings tables repeat their header text in both columns; the catalog and document numbers printed in the page-1 box (04T86, G93264R03) sit in loose paragraphs beside the pictures; a stray symbol and the letters "CE" appear where symbol pictures were; the superscript plus in NAD+ and P302+P352 is written {plus}; and the 18 pictures (hazard pictograms, symbol icons, logos) are placed as extracted without OCR or transcription. Ten index terms.
+:topic-related: gudid-00380740158057
+:topic-provenance: external
+:topic-citation: Abbott Laboratories. Aspartate Aminotransferase2 (AST2) Instructions for Use, reagent kit 04T86 (catalogs 04T8620 and 04T8630) for the Alinity c system, document G93264R03, Revised July 2021, 7 pages, English. Retrieved December 4, 2026, from file AST2.pdf; the document names the Abbott Core Laboratory site as its source and its exact address is unconfirmed. https://www.corelaboratory.abbott
+:topic-license: © 2021 Abbott Laboratories. Proprietary; not an open license. No redistribution or use terms are stated in the document. Reuse beyond this repository needs the holder's permission.
+
+[[ext-abbott-alinity-c-ast2-ifu-g93264r03]]
+= Alinity c Aspartate Aminotransferase2 (AST2) Instructions for Use
+
+
+
+== Aspartate Aminotransferase2
+
+
+
+FOR USE WITH
+
+
+
+== Alinity C
+
+
+
+Revised July 2021.
+
+
+
+Instructions must be carefully followed.
+Reliability of assay results
+
+cannot be guaranteed if there are any deviations from these
+
+instructions.
+
+
+
+For laboratory professional use only.
+
+
+
+== lNAME
+
+
+
+Aspartate Aminotransferase2 (also referred to as AST2)
+
+
+
+== lINTENDED USE
+
+indexterm:[aspartate aminotransferase, intended use]
+
+
+
+The Aspartate Aminotransferase2 assay is used for the
+quantitation of
+
+aspartate aminotransferase (AST) in human serum or plasma on the Alinity
+
+c system.
+
+
+
+The Aspartate Aminotransferase2 assay is to be used as an aid in the
+
+diagnosis and treatment of certain liver diseases.
+
+
+
+== lSUMMARY AND EXPLANATION OF THE TEST
+
+
+
+AST is a liver enzyme that is also found in the heart,
+skeletal muscle
+
+and kidney.
+AST has two isoenzymes that are found in either the
+
+mitochondria or cytoplasm in cells.
+Alcohol-induced hepatocyte injury
+
+induces predominantly mitochondrial damage.
+AST requires vitamin B6 as a
+
+cofactor for the enzymatic reaction.
+Decreased AST levels may indicate
+
+vitamin B6 deficiency and uremia. 1-3
+
+
+
+AST is most commonly used in conjunction with other laboratory findings
+
+++[++alanine aminotransferase (ALT) or lactate dehydrogenase (LDH)].
+
+The DeRitis ratio (AST/ALT quotient) is found to be elevated in
+
+alcohol-induced liver disease,
+viral hepatitis,
+cirrhosis and acute
+
+fulminant hepatic failure.
+A ratio of greater than two suggests that
+
+alcohol is the cause of liver injury. 1-3
+
+
+
+== lPRINCIPLES OF THE PROCEDURE
+
+indexterm:[aspartate aminotransferase, test principle]
+
+
+
+The Aspartate Aminotransferase2 assay is an automated clinical chemistry
+
+assay.
+
+
+
+AST present in the sample catalyzes the transfer of the amino group from
+
+L-aspartate to α-ketoglutarate,
+forming oxaloacetate and L-glutamate.
+
+Oxaloacetate in the presence of nicotinamide adenine
+dinucleotide (NADH)
+
+and malate dehydrogenase (MDH) is reduced to L-malate.
+In this reaction,
+
+NADH is oxidized to NAD {plus} .
+The reaction is monitored by measuring
+
+the rate of decrease in absorbance at 340 nm due to the oxidation of
+
+NADH to NAD {plus} .
+
+
+
+Methodology:
+NADH (without P-5’-P)
+
+
+
+For additional information on system and assay technology,
+refer to the
+
+Alinity ci-series Operations Manual,
+Section 3.
+
+
+
+== lREAGENTS
+
+
+
+== Kit Contents
+
+
+
+Aspartate Aminotransferase2 Reagent Kit 04T86
+
+
+
+NOTE: Some kit sizes may not be available. Please contact your local
+
+distributor.
+
+
+
+Volumes (mL) listed in the following table indicate the volume per
+
+cartridge.
+
+
+
+image:ext/alinity-c-ast2-ifu/ast2-image-01.png[Image 1]
+
+
+
+en
+
+
+
+AST2 04T86 G93264R03
+
+
+
+B4T860
+
+
+
+REF
+
+
+
+REF
+
+
+
+04T8620
+
+
+
+04T8630
+
+
+
+[width="100%",cols="90%,5%,5%",options="header",]
+
+|===
+
+|REF |04T8620 |04T8630
+
+|Tests per cartridge |300 |780
+
+|Number of cartridges per kit |4 |4
+
+|Tests per kit |1200 |3120
+
+|R1 image:ext/alinity-c-ast2-ifu/ast2-image-02.png[Image 2] |28.7 mL |67.5 mL
+
+|R2 image:ext/alinity-c-ast2-ifu/ast2-image-03.png[Image 3] |19.3 mL |43.3 mL
+
+|===
+
+
+
+Active ingredients:
+L-aspartic acid (103.860 g/L),
+β-NADH (0.610 g/L),
+
+lactate dehydrogenase (4.000 KU/L),
+and malate dehydrogenase (2.000
+
+KU/L). Preservative:
+sodium azide.
+R1
+
+
+
+Active ingredient:
+α-ketoglutaric acid (6.570 g/L).
+Preservative:
+
+ProClin 300. R2
+
+
+
+== Warnings and Precautions
+
+
+
+* IVD
+
+* For In Vitro Diagnostic Use
+
+* Rx ONLY
+
+
+
+== Safety Precautions
+
+
+
+CAUTION: This product requires the handling of human specimens. It is
+
+recommended that all human-sourced materials and all consumables
+
+contaminated with potentially infectious materials be considered
+
+potentially infectious and handled in accordance with the OSHA Standard
+
+on Bloodborne Pathogens.
+Biosafety Level 2 or other appropriate
+
+regional, national,
+and institutional biosafety practices should be used
+
+for materials that contain,
+are suspected of containing,
+or are
+
+contaminated with infectious agents. 4-7
+
+
+
+[width="100%",cols="43%,57%",options="header",]
+
+|===
+
+|The following warnings and precautions apply to: |The following
+
+warnings and precautions apply to:
+
+|Contains sodium azide. |Contains sodium azide.
+
+
+
+|EUH032 |Contact with acids liberates very toxic gas.
+
+
+
+|P501 |Dispose of contents / container in accordance with local
+
+regulations.
+
+|===
+
+
+
+The following warnings and precautions apply to:
+
+
+
+image:ext/alinity-c-ast2-ifu/ast2-image-04.png[Image 4]
+
+
+
+[width="100%",cols="15%,85%",options="header",]
+
+|===
+
+|WARNING |Contains methylisothiazolones.
+
+|H317 |May cause an allergic skin reaction.
+
+
+
+|H402\* |Harmful to aquatic life.
+
+
+
+|H412 |Harmful to aquatic life with long lasting effects.
+
+
+
+|Prevention |
+
+
+
+|P261 |Avoid breathing mist / vapors / spray.
+
+
+
+|P272 |Contaminated work clothing should not be allowed out of the
+
+workplace.
+
+
+
+|P280 |Wear protective gloves / protective clothing / eye protection.
+
+
+
+|P273 |Avoid release to the environment.
+
+|===
+
+
+
+image:ext/alinity-c-ast2-ifu/ast2-image-05.png[Image 5]
+
+
+
+Abbott
+
+
+
+己
+
+
+
+[width="100%",cols="15%,85%",options="header",]
+
+|===
+
+|Response |Response
+
+|P302{plus}P352 |IF ON SKIN: Wash with plenty of water.
+
+
+
+|P333{plus}P313 |If skin irritation or rash occurs: Get medical advice /
+
+attention.
+
+
+
+|P362{plus}P364 |Take off contaminated clothing and wash it before
+
+reuse.
+
+
+
+|Disposal |Disposal
+
+
+
+|P501 |Dispose of contents / container in accordance with local
+
+regulations.
+
+|===
+
+
+
+* Not applicable where regulation EC 1272/2008 (CLP) has been
+
+implemented.
+
+
+
+Follow local chemical disposal regulations based on your location along
+
+with recommendations and content in the Safety Data Sheet to determine
+
+the safe disposal of this product.
+
+
+
+For the most current hazard information,
+see the product Safety Data
+
+Sheet.
+
+
+
+Safety Data Sheets are available at www.corelaboratory.abbott or contact
+
+your local representative.
+
+
+
+For a detailed discussion of safety precautions during system operation,
+
+refer to the Alinity ci-series Operations Manual,
+Section 8.
+
+
+
+== Reagent Handling
+
+
+
+* Upon receipt, place reagent cartridges in an upright position for 1
+
+hour before use to allow bubbles that may have formed to dissipate.
+
+* If a reagent cartridge is dropped, place in an upright position for 1
+
+hour before use to allow bubbles that may have formed to dissipate.
+
+* Reagents are susceptible to the formation of foam and bubbles. Bubbles
+
+may interfere with the detection of the reagent level in the cartridge
+
+and cause insufficient reagent aspiration that may adversely affect
+
+results.
+
+
+
+For a detailed discussion of reagent handling precautions during system
+
+operation,
+refer to the Alinity ci-series Operations Manual,
+Section 7.
+
+
+
+== Reagent Storage
+
+indexterm:[reagent storage and stability]
+
+
+
+[width="100%",cols="6%,10%,10%,74%",options="header",]
+
+|===
+
+| |Storage Temperature |Maximum Storage Time |Additional Storage
+
+Instructions
+
+|Unopened |2 to 8°C |Until expiration date |Store in upright position.
+
+
+
+|Onboard |System Temperature |30 days |
+
+
+
+|Opened |2 to 8°C |Until expiration date |Store in upright position. Do
+
+not reuse original reagent caps or replacement caps due to the risk of
+
+contamination and the potential to compromise reagent performance.
+
+|===
+
+
+
+Reagents may be stored on or off the system.
+If removed from the system,
+
+store reagents with new replacement caps in an upright position at 2 to
+
+8°C. For reagents stored off the system,
+it is recommended that they be
+
+stored in their original trays or boxes to ensure they remain upright.
+
+
+
+For information on unloading reagents,
+refer to the Alinity ci-series
+
+Operations Manual,
+Section 5.
+
+
+
+== Indications of Reagent Deterioration
+
+
+
+Deterioration of the reagents may be indicated when a
+calibration error
+
+occurs or a control value is out of the specified range.
+
+
+
+Associated test results are invalid,
+and samples must be retested.
+Assay
+
+recalibration may be necessary.
+
+
+
+For troubleshooting information,
+refer to the Alinity ci-series
+
+Operations Manual,
+Section 10.
+
+
+
+== lINSTRUMENT PROCEDURE
+
+
+
+The Aspartate Aminotransferase2 assay file must be installed on the
+
+Alinity c system prior to performing the assay.
+
+
+
+The Alinity ci-series system software version 3.20 or higher must be
+
+installed on the Alinity c system prior to performing the assay.
+For
+
+detailed information on assay file installation and viewing and editing
+
+assay parameters,
+refer to the Alinity ci-series Operations Manual,
+
+Section 2.
+
+
+
+For information on printing assay parameters,
+refer to the Alinity
+
+ci-series Operations Manual,
+Section 5.
+
+
+
+For a detailed description of system procedures,
+refer to the Alinity
+
+ci-series Operations Manual.
+
+
+
+== Alternate Result Units
+
+
+
+Edit assay parameter "`Result Units`" to select an alternate unit.
+
+Conversion formula:
+
+
+
+(Concentration in Default result unit) x (Conversion factor) =
+
+(Concentration in Alternate result unit)
+
+
+
+[width="100%",cols="34%,30%,36%",options="header",]
+
+|===
+
+|Default Result Unit |Conversion Factor |Alternate Result Unit
+
+|U/L |0.01667 |µkat/L
+
+|===
+
+
+
+== lSPECIMEN COLLECTION AND PREPARATION FOR ANALYSIS
+
+indexterm:[specimen collection and preparation]
+
+
+
+== Specimen Types
+
+
+
+The specimen types listed below were verified for use with this assay.
+
+
+
+Other specimen types and collection tube types have not been verified
+
+with this assay.
+
+
+
+[width="100%",cols="24%,76%",options="header",]
+
+|===
+
+|Specimen Types |Collection Tubes
+
+|Serum |Serum Serum separator
+
+|Plasma |Lithium heparin Lithium heparin separator Sodium heparin
+
+|===
+
+
+
+* Liquid anticoagulants may have a dilution effect resulting in lower
+
+concentration values for individual specimens.
+
+
+
+The instrument does not provide the capability to verify
+specimen types.
+
+It is the responsibility of the operator to verify that the correct
+
+specimen types are used in the assay.
+
+
+
+== Specimen Conditions
+
+
+
+* Do not use:
+
+* heat-inactivated specimens
+
+* pooled specimens
+
+* grossly hemolyzed specimens
+
+* specimens with obvious microbial contamination
+
+* specimens with fungal growth
+
+* For accurate results, serum and plasma specimens should be free of
+
+fibrin, red blood cells,
+and other particulate matter.
+Serum specimens
+
+from patients receiving anticoagulant or thrombolytic therapy may
+
+contain fibrin due to incomplete clot formation.
+
+* To prevent cross contamination, use of disposable pipettes or pipette
+
+tips is recommended.
+
+
+
+== Preparation for Analysis
+
+
+
+* Follow the tube manufacturer’s processing instructions for collection
+
+tubes. Gravity separation is not sufficient for specimen preparation.
+
+* Specimens should be free of bubbles. Remove bubbles with an applicator
+
+stick before analysis.
+Use a new applicator stick for each specimen to
+
+prevent cross contamination.
+
+
+
+To ensure consistency in results,
+recentrifuge specimens prior to
+
+testing if
+
+
+
+* they contain fibrin, red blood cells, or other particulate matter.
+
+NOTE: If fibrin, red blood cells, or other particulate matter are
+
+observed, mix by low speed vortex or by inverting 10 times prior to
+
+recentrifugation.
+
+
+
+image:ext/alinity-c-ast2-ifu/ast2-image-06.png[Image 6]
+
+
+
+Abbott
+
+
+
+己
+
+
+
+Prepare frozen specimens as follows:
+
+
+
+* Frozen specimens must be completely thawed before mixing.
+
+* Mix thawed specimens thoroughly by low speed vortex or by inverting 10
+
+times.
+
+* Visually inspect the specimens. If layering or stratification is
+
+observed, mix until specimens are visibly homogeneous.
+
+* If specimens are not mixed thoroughly, inconsistent results may be
+
+obtained.
+
+* Recentrifuge specimens.
+
+
+
+Recentrifugation of Specimens
+
+
+
+* Transfer specimens to a centrifuge tube and centrifuge.
+
+* Transfer clarified specimen to a sample cup or secondary tube for
+
+testing. For centrifuged specimens with a lipid layer,
+transfer only the
+
+clarified specimen and not the lipemic material.
+
+
+
+== Specimen Storage
+
+
+
+[width="100%",cols="24%,43%,33%",options="header",]
+
+|===
+
+|Specimen Type |Temperature |Maximum Storage Time
+
+|Serum/Plasma |Room temperature (20 to 25°C) |4 days 8, 9
+
+| |2 to 8°C |7 days 8, 10
+
+| |-20°C |12 weeks 11
+
+|===
+
+
+
+Avoid multiple freeze/thaw cycles. 11
+
+
+
+It is the responsibility of the individual laboratory to determine
+
+specific specimen stability criteria for their laboratory per their
+
+laboratory workflow.
+
+
+
+For additional information on sample handling and processing,
+refer to
+
+CLSI GP44-A4. 12 The storage information provided here is based on
+
+references.
+
+
+
+Each laboratory may establish a range around -20°C from either the
+
+freezer manufacturer’s specifications or your laboratory standard
+
+operating procedure(s) for specimen storage.
+
+
+
+Stored specimens must be inspected for particulates.
+If present,
+mix
+
+with a low speed vortex or by inversion and centrifuge the specimen to
+
+remove particulates prior to testing.
+
+
+
+== Specimen Shipping
+
+
+
+Package and label specimens in compliance with applicable state,
+
+federal, and international regulations covering the transport of
+
+clinical specimens and infectious substances.
+
+
+
+Do not exceed the storage limitations listed above.
+
+
+
+== lPROCEDURE
+
+
+
+== Materials Provided
+
+
+
+04T86 Aspartate Aminotransferase2 Reagent Kit
+
+
+
+== Materials Required but not Provided
+
+
+
+* Aspartate Aminotransferase2 assay file
+
+* 04V6201 Consolidated Chemistry Calibrator, if using the Calibration
+
+method
+
+* Controls containing aspartate aminotransferase
+
+* Saline (0.85% to 0.90% NaCl) for specimen dilution
+
+
+
+For information on materials required for operation of the instrument,
+
+
+
+refer to the Alinity ci-series Operations Manual,
+Section 1.
+
+
+
+For information on materials required for maintenance procedures,
+refer
+
+to the Alinity ci-series Operations Manual,
+Section 9.
+
+
+
+== Assay Procedure
+
+
+
+For a detailed description of how to run an assay,
+refer to the Alinity
+
+ci-series Operations Manual,
+Section 5.
+
+
+
+* If using primary or aliquot tubes, refer to the Alinity ci-series
+
+Operations Manual,
+Section 4 to ensure sufficient specimen is present.
+
+* Minimum sample cup volume is calculated by the system and printed on
+
+the Order List report.
+To minimize the effects of evaporation,
+verify
+
+adequate sample cup volume is present prior to running the test.
+
+* Minimum sample volume requirements:
+
+* Sample volume for single test: 5.3 µL.
+
+* NOTE: This amount does not include the dead volume plus the additional
+
+over-aspiration volume.
+For total sample volume requirements,
+refer to
+
+the Alinity ci-series Operations Manual,
+Section 4.
+
+* Refer to the Consolidated Chemistry Calibrator package insert 04V6201
+
+and/or commercially available control material package insert for
+
+preparation and usage.
+
+* For general operating procedures, refer to the Alinity ci-series
+
+Operations Manual,
+Section 5.
+
+* For optimal performance, it is important to perform routine
+
+maintenance as described in the Alinity ci-series Operations Manual,
+
+Section 9. Perform maintenance more frequently when required by
+
+laboratory procedures.
+
+
+
+== Sample Dilution Procedures
+
+
+
+Sample dilutions have not been evaluated for the Aspartate
+
+
+
+Aminotransferase2 assay.
+Samples with an aspartate aminotransferase
+
+value exceeding 4001 U/L (66.70 µkat/L) are flagged with code "`++>++
+
+4001 U/L`" ("`++>++ 66.70 µkat/L`").
+
+
+
+For details on configuring automated dilutions,
+refer to the Alinity
+
+ci-series Operations Manual,
+Section 2.
+
+
+
+== Calibration
+
+indexterm:[calibration]
+
+
+
+For instructions on performing a calibration,
+refer to the Alinity
+
+ci-series Operations Manual,
+Section 5.
+
+
+
+Calibration can be performed using one of 2 methods:
+
+
+
+* Calibration method, using the Consolidated Chemistry Calibrator
+
+04V6201. For the Calibration method,
+use assay file AST2.
+
+* Calibration Factor method, using a fixed calibration factor value to
+
+calculate the result.
+For the Calibration Factor method,
+use assay file
+
+AST2F.
+
+
+
+Calibration is stable for approximately 30 days (720 hours) but is
+
+required with each change in reagent lot.
+Verify calibration with at
+
+least 2 levels of controls according to the established quality control
+
+requirements for your laboratory.
+If control results fall outside
+
+acceptable ranges,
+recalibration may be necessary.
+
+
+
+This assay may require recalibration after maintenance to critical parts
+
+or subsystems or after service procedures have been performed.
+
+
+
+== Quality Control Procedures
+
+indexterm:[quality control]
+
+
+
+As appropriate,
+refer to your laboratory standard operating procedure(s)
+
+and/or quality assurance plan for additional quality control
+
+requirements and potential corrective actions.
+
+
+
+* At least 2 levels of controls (low and high) are to be run every 24
+
+hours.
+
+* If more frequent control monitoring is required, follow the
+
+established quality control procedures for your laboratory.
+
+* If quality control results do not meet the acceptance criteria defined
+
+by your laboratory,
+sample results may be suspect.
+Follow the
+
+established quality control procedures for your laboratory.
+
+Recalibration may be necessary.
+For troubleshooting information,
+refer
+
+to the Alinity ci-series Operations Manual,
+Section 10.
+
+* Review quality control results and acceptance criteria following a
+
+change of reagent or calibrator lot.
+
+
+
+Controls should be used according to the guidelines and
+recommendations
+
+of the control manufacturer.
+Concentration ranges provided in the
+
+control package insert should be used only for guidance.
+
+
+
+For any control material in use,
+the laboratory should ensure that the
+
+matrix of the control material is suitable for use in the assay per the
+
+assay package insert.
+
+
+
+== Quality Control Guidance
+
+
+
+Refer to "`Basic QC Practices`" by James O. Westgard,
+Ph.D. for guidance
+
+on laboratory quality control practices. 13
+
+
+
+image:ext/alinity-c-ast2-ifu/ast2-image-07.png[Image 7]
+
+
+
+Abbott
+
+
+
+己
+
+
+
+== Verification of Assay Claims
+
+
+
+For protocols to verify package insert claims,
+refer to Verification of
+
+Assay Claims in the Alinity ci-series Operations Manual.
+
+
+
+== lRESULTS
+
+
+
+== Calculation
+
+
+
+== Calibration method
+
+
+
+The Aspartate Aminotransferase2 (AST2) assay utilizes the Linear data
+
+reduction method to generate a calibration and results.
+
+
+
+== Calibration Factor method
+
+
+
+The Aspartate Aminotransferase2 (AST2F) assay utilizes the Factor data
+
+reduction method to generate a calibration and results.
+
+
+
+The calibration factor for the Aspartate Aminotransferase2 assay is
+
+8654.
+
+
+
+The Aspartate Aminotransferase2 assay is traceable to the IFCC
+
+(International Federation of Clinical Chemistry) reference method. 14
+
+The assigned values for the calibrator and the calibration factor are
+
+traceable to the standardization.
+
+
+
+For additional information,
+refer to the Alinity ci-series Operations
+
+Manual, Section 6.
+
+
+
+== Flags
+
+
+
+Some results may contain information in the Flags field.
+For a
+
+description of the flags that may appear in this field,
+refer to the
+
+Alinity ci-series Operations Manual,
+Section 5.
+
+
+
+== Reportable Interval
+
+
+
+Based on representative data for the limit of quantitation (LoQ) and the
+
+limit of detection (LoD),
+the ranges over which results can be reported
+
+are provided below according to the definitions from CLSI EP34,
+1st
+
+ed. 15
+
+
+
+[cols=",,",options="header",]
+
+|===
+
+| |U/L |µkat/L
+
+|Analytical Measuring Interval (AMI) a |5-4001 |0.08-66.70
+
+|Reportable Interval b |4-4001 |0.07-66.70
+
+|===
+
+
+
+a AMI: The AMI extends from the LoQ to the upper limit of quantitation
+
+(ULoQ). This is determined by the range of values in U/L (µkat/L) that
+
+demonstrated acceptable performance for linearity,
+imprecision,
+and
+
+bias.
+
+
+
+b The reportable interval extends from the LoD to the upper limit of the
+
+AMI.
+
+
+
+NOTE: The default Low Linearity value of the assay file corresponds to
+
+the lower limit of the reportable interval of 4 U/L (0.07 µkat/L ).
+To
+
+flag values using the lower limit of the analytical measuring interval
+
+of 5 U/L (0.08 µkat/L),
+the operator must edit the Low Linearity value.
+
+
+
+For detailed information on editing the result settings of assay
+
+parameters,
+refer to the Alinity ci-series Operations Manual,
+Section 2.
+
+
+
+== lLIMITATIONS OF THE PROCEDURE
+
+indexterm:[limitations of the procedure]
+
+
+
+* Results should be used in conjunction with other data; e.g., symptoms,
+
+results of other tests,
+and clinical impressions.
+
+* Substances that demonstrated interference with the Aspartate
+
+Aminotransferase2 assay are listed in the SPECIFIC PERFORMANCE
+
+CHARACTERISTICS,
+Analytical Specificity,
+Interference section of this
+
+package insert.
+
+* Avoid hemolyzed samples due to high AST levels found in red blood
+
+cells. Specimens with hemoglobin levels greater than 10 mg/dL may cause
+
+falsely elevated results with the Aspartate Aminotransferase2 assay.
+
+Refer to the SPECIFIC PERFORMANCE CHARACTERISTICS,
+Analytical
+
+Specificity,
+Interference section of this package insert for further
+
+information.
+
+* Specimens with triglyceride levels greater than 750 mg/dL may cause
+
+inaccurate results with the Aspartate Aminotransferase2 assay.
+Refer to
+
+the SPECIFIC PERFORMANCE CHARACTERISTICS,
+Analytical Specificity,
+
+Interference section of this package insert for further information.
+
+* Potential interference has not been evaluated for substances other
+
+than those described in the SPECIFIC PERFORMANCE
+CHARACTERISTICS,
+
+Analytical Specificity,
+Interference section of this package insert.
+
+
+
+== lEXPECTED VALUES
+
+indexterm:[expected values, reference interval]
+
+
+
+It is recommended that each laboratory determine its own
+reference range
+
+based upon its particular locale and population characteristics.
+
+Reference Range 16
+
+
+
+[cols=",,",options="header",]
+
+|===
+
+| |Range (U/L) |Range (μkat/L)
+
+|Adults |11-34 |0.18-0.57
+
+|===
+
+
+
+== lSPECIFIC PERFORMANCE CHARACTERISTICS
+
+
+
+Representative performance data are provided in this section.
+Results
+
+obtained in individual laboratories may vary.
+
+
+
+The Alinity c system and the ARCHITECT c System utilize the same
+
+reagents and sample/reagent ratios.
+
+
+
+Unless otherwise specified,
+all studies were performed on the Alinity c
+
+system.
+
+
+
+Unless otherwise specified,
+the study results provided in this package
+
+insert were generated using the Calibration method.
+
+
+
+== Precision
+
+
+
+== Within-Laboratory Precision
+
+
+
+A study was performed based on guidance from CLSI EP05-A3. 17
+
+
+
+Testing was conducted using 3 lots of the Aspartate
+Aminotransferase2
+
+reagents, 3 lots of the Consolidated Chemistry Calibrator,
+1 lot of
+
+commercially available controls,
+and 1 instrument.
+Two controls and 4
+
+panels were tested in a minimum of 2 replicates,
+twice per day on 20
+
+days on 3 reagent lot/calibrator lot combinations,
+where a unique
+
+reagent lot and a unique calibrator lot are paired.
+The performance from
+
+a representative combination is shown in the following table.
+
+
+
+[width="100%",cols="13%,2%,7%,18%,19%,20%,21%",options="header",]
+
+|===
+
+|Sample |n |Mean (U/L) |Within-Run (Repeatability) - SD |Within-Run
+
+(Repeatability) - %CV |Within-Laboratory a - SD (Range b )
+
+|Within-Laboratory a - %CV (Range b )
+
+|Control Level 1 |119 |44 |0.7 |1.6 |0.8 (0.8-0.9) |1.9 (1.8-2.0)
+
+
+
+|Control Level 2 |120 |228 |0.9 |0.4 |3.0 (2.9-3.0) |1.3 (1.2-1.3)
+
+
+
+|Panel A |114 |8 |0.7 |8.4 |0.7 (0.6-0.7) |8.5 (7.3-8.5)
+
+
+
+|Panel B |120 |35 |0.6 |1.7 |0.6 (0.6-0.7) |1.8 (1.6-2.0)
+
+
+
+|Panel C |120 |123 |0.7 |0.5 |0.8 (0.7-0.8) |0.7 (0.6-0.7)
+
+
+
+|Panel D |120 |3740 |10.9 |0.3 |18.8 (16.3-19.3) |0.5 (0.4-0.5)
+
+|===
+
+
+
+a Includes within-run,
+between-run,
+and between-day variability.
+
+
+
+b Minimum and maximum SD or %CV across the 3 reagent lot/ calibrator lot
+
+combinations.
+
+
+
+image:ext/alinity-c-ast2-ifu/ast2-image-08.png[Image 8]
+
+
+
+Abbott
+
+
+
+己
+
+
+
+[width="100%",cols="12%,2%,8%,18%,19%,20%,21%",options="header",]
+
+|===
+
+|Sample |n |Mean (µkat/L) |Within-Run (Repeatability) - SD |Within-Run
+
+(Repeatability) - %CV |Within-Laboratory a - SD (Range b )
+
+|Within-Laboratory a - %CV (Range b )
+
+|Control Level 1 |119 |0.73 |0.011 |1.6 |0.013 (0.013-0.014) |1.8
+
+(1.7-1.9)
+
+
+
+|Control Level 2 |120 |3.81 |0.013 |0.3 |0.050 (0.047-0.050) |1.3
+
+(1.2-1.3)
+
+
+
+|Panel A |114 |0.14 |0.011 |8.2 |0.011 (0.010-0.011) |8.2 (6.9-8.2)
+
+
+
+|Panel B |120 |0.58 |0.009 |1.6 |0.010 (0.008-0.011) |1.8 (1.3-1.8)
+
+
+
+|Panel C |120 |2.04 |0.009 |0.5 |0.012 (0.012-0.013) |0.6 (0.6-0.6)
+
+
+
+|Panel D |120 |62.35 |0.180 |0.3 |0.313 (0.272-0.322) |0.5 (0.4-0.5)
+
+|===
+
+
+
+a Includes within-run,
+between-run,
+and between-day variability.
+
+
+
+b Minimum and maximum SD or %CV across the 3 reagent lot/ calibrator lot
+
+combinations.
+
+
+
+== Accuracy
+
+
+
+A study was performed to estimate the bias of the Aspartate
+
+Aminotransferase2 assay relative to standard reference material
+
+(ERM-AD457/IFCC).
+
+
+
+== Calibration Method
+
+
+
+Testing was conducted using 1 lot of the Aspartate
+Aminotransferase2
+
+reagents, 1 lot of the Consolidated Chemistry Calibrator,
+and 1
+
+instrument.
+The bias was 3.1%.
+
+
+
+== Calibration Factor Method
+
+
+
+Testing was conducted using 1 lot of the Aspartate
+Aminotransferase2
+
+reagents and 1 instrument.
+The bias was 3.0%.
+
+
+
+== Lower Limits of Measurement
+
+
+
+A study was performed based on guidance from CLSI EP17-A2. 18
+
+
+
+Testing was conducted using 3 lots of the Aspartate
+Aminotransferase2
+
+reagents on each of 2 instruments over a minimum of 3 days.
+The maximum
+
+observed limit of blank (LoB),
+limit of detection (LoD),
+and limit of
+
+quantitation (LoQ) values are summarized below.
+
+
+
+[cols=",,",options="header",]
+
+|===
+
+| |U/L |μkat/L
+
+|LoB a |2 |0.03
+
+|LoD b |4 |0.07
+
+|LoQ c |5 |0.08
+
+|===
+
+
+
+a The LoB represents the 95th percentile from n ≥ 60 replicates of
+
+zero-analyte samples.
+
+
+
+b The LoD represents the lowest concentration at which the analyte can
+
+be detected with 95% probability based on n ≥ 60 replicates of
+
+low-analyte level samples.
+
+
+
+c The LoQ is defined as the lowest concentration at which a maximum
+
+allowable precision of 20 %CV was met and was determined from n ≥ 60
+
+replicates of low-analyte level samples.
+
+
+
+== Linearity
+
+
+
+A study was performed based on guidance from CLSI EP06-A. 19 This assay
+
+is linear across the analytical measuring interval of 5 to 4001 U/L
+
+(0.08 to 66.70 µkat/L).
+
+
+
+== Analytical Specificity
+
+
+
+== Interference
+
+indexterm:[analytical specificity, interference]
+
+
+
+These studies were performed on the ARCHITECT c System.
+A study was
+
+performed based on guidance from CLSI EP07,
+3rd ed. 20 Each substance
+
+was tested at 2 levels of the analyte (approximately 30 U/L and 120
+
+U/L).
+
+
+
+== Potentially Interfering Endogenous Substances
+
+
+
+No significant interference (interference within ± 10%) was observed at
+
+the following concentrations.
+
+
+
+[width="100%",cols="34%,33%,33%",options="header",]
+
+|===
+
+|No Significant Interference (Interference within ± 10%) - Potentially
+
+Interfering Substance |No Significant Interference (Interference within
+
+± 10%) - Interferent Level - Default Units |No Significant Interference
+
+(Interference within ± 10%) - Interferent Level - Alternate Units
+
+|Bilirubin - conjugated |40 mg/dL |474 µmol/L
+
+
+
+|Bilirubin - unconjugated |60 mg/dL |1026 µmol/L
+
+
+
+|Hemoglobin |10 mg/dL |0.10 g/L
+
+
+
+|Total protein |15 g/dL |150 g/L
+
+
+
+|Triglycerides |750 mg/dL |8.5 mmol/L
+
+|===
+
+
+
+Interference beyond ± 10% (based on 95% Confidence Interval
+
+++[++CI]) was observed at the concentrations shown below for the
+
+following substances.
+
+
+
+[width="100%",cols="19%,17%,17%,16%,16%,15%",options="header",]
+
+|===
+
+|Interference beyond ± 10% (based on 95% Confidence Interval
+
+++[++CI]) - Potentially Interfering Substance |Interference beyond ±
+
+10% (based on 95% Confidence Interval [CI]) - Interferent Level
+
+- Default Units |Interference beyond ± 10% (based on 95% Confidence
+
+Interval [CI]) - Interferent Level - Alternate Units
+
+|Interference beyond ± 10% (based on 95% Confidence Interval
+
+++[++CI]) - Analyte Level - Default Units |Interference beyond ± 10%
+
+(based on 95% Confidence Interval [CI]) - Analyte Level -
+
+Alternate Units |Interference beyond ± 10% (based on 95% Confidence
+
+Interval [CI]) - % Interference (95% CI)
+
+|Hemoglobin |15 mg/dL a |0.15 g/L |30 U/L |0.50 µkat/L |10% (8%, 12%)
+
+|===
+
+
+
+a The hemoglobin interferent level presented in the table was generated
+
+using the Calibration Factor method.
+
+
+
+Potentially Interfering Exogenous Substances
+
+
+
+No significant interference (interference within ± 10%) was observed at
+
+the following concentrations.
+
+
+
+[width="100%",cols="37%,32%,31%",options="header",]
+
+|===
+
+|No Significant Interference (Interference within ± 10%) - Potentially
+
+Interfering Substance |No Significant Interference (Interference within
+
+± 10%) - Interferent Default Units |No Significant Interference
+
+(Interference within ± 10%) - Level Alternate Units
+
+|3-methyl-(triazen-1-yl)imidazole-4-carboxamide (MTIC) |0.6 mg/L |3.6
+
+µmol/L
+
+
+
+|5-amino-4-imidazolecarboxamide (AIC) |3 mg/L |24 µmol/L
+
+
+
+|Acetaminophen |160 mg/L |1059 µmol/L
+
+
+
+|Acetylcysteine |150 mg/L |920 µmol/L
+
+
+
+|Acetylsalicylic acid |30 mg/L |167 µmol/L
+
+
+
+|Aminosalicylic acid (p-Aminosalicylic acid) |47 mg/dL |3074 µmol/L
+
+
+
+|Ampicillin-Na |80 mg/L |215 µmol/L
+
+
+
+|Ascorbic acid |60 mg/L |341 µmol/L
+
+
+
+|Biotin |4250 ng/mL |17 µmol/L
+
+
+
+|Ca-dobesilate |60 mg/L |143 µmol/L
+
+
+
+|Cefoxitin |6600 mg/L |15 mmol/L
+
+
+
+|Chlordiazepoxide |1 mg/dL |33 µmol/L
+
+
+
+|Clothiapine |9 mg/L |26 µmol/L
+
+
+
+|Cyclosporine |2 mg/L |1.7 µmol/L
+
+
+
+|Diclofenac |3 mg/dL |101 µmol/L
+
+
+
+|Doxycycline |20 mg/L |45 µmol/L
+
+
+
+|Furosemide |2 mg/dL |60 µmol/L
+
+
+
+|Hydroxocobalamin (Cyanokit) |500 mg/L |372 µmol/L
+
+
+
+|Ibuprofen |220 mg/L |1067 µmol/L
+
+
+
+|Levodopa |20 mg/dL |1014 µmol/L
+
+
+
+|Methyldopa |22 mg/dL |1041 µmol/L
+
+
+
+|Metronidazole |130 mg/L |759 µmol/L
+
+
+
+|Nitrofurantoin |0.3 mg/dL |13 µmol/L
+
+
+
+|Phenylbutazone |330 mg/L |1069 µmol/L
+
+
+
+|Pindolol |5 mg/L |20 µmol/L
+
+
+
+|Rifampicin |50 mg/L |61 µmol/L
+
+
+
+|Sodium Heparin |4 U/mL |N/A
+
+
+
+|Sulfapyridine |300 mg/L |1203 µmol/L
+
+
+
+|Sulfasalazine |300 mg/L |753 µmol/L
+
+
+
+|Suramin |500 mg/L |386 µmol/L
+
+
+
+|Temozolomide |5 mg/L |26 µmol/L
+
+
+
+|Theophylline (1,3-dimethylxanthine) |60 mg/L |333 µmol/L
+
+|===
+
+
+
+N/A = Not applicable
+
+
+
+image:ext/alinity-c-ast2-ifu/ast2-image-09.png[Image 9]
+
+
+
+己
+
+
+
+== Interference beyond ± 10% (based on 95% Confidence Interval
+
+
+
+++[++CI]) was observed at the concentrations shown below for the
+
+following substances.
+
+
+
+[width="100%",cols="20%,16%,17%,16%,16%,15%",options="header",]
+
+|===
+
+|Interference beyond ± 10% (based on 95% Confidence Interval
+
+++[++CI]) - Potentially Interfering Substance |Interference beyond ±
+
+10% (based on 95% Confidence Interval [CI]) - Interferent Level
+
+- Default Units |Interference beyond ± 10% (based on 95% Confidence
+
+Interval [CI]) - Interferent Level - Alternate Units
+
+|Interference beyond ± 10% (based on 95% Confidence Interval
+
+++[++CI]) - Analyte Level - Default Units |Interference beyond ± 10%
+
+(based on 95% Confidence Interval [CI]) - Analyte Level -
+
+Alternate Units |Interference beyond ± 10% (based on 95% Confidence
+
+Interval [CI]) - % - Interference (95% CI)
+
+|Hydroxocobalamin (Cyanokit) |1000 mg/L |743 µmol/L |30 U/L |0.50 µkat/L
+
+|-12% (-14%, -11%)
+
+
+
+|Temozolomide |10 mg/L |52 µmol/L |30 U/L |0.50 µkat/L |12% (10%, 15%)
+
+|===
+
+
+
+Interferences from medication or endogenous substances may affect
+
+results. 21
+
+
+
+== Method Comparison
+
+indexterm:[method comparison, ARCHITECT c System]
+
+
+
+A study was performed based on guidance from CLSI EP09-A3 22 using the
+
+Passing-Bablok regression method.
+
+
+
+[width="100%",cols="16%,13%,13%,16%,14%,13%,15%",options="header",]
+
+|===
+
+|Aspartate Aminotransferase2 on the ARCHITECT c System vs a comparator
+
+AST assay |Aspartate Aminotransferase2 on the ARCHITECT c System vs a
+
+comparator AST assay - n |Aspartate Aminotransferase2 on the ARCHITECT c
+
+System vs a comparator AST assay - Units |Aspartate Aminotransferase2 on
+
+the ARCHITECT c System vs a comparator AST assay - Correlation
+
+Coefficient |Aspartate Aminotransferase2 on the ARCHITECT c System vs a
+
+comparator AST assay - Intercept |Aspartate Aminotransferase2 on the
+
+ARCHITECT c System vs a comparator AST assay - Slope |Aspartate
+
+Aminotransferase2 on the ARCHITECT c System vs a comparator AST assay -
+
+Concentration Range
+
+|Serum |168 |U/L |1.00 |-1 |0.98 |9-3910
+
+
+
+| | |(μkat/L) | |(-0.01) | |(0.14-65.18)
+
+|===
+
+
+
+== Aspartate Aminotransferase2 on the Alinity c system vs Aspartate Aminotransferase2 on the ARCHITECT c System
+
+
+
+[width="100%",cols="11%,5%,10%,28%,13%,9%,24%",options="header",]
+
+|===
+
+| |n |Units |Correlation Coefficient |Intercept |Slope |Concentration
+
+Range
+
+|Serum |123 |U/L |1.00 |1.59 |0.99 |6-3929
+
+
+
+| | |(µkat/L) | |(0.03) | |(0.09-65.50)
+
+|===
+
+
+
+== lBIBLIOGRAPHY
+
+
+
+[arabic]
+
+. Burtis CA, Bruns DE, editors. Tietz Fundamentals of Clinical Chemistry
+
+and Molecular Diagnostics. 7th ed. St. Louis,
+MO: Elsevier;2015:322-323.
+
+. Jacobs DS, De Mott WR, Oxley DK, editors. Jacobs & DeMott Laboratory
+
+Test Handbook With Keyword Index. 5th ed. Hudson (Cleveland),
+Ohio:
+
+Lexi-Comp;
+2001:112-113.
+
+. Kwo PY, Cohen SM, Lim JK. ACG clinical guideline: evaluation of
+
+abnormal liver chemistries.
+Am J Gastroenterol 2017;112(1):18-35.
+
+. US Department of Labor, Occupational Safety and Health Administration,
+
+29 CFR Part 1910.1030,
+Bloodborne pathogens.
+
+. US Department of Health and Human Services. Biosafety in
+
+Microbiological and Biomedical Laboratories. 5th ed. Washington,
+DC: US
+
+Government Printing Office;
+December 2009.
+
+. World Health Organization. Laboratory Biosafety Manual. 3rd
+
+ed. Geneva:
+World Health Organization;
+2004.
+
+. Clinical and Laboratory Standards Institute (CLSI). Protection of
+
+Laboratory Workers From Occupationally Acquired Infections;
+Approved
+
+Guideline-Fourth Edition.
+CLSI Document M29-A4. Wayne,
+PA: CLSI;
+2014.
+
+. Cuhadar S, Atay A, Koseoglu M, et al. Stability studies of common
+
+biochemical analytes in serum separator tubes with or without gel
+
+barrier subjected to various storage conditions.
+Biochem Med
+
+2012;22(2):202-214.
+
+. Heins M, Heil W, Withold W. Storage of serum or whole blood samples?
+
+Effects of time and temperature on 22 serum analytes.
+Eur J Clin Chem
+
+Clin Biochem 1995;33(4):231-238.
+
+. Ikeda K, Ichihara K, Hashiguchi T, et al. Evaluation of the short-term
+
+stability of specimens for clinical laboratory testing.
+Biopreservation
+
+& Biobanking 2015;13(2):135-143.
+
+. Cuhadar S, Koseoglu M, Atay A, et al. The effect of storage time and
+
+freeze-thaw cycles on the stability of serum samples.
+Biochem Med
+
+2013;23(1):70-77.
+
+. Clinical and Laboratory Standards Institute (CLSI). Procedures for the
+
+Handling and Processing of Blood Specimens for Common
+Laboratory Tests;
+
+Approved Guideline-Fourth Edition.
+CLSI Document GP44-A4. Wayne,
+PA:
+
+CLSI; 2010.
+
+. Westgard JO. Basic QC Practices; Training in Statistical Quality
+
+Control for Medical Laboratories. 4th ed. Westgard QC,
+Inc.; 2016.
+
+. Schumann G, Bonora R, Ceriotti F, et al. IFCC primary reference
+
+procedures for the measurement of catalytic activity
+concentrations of
+
+enzymes at 37 degrees C. International Federation of Clinical Chemistry
+
+and Laboratory Medicine.
+Part 5. Reference procedure for the measurement
+
+of catalytic concentration of aspartate aminotransferase.
+Clin Chem Lab
+
+Med 2002;40(7):725-733.
+
+. Clinical and Laboratory Standards Institute (CLSI). Establishing and
+
+Verifying an Extended Measuring Interval Through Specimen Dilution and
+
+Spiking; Approved Guideline-First Edition.
+CLSI Guideline EP34. Wayne,
+
+PA: CLSI;
+2018.
+
+. Ceriotti F, Henny J, Queraltó J, et al. Common reference intervals for
+
+aspartate aminotransferase (AST),
+alanine aminotransferase (ALT) and
+
+γ-glutamyl transferase (GGT) in serum:
+results from an IFCC multicenter
+
+study. Clin Chem Lab Med. 2010;48(11):1593-1601.
+
+. Clinical and Laboratory Standards Institute (CLSI). Evaluation of
+
+Precision of Quantitative Measurement Procedures:
+Approved
+
+Guideline-Third Edition.
+CLSI Document EP05-A3. Wayne,
+PA: CLSI;
+2014.
+
+. Clinical and Laboratory Standards Institute (CLSI). Evaluation of
+
+Detection Capability for Clinical Laboratory Measurement Procedures;
+
+Approved Guideline-Second Edition.
+CLSI Document EP17-A2. Wayne,
+PA:
+
+CLSI; 2012.
+
+. Clinical and Laboratory Standards Institute (CLSI). Evaluation of the
+
+Linearity of Quantitative Measurement Procedures:
+A Statistical
+
+Approach; Approved Guideline.
+CLSI Document EP06-A.
+Wayne, PA:
+CLSI;
+
+2003.
+
+. Clinical and Laboratory Standards Institute (CLSI). Interference
+
+Testing in Clinical Chemistry. 3rd ed. CLSI Guideline EP07. Wayne,
+PA:
+
+CLSI; 2018.
+
+. Young DS. Laboratory test listings. In: Effects of Drugs on Clinical
+
+Laboratory Tests. 5th ed. AACC Press;
+2000:chap 3.
+
+. Clinical and Laboratory Standards Institute (CLSI). Measurement
+
+Procedure Comparison and Bias Estimation Using Patient Samples;
+Approved
+
+Guideline-Third Edition.
+CLSI Document EP09-A3. Wayne,
+PA: CLSI;
+2013.
+
+
+
+== lKey to Symbols
+
+
+
+image:ext/alinity-c-ast2-ifu/ast2-image-10.png[Image 10]
+
+
+
+image:ext/alinity-c-ast2-ifu/ast2-image-11.png[Image 11]
+
+
+
+image:ext/alinity-c-ast2-ifu/ast2-image-12.png[Image 12]
+
+
+
+image:ext/alinity-c-ast2-ifu/ast2-image-13.png[Image 13]
+
+
+
+image:ext/alinity-c-ast2-ifu/ast2-image-14.png[Image 14]
+
+
+
+[cols=",",options="header",]
+
+|===
+
+|ISO 15223 Symbols |ISO 15223 Symbols
+
+| |Consult instructions for use
+
+| |Manufacturer
+
+|∑ |Sufficient for
+
+| |Temperature limitation
+
+| |Use by/Expiration date
+
+|IVD |In Vitro Diagnostic Medical Device
+
+|LOT |Lot Number
+
+|REF |List Number
+
+|SN |Serial number
+
+|===
+
+
+
+== Other Symbols
+
+
+
+[width="100%",cols="24%,76%",options="header",]
+
+|===
+
+|CONTAINS: AZIDE |Contains Sodium Azide. Contact with acids liberates
+
+very toxic gas.
+
+|DISTRIBUTED IN THE USA BY |Distributed in the USA by
+
+
+
+|FOR USE WITH |Identifies products to be used together
+
+
+
+|INFORMATION FOR USA ONLY |Information needed for United States of
+
+America only
+
+
+
+|PRODUCT OF IRELAND |Product of Ireland
+
+
+
+|R1 |Reagent 1
+
+
+
+|R2 |Reagent 2
+
+
+
+|Rx ONLY |For use by or on the order of a physician only (applicable to
+
+USA classification only).
+
+|===
+
+
+
+image:ext/alinity-c-ast2-ifu/ast2-image-15.png[Image 15]
+
+
+
+Note for number formatting:
+
+
+
+* A space is used as thousands separator (example: 10 000 specimens).
+
+* A period is used to separate the integer part from the fractional part
+
+of a number written in decimal form (example:
+3.12%).
+
+
+
+Alinity, ARCHITECT and related brand marks are trademarks of Abbott.
+
+Other trademarks are the property of their respective owners.
+
+
+
+image:ext/alinity-c-ast2-ifu/ast2-image-16.png[Image 16]
+
+
+
+Abbott Ireland Diagnostics Division Lisnamuck,
+Longford Co. Longford
+
+Ireland {plus}353-43-3331000
+
+
+
+== DISTRIBUTED IN THE USA BY
+
+
+
+Abbott Laboratories
+
+
+
+Abbott Park,
+IL 60064 USA
+
+
+
+Customer Service:
+Contact your local representative or find
+
+country-specific contact information on
+www.corelaboratory.abbott
+
+
+
+For customers in the European Union:
+if, in the course of using this
+
+device, you have reason to believe that a serious incident has occurred,
+
+report it to the manufacturer and to your national authority.
+
+
+
+Revised July 2021.
+
+
+
+©2021 Abbott Laboratories CE
+
+
+
+image:ext/alinity-c-ast2-ifu/ast2-image-17.png[Image 17]
+
+
+
+image:ext/alinity-c-ast2-ifu/ast2-image-18.png[Image 18]
+
+
+
+Abbott
+
+
+
+己
+
