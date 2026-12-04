@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00380740155704</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00380740155704: Alinity Alanine Aminotransferase2 1200 Tests</name>
+    <description>Source documents for Abbott Ireland Alinity Alanine Aminotransferase2 1200 Tests (GUDID and package insert G93310R01), rebuilt from the topic library.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00380740155704</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
