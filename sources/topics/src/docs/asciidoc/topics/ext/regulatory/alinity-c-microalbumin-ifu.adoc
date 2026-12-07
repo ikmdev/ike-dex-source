@@ -1,0 +1,1958 @@
+// ext-abbott-alinity-c-microalbumin-ifu-h15651r01
+// Topic: Alinity c Microalbumin (uAlb) Package Insert
+// Type: reference
+// Status: review
+:topic-id: ext-abbott-alinity-c-microalbumin-ifu-h15651r01
+:topic-type: reference
+:topic-status: review
+:topic-keywords: Abbott, Alinity c, Microalbumin, uAlb, package insert, instructions for use, H15651R01, 08P04, 08P0424, urine albumin
+:topic-summary: Whole-document copy of the Abbott package insert for the Microalbumin (uAlb) reagent kit 08P04 on the Alinity c system, document H15651R01, created November 2020, list number 08P0424: intended use, principle, reagents, storage, specimens, calibration, quality control, results, limitations and performance data.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records and the other IFUs: the full package insert text and tables are reproduced as converted from the Abbott PDF (file Microalbumin.pdf, 6 pages, retrieved December 4, 2026). Full reproduction is a project decision, confirmed for this document; the standard's default for copyrighted material is a fair-use summary, and reuse beyond this repository needs the holder's permission. The document asserts '©2020 Abbott Laboratories' and 'Alinity, ARCHITECT and related brand marks are trademarks of Abbott. Other trademarks are the property of their respective owners.' It states no redistribution or use terms; its only restriction is the page-1 line 'For laboratory professional use only.' No durable URL for the PDF could be established: searches for the document number H15651R01 and the intended-use sentence found only retail and catalog listings (McKesson 08P0424 and the calibrator 08P0404), not the insert, and the document names https://www.corelaboratory.abbott, which is the Abbott Core Laboratory site, so the citation gives the site root and the file name and the exact document address remains unconfirmed. The PDF's own metadata names Adobe InDesign 14.0, created 2020-11-13. The PDF has no tags and two text columns, so the converter's default layout engine would interleave the columns and the Docling engine was used instead (--engine docling); on this Windows machine Docling writes picture links as temp-file URLs that the converter cannot relocate, so the conversion was run through a wrapper that only rewrote those links to relative paths, leaving the converter and its text output unchanged, and the output was written one folder deeper so each picture reference stays on a single line (a longer path made Pandoc wrap it and broke every picture). The Docling output keeps the columns in order (rendering gate passed, 25 words off the page, content recall 99.2% against the 99.5% gate); the checker's in-order score (49.9%), table count (14 against 2) and banner-row check fail because it compares with the PDF's line order across columns. One hand edit, requested by the user and not reproducible by re-running the converter: the leading 'l l' (the PDF's black square bullet, read as the letter 'l' from a symbol font) was deleted from 14 section headings, for example 'l lNAME' became 'NAME'. Left as converted, to be fixed or accepted by the reviewer: all 49 headings are level 1 (the PDF's sub-headings are not nested); italics are lost (0 against 139 words) and bold is partly lost (136 against 272 words); superscript reference numbers are plain text; the page-1 banner is a picture plus loose lines; the kit table's R1 and R2 labels, the warning tables' banner rows and icons (including the hazard pictogram) and the symbols table's symbols are pictures, loose lines or empty cells; and the title was replaced (the converter's first-line title was 'Microalbumin'). Sixteen pictures are kept as image files (none has a text layer or is a ruled table that OCR can read). Ten index terms.
+:topic-related: gudid-00380740190781
+:topic-provenance: external
+:topic-citation: Abbott Ireland, Diagnostics Division (manufacturer), and Abbott Laboratories. Microalbumin (uAlb), package insert for the Alinity c system, document H15651R01. Retrieved December 4, 2026, from file Microalbumin.pdf; the document names the Abbott Core Laboratory site as its source and its exact address is unconfirmed. https://www.corelaboratory.abbott
+:topic-license: © 2020 Abbott Laboratories. Proprietary; not an open license. No redistribution or use terms are stated in the document. Reuse beyond this repository needs the holder's permission.
+
+[[ext-abbott-alinity-c-microalbumin-ifu-h15651r01]]
+= Alinity c Microalbumin (uAlb) Package Insert
+
+
+
+== Microalbumin
+
+
+
+image:ext/alinity-c-microalbumin-ifu/microalbumin-image-01.png[Image 1]
+
+
+
+Created November 2020.
+
+
+
+Instructions must be carefully followed.
+Reliability of assay results
+
+cannot be guaranteed if there are any deviations from these
+
+instructions.
+
+
+
+For laboratory professional use only.
+
+
+
+== NAME
+
+
+
+Microalbumin (also referred to as uAlb)
+
+
+
+== INTENDED USE
+
+indexterm:[intended use, albumin measurement in urine]
+
+
+
+The Microalbumin assay is used for the quantitative measurement of
+
+albumin in human urine on the Alinity c system.
+
+
+
+== SUMMARY AND EXPLANATION OF THE TEST
+
+
+
+Microalbuminuria is a condition characterized by increased urinary
+
+excretion of albumin in the absence of overt nephropathy,
+and can be
+
+used to predict diabetic nephropathy. 1,
+2 Diabetic nephropathy is a
+
+major cause of death in individuals with insulin-dependent diabetes;
+and
+
+because it is accompanied by irreversible kidney damage and persistent
+
+proteinuria,
+it is a major factor in the decision to initiate
+
+hemodialysis. 3,
+4
+
+
+
+Early detection of glomerular damage,
+when it is minimal and reversible,
+
+is extremely important.
+Monitoring urinary microalbumin is an important
+
+component of treatment for both Type I and Type II diabetes mellitus. 3
+
+Methods for monitoring microalbuminuria include measurement of protein
+
+excretion in 24 hour,
+timed, or overnight collections,
+and determination
+
+of the albumin:creatinine ratio in an untimed "`spot`" urine specimen.
+
+Twenty-four hour and timed urine collections may be associated with
+
+collection errors including improper timing,
+missed samples,
+and
+
+incomplete bladder emptying.
+The concentration of protein in a spot
+
+urine sample provides an estimate of the protein excretion rate,
+but is
+
+affected by patient hydration.
+The ratio of protein or albumin to
+
+creatinine in a spot urine sample corrects for variations in hydration
+
+and avoids the sources of error associated with 24 hour and timed urine
+
+collection. 5
+
+
+
+== PRINCIPLES OF THE PROCEDURE
+
+indexterm:[test principle, immunoturbidimetry]
+
+
+
+The Microalbumin assay is an automated clinical chemistry assay.
+The
+
+Microalbumin assay is a turbidimetric immunoassay that uses polyclonal
+
+antibodies against human albumin.
+When a specimen is mixed with the
+
+reagents, albumin in the specimen combines with the anti-human albumin
+
+antibody (goat) in the reagent to yield an insoluble aggregate that
+
+causes increased turbidity in the solution.
+The degree of turbidity is
+
+proportional to the concentration of albumin in the specimen,
+and can be
+
+measured optically.
+
+
+
+Methodology:
+Turbidimetric/Immunoturbidimetric
+
+
+
+For additional information on system and assay technology,
+refer to the
+
+Alinity ci-series Operations Manual,
+Section 3.
+
+
+
+== REAGENTS
+
+
+
+== Kit Contents
+
+
+
+Microalbumin Reagent Kit 08P04
+
+
+
+Volumes (mL) listed in the following table indicate the volume per
+
+cartridge.
+
+
+
+image:ext/alinity-c-microalbumin-ifu/microalbumin-image-02.png[Image 2]
+
+
+
+B8P0E0 uAlb 08P04 H15651R01
+
+
+
+image:ext/alinity-c-microalbumin-ifu/microalbumin-image-03.png[Image 3]
+
+
+
+[cols=",",options="header",]
+
+|===
+
+|REF |08P0424
+
+|Tests per cartridge |320
+
+|Number of cartridges per kit |2
+
+|Tests per kit |640
+
+| |67.8 mL
+
+|32 |15.6 mL
+
+|===
+
+
+
+Active ingredients:
+Good’s buffer (1.03%),
+sodium chloride (1.48%),
+
+sodium hydroxide (< 0.14%).
+Preservative:
+sodium azide (0.09%).
+
+
+
+Active ingredients:
+TRIS buffer (1.17%),
+anti-human albumin antibody
+
+(goat) (0.17%),
+sodium chloride (1.14%),
+hydrochloric acid (< 0.9%).
+
+Preservative:
+sodium azide (0.09%).
+R2
+
+
+
+== Warnings and Precautions
+
+
+
+* IVD
+
+* For In Vitro Diagnostic Use
+
+* Rx ONLY
+
+* contains non-sterile goat polyclonal antibodies. R2
+
+
+
+== Safety Precautions
+
+
+
+CAUTION: This product requires the handling of human specimens. It is
+
+recommended that all human-sourced materials and all consumables
+
+contaminated with potentially infectious materials be considered
+
+potentially infectious and handled in accordance with the OSHA Standard
+
+on Bloodborne Pathogens.
+Biosafety Level 2 or other appropriate
+
+regional, national,
+and institutional biosafety practices should be used
+
+for materials that contain,
+are suspected of containing,
+or are
+
+contaminated with infectious agents. 6-9
+
+
+
+[width="100%",cols="48%,52%",options="header",]
+
+|===
+
+|The following warnings and precautions apply to: |The following
+
+warnings and precautions apply to:
+
+|Contains 4-morpholinopropanesulphonic acid\* and sodium azide.
+
+|Contains 4-morpholinopropanesulphonic acid\* and sodium azide.
+
+
+
+|H316\* |Causes mild skin irritation.
+
+
+
+|EUH032 |Contact with acids liberates very toxic gas.
+
+
+
+|Response |Response
+
+
+
+|P332{plus}P313\* |If skin irritation occurs: Get medical advice /
+
+attention.
+
+
+
+|Disposal |Disposal
+
+
+
+|P501 |Dispose of contents / container in accordance with local
+
+regulations.
+
+|===
+
+
+
+* Not applicable where regulation EC 1272/2008 (CLP) or OSHA Hazard
+
+Communication 29 CFR 1910.1200 (HCS) 2012 have been implemented.
+
+
+
+[width="100%",cols="43%,57%",options="header",]
+
+|===
+
+|The following warnings and precautions apply to: |The following
+
+warnings and precautions apply to:
+
+|Contains sodium azide. |Contains sodium azide.
+
+
+
+|EUH032 |Contact with acids liberates very toxic gas.
+
+
+
+|P501 |Dispose of contents / container in accordance with local
+
+regulations.
+
+|===
+
+
+
+Follow local chemical disposal regulations based on your location along
+
+with recommendations and content in the Safety Data Sheet to determine
+
+the safe disposal of this product.
+
+
+
+For the most current hazard information,
+see the product Safety Data
+
+Sheet.
+
+
+
+image:ext/alinity-c-microalbumin-ifu/microalbumin-image-04.png[Image 4]
+
+
+
+Safety Data Sheets are available at www.corelaboratory.abbott or contact
+
+your local representative.
+
+
+
+For a detailed discussion of safety precautions during system operation,
+
+refer to the Alinity ci-series Operations Manual,
+Section 8.
+
+
+
+== Reagent Handling
+
+
+
+* Reagents are shipped refrigerated or on cold packs.
+
+* Upon receipt, place reagent cartridges in an upright position for 1
+
+hour before use to allow bubbles that may have formed to dissipate.
+
+* If a reagent cartridge is dropped, place in an upright position for 8
+
+hours before use to allow bubbles that may have formed to dissipate.
+
+* Reagents are susceptible to the formation of foam and bubbles. Bubbles
+
+may interfere with the detection of the reagent level in the cartridge
+
+and cause insufficient reagent aspiration that may adversely affect
+
+results.
+
+
+
+For a detailed discussion of reagent handling precautions during system
+
+operation,
+refer to the Alinity ci-series Operations Manual,
+Section 7.
+
+
+
+== Reagent Storage
+
+indexterm:[reagent, storage and stability]
+
+
+
+* Do not freeze.
+
+
+
+[width="100%",cols="6%,10%,10%,74%",options="header",]
+
+|===
+
+| |Storage Temperature |Maximum Storage Time |Additional Storage
+
+Instructions
+
+|Unopened |2 to 8°C |Until expiration date |Store in upright position.
+
+
+
+|Onboard |System Temperature |28 days |
+
+
+
+|Opened |2 to 8°C |Until expiration date |Store in upright position. Do
+
+not reuse original reagent caps or replacement caps due to the risk of
+
+contamination and the potential to compromise reagent performance.
+
+|===
+
+
+
+Reagents may be stored on or off the system.
+If removed from the system,
+
+store reagents with new replacement caps in an upright position at 2 to
+
+8°C. For reagents stored off the system,
+it is recommended that they be
+
+stored in their original trays or boxes to ensure they remain upright.
+
+
+
+For information on unloading reagents,
+refer to the Alinity ci-series
+
+Operations Manual,
+Section 5.
+
+
+
+== Indications of Reagent Deterioration
+
+
+
+Deterioration of the reagents may be indicated when a
+calibration error
+
+occurs or a control value is out of the specified range.
+
+
+
+Associated test results are invalid,
+and samples must be retested.
+Assay
+
+recalibration may be necessary.
+
+
+
+For troubleshooting information,
+refer to the Alinity ci-series
+
+Operations Manual,
+Section 10.
+
+
+
+== INSTRUMENT PROCEDURE
+
+
+
+The Microalbumin assay file must be installed on the Alinity c system
+
+prior to performing the assay.
+
+
+
+For detailed information on assay file installation and viewing and
+
+editing assay parameters,
+refer to the Alinity ci-series Operations
+
+Manual, Section 2.
+
+
+
+For information on printing assay parameters,
+refer to the Alinity
+
+ciseries Operations Manual,
+Section 5.
+
+
+
+For a detailed description of system procedures,
+refer to the Alinity
+
+ci-series Operations Manual.
+
+
+
+== Alternate Result Units
+
+
+
+Edit assay parameter "`Result Units`" to select an alternate unit.
+
+Conversion formula:
+
+
+
+(Concentration in Default result unit) x (Conversion factor) =
+
+(Concentration in Alternate result unit)
+
+
+
+[width="100%",cols="34%,30%,36%",options="header",]
+
+|===
+
+|Default Result Unit |Conversion Factor |Alternate Result Unit
+
+|μg/mL |1.0 |mg/L
+
+|===
+
+
+
+== SPECIMEN COLLECTION AND PREPARATION FOR ANALYSIS
+
+
+
+== Specimen Types
+
+indexterm:[specimen, types and collection]
+
+
+
+The specimen type used for this assay is human urine only.
+The specimen
+
+types listed below were verified for use with this assay.
+
+
+
+[width="100%",cols="26%,27%,47%",options="header",]
+
+|===
+
+|Specimen Type |Collection Vessel |Special Conditions
+
+|Urine (random midstream specimens (spot collection)) |Clean, unused
+
+plastic or glass container with preservatives |A urine creatinine result
+
+is required to calculate a spot collection microalbumin-to- creatinine
+
+ratio.
+
+
+
+|Urine (timed specimens) |Clean, unused plastic or glass container with
+
+preservatives |
+
+
+
+|Urine (24 hour) |Clean, unused plastic or glass container with
+
+preservatives |
+
+|===
+
+
+
+The following are acceptable preservatives:
+6N hydrochloric acid,
+acetic
+
+acid, chloroform,
+formalin, toluene,
+and xylene.
+
+
+
+The instrument does not provide the capability to verify
+specimen types.
+
+It is the responsibility of the operator to verify that the correct
+
+specimen types are used in the assay.
+
+
+
+== Specimen Conditions
+
+
+
+* To prevent cross contamination, use of disposable pipettes or pipette
+
+tips is recommended.
+
+
+
+== Specimen Storage
+
+
+
+[width="100%",cols="27%,7%,11%,55%",options="header",]
+
+|===
+
+|Specimen Type |Temperature |Maximum Storage Time |Special Instructions
+
+|Urine (random midstream specimens (spot collection)) |2 to 8°C |6 days
+
+10 |For spot samples, which require the analysis of both albumin and
+
+creatinine, analyze fresh specimens if possible.
+
+
+
+|Urine (timed or 24 hour specimens) |2 to 8°C -70°C |3 days 11 5 months
+
+12 |Analyze specimens as soon as possible following collection.
+
+|===
+
+
+
+If testing will be delayed longer than the maximum 2 to 8°C storage
+
+time, store frozen (-70°C).
+
+
+
+Avoid multiple freeze/thaw cycles.
+
+
+
+It is the responsibility of the individual laboratory to determine
+
+specific specimen stability criteria for their laboratory per their
+
+laboratory workflow.
+
+
+
+For additional information on sample handling and processing,
+refer to
+
+CLSI GP16-A3. 13 The storage information provided here is based on
+
+references.
+
+
+
+Each laboratory may establish a range around -70°C from either the
+
+freezer manufacturer’s specifications or your laboratory standard
+
+operating procedure(s) for specimen storage.
+
+
+
+Stored specimens must be inspected for particulates.
+If present,
+mix
+
+with a low speed vortex or by inversion and centrifuge the specimen to
+
+remove particulates prior to testing.
+
+
+
+image:ext/alinity-c-microalbumin-ifu/microalbumin-image-05.png[Image 5]
+
+
+
+== Specimen Shipping
+
+
+
+Package and label specimens in compliance with applicable state,
+
+federal, and international regulations covering the transport of
+
+clinical specimens and infectious substances.
+
+
+
+Do not exceed the storage limitations listed above.
+
+
+
+== PROCEDURE
+
+
+
+== Materials Provided
+
+
+
+08P04 Microalbumin Reagent Kit
+
+
+
+== Materials Required but not Provided
+
+
+
+* Microalbumin assay file
+
+* 08P0404 Microalbumin Calibrators
+
+* 08P0414 Microalbumin Controls or other controls containing human
+
+albumin
+
+* Saline (0.85% to 0.90% NaCl) for specimen dilution
+
+
+
+For information on materials required for operation of the instrument,
+
+refer to the Alinity ci-series Operations Manual,
+Section 1. For
+
+information on materials required for maintenance procedures,
+refer to
+
+the Alinity ci-series Operations Manual,
+Section 9.
+
+
+
+== Assay Procedure
+
+
+
+For a detailed description of how to run an assay,
+refer to the Alinity
+
+ci-series Operations Manual,
+Section 5.
+
+
+
+* If using aliquot tubes, refer to the Alinity ci-series Operations
+
+Manual, Section 4 to ensure sufficient specimen is present.
+
+* Minimum sample cup volume is calculated by the system and printed on
+
+the Order List report.
+To minimize the effects of evaporation,
+verify
+
+adequate sample cup volume is present prior to running the test.
+
+* Minimum sample volume requirements:
+
+* {blank}
+
+** Sample volume for single test: 6.0 µL. NOTE: This amount does not
+
+include the dead volume plus the additional over-aspiration volume.
+For
+
+total sample volume requirements,
+refer to the Alinity ci-series
+
+Operations Manual,
+Section 4.
+
+* Refer to the Microalbumin Calibrators package insert 08P0404,
+
+Microalbumin Controls package insert 08P0414,
+and/or commercially
+
+available control material package insert for preparation and usage.
+REF
+
+* For general operating procedures, refer to the Alinity ci-series
+
+Operations Manual,
+Section 5.
+
+* For optimal performance, it is important to perform routine
+
+maintenance as described in the Alinity ci-series Operations Manual,
+
+Section 9. Perform maintenance more frequently when required by
+
+laboratory procedures.
+
+
+
+== Sample Dilution Procedures
+
+
+
+Samples with an albumin value exceeding 500.0 μg/mL (500.0 mg/L) are
+
+flagged with the code "`++>++ 500.0 μg/mL`" (++>++ 500.0 mg/L) and may
+
+be diluted with either the Automated Dilution Protocol or the Manual
+
+Dilution Procedure.
+
+
+
+== Automated Dilution Protocol
+
+
+
+The system performs a 1:4 dilution of the sample and automatically
+
+calculates the concentration by multiplying the result by the dilution
+
+factor.
+
+
+
+== Manual Dilution Procedure
+
+
+
+Dilute the sample with saline (0.85% to 0.90% NaCl).
+
+
+
+The operator must enter the manual dilution factor in the Specimen or
+
+Control tab of the Create Order screen.
+The system will use this
+
+dilution factor to automatically calculate the concentration of the
+
+sample and report the result.
+
+
+
+If the operator does not enter the manual dilution factor,
+the result
+
+must be manually multiplied by the appropriate manual dilution factor
+
+before reporting the result.
+If a diluted sample result is less than the
+
+lower value of the measuring interval of 5.0 μg/mL (5.0 mg/L),
+do not
+
+report the result.
+Rerun using an appropriate dilution.
+For detailed
+
+information on ordering dilutions,
+refer to the Alinity ciseries
+
+Operations Manual,
+Section 5.
+
+
+
+== Calibration
+
+indexterm:[calibration, calibrator]
+
+
+
+CAUTION: The Microalbumin assay uses polyclonal antibodies against human
+
+albumin that can react with closely related proteins such as bovine
+
+albumin. Therefore,
+calibrators containing nonhuman protein should not
+
+be used with this assay.
+The Microalbumin Calibrators contain only human
+
+albumin.
+
+
+
+For instructions on performing a calibration,
+refer to the Alinity
+
+ciseries Operations Manual,
+Section 5.
+
+
+
+Calibration is stable for approximately 28 days (672 hours),
+but is
+
+required with each change in reagent lot.
+Verify calibration with at
+
+least 2 levels of controls according to the established quality control
+
+requirements for your laboratory.
+If control results fall outside
+
+acceptable ranges,
+recalibration may be necessary.
+
+
+
+This assay may require recalibration after maintenance to critical parts
+
+or subsystems or after service procedures have been performed.
+
+
+
+== Quality Control Procedures
+
+indexterm:[quality control, procedures]
+
+
+
+CAUTION: The Microalbumin assay uses polyclonal antibodies against human
+
+albumin that can react with closely related proteins such as bovine
+
+albumin. This cross-reactivity may vary among reagent lots and cause
+
+shifts in control values.
+Therefore,
+control material containing
+
+non-human protein should not be used with this assay.
+The Microalbumin
+
+Controls contain only human albumin and are not affected by
+
+cross-reactivity.
+
+
+
+As appropriate,
+refer to your laboratory standard operating procedure(s)
+
+and/or quality assurance plan for additional quality control
+
+requirements and potential corrective actions.
+
+
+
+* Two levels of controls spanning the medical decision range are to be
+
+run every 24 hours.
+
+* If more frequent control monitoring is required, follow the
+
+established quality control procedures for your laboratory.
+
+* If quality control results do not meet the acceptance criteria defined
+
+by your laboratory,
+sample results may be suspect.
+Follow the
+
+established quality control procedures for your laboratory.
+
+Recalibration may be necessary.
+For troubleshooting information,
+refer
+
+to the Alinity ci-series Operations Manual,
+Section 10.
+
+* Review quality control results and acceptance criteria following a
+
+change of reagent or calibrator lot.
+
+
+
+== Quality Control Guidance
+
+
+
+Refer to "`Basic QC Practices`" by James O. Westgard,
+Ph.D. for guidance
+
+on laboratory quality control practices. 14
+
+
+
+== Verification of Assay Claims
+
+
+
+For protocols to verify package insert claims,
+refer to Verification of
+
+Assay Claims in the Alinity ci-series Operations Manual.
+
+
+
+== RESULTS
+
+
+
+== Calculation
+
+
+
+The Microalbumin assay utilizes the Spline data reduction method to
+
+generate a calibration and results.
+
+
+
+== Interpretation of Results
+
+
+
+As with all analyte determinations,
+the microalbumin value should be
+
+used in conjunction with information available from clinical evaluation
+
+and other diagnostic procedures.
+
+
+
+image:ext/alinity-c-microalbumin-ifu/microalbumin-image-06.png[Image 6]
+
+
+
+== Flags
+
+
+
+Some results may contain information in the Flags field.
+For a
+
+description of the flags that may appear in this field,
+refer to the
+
+Alinity ci-series Operations Manual,
+Section 5.
+
+
+
+== Measuring Interval
+
+
+
+Measuring interval is defined as the range of values in µg/mL (mg/L)
+
+which meets the limits of acceptable performance for linearity,
+
+imprecision,
+and bias.
+
+
+
+The measuring interval of the Microalbumin assay is 5.0 to 500.0 µg/mL
+
+(5.0 to 500.0 mg/L).
+
+
+
+== LIMITATIONS OF THE PROCEDURE
+
+
+
+* In some instances, falsely high or low results occur due to
+
+non-specific turbidity.
+Prozone may be observed at albumin
+
+concentrations greater than 10 000 μg/mL.
+If a result is questionable,
+
+dilute the sample and repeat the analysis.
+
+
+
+Refer to the SPECIMEN COLLECTION AND PREPARATION FOR ANALYSIS,
+
+CALIBRATION,
+QUALITY CONTROL PROCEDURES and SPECIFIC PERFORMANCE
+
+CHARACTERISTICS sections of this package insert.
+
+
+
+== EXPECTED VALUES
+
+indexterm:[expected values, reference interval]
+
+
+
+It is recommended that each laboratory determine its own
+reference range
+
+based upon its particular locale and population characteristics.
+
+According to the American Diabetes Association (ADA)
+microalbumin levels
+
+can be measured from 24 hour,
+timed, or random urine specimens.
+Normal
+
+albumin levels,
+microalbuminuria,
+and macro (clinical) albuminuria
+
+levels for each specimen type are listed below. 15,
+16
+
+
+
+[width="100%",cols="15%,30%,26%,15%,14%",options="header",]
+
+|===
+
+| |Spot collection a Microalbumin:Creatinine ratio - (μg/mg) or (mg/g)
+
+|Spot collection a Microalbumin:Creatinine ratio - (mg/mmol) |24 hour
+
+collection b - (mg/24 hr) |Timed collection c - (μg/min)
+
+|Normal |< 30 |< 2.5 (male) < 3.5 (female) |< 30 |<
+
+20
+
+
+
+|Microalbuminuria |30 to 299 |2.5 to 29 (male) 3.5 to 29 (female) |30 to
+
+299 |20 to 199
+
+
+
+|Macro (clinical) albuminuria |≥ 300 |++>++ 30 (male) ++>++ 30 (female)
+
+|≥ 300 |≥ 200
+
+|===
+
+
+
+[loweralpha]
+
+. Spot collection = (microalbumin (μg/mL) ÷ creatinine urine (mg/dL)) ×
+
+100 mL dL or microalbumin (mg/L) ÷ creatinine urine (mmol/L)
+
+. 24 hour collection = (microalbumin (μg/mL) × Volume mL) ÷ 1000 μg
+
+
+
+mg
+
+
+
+[loweralpha, start=3]
+
+. Timed collection = (microalbumin (μg/mL) × Volume mL) ÷ Time (min)
+
+
+
+Due to variability in urinary albumin excretion,
+at least two of three
+
+test results measured within a 6-month period should show elevated
+
+levels before a patient is designated as having
+microalbuminuria. 17
+
+Exercise within 24 hours,
+infection,
+fever, congestive heart failure,
+
+marked hyperglycemia,
+and marked hypertension may elevate urinary
+
+albumin excretion over baseline values. 15
+
+
+
+Abbott has not evaluated reference ranges in the pediatric population.
+
+
+
+== SPECIFIC PERFORMANCE CHARACTERISTICS
+
+
+
+Representative performance data are provided in this section.
+Results
+
+obtained in individual laboratories may vary.
+
+
+
+The Alinity c system,
+the ARCHITECT c System,
+and the AEROSET System
+
+utilize the same reagents and sample/reagent ratios.
+Unless otherwise
+
+specified,
+all studies were performed on the Alinity c system.
+
+
+
+== Precision
+
+indexterm:[analytical performance, precision]
+
+
+
+== Within-Laboratory Precision
+
+
+
+A study was performed based on guidance from CLSI EP05-A2. 18 Testing
+
+was conducted using 1 lot of the Microalbumin reagents,
+1 lot of the
+
+Microalbumin Calibrators,
+1 lot of controls containing albumin,
+and 1
+
+instrument.
+Two controls were assayed in a minimum of 2 replicates at 2
+
+separate times per day on 20 different days.
+
+
+
+[width="100%",cols="11%,2%,12%,18%,19%,19%,19%",options="header",]
+
+|===
+
+|Sample |n |Mean μg/mL - (mg/L) |Within-Run (Repeatability) - SD
+
+|Within-Run (Repeatability) - %CV |Within-Laboratory (Total) a - SD
+
+|Within-Laboratory (Total) a - %CV
+
+|Control Level 1 |119 |32.0 |0.31 |1.0 |1.47 |4.6
+
+
+
+|Control Level 2 |120 |91.4 |0.91 |1.0 |2.05 |2.2
+
+|===
+
+
+
+a Includes within-run,
+between-run,
+and between-day variability.
+
+
+
+== Lower Limits of Measurement
+
+
+
+A study was performed based on guidance from CLSI EP17-A2. 19 Testing
+
+was conducted using 3 lots of the Microalbumin reagents on each of 2
+
+instruments over a minimum of 3 days.
+The maximum observed limit of
+
+blank (LoB),
+limit of detection (LoD),
+and limit of quantitation (LoQ)
+
+values are summarized below.
+
+
+
+[cols=",",options="header",]
+
+|===
+
+| |µg/mL (mg/L)
+
+|LoB a |0.2
+
+|LoD b |0.4
+
+|LoQ c |1.3
+
+|===
+
+
+
+a The LoB represents the 95th percentile from n ≥ 60 replicates of
+
+zero-analyte samples.
+
+
+
+b The LoD represents the lowest concentration at which the analyte can
+
+be detected with 95% probability based on n ≥ 60 replicates of
+
+low-analyte level samples.
+
+
+
+c The LoQ is defined as the lowest concentration at which a maximum
+
+allowable precision of 20 %CV was met and was determined from n ≥ 60
+
+replicates of low-analyte level samples.
+
+
+
+== Linearity
+
+
+
+A study was performed based on guidance from CLSI EP06-A. 20 This assay
+
+is linear across the measuring interval of 5.0 to 500.0 μg/mL (5.0 to
+
+500.0 mg/L).
+
+
+
+== Analytical Specificity
+
+
+
+== Interference
+
+indexterm:[interference, known interferents]
+
+
+
+This study was performed on the AEROSET System.
+
+
+
+== Potentially Interfering Substances
+
+
+
+A study based on NCCLS EP7-P 21 using urine specimens containing
+
+approximately 27 μg/mL albumin supplemented with the individual
+
+compounds listed below.
+
+
+
+Potential interference in the Microalbumin assay is ≤ 10% for the urine
+
+preservatives and interferents listed below when used in the amounts
+
+shown.
+
+
+
+[width="100%",cols="35%,32%,33%",options="header",]
+
+|===
+
+|Potentially Interfering - Substance |Interferent Level - Default Units
+
+|Interferent Level - Alternate Units
+
+|6N Hydrochloric acid |4 mL/dL |40 mL/L
+
+
+
+|Acetic acid |1000 μL/dL |10 mL/L
+
+
+
+|Chloroform |1000 μL/dL |10 mL/L
+
+
+
+|Formalin |1000 μL/dL |10 mL/L
+
+
+
+|Thymol |50 mg/dL |500 mg/L
+
+
+
+|Toluene |1000 μL/dL |10 mL/L
+
+
+
+|Xylene |1000 μL/dL |10 mL/L
+
+
+
+|Ascorbic acid |400 mg/dL |22 712 μmol/L
+
+
+
+|Bilirubin |25 mg/dL |427.5 μmol/L
+
+
+
+|Calcium |400 mg/dL |100 mmol/L
+
+
+
+|Creatinine |400 mg/dL |35 360 μmol/L
+
+
+
+|Glucose |4000 mg/dL |222 mmol/L
+
+
+
+|Hemoglobin |500 mg/dL |5 g/L
+
+
+
+|Hippuric acid |400 mg/dL |4 g/L
+
+
+
+|Inorganic phosphorus |400 mg/dL |130 mmol/L
+
+|===
+
+
+
+image:ext/alinity-c-microalbumin-ifu/microalbumin-image-07.png[Image 7]
+
+
+
+[width="100%",cols="35%,32%,33%",options="header",]
+
+|===
+
+|Potentially Interfering - Substance |Interferent Level - Default Units
+
+|Interferent Level - Alternate Units
+
+|Potassium chloride |1000 mg/dL |10 g/L
+
+
+
+|Sodium chloride |2000 mg/dL |20 g/L
+
+
+
+|Urea nitrogen |400 mg/dL |142.8 mmol/L
+
+
+
+|Uric acid |100 mg/dL |5.9 mmol/L
+
+
+
+|Urobilinogen |20 mg/dL |33.8 μmol/L
+
+|===
+
+
+
+Urine samples ranging in pH levels from 3 to 10 demonstrated ≤ 10%
+
+interference.
+
+
+
+Interferences from medication or endogenous substances may affect
+
+results. 22
+
+
+
+== Method Comparison
+
+indexterm:[analytical performance, method comparison]
+
+
+
+A study was performed based on guidance from CLSI EP09-A3 using the
+
+Passing-Bablok regression method. 23
+
+
+
+[width="99%",cols="16%,13%,13%,16%,14%,13%,15%",options="header",]
+
+|===
+
+|Microalbumin on the Alinity c system vs Microalbumin on the ARCHITECT c
+
+System |Microalbumin on the Alinity c system vs Microalbumin on the
+
+ARCHITECT c System - n |Microalbumin on the Alinity c system vs
+
+Microalbumin on the ARCHITECT c System - Units |Microalbumin on the
+
+Alinity c system vs Microalbumin on the ARCHITECT c System - Correlation
+
+Coefficient |Microalbumin on the Alinity c system vs Microalbumin on the
+
+ARCHITECT c System - Intercept |Microalbumin on the Alinity c system vs
+
+Microalbumin on the ARCHITECT c System - Slope |Microalbumin on the
+
+Alinity c system vs Microalbumin on the ARCHITECT c System -
+
+Concentration Range
+
+|Urine |123 |μg/mL (mg/L) |1.00 |2.01 |0.99 |7.0 - 487.0
+
+|===
+
+
+
+== BIBLIOGRAPHY
+
+
+
+[arabic]
+
+. Mogensen CE, Christensen CK, Vittinghus E. The stages in diabetic
+
+renal disease.
+With emphasis on the stage of incipient diabetic
+
+nephropathy.
+Diabetes 1983;32 Suppl 2:64-78.
+
+. Viberti GC, Mackintosh D, Bilous RW, et al. Proteinuria in diabetes
+
+mellitus: role of spontaneous and experimental variation of glycemia.
+
+Kidney Int 1982;21:714-720.
+
+. Burtis CA, Ashwood ER, editors. Tietz Textbook of Clinical Chemistry,
+
+3rd ed. Philadelphia,
+PA: WB Saunders,
+1999:798-799.
+
+. Rosenstock J, Raskin P. Early diabetic nephropathy: assessment and
+
+potential therapeutic interventions.
+Diabetes Care 1986;9: 529-545.
+
+. National Kidney Foundation. K/DOQI Clinical practice guidelines for
+
+chronic kidney disease:
+evaluation,
+classification and stratification.
+
+Am J Kidney Dis 2002;39(suppl 1):1-266.
+
+. US Department of Labor, Occupational Safety and Health Administration,
+
+29 CFR Part 1910.1030,
+Bloodborne pathogens.
+
+. US Department of Health and Human Services. Biosafety in
+
+Microbiological and Biomedical Laboratories. 5th ed. Washington,
+DC: US
+
+Government Printing Office;
+December 2009.
+
+. World Health Organization. Laboratory Biosafety Manual. 3rd
+
+ed. Geneva:
+World Health Organization;
+2004.
+
+. Clinical and Laboratory Standards Institute (CLSI). Protection of
+
+Laboratory Workers From Occupationally Acquired Infections;
+Approved
+
+Guideline-Fourth Edition.
+CLSI Document M29-A4. Wayne,
+PA: CLSI;
+2014.
+
+. Herrington W, Illingworth N, Staplin N, et al. Effect of processing
+
+delay and storage conditions on urine albumin-to-creatinine ratio.
+Clin
+
+J Am Soc Nephrol 2016;11(10):1794-1801.
+
+. Giampietro O, Penno G, Clerico A, et al. How and how long to store
+
+urine samples before albumin radioimmunoassay:
+a practical response.
+
+Clin Chem 1993;39(3):533-536.
+
+. Klasen IS, Reichert LJ, de Kat Angelino CM, et al. Quantitative
+
+determination of low and high molecular weight proteins in human urine:
+
+influence of temperature and storage time.
+Clin Chem 1999;45(3):430-432.
+
+. Clinical and Laboratory Standards Institute (CLSI). Urinalysis;
+
+Approved Guideline-Third Edition.
+CLSI Document GP16-A3. Wayne,
+PA:
+
+CLSI; 2009.
+
+. Westgard JO. Basic QC Practices; Training in Statistical Quality
+
+Control for Medical Laboratories. 4th ed. Westgard QC,
+Inc.; 2016.
+
+. Molitch ME, DeFronzo RA, Franz MJ, et al. Nephropathy in Diabetes.
+
+Diabetes Care 2004;27 Suppl 1:S79-83.
+
+. McIntosh A, Hutchinson A, Marshall S, et al. Background to renal
+
+disease in type 2 diabetes.
+In: Clinical Guidelines for Type 2 Diabetes.
+
+Sheffield,
+UK: University of Sheffield;
+2002:27-36.
+
+. American Diabetes Association. Standards of medical care for patients
+
+with diabetes mellitus.
+Diabetes Care 2003;26 Suppl 1: S33-50.
+
+. Clinical and Laboratory Standards Institute (CLSI). Evaluation of
+
+Precision Performance of Quantitative Measurement Methods;
+Approved
+
+Guideline-Second Edition.
+CLSI Document EP05-A2. Wayne,
+PA: CLSI;
+2004.
+
+. Clinical and Laboratory Standards Institute (CLSI). Evaluation of
+
+Detection Capability for Clinical Laboratory Measurement Procedures;
+
+Approved Guideline-Second Edition.
+CLSI Document EP17-A2. Wayne,
+PA:
+
+CLSI; 2012.
+
+. Clinical and Laboratory Standards Institute (CLSI). Evaluation of the
+
+Linearity of Quantitative Measurement Procedures:
+A Statistical
+
+Approach; Approved Guideline.
+CLSI Document EP06-A.
+Wayne, PA:
+CLSI;
+
+2003.
+
+. National Committee for Clinical Laboratory Standards (NCCLS).
+
+Interference Testing in Clinical Chemistry;
+Proposed Guideline.
+NCCLS
+
+Document EP7-P.
+Villanova,
+PA: NCCLS;
+1986.
+
+. Young DS. Effects of Drugs on Clinical Laboratory Tests. 5th
+
+ed. Washington,
+DC: AACC Press;
+2000:182-206.
+
+. Clinical and Laboratory Standards Institute (CLSI). Measurement
+
+Procedure Comparison and Bias Estimation Using Patient Samples;
+Approved
+
+Guideline-Third Edition.
+CLSI Document EP09-A3. Wayne,
+PA: CLSI;
+2013.
+
+
+
+== Key to Symbols
+
+
+
+ISO 15223 Symbols
+
+
+
+image:ext/alinity-c-microalbumin-ifu/microalbumin-image-08.png[Image 8]
+
+
+
+image:ext/alinity-c-microalbumin-ifu/microalbumin-image-09.png[Image 9]
+
+
+
+image:ext/alinity-c-microalbumin-ifu/microalbumin-image-10.png[Image 10]
+
+
+
+image:ext/alinity-c-microalbumin-ifu/microalbumin-image-11.png[Image 11]
+
+
+
+image:ext/alinity-c-microalbumin-ifu/microalbumin-image-12.png[Image 12]
+
+
+
+LOT
+
+
+
+REF
+
+
+
+Consult instructions for use
+
+
+
+Manufacturer
+
+
+
+Sufficient for
+
+
+
+Temperature limitation
+
+
+
+Use by/Expiration date
+
+
+
+In Vitro Diagnostic Medical
+
+
+
+Device
+
+
+
+Lot Number
+
+
+
+List Number
+
+
+
+Serial number
+
+
+
+[width="100%",cols="24%,76%",options="header",]
+
+|===
+
+|Other Symbols |Other Symbols
+
+|CONTAINS: AZIDE |Contains Sodium Azide. Contact with acids liberates
+
+very toxic gas.
+
+
+
+|DISTRIBUTED IN THE USA BY |Distributed in the USA by
+
+
+
+|DO NOT FREEZE |Do not freeze
+
+
+
+|FOR USE WITH |Identifies products to be used together
+
+
+
+|INFORMATION FoR USA ONLY |Information needed for United States of
+
+America only
+
+
+
+|MANUFACTURED BY |Manufactured by
+
+
+
+|PRODUCT OF JAPAN |Product of Japan
+
+
+
+| |Reagent 1
+
+
+
+|R2 |Reagent 2
+
+
+
+|Rx ONLY |For use by or on the order of a physician only (applicable to
+
+USA classification only).
+
+|===
+
+
+
+Note for number formatting:
+
+
+
+* A space is used as thousands separator (example: 10 000 specimens).
+
+* A period is used to separate the integer part from the fractional part
+
+of a number written in decimal form (example:
+3.12%).
+
+
+
+image:ext/alinity-c-microalbumin-ifu/microalbumin-image-13.png[Image 13]
+
+
+
+Alinity, ARCHITECT and related brand marks are trademarks of Abbott.
+
+Other trademarks are the property of their respective owners.
+
+
+
+image:ext/alinity-c-microalbumin-ifu/microalbumin-image-14.png[Image 14]
+
+
+
+Abbott GmbH Max-Planck-Ring 2 65205 Wiesbaden Germany
+{plus}49-6122-580
+
+
+
+== DISTrIBUTEd IN THE USA BY
+
+
+
+MANUFACTURED BY
+
+
+
+Abbott Laboratories Abbott Park,
+IL 60064 USA
+
+
+
+Abbott Ireland AIDD Longford,
+Ireland
+
+
+
+Customer Service:
+Contact your local representative or find
+
+country-specific contact information on
+www.corelaboratory.abbott
+
+
+
+For customers in the European Union:
+if, in the course of using this
+
+device, you have reason to believe that a serious incident has occurred,
+
+please report it to the manufacturer and to your national authority.
+
+
+
+Created November 2020. ©2020 Abbott Laboratories
+
+
+
+image:ext/alinity-c-microalbumin-ifu/microalbumin-image-15.png[Image 15]
+
+
+
+C€
+
+
+
+image:ext/alinity-c-microalbumin-ifu/microalbumin-image-16.png[Image 16]
+
