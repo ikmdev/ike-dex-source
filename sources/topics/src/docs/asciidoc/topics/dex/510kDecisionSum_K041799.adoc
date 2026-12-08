@@ -1,0 +1,472 @@
+// dex-k041799
+// Topic: 510kDecisionSum_K041799
+// Type: reference
+// Status: review
+:topic-id: dex-k041799
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K041799, NQD, JIT, JJX, hsCRP, C-reactive protein, VITROS, Ortho-Clinical Diagnostics, immunoturbidimetric assay, calibrator, performance verifier, substantial equivalence
+:topic-summary: Whole-document DeX record of K041799: Ortho-Clinical Diagnostics' VITROS Chemistry Products hsCRP Reagent, Calibrator Kit 17, FS Calibrator 1 and hsCRP Performance Verifiers I, II and III, an immunoturbidimetric CRP assay for the VITROS 5,1 FS system, with predicate comparison, performance data and the substantial equivalence conclusion.
+:topic-notes: DeX record: whole document, verbatim as converted, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the 510(k) gate text (510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION, DECISION SUMMARY, A. 510(k) Number k041799) and the qualifier DEVICE ONLY TEMPLATE. The PDF asserts no copyright, trademark-ownership or license terms and no reuse terms are stated. Applicant: Ortho-Clinical Diagnostics, Inc. The automated fidelity checker could not run on this machine (it failed with a missing-file error), so the conversion was reviewed by hand against the page images. By decision one fix was made by hand after conversion and is not reproducible by re-running the converter: the section M.1.a precision table, which the converter flattened into run-together cells, was rebuilt as a 7-column table (three control levels 0.60, 1.84 and 10.64 mg/L, each with 80 observations over 20 days) from the page-4 image. Left as converted by decision, layout only and no data affected: stray + list-continuation lines and [.text-center] blocks that split paragraphs in sections B, F, H, I, K, L and M, list numbering in sections G, H, J and M, and the empty item 3.c (Other clinical supportive data), which is also empty in the PDF. Eleven index terms, within the 5-15 range for DeX.
+:topic-related: gudid-10758750001965, ext-ortho-vitros-hscrp-510k-summary-k041799
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary (Device Only Template): K041799, VITROS Chemistry Products hsCRP Reagent, Calibrator Kit 17, FS Calibrator 1 and hsCRP Performance Verifiers I, II and III. Applicant: Ortho-Clinical Diagnostics, Inc. Document K041799, 6 pages, PDF created July 17, 2012. Accessed December 1, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K041799.pdf
+:topic-license: Public domain — US federal government work.
+
+[[dex-k041799]]
+= 510kDecisionSum_K041799
+
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION*
+
+*DECISION SUMMARY*
+
+*DEVICE ONLY TEMPLATE*
+
+== A. 510(k) Number:
+
+k041799
+
+== B. Purpose for Submission:
+
+[.text-center]
+Seeking 510(k) clearance of new hsCRP assay with the cardiac
+indications for use +
+based on literature studies and comparable performance to the
+predicate device.
+
+== C. Analyte:
+
+indexterm:[analyte, C-reactive protein]
+C-reactive protein
+
+== D. Type of Test:
+
+indexterm:[test type, immunoturbidimetric assay]
+Immunoturbidimetric assay
+
+== E. Applicant:
+
+indexterm:[applicant, Ortho-Clinical Diagnostics]
+ORTHO-CLINICAL DIAGNOSTICS,
+INC.
+
+== F. Proprietary and Established Names:
+
+indexterm:[device name, VITROS Chemistry Products hsCRP Reagent]
+[.text-center]
+VITROS CHEMISTRY PRODUCTS HSCRP REAGENT,
+VITROS CHEMISTRY +
+PRODUCTS CALIBRATOR KIT 17,
+VITROS CHEMISTRY PRODUCTS FS +
+CALIBRATOR 1 VITROS CHEMISTRY PRODUCTS HSCRP PERFORMANCE
+
+VERIFIER I,
+II, AND III
+
+== G. Regulatory Information:
+
+indexterm:[regulatory classification, Class 2 product codes NQD JIT JJX]
+. [.underline]##Regulation section:##
+
+[.text-center]
+21CFR §866.5270 C-reactive protein immunological test system.
+
+21CFR §862.1150 Calibrator
+
+21CFR §862.1660 Assayed Controls
+
+[start=2]
+. [.underline]##Classification:##
++
+Class 2
+
+. [.underline]##Product Code:##
++
+NQD
++
+JIT
++
+JJX
+
+. [.underline]##Panel:##
++
+Immunology (82)
+
+== H. Intended Use:
+
+indexterm:[intended use, cardiovascular risk evaluation]
+. [.underline]##Indication(s) for use:## + VITROS Chemistry
+Products hsCRP Reagent:
+For in vitro diagnostic use + only.
+VITROS Chemistry Products hsCRP Reagent is used to
+quantitatively + measure C-reactive protein (CRP) in human
+serum and plasma.
+CRP is used + to evaluate the risk of developing coronary heart disease (CHD).
+The risk of + CHD increases with values of CRP that exceed 3
+mg/L. + VITROS Chemistry Products Calibrator Kit 17: For in
+vitro diagnostic use + only.
+VITROS Chemistry Products Calibrator Kit 17 is used in
+conjunction + with VITROS Chemistry Products FS Calibrator 1 to
+calibrate VITROS 5,1 + FS Chemistry Systems for the
+quantitative measurement of C-reactive protein + (CRP) using
+VITROS hsCRP Reagent. + VITROS Chemistry Products hsCRP
+Performance Verifiers I,
+II and III:
+For
+
+[.text-center]
+in vitro diagnostic use only.
+VITROS Chemistry Products hsCRP
+
+Performance Verifiers are assayed controls used to monitor performance of
+
+hsCRP Reagent on VITROS 5,1 FS Chemistry Systems.
+
+[start=2]
+. [.underline]##Special condition for use statement(s):##
++
+Prescription use only
+
+. [.underline]##Special instrument Requirements:##
++
+VITROS 5,1 FS Chemistry System
+
+== I. Device Description:
+
+indexterm:[device description, latex particle reagent]
+[.text-center]
+The VITROS Chemistry Products hsCRP Reagent consists of two wet reagents. +
+Reagent 1 is a buffering solution and Reagent 2 contains latex
+particles coated with
+
+anti-CRP mouse monoclonal antibodies.
+
+[.text-center]
+The VITROS Chemistry Products Calibrator Kit 17 is composed of
+stabilized human
+
+serum to which human C-reactive protein and preservatives have been added.
+
+[.text-center]
+The VITROS Chemistry Products FS Calibrator 1 is composed of
+processed water
+
+and sodium chloride.
+
+[.text-center]
+The VITROS Chemistry Products hsCRP Performance Verifiers
+consists of human +
+plasma and plasma proteins to which stabilizers and
+preservatives have been added. +
+The reagents are combined by the VITROS 5,1 FS Chemistry System to perform the
+
+VITROS hsCRP assay.
+
+== J. Substantial Equivalence Information:
+
+indexterm:[predicate device, Dade Behring N High Sensitivity CRP]
+. [.underline]##Predicate device name(s):## + Dade Behring N
+High sensitivity CRP assay + VITROS Chemistry Products CRP
+Performance Verifiers
+
+. [.underline]##Predicate K number(s):##
++
+k033908
++
+k953197
+
+. [.underline]##Comparison with predicate##
+
+[.underline]##Reagent and Calibrators##
+
+[cols="<19,<41,<40",width=95%,options=header]
+|===
+^|Device Characteristic ^|VITROS hsCRP Assay ^|Dade Behring N High Sensitivity CRP Assay
+
+h|Intended Use h|Quantitative measurement of C-reactive protein (CRP) h|Same
+
+h|Basic principle h|Latex particle enhanced Immunoturbidimetry h|Particle enhanced immunonephelometry
+
+|Traceability |CRM 470 |CRM 470
+
+|Reagents |Liquid ready to use |Liquid ready to use
+
+|Instrumentation |VITROS 5,1 FS Chemistry System |Dade Behring BN ProSpec System
+
+|Sample type |Serum and plasma (Heparin) |Serum and plasma (heparin and EDTA)
+|===
+
+Controls
+
+[cols="<19,<36,<45",width=94%,options=header]
+|===
+^|Device Characteristic ^|VITROS hsCRP Performance Verifiers |VITROS CRP Performance Verifiers
+
+h|Intended Use h|VITROS hsCRP Performance Verifiers are assayed controls used to monitor performance of hsCRP Reagent on VITROS 5,1 FS Chemistry Systems. h|VITROS CRP Performance Verifier is an assayed control used to monitor performance on VITROS Chemistry Systems.
+
+h|Matrix h|A base matrix of human plasma and plasma proteins to which stabilizers and preservative have been added. h|A base matrix of human serum to which purified human C-reactive protein, inorganic salts and preservatives have been added.
+
+|Levels |Low, Medium, and High |Low and High
+|===
+
+== K. Standard/Guidance Document Referenced (if applicable):
+
+[.text-center]
+NCCLS Guideline EP9-A2 - Method Comparison and Bias Estimation Using Patient
+
+Samples
+
+NCCLS Guideline EP5-A - Evaluation of Precision Performance of Clinical
+
+Chemistry Devices
+
+[.text-center]
+NCCLS Guideline EP6-A - Evaluation of the Linearity of
+Quantitative Analytical
+
+Methods
+
+NCCLS Guideline EP7-A - Interference Testing in Clinical Chemistry
+
+== L. Test Principle:
+
+indexterm:[test principle, latex enhanced immunoturbidimetry]
+Sample is mixed with Reagent 1 containing a buffer.
+Addition of anti-CRP
+
+[.text-center]
+antibodies coupled to latex microparticles (Reagent 2) produces
+an immunochemical
+
+reaction yielding CRP antigen/antibody complexes.
+The turbidity is measured
+
+[.text-center]
+spectrophotometrically at 660 nm.
+Once a calibration has been performed for each +
+reagent lot,
+the CRP concentration in each unknown sample can be determined using +
+the stored calibration curve and the measured absorbance
+obtained in the assay of the
+
+sample.
+
+== M. Performance Characteristics (if/when applicable):
+
+indexterm:[performance characteristics, precision and linearity]
+. [.underline]##Analytical performance:##
+
+[loweralpha]
+.. _Precision/Reproducibility:_
++
+Device precision was evaluated according to NCCLS EP5-A.
+Three
++
+control sera assayed in duplicate twice per day for 20 days.
+
+[cols="^2,^2,^2,^2,^2,^2,^2",options=noheader]
+|===
+h|{empty} 6+h|Conventional and SI Units (mg/L)
+
+h|System h|Mean Conc. h|Within Day SD++*++ h|Within Lab SD++*++++*++ h|Within Lab CV%++*++++*++ h|Number of Observations h|Number of Days
+
+.3+|VITROS 5,1 FS |0.60 |0.014 |0.030 |5.0% |80 |20
+|1.84 |0.018 |0.038 |2.1% |80 |20
+|10.64 |0.124 |0.187 |1.8% |80 |20
+|===
+
+++*++Within Day precision was determined using two runs / day with two
+
+replications per run.
+
+++*++++*++ Within Lab precision was determined using a single
+lot of reagents
+
+on a single analyzer,
+calibrating once a week.
+
+[loweralpha]
+[start=2]
+. _Linearity/assay reportable range:_
++
+The reportable range of the VITROS hsCRP assay is 0.10 to 15.00
++
+mg/L. Results outside this range will appear as ++<++0.10 or
+++>++15.00. The
++
+reportable ranges are based on linearity studies that show the assay is
+
+[.text-center]
+linear across the measuring range of the assay.
+
+[loweralpha]
+[start=3]
+. _Traceability (controls, calibrators, or method):_
++
+The standards for value assignment are traceable to IRMM/IFCC
++
+CRM470 (RPPHS).
++
+The International Calibrator,
+CRM470 (RPPHS),
+is used to create a
++
+multi-level series of calibration standards for use on the Dade
++
+Behring nephelometric method for CRP.
+A panel of human
++
+specimens,
+assayed with the Dade Behring nephelometric method,
++
+are used as secondary calibrators to standardize the VITROS hsCRP
++
+assay on the VITROS 5,1 FS Chemistry System.
+The VITROS
++
+hsCRP assay on the VITROS 5,1 FS Chemistry System,
+calibrated
++
+with an assayed panel of human specimens,
+is used to value-assign
++
+master lots of calibrators,
+which are used as working calibrators to
++
+value-assign production lots of calibrators.
+
+. _Detection limit:_
++
+The lower limit of detection (0.1 mg/L) is based on the functional
++
+sensitivity of the assay,
+which is defined as the concentration of CRP
+
+[.text-center]
+that results in a 20% Coefficient of Variation (CV).
+
+[loweralpha]
+[start=5]
+. _Analytical specificity:_
++
+Hemoglobin (up to 1000 mg/dL),
+bilirubin (up to 50 mg/dL),
++
+Intralipid (up to 450 mg/dL),
+Rheumatoid factor (up to 1200 IU/mL)
++
+and 18 exogenous compounds were found to not interfere with the
++
+assay. The list of tested drugs and their concentrations can be found
++
+in the package insert.
+
+. _Assay cut-off:_
++
+Not Applicable
+
+[start=2]
+. [.underline]##Comparison studies:##
+
+[loweralpha]
+.. _Method comparison with predicate device:_
++
+A comparison with the predicate method using 110 serum samples
++
+ranging from 0.26 to 14.7 mg/L was performed.
+The following linear
++
+regression equation was obtained:
++
+VITROS hsCRP assay = 0.954 X + 0.063 mg/L with a correlation
++
+coefficient of 0.993,
+where X is the predicate device.
+
+.. _Matrix comparison:_
++
+Comparison studies between serum samples and samples collected in
++
+serum separator tubes and tubes containing the anticoagulant
++
+Lithium Heparin were performed.
+There were no significant
+
+[.text-center]
+differences observed between these sample types.
+
+[start=3]
+. [.underline]##Clinical studies:##
+
+[loweralpha]
+.. _Clinical sensitivity:_
++
+Not Applicable
+
+.. _Clinical specificity:_
++
+Not Applicable
+
+.. _Other clinical supportive data (when a and b are not applicable):_
+. [.underline]##Clinical cut-off:##
++
+Not Applicable
+
+. [.underline]##Expected values/Reference range:##
++
+[cols="^40,^60",width=54%,options=header]
+|===
+|Classification for Cardiovascular Disease Risk |Conventional and SI Units (mg/L)
+
+h|Low h|++<++ 1.0
+
+|Average |1.0 to ++<++ 3.0
+
+|High |3.0 to 10.0
+
+|Indeterminant++*++ |++>++ 10.0
+|===
+
+[.text-center]
+++*++May be an indication of another source of inflammation or infection.
+
+The expected values for cardiovascular risk stratification
+published by the US
+
+[.text-center]
+Dept. of Health and Human Services,
+Centers for Disease Control and
+
+Prevention and the American Heart Association for high
+sensitivity C-reactive
+
+protein are based on the Dade Behring BN ProSpec nephelometric method for
+
+CRP.
+
+Accuracy evaluations were carried out by comparison of results for 195 serum
+
+samples (101 females,
+94 males) tested with the VITROS Chemistry Products
+
+[.text-center]
+hsCRP assay with those obtained using the Dade Behring BN ProSpec
+
+nephelometric method for CRP.
+The VITROS hsCRP assay results were
+
+equivalent to the Dade Behring BN ProSpec nephelometric method results.
+
+Therefore,
+the published classification ranges are applicable to the VITROS
+
+Chemistry Products hsCRP assay.
+
+== N. Conclusion:
+
+indexterm:[substantial equivalence, conclusion]
+[.text-center]
+The submitted information in this premarket notification is
+complete and supports a
+
+substantial equivalence decision.
