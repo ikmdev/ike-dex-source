@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00810107290002</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00810107290002: Flowflex Plus COVID-19 + Flu A/B Home Test</name>
+    <description>Source documents for ACON Laboratories Flowflex Plus COVID-19 + Flu A/B Home Test (GUDID, 510(k) K250377 decision summary and clearance letters, package insert 1151623303 and quick reference instructions 1151623103), rebuilt from the topic library.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00810107290002</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
