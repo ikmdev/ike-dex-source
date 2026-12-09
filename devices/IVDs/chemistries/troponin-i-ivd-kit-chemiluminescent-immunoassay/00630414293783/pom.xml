@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00630414293783</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00630414293783: Atellica IM TNIH (High Sensitivity Troponin I, RGT 500T)</name>
+    <description>Source documents for Siemens Healthcare Diagnostics Atellica IM TNIH High Sensitivity Troponin I (TnIH) reagent (GUDID, 510(k) K171566 decision summary and 510(k) summary), rebuilt from the topic library; the device's DeX record is added later.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00630414293783</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
