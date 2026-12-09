@@ -1,0 +1,44 @@
+// ext-fda-k133728-510k-decision-summary
+// Topic: Dimension Vista CRE2 510(k) Decision Summary K133728
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k133728-510k-decision-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) decision summary, Triage-Quick Review, K133728, Siemens Healthcare Diagnostics, Dimension Vista, CRE2, creatinine, substantial equivalence, OIR
+:topic-summary: Reproduces the one-page FDA Triage-Quick Review decision summary for 510(k) K133728, Siemens Healthcare Diagnostics' Dimension Vista Creatinine (CRE2) Flex reagent cartridge: it states that the 510(k) was reviewed under OIR's Triage-Quick Review Program, that the information is complete and supports a substantial equivalence determination, and it refers the reader to the applicant's 510(k) summary.
+:topic-notes: Whole-document topic, one page, reproduced as converted, no decomposition needed. Not a DeX record: the detection in IKE-DEX-INGEST needs the heading DECISION SUMMARY with a template name and a field 'A. 510(k) Number:' on page 1, and this page prints only '510(k) #: k133728' under the heading 'TRIAGE-QUICK REVIEW DECISION SUMMARY', so IKE-INGEST applies unchanged and the topic is an ext/regulatory topic, not a dex- record, by decision. The page names no device, applicant or instrument: the device (Dimension Vista Creatinine (CRE2) Flex reagent cartridge) and applicant (Siemens Healthcare Diagnostics Inc.) come from the 510(k) summary ext-fda-k133728-510k-summary and the GUDID record gudid-00630414595016. Converted with the tagged engine (the default). The converter's own level-1 title is the page's heading text and is kept as a level-2 heading under the topic title. Left as converted by decision: the heading is one run-on line, and the paragraphs are split at the PDF's line wraps (blank lines mid-sentence, normalized to semantic line breaks without changing words). The PDF metadata shows iTextSharp as producer and a creation date of February 25, 2014. The page asserts no copyright, trademark-ownership or license terms and no reuse terms are stated; it is an FDA work, so the public-domain license wording for US federal works is used. The automated fidelity checker could not run on this machine (it failed with a missing-file error), so the conversion was reviewed by hand against the page image: every word is present and in order. Three index terms.
+:topic-related: gudid-00630414595016, ext-fda-k133728-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Triage-Quick Review Decision Summary: K133728, Dimension Vista Creatinine (CRE2) Flex reagent cartridge (device name from the applicant's 510(k) summary). Applicant: Siemens Healthcare Diagnostics Inc. Document K133728, 1 page, PDF created February 25, 2014. Retrieved December 1, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K133728.pdf
+:topic-license: Public domain — US federal government work.
+
+[[ext-fda-k133728-510k-decision-summary]]
+= Dimension Vista CRE2 510(k) Decision Summary K133728
+
+== 510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION TRIAGE-QUICK REVIEW DECISION SUMMARY
+
+indexterm:[predicate comparison, applicant 510(k) summary]
+
+*510(k) ++#++:* k133728
+
+indexterm:[regulatory review, Triage-Quick Review program]
+
+This 510(k) was reviewed under OIR’s Triage-Quick Review Program.
+This program represents
+
+an internal workload management tool intended to reduce
+internal FDA review resources for
+
+510(k) applications that are of good quality upon receipt by FDA.
+
+indexterm:[substantial equivalence, 510(k) decision summary]
+
+The information in the 510(k) is complete and supports a
+substantial equivalence (SE)
+
+determination.
+Please refer to the applicant’s 510(k) summary for a summary of
+the information
+
+that supports this SE determination.
