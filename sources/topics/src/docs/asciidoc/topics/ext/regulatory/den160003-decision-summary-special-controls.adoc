@@ -1,0 +1,54 @@
+// ext-den160003-special-controls
+// Topic: Decision Summary: Special Controls and Performance Requirements (DEN160003)
+// Type: reference
+// Status: review
+:topic-id: ext-den160003-special-controls
+:topic-type: reference
+:topic-status: review
+:topic-keywords: DEN160003, class II special controls, premarket notification, performance studies, risk mitigation, 21 CFR 809.10 labeling, International Scale
+:topic-summary: Lists the special controls for the BCR-ABL Quantitation Test in the FDA De Novo decision summary: premarket notification content for components, software and controls, performance studies for precision, linearity, sensitivity and stability, risk mitigation elements, 21 CFR 809.10 labeling, and International Scale output with traceable calibration.
+:topic-notes: Section of the DEN160003 decision summary decomposed from the supplied PDF (special controls). Body kept as converted. Picture text not in the text layer is kept as images, and converter review comments are kept. Not placed in any assembly (ext).
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Evaluation of Automatic Class III Designation for QuantideX qPCR BCR-ABL IS Kit, Decision Summary, DEN160003, section: special controls. Accessed December 9, 2026. Original URL (inferred, not confirmed): https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN160003.pdf
+:topic-license: Public domain — US federal government work.
+
+[[ext-den160003-special-controls]]
+= Decision Summary: Special Controls and Performance Requirements (DEN160003)
+
+indexterm:[premarket notification]
+indexterm:[BCR-ABL Quantitation Test]
+indexterm:[performance studies]
+indexterm:[labeling requirements]
+
+This topic reproduces the special controls that apply to
+BCR-ABL Quantitation Tests under the De Novo classification.
+
+[lowerroman]
+[start=3]
+... Information that demonstrates the performance characteristics of the test, including:
+
+[upperalpha]
+.... For indications for use based on a threshold established in a predicate device of this generic type, device performance data from either a method comparison study to the predicate device or through a clinical study demonstrating clinical validity using well-characterized prospectively or retrospectively obtained clinical specimens, as appropriate, representative of the intended use population.
+.... For indications for use based on a threshold not established in a predicate device of this generic type, device performance data from a clinical study demonstrating clinical validity using well characterized prospectively or
++
+24
++
+retrospectively obtained clinical specimens,
+as appropriate,
+representative of the intended use population.
+
+.... Device reproducibility data generated, using a minimum of three sites, of which at least two sites must be external sites, with two operators at each site. Each site must conduct a minimum of 3 runs per operator over non-consecutive days evaluating a minimum of 5 different BCR-ABL concentrations that span and are well distributed over the measuring range and include MR3 (0.1% IS). Results shall be reported as the standard deviation and percentage coefficient of variation for each level tested. Pre-specified acceptance criteria must be provided and followed.
+.... Device precision data using clinical samples to evaluate the within-lot, between-lot, within-run, between run, and total variation.
+.... Device linearity data using a dilution panel created from clinical samples.
+.... Device analytic sensitivity data, including limit of blank, limit of detection, and limit of quantification.
+.... Device specificity data, including interference and cross-contamination.
+.... Device stability data, including real-time stability of samples under various storage times, temperatures, and freeze-thaw conditions
+... Identification of risk mitigation elements used by your device, including a detailed description of all additional procedures, methods, and practices incorporated into the instructions for use that mitigate risks associated with testing using your device.
+.. Your 21 CFR 809.10 compliant labeling must include the following:
+
+[lowerroman]
+... The intended use in your 21 CFR 809.10(a)(2) and 21 CFR 809.10(b)(2) complaint labeling must include an indication for use statement that reads “This test is not intended for the diagnosis of CML.”
+... A detailed description of the performance studies conducted to comply with section b.1.iii. and a summary of the results.
+.. Your device output must include results on the International Scale (%IS) and your assay must include multi-point calibration controls traceable to a relevant international reference panel (e.g., the World Health Organization (WHO) International Genetic Reference Panel for quantitation of BCR-ABL mRNA).
++
+25

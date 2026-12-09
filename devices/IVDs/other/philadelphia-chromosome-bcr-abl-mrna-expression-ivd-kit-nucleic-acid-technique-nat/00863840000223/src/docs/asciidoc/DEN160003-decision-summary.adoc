@@ -1,0 +1,38 @@
+= Decision Summary: QuantideX qPCR BCR-ABL IS Kit (DEN160003)
+:doctype: article
+:toc: left
+:toclevels: 3
+:source-highlighter: rouge
+:icons: font
+:author: IKE Network
+:device-primary-di: 00863840000223
+:device-name: QuantideX qPCR BCR-ABL IS Kit
+:device-labeler: ASURAGEN, INC.
+:device-gmdn-term: Philadelphia chromosome/BCR-ABL mRNA expression IVD, kit, nucleic acid technique (NAT)
+:document-type: De Novo Decision Summary
+:source-topic: ext-den160003-device-identification
+:topics: {generated}/topics-asciidoc
+:imagesdir: {topics}/images
+
+// Reconstruction assembly of one ingested source document (IKE-ASSEMBLY): the De Novo decision summary, DEN160003,
+// rebuilt from its nine section topics in order. External (ext/) topics are allowed here because this is a reconstruction.
+// The topic carries its own numbering and lettering, so :sectnums: is deliberately not set.
+// Public domain US federal data.
+
+include::{topics}/topics/ext/regulatory/den160003-decision-summary-device-identification.adoc[leveloffset=+1]
+
+include::{topics}/topics/ext/regulatory/den160003-decision-summary-analytical-linearity-specificity.adoc[leveloffset=+1]
+
+include::{topics}/topics/ext/regulatory/den160003-decision-summary-analytical-rna-traceability.adoc[leveloffset=+1]
+
+include::{topics}/topics/ext/regulatory/den160003-decision-summary-reagent-stability.adoc[leveloffset=+1]
+
+include::{topics}/topics/ext/regulatory/den160003-decision-summary-specimen-clinical-outcomes.adoc[leveloffset=+1]
+
+include::{topics}/topics/ext/regulatory/den160003-decision-summary-abl1-control-verification.adoc[leveloffset=+1]
+
+include::{topics}/topics/ext/regulatory/den160003-decision-summary-labeling-risk-benefit.adoc[leveloffset=+1]
+
+include::{topics}/topics/ext/regulatory/den160003-decision-summary-conclusion.adoc[leveloffset=+1]
+
+include::{topics}/topics/ext/regulatory/den160003-decision-summary-special-controls.adoc[leveloffset=+1]

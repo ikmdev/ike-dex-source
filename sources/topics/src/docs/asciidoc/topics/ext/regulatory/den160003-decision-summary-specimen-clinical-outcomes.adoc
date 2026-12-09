@@ -1,0 +1,68 @@
+// ext-den160003-specimen-clinical-outcomes
+// Topic: Decision Summary: Specimen Stability and Clinical Outcomes (DEN160003)
+// Type: reference
+// Status: review
+:topic-id: ext-den160003-specimen-clinical-outcomes
+:topic-type: reference
+:topic-status: review
+:topic-keywords: DEN160003, whole blood specimen stability, event-free survival, molecular response, TKI therapy, cytogenetic response
+:topic-summary: Describes whole-blood specimen stability and event-free survival by molecular response status for patients on tyrosine kinase inhibitor therapy, as reported in the FDA De Novo decision summary for the QuantideX BCR-ABL IS Kit, with the survival curves and the prognostic evidence cited for molecular response.
+:topic-notes: Section of the DEN160003 decision summary decomposed from the supplied PDF (specimen stability and clinical outcomes). Body kept as converted. Picture text not in the text layer is kept as images, and converter review comments are kept. Not placed in any assembly (ext).
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Evaluation of Automatic Class III Designation for QuantideX qPCR BCR-ABL IS Kit, Decision Summary, DEN160003, section: specimen stability and clinical outcomes. Accessed December 9, 2026. Original URL (inferred, not confirmed): https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN160003.pdf
+:topic-license: Public domain — US federal government work.
+
+[[ext-den160003-specimen-clinical-outcomes]]
+= Decision Summary: Specimen Stability and Clinical Outcomes (DEN160003)
+
+indexterm:[specimen stability]
+indexterm:[event-free survival]
+indexterm:[molecular response]
+indexterm:[complete cytogenetic response]
+
+This topic reproduces the specimen stability and clinical
+outcome sections of the DEN160003 decision summary,
+including the event-free survival figures.
+
+. [.underline]##Specimen Stability (Whole Blood Stability):##
++
+Testing was performed on human CML positive clinical whole
+blood specimens.
+Time points were calculated from time of blood draw.
++
+15
+
+* Loss of complete hematologic response
+* Loss of complete cytogenetic response
+* Appearance of mutation
+* Change in TKI treatment not due to toxicity and not due to the results of another BCR-ABL assay
+
+Results are shown below.
+Figure 5 shows the event free survival (EFS) curves of subjects
+by MR status based on clinical decision point:
+MR ++<++ 3 (top line) and MR ≥ 3 (bottom line).
+Figure 6 shows the EFS curves for all subjects ++<++ MR 3
+(solid line) with the 95% confidence intervals captured in dotted lines.
+Figure 7 shows the EFS curves for all subjects ≥ 3 (solid line)
+with the 95% confidence intervals captured in dotted lines.
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+[[figure-5]]
+.Figure 5: EFS by MR Status – MR ++<++3 (top) and MR ≥3 (bottom)
+image::ext/den160003-decision-summary/den160003-denovo-decision-summary-image-03.png["Picture on page 18",width=385]
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+[[figure-6]]
+.Figure 6: EFS for subjects with MR ++<++ 3 (solid line) and 95% CI (dotted lines)
+image::ext/den160003-decision-summary/den160003-denovo-decision-summary-image-04.png["Picture on page 18",width=384]
+
+18
+
+molecular response (MMR) after treatment with imatinib is
+associated with durable long-term cytogenetic remission and a
+lower rate of disease progression.
+
+* Page MS-26 Prognostic Significance of Molecular Response to Second-line TKI Therapy - The 3-month molecular response after initiation of second-line TKI therapy has also been reported to be a predictor of OS and EFS in patients who are still in chronic phase resistant to imatinib.
+

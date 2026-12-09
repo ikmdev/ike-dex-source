@@ -1,0 +1,113 @@
+// ext-den160003-analytical-linearity-specificity
+// Topic: Decision Summary: Linearity, Limit of Quantitation and Specificity (DEN160003)
+// Type: reference
+// Status: review
+:topic-id: ext-den160003-analytical-linearity-specificity
+:topic-type: reference
+:topic-status: review
+:topic-keywords: DEN160003, linearity, reportable range, limit of quantitation, analytical specificity, interfering substances, e13a2, e14a2
+:topic-summary: Describes linearity and reportable range, limit of quantitation and analytical specificity for the QuantideX BCR-ABL assay in the FDA De Novo decision summary: linearity from MR 0.3 to MR 4.7 on the International Scale, a limit of quantitation equivalent to the LoD at MR 4.7, interfering substances at specified concentrations, and primer specificity for e13a2 and e14a2.
+:topic-notes: Section of the DEN160003 decision summary decomposed from the supplied PDF (analytical linearity, limit of quantitation and specificity). Body kept as converted. Picture text not in the text layer is kept as images, and converter review comments are kept. Not placed in any assembly (ext).
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Evaluation of Automatic Class III Designation for QuantideX qPCR BCR-ABL IS Kit, Decision Summary, DEN160003, section: analytical linearity, limit of quantitation and specificity. Accessed December 9, 2026. Original URL (inferred, not confirmed): https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN160003.pdf
+:topic-license: Public domain — US federal government work.
+
+[[ext-den160003-analytical-linearity-specificity]]
+= Decision Summary: Linearity, Limit of Quantitation and Specificity (DEN160003)
+
+indexterm:[linearity]
+indexterm:[limit of quantitation]
+indexterm:[interfering substances]
+indexterm:[primer specificity]
+
+This topic reproduces the linearity,
+limit of quantitation and analytical specificity sections of
+the DEN160003 decision summary.
+
+b.Linearity/Reportable Range:
+
+Linearity was estimated by testing 2 separate RNA specimens
+that were positive for BCR-ABL (one e13a2 and one e14a2).
+Because an appropriate reference method could not be identified,
+transcript quantity is relative to the QuantideX assay.
+Each was diluted into RNAs from CML-negative whole blood to a
+range of MR 0.1 to MR 4.8. Testing was conducted across 2 lots of assay kits.
+The acceptance criteria for this testing were the same as those
+described in Table 3 above.
+
+The linear regression curves demonstrated slopes of 1.01 for
+both transcripts and intercepts of -0.11 and -0.05 for e13a2 and e14a2,
+respectively.
+Transcript e13a2 was linear from MR 0.12 to MR 4.84 with a
+maximum SD of 0.17 and transcript e14a2 was linear from MR
+0-.22 to MR 4.78 with a maximum SD of 0.17.
+
+Second and 3^rd^ order polynomial regressions were also
+assessed and the analysis supports linearity from at least MR
+0.3 (50% IS) to MR 4.7 (0.002% IS).
+These results support the conclusion that the assay is linear
+for both transcripts from MR 0.3 (50%IS) to MR4.7 (0.002%IS).
+
+8
+
+[lowerroman]
+[start=3]
+. [.underline]##Limit of Quantitation (LoQ):##
++
+The LoQ was determined by testing 6 specimens that were derived
+from 6 human RNA that were positive for BCR-ABL (each diluted
+into RNA from human CML-negative whole blood to the target of
+MR 4.7).The results were evaluated against the acceptance
+criteria of SD ≤ 0.36 at MR 4.5 or greater.
+Testing generated 120 measurements across 2 lots of kit.
+MR values ranged from 4.6 to 4.87 with SD values ranging from
+0.23 to 0.34. The results indicate that the LoQ is equivalent
+to the LoD (MR 4.7).
+
+d.Analytical Specificity:
+
+[lowerroman]
+. [.underline]##Interfering Substances:##
++
+Potential interfering substances from both blood sources and
+RNA extraction sources were tested with specimens at the LoQ in
+the following concentrations:
+
+* Hemoglobin 200 g/L
+* Lipid 5.6 mM
+* Albumin 50 g/L
+* Conjugated bilirubin 86 mM
+* Unconjugated bilirubin 257 µM
+* Guanidinium containing lysis buffer 1%
+* Ethanol 7%
+* Phenol 0.1%
+* Assay wash buffer 10%
+* Genomic DNA 50 ng/RT
++
+The RNA specimens tested were residual CML-positive blood
+diluted to approximately MR4.0 into RNA from CML-negative whole blood.
+Testing was performed in 9 replicates and compared to control samples.
++
+The acceptance criteria were that the mean of the test samples
+was ± 0.5 MR of the control.
+The acceptance criteria were met,
+supporting the conclusion that none of the tested agents
+interfered with the assay at the concentrations listed.
+
+. [.underline]##Primer Specificity:##
++
+Analytical specificity (i.e.,
+exclusivity) for the BCR-ABL breakpoints e13a2 and e14a2 was
+tested using 11 leukemic specimens (CML,
+Acute Myeloid Leukemia (AML),
+Acute Lymphoblastic Leukemia (ALL)) and 2 non-leukemic RNA specimens.
+Testing generated 117 measurements across 3 lots of assay kit.
+The acceptance criteria were met in that specimens without a
+major BCR-ABL1 break point were reported as negative for
+BCR-ABL1 or below LoD in ++>++ 8/9 replicates.
+The results across the various samples are shown in Table 8.
+The results support supported the conclusion that the test
+detects the BCR-ABL1 e13a2 and e14a2 fusion transcripts exclusively.
++
+10
+

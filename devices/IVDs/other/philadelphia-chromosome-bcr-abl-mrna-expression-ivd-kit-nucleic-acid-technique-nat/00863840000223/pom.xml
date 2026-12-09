@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  TEMPLATE, not built: it is named pom.xml.template because Maven 4 auto-discovers a pom.xml in a
+  subdirectory when <subprojects> is empty.
+  Copy this folder to devices/IVDs/{category}/{gmdn-term}/00863840000223/, rename this file to pom.xml,
+  then replace every {placeholder}.
+  00863840000223 must be identical in the directory name and <artifactId>. pdf.source.document names the
+  DeX record, DeXRecord_00863840000223 (the module holds several documents; IKE-ASSEMBLY assumes one).
+  Then add the device to devices/pom.xml <subprojects>.
+  The relativePath assumes exactly four levels below devices/.
+-->
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00863840000223</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00863840000223: QuantideX qPCR BCR-ABL IS Kit</name>
+    <description>Assembly of the ingested source documents for device 00863840000223.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00863840000223</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>

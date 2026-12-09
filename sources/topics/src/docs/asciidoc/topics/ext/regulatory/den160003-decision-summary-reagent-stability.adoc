@@ -1,0 +1,50 @@
+// ext-den160003-reagent-stability
+// Topic: Decision Summary: Reagent Stability (DEN160003)
+// Type: reference
+// Status: review
+:topic-id: ext-den160003-reagent-stability
+:topic-type: reference
+:topic-status: review
+:topic-keywords: DEN160003, reagent shelf life, real-time stability, freeze-thaw stability, shipping stress, dry ice
+:topic-summary: Describes reagent stability for the QuantideX BCR-ABL IS Kit in the FDA De Novo decision summary: real-time stability to 6 months across 3 lots, freeze-thaw stability for up to 5 cycles with labeling for 4 uses, and shipping stress conditions with a 72-hour dry-ice shipment limit.
+:topic-notes: Section of the DEN160003 decision summary decomposed from the supplied PDF (reagent stability). Body kept as converted. Picture text not in the text layer is kept as images, and converter review comments are kept. Not placed in any assembly (ext).
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Evaluation of Automatic Class III Designation for QuantideX qPCR BCR-ABL IS Kit, Decision Summary, DEN160003, section: reagent stability. Accessed December 9, 2026. Original URL (inferred, not confirmed): https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN160003.pdf
+:topic-license: Public domain — US federal government work.
+
+[[ext-den160003-reagent-stability]]
+= Decision Summary: Reagent Stability (DEN160003)
+
+indexterm:[reagent stability]
+indexterm:[freeze-thaw stability]
+indexterm:[shipping stability]
+indexterm:[dry ice shipment]
+
+This topic reproduces the reagent stability sections of the
+DEN160003 decision summary:
+real-time,
+freeze-thaw and shipping stability.
+
+[lowerroman]
+[start=2]
+. [.underline]##Reagent Stability:##
+
+[loweralpha]
+.. Real-time Stability: +
+Reagent shelf life stability studies were conducted using 3 lots with testing ongoing at T0, T3, T6, T9, T12, and T13 months. At each time point 15 replicates are tested (5 replicates/lot). Samples are total RNA derived from residual CML positive whole blood serially diluted into total RNA from human CML negative whole blood. The 5 samples are diluted to approximately MR 1, 2, 3, 4, and ++<++ LoD. Acceptance criteria for each time point and each panel member are results within ± 0.5 MR of the mean MR value of the same panel member from T0. Controls and calibrators must pass acceptance criteria at each time point. Current stability is 6 months.
+.. Freeze-thaw Stability: +
+Total RNA derived from residual BCR-ABL positive whole blood serial diluted into RNA from BCR-ABL negative was used to evaluate the impact of freeze-thaw on reagent performance. Stability testing was performed on 3 assay kit lots, 5 kits from each lot, 1 kit tested per cycle (per calendar week). The acceptance criteria were results within ± 0.5 MR value of time 0 (testing began from a frozen reagent) for up to 5 freeze-thaw cycles for all panel members (MR 1, 2, 3, 4, and negative). The testing met the acceptance criteria and will be labeled for stable up to 4 uses (including freeze-thaw between uses).
+.. Shipping Stability: +
+Three shipping conditions were examined, (1) stable shipping at -15 to -30˚C (2) shipping stress with minimum load with temperature recorders and (3) shipping stress with maximum load with temperature recorders. Samples were the same panel as described in the freeze-thaw study. Shipping stress conditions were as follows:
+* 22˚C± 3˚C, 4 hrs then
+* 35˚C± 3˚C, 6 hrs then
+* 30˚C± 3˚C, 56 hrs then
+* 35˚C± 3˚C, 6 hrs then
+* Returned to -15 to -30˚C until testing.
++
+Acceptance criteria were the average MR value of each panel
+member from the shipping stress conditions were within ± 0.5 MR
+of the same panel member from the stable storage condition.
+All acceptance criteria were met.
+The assay is stable following shipment of up to 72 hr on dry ice.
+

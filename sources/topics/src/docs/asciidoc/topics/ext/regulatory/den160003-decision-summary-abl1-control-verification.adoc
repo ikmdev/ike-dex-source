@@ -1,0 +1,89 @@
+// ext-den160003-abl1-control-verification
+// Topic: Decision Summary: ABL1 Endogenous Control Verification (DEN160003)
+// Type: reference
+// Status: review
+:topic-id: ext-den160003-abl1-control-verification
+:topic-type: reference
+:topic-status: review
+:topic-keywords: DEN160003, ABL1 endogenous control, internal control, sufficient ABL1, fail low ABL1, RNA inflection point
+:topic-summary: Describes verification of ABL1 as the endogenous internal control for the QuantideX BCR-ABL IS Kit in the FDA De Novo decision summary, including the RNA inflection point near 125 ng, the reporting categories Negative (sufficient ABL1) and Fail (low ABL1), and the ABL control verification table.
+:topic-notes: Section of the DEN160003 decision summary decomposed from the supplied PDF (ABL1 endogenous control verification). Body kept as converted. Picture text not in the text layer is kept as images, and converter review comments are kept. Not placed in any assembly (ext).
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Evaluation of Automatic Class III Designation for QuantideX qPCR BCR-ABL IS Kit, Decision Summary, DEN160003, section: ABL1 endogenous control verification. Accessed December 9, 2026. Original URL (inferred, not confirmed): https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN160003.pdf
+:topic-license: Public domain — US federal government work.
+
+[[ext-den160003-abl1-control-verification]]
+= Decision Summary: ABL1 Endogenous Control Verification (DEN160003)
+
+indexterm:[ABL1 endogenous control]
+indexterm:[sufficient ABL1]
+indexterm:[internal control verification]
+
+This topic reproduces the ABL1 endogenous-control verification
+section of the DEN160003 decision summary,
+with its verification table.
+
+[start=2]
+. [.underline]##Verification of ABL1 as Endogenous Control:##
+
+Two human RNA specimens serially were diluted 2-fold into water
+to create a sample set ranging from ++~++8-2,000 ng/RT.
+Two lots of assay were used in this testing.
+Data showed that RNA at approximately 125 ng was the inflection
+point for assay reporting “Negative (sufficient ABL)” and “Fail (low ABL1)”.
+The acceptance criteria were that the results of testing would
+all fall into 1 of these 2 categories.
+The data support the claim that samples with undetectable
+BCR-ABL1 but with acceptable ABL1 levels may be reported as
+“Negative (sufficient ABL1)” and that ABL1 can serve as an
+endogenous internal control.
+
+// OCR transcription of ext/den160003-decision-summary/den160003-denovo-decision-summary-image-05.png (picture on page 21); engines: rapidocr, tesseract, easyocr.
+// The picture is not in the text layer, so the checker cannot verify this table: compare it with the picture.
+// image::ext/den160003-decision-summary/den160003-denovo-decision-summary-image-05.png[Picture on page 21]
+// Check row 1, column 2: kept 'Predominant BCR-ABL1 Breakpoint' (rapidocr: 'Predominant BCR-ABL1 Breakpoint'; tesseract: 'Predominant BCR-ABL1 Breaknoint'; easyocr: '~Predominant ~BCR-ABLI ~Breakpoint')
+// Check row 1, column 4: kept 'Result of “Negative (sufficient ABL1) (n)' (rapidocr: 'Result of “Negative (sufficient ABL1) (n)'; tesseract: 'Result of “Negative (sufficient ABL1)” (n)'; easyocr: '~Result of "Negative (sufficient ABLII" (n)')
+// Check row 9, column 1: kept '8' (rapidocr: '8'; tesseract: 'Q'; easyocr: '~8')
+[[table-14]]
+.Table 14: ABL Control Verification
+[cols="^19,^20,^20,^21,^20",width=100%,options=header]
+|===
+|Member ++#++ |Predominant BCR-ABL1 Breakpoint |RNA ng/RT |Result of “Negative (sufficient ABL1) (n) |Result of “Fail (low ABL1)” (n)
+
+|1 .9+|RNA 1: N/A |2000 |6 |0
+
+|2 |1000 |6 |0
+
+|3 |500 |6 |0
+
+|4 |250 |6 |0
+
+|5 |125 |3 |3
+
+|6 |63 |0 |6
+
+|7 |31 |0 |6
+
+|8 |16 |0 |6
+
+|9 |8 |0 |6
+
+|10 .9+|RNA 2: N/A |2000 |6 |0
+
+|11 |1000 |6 |0
+
+|12 |500 |6 |0
+
+|13 |250 |6 |0
+
+|14 |125 |4 |1
+
+|15 |63 |0 |6
+
+|16 |31 |0 |6
+
+|17 |16 |0 |6
+
+|18 |8 |0 |6
+|===
+

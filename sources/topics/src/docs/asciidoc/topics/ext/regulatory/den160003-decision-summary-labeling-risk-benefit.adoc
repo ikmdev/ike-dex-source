@@ -1,0 +1,49 @@
+// ext-den160003-labeling-risk-benefit
+// Topic: Decision Summary: Proposed Labeling and Risk-Benefit (DEN160003)
+// Type: reference
+// Status: review
+:topic-id: ext-den160003-labeling-risk-benefit
+:topic-type: reference
+:topic-status: review
+:topic-keywords: DEN160003, proposed labeling, 21 CFR Parts 801 and 809, risk-benefit, false results, MR values, FISH assay
+:topic-summary: Describes the proposed labeling review under 21 CFR Parts 801 and 809 and the summary of risks and benefits for the QuantideX BCR-ABL IS Kit in the FDA De Novo decision summary, covering the risk of false MR results, the ordering physician check for e13a2 or e14a2 fusion transcripts, and the conclusion that benefits outweigh risks.
+:topic-notes: Section of the DEN160003 decision summary decomposed from the supplied PDF (proposed labeling and risk-benefit). Body kept as converted. Picture text not in the text layer is kept as images, and converter review comments are kept. Not placed in any assembly (ext).
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Evaluation of Automatic Class III Designation for QuantideX qPCR BCR-ABL IS Kit, Decision Summary, DEN160003, section: proposed labeling and risk-benefit. Accessed December 9, 2026. Original URL (inferred, not confirmed): https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN160003.pdf
+:topic-license: Public domain — US federal government work.
+
+[[ext-den160003-labeling-risk-benefit]]
+= Decision Summary: Proposed Labeling and Risk-Benefit (DEN160003)
+
+indexterm:[proposed labeling]
+indexterm:[risk-benefit analysis]
+indexterm:[false results]
+
+This topic reproduces the proposed labeling and risk-benefit
+sections of the DEN160003 decision summary.
+
+== R. Proposed Labeling:
+
+The labeling is sufficient and it satisfies the requirements of
+21 CFR Parts 801 and 809 and the special controls for this device type.
+
+21
+
+[cols="<33,<67",width=100%,options=noheader]
+|===
+| |zero at the one-sided 2½ % level. Both requirements have been met: the EFS difference was 22.2% (95% CI: 2.0%-42.4%) and the p-value was 0.0279.
+
+h|Summary of Risk(s)
+|There is minimal potential risk associated with use of this device given the combination of required general controls and special controls. This device is not a qualitative device, but a quantitative device for the levels of BCR-ABL1 and ABL1 transcripts.
+
+There is a possibility that an individual with a low MR value (i.e. MR 4.5) would be assigned a higher MR value (i.e. MR 1.0). False results would lead to inappropriate conclusions about the patient status; however, in this case, it is likely that the patient would get repeat testing for BCR-ABL1, either immediately or during longitudinal monitoring; in either case, this scenario would not affect the patient receiving therapy. Additionally, the patient would possibly get testing for mutations in BCR-ABL1 to determine if increasing BCR-ABL transcripts is due the development of resistance markers associated poor response to the TKI therapy.
+
+Another possibility is that an individual with a high MR value (MR 1.0) would be assigned a low MR value (i.e. MR 4.0). In this case, false results may lead to conclusions that the patient is responding to therapy. However, patients are retested at regular intervals. Additionally, the patient may miss the opportunity to get tested for mutations in BCR-ABL1. In addition, there are special controls in place based on the analytical performance of the device and traceability to international standards to mitigate these possibilities.
+
+Finally, the test may yield no result due to presence of the wrong translocation for this assay. In this case, the clinician would order a FISH assay and the translocation would be appropriately typed and the disease would be followed by other assays. In addition, special controls, in particular labeling requirements, mitigate these possibilities.
+
+h|Summary of Other Factors |The ordering physician should be certain that the patient has the e13a2 or e14a2 fusion transcripts before ordering this test.
+
+|*Conclusions* Do the probable benefits outweigh the risks? |Yes, the probable benefits of this device, which allows for quantitation of the BCR-ABL1 and ABL1 transcripts, outweigh the potential risks, given that the combination of required general controls and special controls established for this device.
+|===
+
