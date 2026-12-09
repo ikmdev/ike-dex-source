@@ -1,0 +1,247 @@
+// gudid-00884999052062
+// Topic: GUDIDRecord_00884999052062
+// Type: reference
+// Status: review
+:topic-id: gudid-00884999052062
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, Abbott Molecular, Alinity m, HSV 1 & 2 / VZV application specification file, laboratory instrument analyser application software IVD, PGI, K233349
+:topic-summary: Describes the AccessGUDID device record for DI 00884999052062: Alinity m (model 09N61-03B) from Abbott Molecular Inc., the Alinity m HSV 1 & 2 / VZV Application Specification File v2.0, IVD instrument application software under GMDN term 43472, product code PGI, premarket submission K233349, non-sterile.
+:topic-notes: GUDID record: whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. The banner picture and the label-discrepancy notice are kept; the banner text about 'Super Intelligence' is part of the printed web page. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a '*Terms of Use' for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The FDA Premarket Submission section lists K233349 with supplement number 000, and the record lists a previous DI, 00884999050570. The record marks both Prescription Use and Over the Counter as No. The device is IVD instrument application software, not an assay kit, so the record has no storage, sterilization-method or size data. Automated fidelity gates were run on the converter output and one failed: in-order text recall 92.4% (gate 99.0%), because page 1 (83%) folded the banner, the device name and the device-identifier block into one malformed table. By decision the page-1 block was rebuilt by hand as paragraphs (banner, Notice admonition, device-identifier fields) and the GMDN Term Definition, which the converter cut off after 'positive or', was completed from the PDF text with its last sentences ('negative assay result]. This software does not use demographic or clinical data to produce a patient score (i.e., it is not interpretive).', about 28 words, a loss the recall gate did not detect); these fixes are not reproducible by re-running the converter. The third page-1 picture, the U.S. flag before 'An official website of the United States government', was not extracted by the converter; the identical flag picture used by the other GUDID topics was placed inline. The GMDN term name keeps the PDF's wrapped 'analys er'. Eight index terms.
+:topic-related: dex-k233349, ext-fda-k233349-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00884999052062: Alinity m, Abbott Molecular Inc. Public Version Number 1, Public Version Date November 28, 2025, DI Record Publish Date November 20, 2025. Accessed December 1, 2026. https://accessgudid.nlm.nih.gov/devices/00884999052062
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-00884999052062]]
+
+= GUDIDRecord_00884999052062
+
+image:gudid/00884999052062/00884999052062-gudid-record-image-03.png["Picture
+on page 1",width=16] An official website of the United States
+government Here’s how you know
+
+*NIH Websites Are Changing*
+link:https://www.nih.gov/web-modernization[Get the Latest
+Updates and FAQs on the transition] Per
+link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434],
+federal agencies are now using "Super Intelligence" (SI) in
+place of "Artificial Intelligence" (AI).
+You may see both terms across NIH content during this transition.
+
+image::gudid/00884999052062/00884999052062-gudid-record-image-01.png["Picture on page 1",width=200]
+
+== DEVICE: Alinity m (00884999052062)
+
+[NOTE,caption="Notice"]
+Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov].
+
+image::gudid/00884999052062/00884999052062-gudid-record-image-02.png["Picture on page 1",width=18]
+
+=== DEVICE IDENTIFIER (DI) INFORMATION
+
+indexterm:[device identification, primary DI]
+
+[.underline]##Brand Name:## Alinity m
+
+[.underline]##Primary DI Number:## 00884999052062
+
+[.underline]##Version or Model:## 09N61-03B
+
+[.underline]##Issuing Agency:## GS1
+
+[.underline]##Commercial Distribution Status:## In Commercial Distribution
+
+Commercial Distribution End Date:
+
+Catalog Number:
+09N61-03B
+
+[.underline]##Device Count:## 1
+
+Company Name:
+ABBOTT MOLECULAR INC.
+
+{empty}[.underline]##Labeler D-U-N-S® Number++*++:## 878263359
+link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use]
+
+[.underline]##Previous DI:## link:https://accessgudid.nlm.nih.gov/devices/00884999050570[00884999050570]
+
+Device Description:
+Alinity m HSV 1 & 2 / VZV Application Speciﬁcation File v2.0
+
+=== DEVICE CHARACTERISTICS
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |No
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+=== GMDN
+
+indexterm:[device identification, GMDN]
+
+*GMDN©* Term Code,
+Names and Deﬁnitions
+(++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]):
+*GMDN®* is a registered trademark of The GMDN Agency.
+All rights reserved.
+Used under licence from The GMDN Agency Ltd.
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|43472 |Laboratory instrument/analys er application software IVD |An in vitro diagnostic software program intended to be used with an instrument/analyser (e.g., microscope slide digital imaging scanner, immunoassay analyser, real-time PCR machine), or a data management device connected to the instrument/analyser, to: 1) facilitate user-controlled device function ++[++e.g., incubation control++]++; 2) assist data processing, display, or communication ++[++e.g., image conversion++]++; and/or 3) produce raw-data-derived qualitative result calculations based on speciﬁed criteria ++[++positive or negative assay result++]++. This software does not use demographic or clinical data to produce a patient score (i.e., it is not interpretive). |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+indexterm:[device identification, FDA product code]
+
+[cols="<12,<88",width=100%,options=header]
+|===
+|Product Code |Product Code Name
+
+|PGI |Herpes virus (VZV, HSV1, HSV2), DNA detection assay for cutaneous and mucocutaneous lesion samples
+|===
+
+== FDA PREMARKET SUBMISSION
+
+indexterm:[device identification, premarket submission]
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K233349 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+indexterm:[device identification, sterilization]
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+indexterm:[device identification, storage and handling]
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|No storage/handling found
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+indexterm:[device identification, record status and public version]
+
+[.underline]##Public Device Record Key:##
+85631fed-3d16-4814-ae41-e130d2319de4
+
+[.underline]##Public Version Date:## November 28,
+2025
+
+[.underline]##Public Version Number:## 1
+
+[.underline]##DI Record Publish Date:## November 20,
+2025
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+No
+
+Serial Number:
+No
+
+Expiration Date:
+No
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+indexterm:[device identification, labeler contact]
+
+Phone: +1(800)553-7042
+
+Email: customerservice@abbottmolecular.com
