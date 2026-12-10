@@ -1,0 +1,25 @@
+= 510(k) Summary K050002: VITEK 2 Compact
+:doctype: article
+:toc: left
+:toclevels: 3
+:source-highlighter: rouge
+:icons: font
+:author: IKE Network
+:device-primary-di: 03573026147501
+:device-name: VITEK® 2 Compact
+:device-labeler: bioMérieux, Inc.
+:device-gmdn-term: Microorganism identification/anti-microbial susceptibility analyser IVD
+:document-type: 510(k) Summary
+:source-topic: ext-fda-k050002-510k-summary
+:topics: {generated}/topics-asciidoc
+:imagesdir: {topics}/images
+
+// Reconstruction assembly of one ingested source document (IKE-ASSEMBLY).
+// The source is one PDF of two parts: the applicant's 510(k) summary and the FDA clearance letter with its
+// Indications for Use enclosure. Each part is its own topic; both are included here, in source order.
+// The file name matches the name the DeX record will use in its :src-*: attribute, so the record's links resolve.
+// Reuse terms are not stated in the source (see the topic headers). Scanned source, corrected by hand.
+
+include::{topics}/topics/ext/regulatory/vitek2-compact-510k-summary-k050002.adoc[leveloffset=+1]
+
+include::{topics}/topics/ext/regulatory/vitek2-compact-clearance-letter-k050002.adoc[leveloffset=+1]
