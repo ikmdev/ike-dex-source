@@ -1,0 +1,681 @@
+// dex-k031739
+// Topic: 510kDecisionSum_K031739
+// Type: reference
+// Status: review
+:topic-id: dex-k031739
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K031739, i-STAT cTnI Test, i-STAT Corporation, cardiac troponin I, electrochemical two site ELISA, i-STAT 1 Analyzer, predicate K981098, product code MMI, substantial equivalence
+:topic-summary: Whole-document DeX record of K031739: i-STAT Corporation's i-STAT cTnI Test, a cartridge-based quantitative electrochemical two site ELISA for cardiac troponin I in heparinized whole blood or plasma on the i-STAT 1 Analyzer, compared with predicate K981098 (Stratus CS), with performance data and the substantial equivalence conclusion.
+:topic-notes: DeX record: whole document, verbatim as converted, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the 510(k) gate text (510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION, DECISION SUMMARY, A. 510(k) Number: K031739) and the qualifier DEVICE AND INSTRUMENT TEMPLATE. The lettered sections A to P are level-2 headings, as printed. The PDF asserts no copyright, trademark-ownership or license terms, and no reuse terms are stated. The PDF carries no printed date; its metadata creation date is March 22, 2012 (producer iTextSharp 4.0.3, no title or author). The URL follows the FDA pattern used for the other decision summaries and was not opened. Automated fidelity gates were run on the converter output: the text gate fails narrowly on content recall (99.2% against 99.5%; in-order recall 99.1%, passing), mainly list numerals and the printed section letters; the tables and columns gates pass (6 tagged tables, 0 differ); the converter warns that every heading is level 1 and that list items and bold words differ from the PDF tags (35 list items plus 16 headings against 3 tagged list items; 130 bold words against 95). One hand edit was made by decision, the only one: on page 5 the interference-testing sentence was split into four paragraphs at line breaks and the unit 'ng/mL' fell in a paragraph of its own, which the data check reported as a missing '2ng/mL'; the four fragments were joined into one paragraph with no word changed. The converter's other layout quirks are left as converted: numbered list items in sections F, G, I and L are carried one source line per list item with '+' continuations, and some lines are wrapped in [.text-center] blocks. The source prints 'polices' in G.1 and 'and electronic signal' in K, 'Troponin I' and 'cTnI' variously, and Troponin T (cardiac) cross-reactivity of 0.65 percent; these are reproduced as printed. Twelve index terms, within the 5-15 range for DeX.
+:topic-related: gudid-10054749000187, ext-fda-k031739-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary: K031739, i-STAT cTnI Test. Applicant: i-STAT Corporation. Document K031739, 8 pages (DEVICE AND INSTRUMENT TEMPLATE), PDF created March 22, 2012. Accessed December 1, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K031739.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k031739]]
+= 510kDecisionSum_K031739
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY* +
+*DEVICE AND INSTRUMENT TEMPLATE*
+
+== A. 510(k) Number:
+
+K031739
+
+== B. Analyte:
+
+indexterm:[measurand, cardiac troponin I]
+
+Troponin I
+
+== C. Type of Test:
+
+indexterm:[immunoassay, electrochemical two site ELISA]
+
+Electrochemical two site ELISA
+
+== D. Applicant:
+
+indexterm:[applicant, i-STAT Corporation]
+
+i-STAT Corporation
+
+== E. Proprietary and Established Names:
+
+i-STAT® cTnI Test
+
+== F. Regulatory Information:
+
+indexterm:[regulation, 21 CFR 862.1215]
+
+. [.underline]##Regulation section:##
++
+21 CFR §862.1215
+
+. [.underline]##Classification:##
++
+Class II
+
+. [.underline]##Product Code:##
++
+MMI
+
+. [.underline]##Panel:##
++
+Chemistry (75)
+
+== G. Intended Use:
+
+indexterm:[intended use, myocardial infarction diagnosis]
+
+. [.underline]##Intended use(s):##
++
+The i-STAT® cTnI Test is an _in vitro_ diagnostic test for the quantitative
++
+measurement of cardiac troponin I in heparinized whole blood or plasma
++
+samples. Cardiac troponin I measurements can be used as an aid in the
++
+diagnosis and treatment of myocardial infarction and in the
+risk stratification
++
+of patients with acute coronary syndromes with respect to their
+relative risk of
++
+mortality.
++
+The cartridge is to be used with the i-STAT 1 Analyzer,
+but not the i-STAT
++
+Portable Clinical Analyzer or the Philips Medical Systems
+(formerly Agilent
+
+[.text-center]
+Technologies) Blood Analysis Module (BAM).
+As part of the i-STAT
+
+System, the cTnI test is to be used by trained health care
+professionals in
+
+accordance with a facility’s polices and procedures.
+
+[start=2]
+. [.underline]##Indication(s) for use:##
++
+The i-STAT Cardiac Troponin I (cTnI) test is an in vitro
+diagnostic test for the
++
+quantitative measurement of cardiac troponin I in heparinized whole blood or
++
+plasma. Measurements of cardiac Troponin I are used in the diagnosis and
++
+treatment of myocardial infarction and as an aid in the risk
+stratification of
++
+patients with acute coronary syndromes with respect to their
+relative risk of
++
+mortality.
+
+. [.underline]##Special condition for use statement(s):##
+. [.underline]##Special instrument Requirements:##
++
+i-STAT 1 Analyzer
+
+== H. Device Description
+
+indexterm:[test cartridge, i-STAT cTnI]
+
+[.text-center]
+The i-STAT cTnI is contained in a single cartridge.
+In use, the user scans a barcode +
+and then places approximately 16 microliters of fresh whole
+blood in the cartridge. +
+The cartridge is inserted into the thermally controlled i-STAT 1 Analyzer,
+and all +
+analytical steps are performed automatically.
+Patient and user information may be +
+entered into the analyzer via a keypad during the automated
+analysis cycle.
+The cTnI
+
+test cartridge is assembled from plastic components that
+provide the conduits for fluid
+
+[.text-center]
+handling and house the sensor chips and heating elements
+necessary for temperature
+
+control and signal measurement.
+
+[.text-center]
+Upon insertion of the cartridge into the analyzer,
+it performs several quality checks. +
+The sample and enzyme-linked antibody conjugate are incubated
+for a predetermined
+
+period of time under temperature control.
+The sample is discarded and the
+
+[.text-center]
+substrate/wash solution is brought over the alkaline
+phosphatase captured on the cTnI +
+sensor. The enzyme cleaves the substrate giving rise to an amperometric signal +
+which the analyzer measures.
+The result is displayed and stored in memory for
+
+possible transfer via infra red to a printer or to electronic databases.
+
+== I. Substantial Equivalence Information:
+
+indexterm:[predicate device, Stratus CS Cardiac Troponin I TestPak]
+
+. [.underline]##Predicate device name(s):##
++
+Dade Behring Stratus® CS Cardiac Troponin I TestPak
+
+. [.underline]##Predicate K number(s):##
++
+K981098
+
+. [.underline]##Comparison with predicate:##
+
+[cols="<34,<35,<31",width=93%,options=header]
+|===
+3+^|Similarities
+
+^h|Item ^h|Device ^h|Predicate
+
+|Assay Methodology |Two Site ELISA |Two Site ELISA
+
+|Capture antibodies |Monoclonal |Monoclonal
+
+|Enzyme label |Alkaline Phosphatase |Alkaline Phosphatase
+
+3+^h|Differences
+
+^h|Item ^h|Device ^h|Predicate
+
+|Enzyme detection |Electrochemical |Fluorescent
+
+|Sample type |Whole blood or Plasma |Plasma
+
+|Enzyme label antibody |Polyclonal |Monoclonal
+|===
+
+== J. Standard/Guidance Document Referenced (if applicable):
+
+[.text-center]
+FDA’s _Guidance for the Content of Premarket Submissions for
+Software Contained_
+
+_in Medical Devices._
+
+[.text-center]
+NCCLS guideline EP9-A2: _Method Comparison and Bias Estimation Using Patient_
+
+_Samples_.
+
+Conforms to EN61326 EMC.
+
+== K. Test Principle:
+
+indexterm:[test principle, two site ELISA]
+
+[.text-center]
+Two Site Elisa.
+The analyte,
+cardiac Troponin I is captured by a probe impregnated +
+with a monoclonal anti-cTnI antibody.
+The sample is discarded.
+The probe is treated +
+with a second reagent composed of anti-cTnI polyclonal
+antibodies which are tagged +
+with Alkaline Phosphatase.
+After washing,
+the sandwich complex is treated with a +
+substrate which upon being cleaved by the captured alkaline
+phosphatase produces
+
+and electronic signal which is read by the i-STAT analyzer.
+
+== L. Performance Characteristics (if/when applicable):
+
+indexterm:[analytical performance, precision]
+indexterm:[detection limit, analytical sensitivity]
+
+. [.underline]##Analytical performance:##
+
+[loweralpha]
+.. _Precision/Reproducibility:_
++
+Three levels of plasma controls were tested as duplicates 20 times
++
+over a period of 37 days in four different locations (in-house and
++
+three clinical sites) using three different lots of i-STAT cTnI
+
+[.text-center]
+cartridges with 25 different i-STAT analyzers.
+
+[cols="^14,^14,^13,^15,^14,^15,^14",width=95%,options=header]
+|===
+|Site |Control Level |Mean |Within-Lot %CV |Lot-to-Lot %CV |Vial-to-Vial %CV |Total %CV
+
+.3+h|i-STAT |1 |0.58 |5.2 |2.3 |3.1 |6.1
+
+|2 |2.36 |4.2 |2.4 |4.0 |5.9
+
+|3 |33.65 |5.0 |3.3 |2.6 |6.1
+
+.3+h|Site 1 |1 |0.49 |6.3 |2.9 |7.0 |9.4
+
+|2 |2.01 |5.3 |4.1 |9.7 |11.4
+
+|3 |31.52 |6.5 |2.9 |5.3 |8.4
+
+.3+h|Site 2 |1 |0.54 |4.7 |4.0 |6.2 |8.2
+
+|2 |2.23 |5.3 |3.0 |6.2 |8.3
+
+|3 |32.90 |5.4 |3.1 |5.5 |7.9
+
+.3+h|Site 3 |1 |0.50 |5.3 |5.7 |2.4 |7.3
+
+|2 |2.04 |5.0 |6.6 |4.2 |8.3
+
+|3 |29.20 |6.4 |2.9 |4.5 |7.8
+|===
+
+[loweralpha]
+[start=2]
+. _Linearity/assay reportable range:_
++
+Whole blood and plasma samples from three donors were tested.
++
+For whole blood the original cTnI negative samples were spiked and
++
+assayed in duplicate in three separate i-STAT cTnI cartridges.
+The
++
+samples were diluted in equal masses with the original negative
++
+samples and assayed under the same conditions.
+For plasma the
++
+three samples were tested as original samples and combined in equal
++
+masses.
+
+[.text-center]
+*Recovery Study Whole Blood*
+
+[cols="^22,^26,^27,^25",width=85%,options=header]
+|===
+|Whole Blood Sample |Concentration |Diluted Concentration |% Recovery
+
+h|A h|2.05 h|1.04 h|101
+
+h|B h|6.31 h|3.14 h|100
+
+h|C h|27.04 h|14.05 h|104
+|===
+
+[.text-center]
+*Recovery Study Plasma*
+
+[cols="^22,^26,^27,^25",width=85%,options=header]
+|===
+|Plasma Sample |Concentration |Diluted Concentration |% Recovery
+
+h|A h|2.41 h|- h|-
+
+h|B h|7.50 h|- h|-
+
+h|C h|29.35 h|- h|-
+
+|A+B |- |4.69 |95
+
+|B+C |- |18.90 |103
+
+|A+C |- |16.89 |106
+|===
+
+Performance characteristics of i-STAT cTnI have been established in
+
+the range from 0.02 to 35.00 ng/mL.
+
+[loweralpha]
+[start=3]
+. _Traceability (controls, calibrators, or method):_
++
+Not applicable
+
+. _Detection limit:_
++
+Analytical sensitivity was determined to be 0.02 ng/mL based on two
++
+standard deviations from a sample with zero concentration.
++
+The 20% and 10% functional sensitivities were estimated from
++
+whole blood samples measurements to be 0.07 and 0.1 ng/mL,
++
+respectively.
+
+. _Analytical specificity:_
++
+Related muscle proteins were tested for cross reactivity at
++
+concentrations of 1000 ng/mL.
+
+[cols="^51,^49",width=67%,options=header]
+|===
+|Cross reactants |% Crossreactivity
+
+h|Troponin C (cardiac) h|++<++0.002
+
+|Troponin T (cardiac) |0.65
+
+|Troponin I (skeletal) |++<++0.002
+
+|Troponin T (skeletal) |++<++0.002
+|===
+
+Interference testing was performed with the substances listed
+below and found to have less than a 10% change at the
+concentrations listed below,
+when added to a plasma pool containing approximately 2 ng/mL of cTnI.
+
+[cols="<25,^25,^25,^25",width=95%,options=header]
+|===
+^|Generic Name <|Test Level uMol/L |Average cTnI ng/mL |% change
+
+h|Control h|NA h|1.75 h|NA
+
+h|Acetaminophen h|1660 h|1.76 h|0.6
+
+h|Acetylsalicylic Acid h|3330 h|1.78 h|1.7
+
+|Allopurinol |294 |1.84 |5.1
+
+|Ampicillin |349 |1.78 |1.7
+
+|Ascorbic Acid |227 |1.78 |1.7
+
+|Atenolol |37.6 |1.8 |2.9
+
+|Caffeine |308 |1.83 |4.6
+
+|Captopril |23 |1.83 |4.6
+
+|Chloramphenicol |155 |1.79 |2.3
+
+|Diclofenac |169 |1.75 |0
+
+|Digoxin |6.15 |1.81 |3.4
+
+|Dopamine |5.87 |1.67 |-4.6
+
+|Enalaprilat |0.86 |1.81 |3.4
+
+|Erythromycin |81.6 |1.74 |-0.6
+
+|Furosemide |181 |1.82 |4.0
+
+|Sodium Heparin |36 U/mL |1.58 |-9.7
+
+|Sodium Heparin |90 U/mL |1.41 |-19.4
+
+|Ibuprophen |2425 |1.79 |2.3
+
+|Isorbide Dinitrate |636 |1.72 |-1.7
+
+|Methyldopa |71 |1.85 |5.7
+
+|Nicotine |6.2 |1.76 |0.6
+
+|Nifedipine |1.156 |1.79 |2.3
+
+|Phenytoin |198 |1.76 |0.6
+
+|Propranolol |7.71 |1.82 |4.0
+
+|Salicylic Acid |4340 |1.69 |-3.4
+
+|Theophylline |222 |1.77 |1.1
+
+|Verapamil |4.4 |1.82 |4.0
+
+|Warfarin |64.9 |1.79 |2.3
+|===
+
+[loweralpha]
+[start=6]
+. _Assay cut-off:_
++
+The reference range was established from 162 whole blood and
++
+plasma samples of apparently healthy donors using duplicate
++
+measures with three different lots of i-STAT cTnI cartridges.
+The 0
++
+to 97.5% range results spanned from 0 to 0.03 ng/mL.
+
+[start=2]
+. [.underline]##Comparison studies:##
+
+[loweralpha]
+.. _Method comparison with predicate device:_
++
+Studies were carried out at three clinical sites with patients in any
++
+hospital department who presented with acute,
+severe, and prolonged
++
+chest pain.
+Up to three samples,
+drawn at different times,
+could be
++
+taken from any one patient.
+Data from 189 samples were included in
++
+the data set.
+All testing was performed by end-user personnel.
++
+Samples were drawn by venipuncture using heparinized evacuated
++
+tubes. Operators analyzed whole blood in duplicate using three
++
+different i-STAT cTnI cartridges,
+for a total of 6 whole blood
++
+measurements.
+The tubes were then centrifuged and analyzed by the
++
+laboratory in duplicate using the predicate device and again in
++
+duplicate for three different i-STAT cTnI cartridges,
+for a total of 6
++
+plasma measurements.
+Analysis of the method comparison data was
++
+undertaken in accordance with the recommendations set forth in the
++
+NCCLS guideline EP9-A2: _Method Comparison and Bias_
++
+_Estimation Using Patient Samples_.
+Of 2241 test method data points,
++
+3 were determined to be within-method outliers and excluded from
++
+subsequent analysis.
+Deming regression analyses were performed on
++
+the first replicate of each sample,
+on average duplicate values and on
++
+the whole data set against the predicate.
+Results from a
++
+representative subset with n=189 and a range from 0 to 46.27 ng/mL
++
+gave a slope of 0.883,
+an intercept of 0.029,
+and a correlation (r) of
++
+0.975.
+
+.. _Matrix comparison:_
++
+Deming regression analysis was performed comparing the plasma
++
+data set against the whole blood data set.
+A slope of 1.002,
+an
++
+intercept of -0.01,
+and a correlation (r) of 0.991 were obtained.
+
+. [.underline]##Clinical studies:##
+
+[loweralpha]
+.. _Clinical sensitivity:_
++
+Not performed
+
+.. _Clinical specificity:_
++
+Not performed
+
+.. _Other clinical supportive data (when a and b are not applicable):_
+. [.underline]##Clinical cut-off:##
+
+[.text-center]
+Clinical cut-off was not independently established for this device.
+
+[start=5]
+. [.underline]##Expected values/Reference range:##
++
+The reference range was established from 162 whole blood and plasma
++
+samples of apparently healthy donors using duplicate measures with three
+
+[.text-center]
+different lots of i-STAT cTnI cartridges.
+The 0 to 97.5% range results
+
+spanned 0 to 0.03 ng/mL
+
+== M. Instrument Name:
+
+indexterm:[instrument, i-STAT 1 Analyzer]
+
+i-STAT 1 Analyzer
+
+== N. System Descriptions:
+
+. [.underline]##Modes of Operation:##
++
+The i-STAT 1 Analyzers are portable clinical analyzers designed to be used at
++
+the point of patient care.
+The analyzers employ single-use cartridges containing
++
+biosensor chips to perform diagnostic tests on whole blood.
+Whole blood is
++
+introduced into the sample well of the cartridge at the blood entry port.
+After
+
+[.text-center]
+closure, the cartridge is inserted into the cartridge door of the analyzer.
+
+Insertion of the cartridge initiates a precisely controlled and
+monitored sequence
+
+of steps performed by the instrument without user intervention.
+Results are
+
+calculated,
+displayed and stored in memory to be transmitted at some later time
+
+via an infra red link for printing and database storage.
+
+[start=2]
+. [.underline]##Software:##
+
+[.text-center]
+FDA has reviewed applicant’s Hazard Analysis and software development
+
+processes for this line of product types:
+
+Yes ++__++[.underline]##++__X____++## or No ++________++
+
+[start=3]
+. [.underline]##Sample Identification:##
++
+Bar code reader is incorporated into the system.
+
+. [.underline]##Specimen Sampling and Handling:##
++
+Whole blood samples are applied directly into the sample well
+of the cartridge.
+
+. [.underline]##Assay Types:##
++
+The i-STAT analyzer is cable of performing assays for sodium,
+potassium,
++
+chloride, ionized calcium,
+glucose, blood urea nitrogen,
+pH, carbon dioxide,
++
+oxygen, hematocrit,
+creatinine,
+lactate, Celite Activated Clotting Time (ACT),
++
+and Prothrombin Time (PT).
+
+. [.underline]##Reaction Types:##
+
+[.text-center]
+All assays are performed in self-contained cartridges which output an +
+amperometric signal which is detected and processed by the analyzer.
+
+[start=7]
+. [.underline]##Calibration:##
++
+All cartridges contain an enclosed aqueous calibrator (with the exception of
++
+ACT and PT).
+
+. [.underline]##Quality Control:##
+
+[.text-center]
+A set of controls,
+the i-STAT Cardiac Markers Control set is available.
+
+== O. Other Supportive Instrument Performance Characteristics Data Not Covered In
+
+*The “L. Performance Characteristics” Section Of the SE Determination*
+
+*Decision Summary.*
+
+Not Applicable
+
+== P. Conclusion:
+
+indexterm:[regulatory decision, substantial equivalence]
+
+[.text-center]
+Based upon the information provided,
+I recommend that the i-STAT cTnI Test be +
+found substantially equivalent to predicate devices according
+to 21 CFR §862.1215.
