@@ -1,0 +1,1209 @@
+// ext-cobas-liat-bordetella-panel-ifu-10180358001-02en
+// Topic: cobas liat Bordetella panel Instructions for Use
+// Type: reference
+// Status: review
+// Kept as converted: the cover, tables, pictures and the reference list.
+:topic-id: ext-cobas-liat-bordetella-panel-ifu-10180358001-02en
+:topic-type: reference
+:topic-status: review
+:topic-keywords: Roche, cobas liat, Bordetella panel, Bordetella pertussis, Bordetella parapertussis, Bordetella holmesii, nucleic acid test, instructions for use, 10180358001-02EN
+:topic-summary: Whole-document copy of the Roche Instructions for Use for the cobas liat Bordetella panel nucleic acid test (P/N 09857664190) and its control kit (P/N 09857672190), document 10180358001-02EN, Doc Rev. 2.0, 05/2026: intended use, reagents, specimen handling, procedure, interpretation and performance.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 20-page Instructions for Use is reproduced as converted, with tables and pictures. Full reproduction is a project decision, as for the Cepheid IFU ext record here; confirm before this repository is shared beyond the team. The source download URL is not stated in the document and is to be added. Trademarks and patents: https://diagnostics.roche.com/us/en/about-us/patents. Left as converted: the reading order and italic emphasis, and the tables on pages 4 and 16 (user decision, not reproducible on re-conversion).
+:topic-related: dex-k243753, gudid-00875197007367, ext-cobas-liat-bordetella-510k-summary-k243753
+:topic-provenance: external
+:topic-citation: Roche Molecular Systems, Inc. cobas liat Bordetella panel nucleic acid test, Instructions for Use, document 10180358001-02EN, Doc Rev. 2.0 (05/2026); Doc Rev. 1.0 first published 12/2025. Retrieved December 10, 2026. Source URL: not stated in the document.
+:topic-license: Proprietary. © 2026 Roche Molecular Systems, Inc. Not an open license; reuse needs Roche's permission.
+
+[[ext-cobas-liat-bordetella-panel-ifu-10180358001-02en]]
+= cobas liat Bordetella panel Instructions for Use
+
+indexterm:[Bordetella pertussis, nucleic acid test]
+
+indexterm:[cobas liat system]
+
+:table-caption!:
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/cobas-liat-bordetella-panel-ifu/cobas-liat-bordetella-panel-ifu-10180358001-02en-rev2-0-image-01.png["Picture on page 1",width=140]
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/cobas-liat-bordetella-panel-ifu/cobas-liat-bordetella-panel-ifu-10180358001-02en-rev2-0-image-02.png["Picture on page 1",width=29]
+
+[.text-center]
+cobas^®^ liat Bordetella panel +
+nucleic acid test
+
+[.text-center]
+For in vitro diagnostic use +
+*For Rx Use Only* +
+*CLIA Complexity – WAIVED*
+
+cobas^®^ liat Bordetella panel
+
+P/N: 09857664190
+
+cobas^®^ liat Bordetella panel control kit
+
+P/N: 09857672190
+
+Certificate of Waiver is required to perform the test in a CLIA
+Waived setting.
+
+== Laboratories with a Certificate of Waiver must follow the instructions for performing the test.
+
+indexterm:[intended use, CLIA waiver]
+
+== Intended use
+
+The *cobas*^®^ *liat* Bordetella panel nucleic acid test
+(*cobas*^®^ *liat* Bordetella panel) is an automated real-time
+polymerase chain reaction (PCR) test intended for the
+simultaneous qualitative detection and differentiation of
+_Bordetella pertussis_ (Bp),
+_Bordetella parapertussis_ (Bpp),
+and _Bordetella holmesii_ (Bh) nucleic acid in human
+nasopharyngeal swabs taken from patients with suspected
+pertussis respiratory infection.
+
+The test is meant to be used in conjunction with other clinical
+and epidemiological information and laboratory findings.
+When clinical factors suggest that _B. pertussis_,
+_B. parapertussis_ or _B. holmesii_ may not be the cause of
+respiratory infection,
+other clinically appropriate investigation(s) should be carried
+out in accordance with published guidelines.
+
+Negative results do not preclude Bp,
+Bpp, or Bh infection and should not be used as the sole basis for
+treatment or other patient management decisions.
+Conversely,
+positive results do not rule out co-infection with other
+bacteria or viruses.
+The agent detected may not be the definite cause of disease.
+
+== Summary
+
+_Bordetella pertussis_ is a highly contagious Gram-negative
+bacterium that causes the respiratory disease pertussis,
+also known as whooping cough.^1^ Pertussis is one of the
+leading causes of vaccine-preventable deaths and is endemic,
+with epidemic cycles and frequent outbreaks.^2-4^ Infants have
+the highest incidence of pertussis and the highest mortality of
+any age group.^5^ Pertussis-like symptoms can also be caused by
+_Bordetella parapertussis_ and _Bordetella holmesii_,
+although often with less severe symptoms and in different
+patient populations.^1^
+
+Early diagnosis and treatment of pertussis is important to
+decrease symptoms in individuals at risk for severe disease and
+to reduce transmission.^6^ PCR provides a sensitive diagnostic
+method that can detect _Bordetella pertussis_ up to 3-4 weeks
+after cough onset.^7,8^ PCR testing in asymptomatic persons
+should be avoided because of the increased likelihood of false
+positive results.^9,10^ The *cobas*^®^ *liat* Bordetella panel
+uses highly sensitive and specific real-time PCR instrument
+technology to allow for the rapid differential diagnosis of
+bacterial infections from 3 _Bordetella_ species (Bp,
+Bpp, Bh) in symptomatic individuals suspected of infection by their
+healthcare provider.
+
+== Test principle
+
+The test is performed on the *cobas*^®^ *liat* analyzer which
+automates and integrates sample purification,
+nucleic acid amplification,
+and detection of the target sequence in biological samples
+using real-time PCR assays.
+The assay targets the IS110-like element IS1663 family
+transposase of _Bordetella pertussis_,
+the ISL3-like element IS1001 family transposase of _Bordetella
+parapertussis_,
+and the ISL3 family transposase of _Bordetella holmesii_.
+An Internal Control (IC) is also included.
+The IC is present to control for adequate processing of the
+target bacteria through steps of sample purification,
+nucleic acid amplification,
+and to monitor the presence of inhibitors in the PCR processes.
+
+The sample to result time is approximately 15 minutes.
+
+== Precautions and warnings
+
+* CLIA Complexity: WAIVED. A Certificate of Waiver is required to perform this test in a CLIA Waived setting. To obtain CLIA waiver information and a Certificate of Waiver, please contact your state health department. Additional CLIA waiver information is available at the Centers for Medicare and Medicaid website at www.cms.hhs.gov/CLIA. Failure to follow the instructions or modification to the test system instructions will result in the test no longer meeting the requirements for waived classification.
+* Before using the *cobas*^®^ *liat* Bordetella panel, the operator should carefully read all testing instructions, warnings, and precautions in the *cobas*^®^ *liat* system User Guide.
+* Specimen collection must be performed using the recommended swab types. Inadequate or inappropriate sample collection, storage, and transport may yield incorrect or invalid test results. DO NOT use cotton or calcium alginate swabs, or swabs with wood shafts.
+* Operating environment for *cobas*^®^ *liat* system: operating temperature is between 15°C and 32°C (59–90°F), and relative humidity is between 15% and 80%. Operating altitude is up to 2000 meters (6500 ft) above sea level.
+* Treat all biological samples, including used *cobas*^®^ *liat* Bordetella panel assay tubes and transfer pipettes, as if capable of transmitting infectious agents. All biological samples should be treated with universal precautions. Guidelines for sample handling are available from the U.S. Centers for Disease Control and Prevention, Clinical and Laboratory Standards Institute.^11,12^
+* Follow your institution’s safety procedures for working with chemicals and handling biological samples.
+* Safety Data Sheets (SDS) are available on request from your local Roche representative.
+* Carefully adhere to the procedures specified in this Instructions for Use (IFU) document. Wear laboratory gloves and use PPE (personal protective equipment) as per local guidelines when handling samples and reagents. Change gloves before removing transfer pipette from the *cobas*^®^ *liat* transfer pipette pack and after handling each sample or control. After handling samples and kit reagents, remove gloves and wash hands thoroughly.
+* Use only the transfer pipettes contained in the *cobas*^®^ *liat* Bordetella panel assay pack. Use of alternative transfer pipettes may lead to invalid results.
+* Due to the high sensitivity of the assays run on the *cobas*^®^ *liat* analyzer, contamination of the work area with previous samples may cause false positive results. Handle samples with caution. If spills occur on the *cobas*^®^ *liat* analyzer, follow the appropriate instructions in the *cobas*^®^ *liat* system User Guide to clean.
+
+== Sample collection, transport, and storage
+
+See Table 4 for a list of collection kits for use with
+*cobas*^®^ *liat* Bordetella panel.
+Follow the instructions for collecting all swab samples in
+their respective collection kit instructions for use (IFU).
+
+=== Sample Collection
+
+* Collect specimen using a sterile flexible mini-tip flocked swab (or equivalent nasopharyngeal swab) according to applicable manufacturer instructions and/or standard collection technique.
+
+=== Transport and storage
+
+Transportation of collected samples must comply with all
+applicable regulations for the transport of etiologic agents.
+
+* Swab samples should be tested as soon as possible.
++
+o If needed,
+specimens may be stored at 15-30°C for up to 4 hours after collection,
+or at 2-8°C for up to 72 hours.
++
+o If needed,
+specimens may be frozen (-70°C or colder) for up to 3 days if
+testing within 72 hours is not possible.
+
+* Once samples have been transferred into a *cobas*^®^ *liat* Bordetella panel assay tube, start the run on the *cobas*^®^ *liat* analyzer as soon as possible but no later than 4 hours, with storage at room temperature (15-30°C).
+
+== Materials required, storage and handling
+
+The materials provided for *cobas*^®^ *liat* Bordetella panel
+can be found in Table 1 and Table 2. Reagent handling and
+storage can be found in Table 3. Materials required,
+but not provided,
+can be found in Table 4 and instrumentation and software required,
+but not provided,
+can be found in Table 5.
+
+=== cobas^®^ liat Bordetella panel reagents and controls
+
+All unopened assay tubes and controls shall be stored as
+recommended in Table 1 to Table 3.
+
+Table 1: cobas^®^ liat Bordetella panel
+
+Store at 2-8°C,
+20 tests (P/N 09857664190)
+
+2 cobas^®^ liat transfer pipette packs (12 pipettes/pack - P/N 09329676001),
+1 Package Insert Barcode Card
+
+[cols="<26,<29,<45",width=100%,options=header]
+|===
+|Reagents in cobas^®^ liat Bordetella panel assay tube |Reagent ingredients |Safety symbol and warning^a^
+
+h|cobas^®^ liat Internal Process Control |Tris buffer, EDTA, non-target related DNA construct containing primer and probe specific sequence regions (Lambda DNA), sodium azide |N/A
+
+h|Liat Magnetic Particles |Magnetic Particles |N/A
+
+h|Lysis Buffer
+|Guanidinium thiocyanate^b^, Dodecan-1-ol, ethoxylated, citric acid monohydrate
+|WARNING H302: Harmful if swallowed. H314: Causes severe skin burns and eye damage. H412: Harmful to aquatic life with long lasting effects. EUH032: Contact with acids liberates very toxic gas. EUH071: Corrosive to the respiratory tract. P273: Avoid release to the environment. P280: Wear protective gloves/ protective clothing/ eye protection/face protection/hearing protection. P301 {plus} P330 {plus} P331: IF SWALLOWED: Rinse mouth. Do NOT induce vomiting. P303 {plus} P361 {plus} P353: IF ON SKIN (or hair): Take off immediately all contaminated clothing. Rinse skin with water. P304 {plus} P340 {plus} P310: IF INHALED: Remove person to fresh air and keep comfortable for breathing. Immediately call a POISON CENTER/ doctor. P305 {plus} P351 {plus} P338 {plus} P310: IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing. Immediately call a POISON CENTER/ doctor. 593-84-0 Guanidinium thiocyanate
+
+image:ext/cobas-liat-bordetella-panel-ifu/cobas-liat-bordetella-panel-ifu-10180358001-02en-rev2-0-image-03.png["Picture on page 4",width=73]
+
+image:ext/cobas-liat-bordetella-panel-ifu/cobas-liat-bordetella-panel-ifu-10180358001-02en-rev2-0-image-04.png["Picture on page 4",width=70]
+
+h|Wash Buffer |Sodium citrate dihydrate, methyl p-hydroxybenzoate |N/A
+
+h|Elution Buffer |Tris, poly rA, EDTA, sodium azide |N/A
+
+h|BP/BPP/BH Master Mix-1 |Tricine, potassium acetate, potassium hydroxide, EDTA disodium dihydrate, DMSO, sodium azide, Tween-20, glycerol, rHSA, dATP, dCTP, dGTP, dUTP, Target and Internal Control-specific primers, AmpErase (uracil-N glycosylase), Z05 DNA polymerase, aptamer |N/A
+
+h|Co-Factor |Magnesium chloride, sodium azide |N/A
+
+h|BP/BPP/BH Master Mix-2 |Tricine, potassium acetate, potassium hydroxide, EDTA disodium dihydrate, DMSO, sodium azide, Tween-20, rHSA, glycerol, target and Internal Control-specific fluorescent-labeled oligonucleotide probes |N/A
+|===
+
+^a^ Product safety labeling primarily follows EU GHS guidance.
+
+^b^ Hazardous substance or mixture
+
+Table 2: cobas^®^ liat Bordetella panel control kit
+
+[.underline]##Store at 2-8°C (P/N 09857672190),
+1## Control Kit Barcode Card
+
+[cols="<26,<50,<24",width=100%,options=header]
+|===
+|Kit components |Reagent ingredients |Quantity per kit
+
+h|cobas^®^ liat Bordetella panel positive control tube (P/N 09858482001) |Tris buffer, sodium azide, EDTA, Poly rA RNA (synthetic), Non-infectious plasmid DNA (microbial) containing _B. pertussis_ sequence, Non-infectious plasmid DNA (microbial) containing _B. parapertussis_ sequence__,__ Non-infectious plasmid DNA (microbial) containing _B. holmesii_ sequence |3 x 0.3 mL
+
+h|cobas^®^ liat Bordetella panel negative control (NEG BUF) tube (P/N 09587373001) |Tris buffer, sodium azide, EDTA, Poly rA RNA (synthetic) |3 x 0.3 mL
+|===
+
+[[table-3]]
+.Table 3: Materials provided
+[cols="<14,<30,<13,<21,<22",width=100%,options=header]
+|===
+|P/N |Material description |Quantity |Storage temperature |Storage time
+
+|09857664190 |cobas^®^ liat Bordetella panel |20 tests |2-8°C++*++ |Stable until the expiration date indicated
+
+|09857672190 |cobas^®^ liat Bordetella panel control kit |3 sets |2-8°C |Stable until the expiration date indicated
+|===
+
+NOTE: Do not freeze reagents. ++*++For short-term storage, *cobas*^®^ *liat* Bordetella panel assay tube kits may be stored for up to 5 days at room temperature. Kits should be labeled with the start date of room temperature storage and disposed of if not used within 5 days. The *cobas*^®^ *liat* transfer pipette pack may be stored at room temperature following first removal from the kit.
+
+[[table-4]]
+.Table 4: Materials required but not provided
+[cols="<76,<24",width=100%,options=header]
+|===
+|Specimen Collection Kit |P/N
+
+h|Specimen Collection Kit h|P/N
+
+|Nasopharyngeal Swab Collection Kits: Flexible minitip FLOQSwab^TM^ with Universal Transport Media^TM^ (UTM) from Copan Diagnostics OR BD^TM^ Universal Viral Transport (UVT) 3-mL collection kit with a flocked flexible minitip swab
+|305C
+
+220531
+
+|Thermo Fisher^TM^ Scientific Remel^TM^ M4RT |R12565, R12566, R12567 R12550
+
+|Thermo Fisher^TM^ Scientific Remel^TM^ M4
+
+Thermo Fisher^TM^ Scientific Remel^TM^ M5
+
+Thermo Fisher^TM^ Scientific Remel^TM^ M6
+
+Thermo Fisher^TM^ Scientific Remel^TM^ M4RT tube, without beads
+|R12555 R12563, R12568, R12569 R12622, R12591
+
+|Copan Liquid Amies eSwab with flexible minitip flocked nylon swab |482C
+|===
+
+NOTE: Copan Liquid Amies eSwab and Remel M4RT, M4, M5 and M6 are compatible for use with *cobas*^®^ *liat* Bordetella nucleic acid test. Performance of the test with specimens collected in eSwab and Remel M4RT, M4, M5 and M6 has been established in analytical studies, however, clinical performance of the assay in these media types was not established.
+
+Table 5: Instrumentation and software required but not provided
+
+Equipment and Software
+
+cobas^®^ liat analyzer (P/N 07341920190)
+
+Including cobas^®^ liat system software version 3.4 or higher
+
+cobas^®^ liat Bordetella panel script (BPTA) v1.0.6 (IVD) or higher
+
+NOTE: For additional information regarding the *cobas*® *liat* analyzer, please refer to the *cobas*® *liat* system User Guide.
+
+== Test procedure
+
+=== Procedural notes
+
+Do not use *cobas*^®^ *liat* Bordetella panel assay tube and
+*cobas*^®^ *liat* Bordetella panel control kit after their expiry dates.
+
+Do not open individual assay tube packaging until operator is
+ready to perform testing.
+
+Do not reuse assay tubes and transfer pipettes.
+They are for single use only.
+
+Positive and negative controls contain sufficient volume for
+single use only.
+Discard after use.
+
+Do not use a damaged *cobas*^®^ *liat* Bordetella panel assay tube.
+Do not use a *cobas*^®^ *liat* Bordetella panel assay tube that
+has been dropped after removal from its foil pouch.
+
+Ensure there is no sign of leakage from the collection tube
+prior to running the test.
+
+Ensure any additional labels are only placed on the back of the
+tube sleeve or around the side of the cap,
+do not place labels over barcodes or over the top of the assay tube cap.
+
+Do not open the cap of *cobas*^®^ *liat* Bordetella panel assay
+tube during or after the run on the *cobas*^®^ *liat* analyzer.
+
+Dispose of a used *cobas*^®^ *liat* Bordetella panel assay tube,
+pipette and sample tube according to your institution’s safety
+guidelines for hazardous material.
+
+=== Procedural limitations
+
+* The *cobas*^®^ *liat* Bordetella panel has been evaluated only for use in combination with the *cobas*^®^ *liat* Bordetella panel control kit and this Instructions for Use document. Modifications to these procedures may alter the performance of the test.
+* This test can be used for the detection of _Bordetella pertussis_, _Bordetella parapertussis,_ and _Bordetella holmesii_ in nasopharyngeal swab samples collected in the collection media listed. Testing of other sample or media types may lead to inaccurate results. Performance of the test with specimens collected in eSwab and Remel M4RT, M4, M5 and M6 has been established in analytical studies, however, clinical performance of the assay in these media types was not established.
+* Invalid results may be obtained if there is insufficient sample volume or if the specimen contains inhibitory substances that prevent nucleic acid target extraction and/or amplification and detection.
+* False negative results may occur if a specimen is improperly collected, transported, or handled; if there is insufficient nucleic acid to be detected, or with the use of nasal corticosteroids prior to the use of this test.
+* Although cross-reactivity was not observed for wet-tested strains of B. bronchiseptica and A. denitrificans, potential cross-reactivity was predicted for Bpp by in silico analysis which may result in false positive results for the Bpp target.
+
+=== cobas^®^ liat Bordetella panel assay tube Lot Validation
+
+Before using a new lot of *cobas*^®^ *liat* Bordetella panel assay tubes,
+a Lot Validation procedure must be performed on the *cobas*^®^
+*liat* analyzer to validate the *cobas*^®^ *liat* Bordetella
+panel assay tube lot at your site.
+The procedure includes running a negative control (NEG BUF)
+sample and a positive control sample.
+
+NOTE: Refer to the *cobas*^®^ *liat* system User Guide for detailed operating instructions.
+
+[.underline]##Materials needed for Lot Validation##
+
+[cols="<41,<59",width=100%,options=noheader]
+|===
+|From cobas^®^ liat Bordetella panel assay tube kit: |cobas^®^ liat Bordetella panel control kit:
+
+a|* 2 cobas^®^ liat Bordetella panel assay tubes
+* 2 transfer pipettes
+* package insert barcode card
+a|* 1 cobas^®^ liat Bordetella panel negative control (NEG BUF) tube
+* 1 cobas^®^ liat Bordetella panel positive control tube
+* negative/positive control barcode card
+|===
+
+==== [.underline]##Assay## tube Lot Validation workflow
+
+[cols="^4,<96",width=100%,options=noheader]
+|===
+|1 |Press the power on/off button to start the cobas^®^ liat analyzer.
+|===
+
+[cols="^4,<96",width=100%,options=noheader]
+|===
+|2 |Choose “Logon”. Enter user name and password when prompted, choose “Enter”.
+
+|3 |From the Main menu, choose Assay Menu. From the Assay Menu, choose ++[++New Lot++]++.
+
+|4 |Choose Scan, and scan the Package Insert barcode from the package insert barcode card.
+|===
+
+[cols="^4,<96",width=100%,options=noheader]
+|===
+|5 |Choose Scan and scan the negative control barcode from the negative/positive control barcode card (Section 2) included with the control kit. _Note: Ensure the lot number on the control tube matches the lot number on the negative/positive control barcode card._
+|===
+
+[cols="^4,<96",width=100%,options=noheader]
+|===
+.2+|6 |Remove the cap of the cobas^®^ liat Bordetella panel assay tube. Using one of the transfer pipettes provided, firmly squeeze the bulb of the transfer pipette, lower it into the liquid in the negative control (NEG BUF) tube and release the bulb to slowly draw up the control and slowly transfer the control into the opening of the assay tube by squeezing the bulb. Recap the assay tube and dispose of the transfer pipette and control tube as biohazardous material.
+
+<|_Note: Hold the NEG BUF vial upright and lightly tap on a flat surface to collect liquid at the bottom of the vial. Visually check that the NEG BUF has pooled at the bottom of the vial. Note: Only use the transfer pipette provided in the cobas_^®^ _liat transfer pipette pack to transfer controls and samples into the cobas_^®^ _liat Bordetella panel assay tube. Note: Reseal the cobas_^®^ _liat transfer pipette pack immediately after removing the necessary pipette(s). Note: Do not puncture the cobas_^®^ _liat Bordetella panel assay tube or the seal at the bottom of the sample compartment. If either of these are damaged, discard both the cobas_^®^ _liat Bordetella panel assay tube and the transfer pipette, and restart the testing procedure with a new cobas_^®^ _liat Bordetella panel assay tube, negative control, and pipette._
+
+|7 |Choose Scan, and scan the cobas^®^ liat Bordetella panel assay tube barcode. Remove the assay tube sleeve and insert the assay tube into the analyzer tube entry door until the tube clicks into place. Processing begins automatically.
+|===
+
+[cols="^5,<95",width=100%,options=noheader]
+|===
+|8 |Once the test is complete, if the cobas^®^ liat analyzer displays “Negative control result accepted.”, choose Confirm. Then, remove and discard the cobas^®^ liat Bordetella panel assay tube. Choose Back and repeat Steps 5-8 for the positive control. _Note: In Step 5, Scan the positive control barcode from the negative/positive control barcode card. In Step 6, transfer the control from the positive control tube._ When the positive control result is accepted, you can begin using the lot. _Note: If the result is rejected, repeat the control run. If the repeated control run does not produce the expected result, contact your local Roche representative._
+|===
+
+[cols="^4,<96",width=100%,options=noheader]
+|===
+|9 |_Optional_: To transfer the lot information to other cobas^®^ liat analyzers at your site, refer to the cobas^®^ liat system User Guide.
+|===
+
+=== cobas^®^ liat Bordetella panel sample testing workflow
+
+Materials needed for a sample run
+
+* 1 *cobas*^®^ *liat* Bordetella panel assay tube
+* 1 transfer pipette
+* 1 sample in appropriate collection media tube
+
+[cols="^4,<96",width=100%,options=noheader]
+|===
+|1 |Press the power on/off button to start the cobas^®^ liat analyzer.
+|===
+
+[cols="^4,<96",width=100%,options=noheader]
+|===
+|2 |Choose “Logon”. Enter user name and password when prompted, choose “Enter”.
+
+|3 |Obtain clinical sample, cobas^®^ liat Bordetella panel assay tube, and transfer pipette provided in the cobas^®^ liat transfer pipette pack.
+
+|4 |From the Main menu, choose Run Assay. Then Scan the cobas^®^ liat Bordetella panel assay tube barcode.
+
+|5 |Scan the sample ID or choose Enter to enter the ID manually. _Note: Depending on analyzer configuration, if required to confirm the received patient information, choose the Confirm button._
+
+|6 |Remove the cap of the cobas^®^ liat Bordetella panel assay tube. Using the transfer pipette provided in the cobas^®^ liat transfer pipette pack, firmly squeeze the bulb of the transfer pipette, lower it into the liquid in the sample collection media tube and release the bulb to draw up the sample and slowly transfer the sample into the opening of the assay tube by squeezing the bulb. Recap the assay tube and dispose of the transfer pipette as biohazardous material. _Note: Only use the transfer pipette provided in the cobas_^®^ _liat transfer pipette pack to transfer controls and samples into the cobas_^®^ _liat Bordetella panel assay tube. Note: Reseal the cobas_^®^ _liat transfer pipette pack immediately after removing the necessary pipette(s). Note: Do not puncture the cobas_^®^ _liat Bordetella panel assay tube or the seal at the bottom of the sample compartment. If either of these are damaged, discard both the cobas_^®^ _liat Bordetella panel assay tube and the transfer pipette, and restart the testing procedure with a new cobas_^®^ _liat Bordetella panel assay tube and pipette._
+
+|7 |Choose Scan, and rescan the cobas^®^ liat Bordetella panel assay tube barcode. Remove the assay tube sleeve and insert the assay tube into the analyzer tube entry door until the tube clicks into place. Processing begins automatically. _Note: Processing of the assay tube must begin within 4 hours of sample addition to the cobas_^®^ _liat Bordetella panel assay tube (step 6)._
+
+|8 |When the assay run is complete, remove and discard the used the cobas^®^ liat Bordetella panel assay tube as biohazardous material.
+
+|9 |Choose the Report button to view the result report for validity.++*++ _Note: For result interpretation, please refer to Interpretation of results section._
+|===
+
+++*++Refer to *cobas*^®^ *liat* system User Guide for details
+of result uploading to LIS.
+
+=== Performing additional control runs
+
+In accordance with local,
+state, federal and/or accrediting organization requirements,
+additional control runs may be performed with a lot of
+*cobas*^®^ *liat* Bordetella panel assay tubes that has already
+been added through the “Lot Validation” workflow.
+Use the *cobas*^®^ *liat* Bordetella panel Control Kit to
+conduct these runs.
+
+Materials needed for additional control runs
+
+* *cobas*^®^ *liat* Bordetella panel assay tubes
+* 1 transfer pipette per control run
+* *cobas*^®^ *liat* Bordetella panel assay positive controls and/or negative controls
+* Corresponding barcodes for the *cobas*^®^ *liat* Bordetella panel assay positive controls and/or negative controls
+
+Additional control runs workflow
+
+Follow the procedures outlined under the section “*cobas*^®^
+*liat* Bordetella panel sample testing workflow” to perform
+additional control runs.
+In step 3,
+be sure to use the provided control barcodes included in
+*cobas*^®^ *liat* Bordetella panel control kit to scan as
+sample ID barcode.
+Interpretation of results for *cobas*^®^ *liat* Bordetella
+panel when running additional *cobas*^®^ *liat* Bordetella
+panel positive controls or negative controls are shown in the
+“Interpretation of results” section (Table 6).
+Using barcodes other than the control barcodes provided may
+lead to incorrect control results.
+
+== Interpretation of results
+
+[[table-6]]
+.Table 6: Interpretation of results of cobas^®^ liat Bordetella panel when running “Lot Validation” procedure or additional control runs
+[cols="<33,<67",width=100%,options=noheader]
+|===
+|cobas^®^ liat analyzer Display |Result Interpretation
+
+|Negative Control Valid |Negative Control Valid Control is negative for the presence of _Bordetella_.
+
+|Negative Control Invalid. Repeat Run++*++ |Negative Control Invalid Result is Invalid. The Negative Control should be re-tested to obtain valid result. Repeat run.
+
+|Positive Control Valid |Positive Control Valid Control is positive for the presence of _Bordetella_.
+
+|Positive Control Invalid. Repeat Run++*++ |Positive Control Invalid Result is Invalid. The positive control should be re-tested to obtain valid result. Repeat run.
+|===
+
+If the repeated run is still invalid,
+contact your Roche representative.
+
+++*++For additional control runs,
+“Repeat Run” will not be part of the result report in the case
+of an invalid result.
+
+[[table-7]]
+.Table 7: Interpretation of results of cobas^®^ liat Bordetella panel when running a sample
+[cols="<33,<67",width=100%,options=noheader]
+|===
+|cobas^®^ liat analyzer Display |Result Interpretation
+
+|B. pertussis Not Detected |Valid Negative test for Bp (no Bp detected)
+
+|B. pertussis Detected |Valid Positive test for Bp (Bp present)
+
+|B. pertussis Invalid |Presence or absence of Bp could not be determined. Repeat assay with same sample.
+
+|B. parapertussis Not Detected |Valid Negative test for Bpp (no Bpp detected)
+
+|B. parapertussis Detected |Valid Positive test for Bpp (Bpp present)
+
+|B. parapertussis Invalid |Presence or absence of Bpp could not be determined. Repeat assay with same sample.
+
+|B. holmesii Not Detected |Valid Negative test for Bh (no Bh detected)
+
+|B. holmesii Detected |Valid Positive test for Bh (Bh present)
+
+|B. holmesii Invalid |Presence or absence of Bh could not be determined. Repeat assay with same sample.
+
+|Assay Invalid |Presence or absence of Bp, Bpp, or Bh could not be determined. Repeat assay with same sample.
+
+|Assay Aborted by System |Run failed or aborted by system. Repeat assay with same sample.
+
+|Assay aborted by script: Script aborted |Run failed or aborted by script. Repeat assay with same sample.
+
+|Assay Aborted by User |Run aborted by user.
+|===
+
+== Non-clinical performance evaluation
+
+=== Analytical sensitivity (Limit of Detection)
+
+Analytical sensitivity was determined by analyzing a dilution
+series of two representative strains of _Bordetella pertussis_ (Bp,
+Strains A639 and E431),
+_Bordetella parapertussis_ (Bpp,
+Strains E838 and A747),
+and _Bordetella holmesii_ (Bh,
+Strains F061 and ATCC 51541).
+The Bp, Bpp,
+and Bh cultures were co-spiked and diluted in pooled negative
+nasopharyngeal swab (NPS) clinical specimens collected in UTM
+to seven (7) concentration levels in 2-fold dilutions.
+All levels were tested with at least twenty (20) replicates for
+each of three (3) unique lots of reagents.
+The limit of detection (LoD) for each specimen type is shown in
+colony forming units per mL (CFU/mL) for Bp,
+Bpp, and Bh respectively as the target concentration which can be
+detected in ≥ 95% of the replicates for the worst-performing of
+the reagent lots.
+
+[[table-8]]
+.Table 8: Bp concentration levels with at least 95% observed hit rate for worst-performing lot tested
+[cols="<28,^45,^26",width=100%,options=header]
+|===
+|Strain |LoD (CFU/mL) |Hit rate (Mean Ct)
+
+h|A639 |43 |95.2% (34.6)
+
+h|E431 |36 |95.2% (34.3)
+|===
+
+[[table-9]]
+.Table 9: Bpp concentration levels with at least 95% observed hit rate for worst-performing lot tested
+[cols="<28,^45,^27",width=100%,options=header]
+|===
+|Strain |LoD (CFU/mL) |Hit rate (Mean Ct)
+
+h|E838 |32 |95.2% (33.5)
+
+h|A747 |36 |95.2% (32.6)
+|===
+
+[[table-10]]
+.Table 10: Bh concentration levels with at least 95% observed hit rate for worst-performing lot tested
+[cols="<28,^45,^27",width=100%,options=header]
+|===
+|Strain |LoD (CFU/mL) |Hit rate (Mean Ct)
+
+h|F061 |34 |100% (29.1)
+
+h|51541 |21 |95.2% (31.1)
+|===
+
+A study was performed to demonstrate that the LoD with target
+co-spiked samples is comparable to single target spiked samples.
+
+=== Reactivity / inclusivity
+
+Inclusivity testing was performed for 12 Bp,
+6 Bpp, and 3 Bh strains using one lot of reagents.
+Testing was performed using Bp,
+Bpp, and Bh cultures that were diluted into pools of negative
+clinical specimens.
+Three replicates per dilution level were tested for each strain.
+The strains tested and the lowest concentrations detected are
+listed in Table 11,
+Table 12, and Table 13 for Bp,
+Bpp, and Bh respectively.
+
+[[table-11]]
+.Table 11: Inclusivity testing for Bp strains
+[cols="^41,^59",width=54%,options=header]
+|===
+|Strain |CFU/mL
+
+|ATCC 8467 |0.12
+
+|ATCC BAA-589 |0.006
+
+|ATCC 51445 |0.12
+
+|ATCC 53894 |0.05
+
+|ATCC 9340 |0.04
+
+|ATCC 10380 |0.48
+
+|ATCC BAA-1335 |0.3
+|===
+
+[cols="^41,^59",width=54%,options=header]
+|===
+|Strain |CFU/mL
+
+|ATCC 9306 |0.3
+
+|ATCC 12743 |0.12
+
+|ATCC 9797 |0.12
+
+|ATCC 12742 |5.0
+
+|ATCC 8478 |40.0
+|===
+
+Table 12: Inclusivity testing for Bpp strains
+
+[[table-13]]
+.Table 13: Inclusivity testing for Bh strains
+[cols="^49,^51",width=54%,options=header]
+|===
+|Strain |CFU/mL
+
+h|ATCC 15311 |2.5
+
+h|E595 |40.0
+
+h|ATCC 15237 |10.0
+
+h|ATCC BAA-587 |15.0
+
+h|ATCC 9305 |11.9
+
+h|C510 |47.6
+|===
+
+[cols="^49,^51",width=54%,options=header]
+|===
+|Strain |CFU/mL
+
+h|ATCC 700053 |1.75
+
+h|ATCC 700052 |0.48
+
+h|C690 |12.5
+|===
+
+=== Analytical specificity/cross-reactivity
+
+The in silico analysis for possible cross reactions was
+conducted by mapping binding regions of the primers and probes
+in the Roche assay to sequences available from the NCBI database.
+In silico analysis revealed two potential cross-reactants for
+the Bpp target,
+_B. bronchiseptica_ and _A. denitrificans_ (i.e.,
+greater than or equal to 80% homology for the Bpp primers and probe).
+Wet testing was performed in nasopharyngeal swab matrix and
+cross-reactivity was not found.
+
+A panel of bacteria,
+fungi and viruses,
+including those commonly found in patient specimens,
+were tested to assess analytical specificity.
+High titer stocks of the potentially cross-reacting
+microorganisms listed in Table 14 were tested in negative
+nasopharyngeal swab matrix for cross-reactivity with *cobas*^®^
+*liat* Bordetella panel,
+and also tested for microbial interference in the presence of Bp,
+Bpp, and Bh cultures at ++~++3x LoD concentrations.
+Three (3) replicates in target positive background and three
+(3) replicates in target negative background were tested for
+each non-target organism.
+The testing concentrations for potentially interfering
+organisms were ≥ 1 x 10^6^ units/mL for bacteria or fungi and ≥
+1 x 10^5^ units/mL for viruses or the highest concentrations possible.
+Results indicated that none of the non-target organisms tested
+generated false positive or false negative results due to
+cross-reactivity or interference.
+
+[[table-14]]
+.Table 14: Microorganisms tested for analytical specificity/cross-reactivity
+[cols="^27,^39,^33",width=100%,options=header]
+|===
+2+|_Bacteria / Fungi_ |_Virus_
+
+h|__Bordetella bronchiseptica__^1^ |_Legionella pneumophila_ |Cytomegalovirus^2^
+
+h|_Bordetella avium_ |_Moraxella catarrhalis_ |Epstein-Barr Virus
+
+h|_Bordetella hinzii_ |_Mycobacterium tuberculosis_ |Influenza A
+
+h|_Bordetella petrii_ |_Mycoplasmoides pneumoniae_ |Influenza B
+
+h|_Bordetella trematum_ |_Neisseria gonorrhoeae_ |Human Rhinovirus
+
+h|__Achromobacter denitrificans__^1^ |_Neisseria meningitidis_ |Respiratory Syncytial Virus Type A
+
+h|_Chlamydia pneumoniae_ |_Pseudomonas aeruginosa_ |Adenovirus
+
+h|_Chlamydia trachomatis_ |Methicillin-resistant _Staphylococcus aureus_ |Human Coronavirus
+
+h|_Corynebacterium diphtheriae_ |_Staphylococcus epidermidis_ |Herpes Simplex Virus Type 1
+
+h|_Escherichia coli_ |_Stenotrophomonas maltophilia_ |Herpes Simplex Virus Type 2
+
+h|_Haemophilus influenzae_ |_Streptococcus pneumoniae_ |Measles
+
+h|_Klebsiella pneumoniae_ |_Streptococcus pyogenes_ |Mumps
+
+h|_Lactobacillus acidophilus_ |_Streptococcus salivarius_ |SARS-WA1
+
+h|_Lactiplantibacillus plantarum_ |_Candida albicans_ (fungus) |Human Metapneumovirus
+
+h|_++--++_ |_++--++_ |Human Bocavirus^2^
+
+h|_++--++_ |_++--++_ |Enterovirus^1^
+|===
+
+^1^Three different strains were tested
+
+^2^Tested at highest concentration possible per stock concentration
+
+=== Endogenous and exogenous interference
+
+Potentially interfering substances that may be commonly
+encountered in nasopharyngeal swab clinical specimens were evaluated.
+Testing was executed using pooled clinical specimens spiked
+with potential interferents.
+Potential interferents were tested with and without Bp,
+Bpp, and Bh at ++~++3x LoD using one lot of reagents.
+Five replicates,
+each of Bp/Bpp/Bh negative sample and Bp/Bpp/Bh positive sample
+were tested with each substance.
+
+The substances listed in Table 15 at the concentrations tested
+did not interfere in the detection of Bp,
+Bpp, or Bh.
+Flonase fluticasone nasal spray resulted in false negative
+results in one replicate when tested at concentrations higher than 5% v/v,
+and may interfere with the assay performance at concentrations
+greater than 5% v/v.
+
+[[table-15]]
+.Table 15: List of products tested at concentrations that do not show interference
+[cols="^66,^34",width=100%,options=header]
+|===
+|Potential Interferent |Concentration Tested
+
+h|Human Cells (PBMC) |1E6 cells/mL
+
+h|Mucin Bovine Type 1-S |10 mg/mL
+
+h|Human Whole Blood |10% (v/v)
+
+h|Afrin Pump Mist |10.0% (v/v)
+
+h|Flonase |5.0% (v/v)
+
+h|Chloraseptic Sore Throat Lozenges |10.0 mg/mL
+
+h|Mupirocin |10.0 mg/mL
+
+h|Relenza |10.0 mg/mL
+
+h|Tamiflu |7.5 mg/mL
+
+h|Tobramycin |0.6 mg/mL++*++
+
+h|Albuterol Sulfate |5.0% (w/v)
+
+h|Sucrets Sore Throat & Cough Lozenges – Vapor Cherry |5.0% (w/v)
+
+h|Ampicillin powder |10.0 mg/mL
+
+h|Azithromycin tablet |0.25 mg/mL++*++
+
+h|Beconase AQ Nasal Spray |8.5 mg/mL
+
+h|Children’s Dimetapp Cold and Cough |5.0% (v/v)
+
+h|Ciprofloxacin |1.3 mg/mL
+
+h|Erythromycin |0.47 mg/mL++*++
+
+h|Neo-Synephrine Nasal Spray |15.0% (v/v)
+
+h|Rifampin |3.75 mg/mL++*++
+
+h|Robitussin Cough + Chest Congestion DM liquid gel capsule |10.0% (v/v)
+
+h|Ocean Saline Nasal Spray (sodium chloride) |10.0% (v/v)
+
+h|Flumist |6.3% (v/v)
+|===
+
+++*++Note:
+For these substances,
+the concentration reflects the maximum amount soluble under the
+conditions tested.
+
+=== Competitive inhibition
+
+To assess competitive inhibition between Bp,
+Bpp, and Bh,
+a total of three different combinations of low concentration of
+target (++~++3x LoD) were mixed with high concentrations (1E7
+CFU/mL) of the other two targets in pooled clinical specimen matrix.
+Each combination was tested in replicates of 5 using one lot of reagents.
+Testing results indicated that when two target microorganisms
+were present at high concentrations,
+no interference was observed for microorganisms that were
+present at low concentrations.
+
+=== Reproducibility study
+
+A reproducibility study assessed the total variability of the
+*cobas*^®^ *liat* Bordetella panel across study sites,
+operators,
+analyzers,
+testing days,
+and *cobas*^®^ *liat* Bordetella panel reagent lots.
+The *cobas*^®^ *liat* Bordetella panel was evaluated at three (3) sites.
+Two
+
+[start=2]
+. operators at each site tested a three (3) member reproducibility panel in triplicate on five (5) non-consecutive days across three (3) reagent lots, for a total of 810 runs (3 panel members ⋅ 3 replicates ⋅ 2 operators ⋅ 5 days ⋅ 3 sites ⋅ 3 reagent lots). A total of nine (9) *cobas*^®^ *liat* analyzers, three (3) at each study site, were used. The reproducibility panel, prepared by spiking _Bordetella_ bacteria into a UTM-based human clinical matrix, comprised a negative, a low positive (1x-2x LoD), and a moderate positive (3x-5x LoD) for each of _B. pertussis_, _B. parapertussis_ and _B. holmesii_ bacteria. For a given bacteria, the expected result for the negative panel member is “Not Detected,” while the expected result for the low positive and moderate positive panel member is “Detected.”
+
+The percent agreement with expected results is summarized in Table 16.
+
+[[table-16]]
+.Table 16: cobas^®^ liat Bordetella panel reproducibility: percentage agreement by target analyte and expected concentration
+[cols="^20,^13,^12,^25,^16,^14",width=100%,options=noheader]
+|===
+|Target Analyte |Expected Concentration |Valid Tests (N) |Results in Agreement With Target Analyte (n) |Percent Agreement n/N x 100 |95% Score CI
+
+|Negative |0 |264 |264 |100.0 |(98.6,100.0)
+
+|Bp |1x-2x LoD |258 |257 |99.6 |(97.8,99.9)
+
+|Bp |3x-5x LoD |265 |265 |100.0 |(98.6,100.0)
+
+|Bpp |1x-2x LoD |258 |257 |99.6 |(97.8,99.9)
+
+|Bpp |3x-5x LoD |265 |265 |100.0 |(98.6,100.0)
+
+|Bh |1x-2x LoD |258 |257 |99.6 |(97.8,99.9)
+
+|Bh |3x-5x LoD |265 |265 |100.0 |(98.6,100.0)
+|===
+
+NOTE: Results were in agreement when a positive panel member had a valid result of “Detected” for the target analyte or when the negative panel member had a valid result of “Not Detected” for the target analyte.
+
+The variance component analyses for Ct values by target analyte
+and site are shown in the tables below respectively.
+
+[[table-17]]
+.Table 17: cobas^®^ liat Bordetella panel reproducibility: variance component analysis for Ct values by target analyte
+[cols="^11,^9,^7,^6,<5,^5,<5,<5,<5,<5,<5,<5,^9,^9,<5,^5",width=100%,options=header]
+|===
+|Target Analyte |Expected Concen-tration |n/N^a^ |Mean Ct |Site SD |Site CV% |Lot SD |Lot CV% |Day SD |Day CV% |Run SD |Run CV% |Within-Run (Residual) SD |Within-Run (Residual) CV% |Total SD |Total CV%
+
+|Bp |1x-2x LoD |257/258 |33.2 |0.05 |0.1 |0.35 |1.1 |0.23 |0.7 |0.15 |0.5 |0.59 |1.8 |0.74 |2.2
+
+|Bp |3x-5x LoD |265/265 |32.0 |0.20 |0.6 |0.49 |1.5 |0.00 |0.0 |0.22 |0.7 |0.45 |1.4 |0.73 |2.3
+
+|Bpp |1x-2x LoD |257/258 |31.9 |0.17 |0.5 |0.31 |1.0 |0.15 |0.5 |0.00 |0.0 |0.57 |1.8 |0.68 |2.1
+
+|Bpp |3x-5x LoD |265/265 |30.5 |0.21 |0.7 |0.29 |1.0 |0.14 |0.5 |0.05 |0.2 |0.51 |1.7 |0.64 |2.1
+
+|Bh |1x-2x LoD |257/258 |27.8 |0.00 |0.0 |0.27 |1.0 |0.14 |0.5 |0.11 |0.4 |0.56 |2.0 |0.65 |2.3
+
+|Bh |3x-5x LoD |265/265 |26.8 |0.14 |0.5 |0.29 |1.1 |0.04 |0.1 |0.14 |0.5 |0.41 |1.5 |0.54 |2.0
+|===
+
+Ct: cycle threshold;
+LoD: Limit of Detection;
+SD: standard deviation;
+CV%: percent coefficient of variation.
+
+^a^ n is the number of positive tests,
+which contribute Ct values to the analysis.
+N is the total number of valid tests for the panel member.
+
+[[table-18]]
+.Table 18: cobas^®^ liat Bordetella panel reproducibility: variance component analysis for Ct values by site
+[cols="^10,^10,^8,^7,^5,<4,<5,<4,<5,^5,^5,^9,^9,<5,^6",width=100%,options=header]
+|===
+|Site |Target Analyte |Expected Concen-tration |n/N^a^ |Mean Ct |Lot SD |Lot CV% |Day SD |Day CV% |Run SD |Run CV% |Within-Run (Residual) SD |Within-Run (Residual) CV% |Total SD |Total CV%
+
+|Site A |Bp |1x-2x LoD |85/ 85 |33.1 |0.55 |1.7 |0.19 |0.6 |0.19 |0.6 |0.58 |1.8 |0.85 |2.6
+
+|Site A |Bp |3x-5x LoD |88/ 88 |31.8 |0.66 |2.1 |0.00 |0.0 |0.21 |0.7 |0.40 |1.3 |0.80 |2.5
+
+|Site B |Bp |1x-2x LoD |85/ 85 |33.2 |0.34 |1.0 |0.00 |0.0 |0.06 |0.2 |0.65 |2.0 |0.73 |2.2
+
+|Site B |Bp |3x-5x LoD |89/ 89 |31.8 |0.28 |0.9 |0.00 |0.0 |0.14 |0.5 |0.46 |1.5 |0.56 |1.8
+
+|Site C |Bp |1x-2x LoD |87/ 88 |33.3 |0.37 |1.1 |0.06 |0.2 |0.11 |0.3 |0.53 |1.6 |0.65 |2.0
+
+|Site C |Bp |3x-5x LoD |88/ 88 |32.2 |0.53 |1.6 |0.00 |0.0 |0.19 |0.6 |0.46 |1.4 |0.73 |2.3
+
+|Site A |Bpp |1x-2x LoD |85/ 85 |31.9 |0.27 |0.9 |0.00 |0.0 |0.00 |0.0 |0.66 |2.1 |0.72 |2.3
+
+|Site A |Bpp |3x-5x LoD |88/ 88 |30.4 |0.28 |0.9 |0.23 |0.8 |0.00 |0.0 |0.45 |1.5 |0.58 |1.9
+
+|Site B |Bpp |1x-2x LoD |85/ 85 |31.8 |0.22 |0.7 |0.26 |0.8 |0.00 |0.0 |0.52 |1.6 |0.62 |2.0
+
+|Site B |Bpp |3x-5x LoD |89/ 89 |30.3 |0.16 |0.5 |0.00 |0.0 |0.08 |0.3 |0.53 |1.7 |0.56 |1.8
+
+|Site C |Bpp |1x-2x LoD |87/ 88 |32.1 |0.42 |1.3 |0.12 |0.4 |0.00 |0.0 |0.49 |1.5 |0.65 |2.0
+
+|Site C |Bpp |3x-5x LoD |88/ 88 |30.7 |0.41 |1.3 |0.10 |0.3 |0.12 |0.4 |0.53 |1.7 |0.69 |2.2
+
+|Site A |Bh |1x-2x LoD |85/ 85 |27.8 |0.25 |0.9 |0.17 |0.6 |0.00 |0.0 |0.52 |1.9 |0.60 |2.2
+
+|Site A |Bh |3x-5x LoD |88/ 89 |26.7 |0.25 |0.9 |0.15 |0.5 |0.00 |0.0 |0.41 |1.5 |0.50 |1.9
+
+|Site B |Bh |1x-2x LoD |85/ 85 |27.8 |0.20 |0.7 |0.23 |0.8 |0.00 |0.0 |0.61 |2.2 |0.68 |2.4
+
+|Site B |Bh |3x-5x LoD |89/ 89 |26.7 |0.21 |0.8 |0.00 |0.0 |0.20 |0.8 |0.40 |1.5 |0.49 |1.8
+
+|Site C |Bh |1x-2x LoD |87/ 88 |27.8 |0.29 |1.0 |0.03 |0.1 |0.27 |1.0 |0.53 |1.9 |0.66 |2.4
+
+|Site C |Bh |3x-5x LoD |88/ 88 |26.9 |0.38 |1.4 |0.09 |0.3 |0.08 |0.3 |0.41 |1.5 |0.57 |2.1
+|===
+
+Ct: cycle threshold;
+LoD: Limit of Detection;
+SD: standard deviation;
+CV%: percent coefficient of variation.
+
+NOTE: Site A = MCR; Site B = APR; Site C = URM. ^a^ n is the number of positive tests, which contribute Ct values to the analysis. N is the total number of valid tests for the panel member.
+
+== Clinical performance evaluation
+
+=== Clinical study
+
+The clinical performance of *cobas*^®^ *liat* Bordetella panel (Bp,
+Bpp, and Bh) was evaluated in a multi-site prospective study.
+Over 800 patients with suspected pertussis respiratory
+infection were enrolled between July 2023 – February 2024,
+and nasopharyngeal specimens were prospectively collected from
+patients presenting to point-of-care (POC) settings (e.g.
+emergency rooms,
+outpatient clinics,
+etc.). Subject demographics for evaluable,
+prospective clinical subjects are provided in Table 19.
+Archived clinical specimens and contrived samples were
+supplemented to fulfil the sample size requirement.
+The archived positive specimens were previously collected from
+symptomatic patients and characterized using an FDA-cleared
+Nucleic Acid Amplification Test (NAAT).
+Specimens were tested using *cobas*^®^ *liat* Bordetella panel,
+the reference comparator methods per respective IFU and,
+if required with a validated sequencing method to confirm the
+comparator result.
+
+The *cobas*^®^ *liat* Bordetella panel’s clinical performance
+was assessed by comparing results to FDA-cleared target specific NAAT.
+For Bpp and Bh,
+NAAT was used as the reference comparator.
+For Bp, the reference method was a composite of NAAT and a validated
+bi-directional sequencing method to confirm the presence of Bp.
+
+[[table-19]]
+.Table 19: Subject demographics – evaluable prospective population
+[cols="<58,<17,<25",width=100%,options=header]
+|===
+|Characteristics |Statistic |Estimates
+
+h|Total |N |769
+
+h|Age (Years) |- |-
+
+h|- |Mean ± SD |33.9 ± 22.33
+
+h|- |Median |35.0
+
+h|- |Min , Max |0.1 , 85.0
+
+h|Age Category |- |-
+
+h|++<++ 1 |n (%) |27 (3.51%)
+
+h|1 to ++<++ 5 |n (%) |89 (11.57%)
+
+h|5 to ++<++ 12 |n (%) |69 (8.97%)
+
+h|12 to ++<++ 18 |n (%) |32 (4.16%)
+
+h|18 to ++<++ 40 |n (%) |219 (28.48%)
+
+h|40 to ++<++ 65 |n (%) |270 (35.11%)
+
+h|≥ 65 |n (%) |63 (8.19%)
+
+h|Sex at Birth |- |-
+
+h|Male |n (%) |338 (43.95%)
+
+h|Female |n (%) |431 (56.05%)
+
+h|Ethnicity |- |-
+
+h|Hispanic / Latino |n (%) |194 (25.23%)
+
+h|Not Hispanic / Latino |n (%) |568 (73.86%)
+
+h|Not Reported |n (%) |2 (0.26%)
+
+h|Unknown |n (%) |5 (0.65%)
+
+h|Race |- |-
+
+h|American Indian / Alaska Native |n (%) |22 (2.86%)
+
+h|Asian |n (%) |27 (3.51%)
+
+h|Black / African American |n (%) |164 (21.33%)
+
+h|White |n (%) |527 (68.53%)
+
+h|Mixed-Race^a^ |n (%) |22 (2.86%)
+
+h|Other |n (%) |2 (0.26%)
+
+h|Not Reported |n (%) |5 (0.65%)
+|===
+
+NOTE: Unknown category indicates subjects for whom the corresponding information is not available. ^a^ Mixed-Race combinations include: American Indian or Alaska Native/White (n=3), Asian/Black or African American (n=1), Asian/White (n=1), Asian/White/Other (n=1), Black or African American/White (n=15), Native Hawaiian or Other Pacific Islander/White (n=1).
+
+The *cobas*^®^ *liat* Bordetella panel clinical performance results,
+PPA and NPA versus the comparator reference method,
+are summarized in Table 20.
+
+[[table-20]]
+.Table 20: Summary Clinical Performance cobas^®^ liat Bordetella panel by Target and Specimen Type
+[cols="<19,<12,<6,<13,<9,<9,<15,<9,<9",width=100%,options=noheader]
+|===
+^|Target ^|Specimen type ^|Total (N) ^|PPA ^|PPA LCL 95% Score CI ^|PPA UCL 95% Score CI ^|NPA ^|NPA LCL 95% Score CI ^|NPA UCL 95% Score CI
+
+|Bp |Prospective |743 |NC |NC |NC |100.0% (743/743) |99.5% |100.0%
+
+|Bp |Archived |225 |100% (67/67) |94.6% |100.0% |99.4% (157/158) |96.5% |99.9%
+
+|Bp |Contrived |327 |98.8% (80/81) |93.3% |99.8% |99.6% (245/246) |97.7% |99.9%
+
+|Bp |Overall |1295 |99.3% (147/148) |96.3% |99.9% |99.8% (1145/1147) |99.4% |100.0%
+
+|Bpp |Prospective |743 |0.0% (0/1) |0.0% |79.3% |100.0% (742/742) |99.5% |100.0%
+
+|Bpp |Archived |170 |100.0% (28/28) |87.9% |100.0% |100.0% (142/142) |97.4% |100.0%
+
+|Bpp |Contrived |327 |100.0% (108/108) |96.6% |100.0% |99.5% (218/219) |97.5% |99.9%
+
+|Bpp |Overall |1240 |99.3% (136/137) |96.0% |99.9% |99.9% (1102/1103) |99.5% |100.0%
+
+|Bh |Prospective |702 |NC |NC |NC |99.9% (701/702) |99.2% |100.0%
+
+|Bh |Contrived |328 |100.0% (139/139) |97.3% |100.0% |98.9% (187/189) |96.2% |99.7%
+
+|Bh |Overall |1030 |100.0% (139/139) |97.3% |100.0% |99.7% (888/891) |99.0% |99.9%
+|===
+
+Abbreviations:
+Bp = _B. pertussis_,
+Bpp = _B. parapertussis_,
+Bh = _B. holmesii_,
+CI = confidence interval,
+PPA = Positive Percent Agreement,
+NPA = Negative Percent Agreement,
+LCL = Lower Confidence Limit,
+UCL = Upper Confidence Limit,
+NC = Not Calculable.
+
+NOTE: For prospective and archived specimens, the reference method is the respective comparator results. For contrived specimens the reference method is the expected result.
+
+== Failure codes
+
+The result report may contain failure codes as described in Table 21,
+depending on potential run failures.
+For any questions,
+please contact your Roche Service representative.
+
+[[table-21]]
+.Table 21: Failure codes and definitions
+[cols="^16,^28,^28,^28",width=100%,options=noheader]
+|===
+|Failure Codes |Sample |Negative Control |Positive Control
+
+|g0/g1 |IC out of range. |IC out of range. |IC out of range.
+
+|x4 |_Bordetella_ target out of range. |N/A |_Bordetella_ target out of range.
+
+|FP |N/A |_Bordetella_ target out of range. |N/A
+
+|x5 |Low sample volume. |Low sample volume. |N/A
+|===
+
+=== Symbols
+
+For definition of symbols used,
+refer to: elabdoc-prod.roche.com/eLD/web/symbols
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/cobas-liat-bordetella-panel-ifu/cobas-liat-bordetella-panel-ifu-10180358001-02en-rev2-0-image-05.png["Picture on page 18",width=29]
+
+Device for
+
+near-patient testing
+
+=== Technical support
+
+For technical support (assistance),
+please reach out to your local affiliate:
+++https://www.roche.com/about/business/roche_worldwide.htm++
+
+=== Manufacturer and distributor
+
+Rx only
+
+Roche Molecular Systems,
+Inc.
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/cobas-liat-bordetella-panel-ifu/cobas-liat-bordetella-panel-ifu-10180358001-02en-rev2-0-image-06.png["Picture on page 18",width=48]
+
+1080 US Highway 202 South
+
+Branchburg,
+NJ 08876, USA
+
+www.roche.com
+
+Made in USA
+
+Distributed by
+
+Roche Diagnostics
+
+9115 Hague Road
+
+Indianapolis,
+IN 46250-0457,
+USA
+
+(For Technical Assistance call
+
+the Roche Response Center
+
+toll-free:
+1-800-526-1247)
+
+=== Trademarks and patents
+
+See https://diagnostics.roche.com/us/en/about-us/patents
+
+=== Copyright
+
+©2026 Roche Molecular Systems,
+Inc.
+
+=== References
+
+. Mattoo S, Cherry JD. Molecular pathogenesis, epidemiology, and clinical manifestations of respiratory infections due to _Bordetella pertussis_ and other _Bordetella_ subspecies. _Clin Microbiol Rev_. 2005;18:326-82. PMID: 15831828.
+. Bouchez V, Guiso N. _Bordetella pertussis_, _B. parapertussis_, vaccines and cycles of whooping cough. _Pathog Dis_. 2015;73. PMID: 26242280.
+. Centers for Disease Control and Prevention. Whooping cough (Pertussis). Pertussis in other countries. Last reviewed: 2 April 2024. Accessed: 10 November 2024. https://www.cdc.gov/pertussis/php/global/index.html.
+. Centers for Disease Control and Prevention. Whooping cough (pertussis). About whooping cough outbreaks. Reviewed: 23 August 2024; 10 November 2024. https://www.cdc.gov/pertussis/outbreaks/index.html
+. Centers for Disease Control and Prevention. Whooping cough (pertussis). Pertussis surveillance and trends. Last reviewed: 7 November 2024; Accessed: 10 November 2024. https://www.cdc.gov/pertussis/php/surveillance/index.html.
+. Centers for Disease Control and Prevention. Whooping cough (pertussis). Treatment of whooping cough. Last reviewed: 2 April 2024; Accessed: 10 November 2024. https://www.cdc.gov/pertussis/treatment/index.html.
+. AAP Committee on Infectious Diseases. Pertussis (whooping cough). _Red Book: 2015 Report of the Committee on Infectious Diseases_. 30th ed. American Academy of Pediatrics: Elk Grove Village, Illinois; 2015:608-621.
+. Centers for Disease Control and Prevention. Whooping cough (pertussis). Laboratory testing for pertussis. Last reviewed: 2 April 2024; Accessed: 2 April 2024. https://www.cdc.gov/pertussis/php/laboratories/index.html.
+. Rubis A, Skoff T, Ju H, Honeywood M. Chapter 10: Pertussis. _Manual for the Surveillance of Vaccine-Preventable Diseases_. Centers for Disease Control and Prevention: Atlanta, Georgia; Last reviewed: 29 October 2024. Accessed: 10 November 2024. https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-10-pertussis.html.
+. Centers for Disease Control and Prevention. Whooping cough (pertussis). Best practices for use of polymerase chain reaction for diagnosing pertussis. Last reviewed: 2 April 2024; Accessed: 10 November 2024. https://www.cdc.gov/pertussis/php/pcr-bestpractices/index.html.
+. Centers for Disease Control and Prevention. _Biosafety in Microbiological and Biomedical Laboratories_, 5th ed. HHS Publication No. (CDC) 21-1112. Revised: December 2009; Accessed: 10 Nov 2024. https://prospective-health.ecu.edu/wp-content/pv-uploads/sites/107/2020/01/BMBL-5th-Edition.pdf.
+. Clinical and Laboratory Standards Institute. _Protection of Laboratory Workers from Occupationally Acquired Infections_. 4th ed. M29-A4. Clinical and Laboratory Standards Institute: Wayne, PA; 2014.
+
+=== Document revision
+
+[cols="<13,<87",width=100%,options=header]
+|===
+2+|Document Revision Information
+
+h|Doc Rev. 1.0 12/2025 |First Publishing.
+
+h|Doc Rev. 2.0 05/2026 |Removed duplicate entry from Precautions and warnings section (swab types). Formatted bullet points under Transport and storage section. Revised note under Table 3 so that time for disposal of kits aligns with short-term storage time of 5 days. Added quantity needed to control kit materials under Materials Needed for Lot Validation section. Replaced the harmonized symbol page with the Global Symbol page link. Please contact your local Roche Representative if you have any questions.
+|===
