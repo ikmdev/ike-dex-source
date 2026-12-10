@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00630414596457</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00630414596457: Atellica CH Crea_2</name>
+    <description>Source documents for Siemens Healthcare Diagnostics Atellica CH Crea_2 (GUDID, 510(k) K161494 decision summary and 510(k) summary), rebuilt from the topic library, with the device's DeX record.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00630414596457</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
