@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>10758750004522</artifactId>
+    <packaging>pom</packaging>
+
+    <name>10758750004522: VITROS Chemistry Products ALB Slides</name>
+    <description>Source documents for Ortho-Clinical Diagnostics VITROS Chemistry Products ALB Slides (GUDID, 510(k) K023875 summary with clearance letter), rebuilt from the topic library.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_10758750004522</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
