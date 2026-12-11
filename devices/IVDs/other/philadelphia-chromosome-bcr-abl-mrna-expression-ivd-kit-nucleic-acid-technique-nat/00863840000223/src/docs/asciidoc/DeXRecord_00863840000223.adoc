@@ -1,0 +1,210 @@
+= DeX Record: QuantideX qPCR BCR-ABL IS Kit (ASURAGEN)
+:toc: left
+:toclevels: 4
+:sectnums:
+:source-highlighter: none
+:record-name: QuantideX qPCR BCR-ABL IS Kit
+:primary-author: To be assigned
+:reviewer: To be assigned
+:review-date: To be assigned
+:src-gudid: GUDIDRecord_00863840000223.adoc
+:src-gudid-id: gudid-00863840000223
+:src-den: DEN160003-decision-summary.adoc
+:src-den-id: ext-den160003-device-identification
+:src-den-results: ext-den160003-analytical-linearity-specificity
+:src-den-stability: ext-den160003-reagent-stability
+:src-den-rna: ext-den160003-analytical-rna-traceability
+:src-den-abl1: ext-den160003-abl1-control-verification
+:src-den-clinical: ext-den160003-specimen-clinical-outcomes
+:src-class: DEN160003-classification-order.adoc
+:src-class-id: ext-den160003-classification-order
+
+[abstract]
+DRAFT DeX record for the ASURAGEN QuantideX qPCR BCR-ABL IS Kit (DI 00863840000223), a De Novo class II device.
+Items marked "To complete" are not yet authored from the source documents. The record is not reviewed.
+
+[[record-metadata]]
+== Record Metadata
+
+Primary Author::
+{primary-author}
+
+Reviewer::
+{reviewer}
+
+Reviewer Sign-off Date::
+{review-date}
+
+[[sources]]
+== Sources
+
+GUDID::
+U.S. Food and Drug Administration and U.S. National Library of Medicine.
+AccessGUDID, device record for DI 00863840000223: QuantideX qPCR BCR-ABL IS Kit, ASURAGEN, INC.
+https://accessgudid.nlm.nih.gov/devices/00863840000223 +
+Document: xref:{src-gudid}#{src-gudid-id}[{src-gudid}]
+
+De Novo Decision Summary::
+U.S. Food and Drug Administration, Center for Devices and Radiological Health.
+Evaluation of Automatic Class III Designation for QuantideX qPCR BCR-ABL IS Kit, Decision Summary, DEN160003.
+Applicant: Asuragen. +
+Document: xref:{src-den}#{src-den-id}[{src-den}]
+
+Classification Order::
+U.S. Food and Drug Administration, Center for Devices and Radiological Health.
+Classification order for QuantideX qPCR BCR-ABL IS Kit, DEN160003, dated January 19, 2016. +
+Document: xref:{src-class}#{src-class-id}[{src-class}]
+
+[[device]]
+== Device
+
+[[device-identity]]
+=== Device Identity
+
+[cols="2,5a,2",options="header"]
+|===
+| Data Element | Value | Source
+
+| Brand name
+| QuantideX qPCR BCR-ABL IS Kit
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Primary DI (GS1)
+| 00863840000223
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Catalog number
+| 49574
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Company name
+| ASURAGEN, INC.
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| GMDN term
+| Philadelphia chromosome/BCR-ABL mRNA expression IVD, kit, nucleic acid technique (NAT)
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Product code
+| OYX
+| xref:{src-class}#{src-class-id}[Classification Order]
+
+| Use
+| Single-use prescription kit, non-sterile
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Storage
+| Between -30 and -15 degrees Celsius
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| De Novo number
+| DEN160003
+| xref:{src-den}#{src-den-id}[De Novo Decision Summary]
+|===
+
+[[indication]]
+=== Indication for Use
+
+The QuantideX qPCR BCR-ABL IS Kit is an in vitro nucleic acid amplification test for the quantitation of BCR-ABL1 and ABL1 transcripts in total RNA from whole blood of diagnosed t(9;22) positive Chronic Myeloid Leukemia (CML) patients expressing BCR-ABL1 fusion transcripts type e13a2 and/or e14a2.
+The test is intended to measure BCR-ABL1 to ABL1, expressed as a log molecular reduction (MR value) from a baseline of 100% on the International Scale, during monitoring of treatment with Tyrosine Kinase Inhibitors (TKIs). The test is not intended for the diagnosis of CML.
+Source: xref:{src-class}#{src-class-id}[Classification Order].
+
+[[regulatory]]
+=== Regulatory Classification
+
+[cols="2,5,2",options="header"]
+|===
+| Data Element | Value | Source
+
+| Regulation section
+| 21 CFR 866.6060
+| xref:{src-class}#{src-class-id}[Classification Order]
+
+| Generic name
+| BCR-ABL Quantitation Test
+| xref:{src-class}#{src-class-id}[Classification Order]
+
+| Classification
+| Class II (special controls)
+| xref:{src-class}#{src-class-id}[Classification Order]
+
+| Pathway
+| De Novo request (DEN160003); no predicate device
+| xref:{src-den}#{src-den-id}[De Novo Decision Summary]
+|===
+
+[[test-performed]]
+== Test Performed
+
+[[test-measurand]]
+=== Measurand and Test Type
+
+Measurand::
+BCR-ABL1 and ABL1 transcripts in total RNA from whole blood.
+Source: xref:{src-den}#{src-den-id}[De Novo Decision Summary].
+
+Test type::
+Reverse transcription, quantitative, polymerase chain reaction (RT-qPCR) nucleic acid amplification, on the Applied Biosystems 7500 Fast Dx Real-Time PCR Instrument.
+Source: xref:{src-class}#{src-class-id}[Classification Order].
+
+[[test-performance]]
+=== Performance
+
+[cols="2,5,2",options="header"]
+|===
+| Data Element | Value | Source
+
+| Linearity and reportable range
+| MR 0.3 to MR 4.7 on the International Scale
+| xref:{src-den}#{src-den-results}[De Novo Decision Summary]
+
+| Limit of quantitation
+| Equivalent to the limit of detection at MR 4.7
+| xref:{src-den}#{src-den-results}[De Novo Decision Summary]
+
+| RNA input
+| 1000 to 5000 ng total RNA
+| xref:{src-den}#{src-den-rna}[De Novo Decision Summary]
+
+| Calibrator traceability
+| WHO International Genetic Reference Panel
+| xref:{src-den}#{src-den-rna}[De Novo Decision Summary]
+
+| Endogenous control (ABL1)
+| RNA inflection point near 125 ng; reporting categories Negative (sufficient ABL1) and Fail (low ABL1)
+| xref:{src-den}#{src-den-abl1}[De Novo Decision Summary]
+
+| Reagent real-time stability
+| 6 months across 3 lots
+| xref:{src-den}#{src-den-stability}[De Novo Decision Summary]
+
+| Freeze-thaw stability
+| Up to 5 cycles; labeling for 4 uses
+| xref:{src-den}#{src-den-stability}[De Novo Decision Summary]
+
+| Shipping stress
+| Dry-ice shipment limit of 72 hours
+| xref:{src-den}#{src-den-stability}[De Novo Decision Summary]
+|===
+
+To complete: limit of detection, limit of blank, precision, analytical specificity values, and the population reference range. The source sections are in the De Novo Decision Summary (xref:{src-den}#{src-den-results}[analytical linearity and specificity]).
+
+[[clinical-evidence]]
+=== Clinical Evidence
+
+Whole-blood specimen stability and event-free survival by molecular response status are reported in the De Novo Decision Summary (xref:{src-den}#{src-den-clinical}[specimen stability and clinical outcomes]).
+To complete: the specimen stability values and the survival data as authored in this record.
+
+[[labeling-and-controls]]
+== Labeling and Special Controls
+
+The De Novo Decision Summary (xref:{src-den}#{src-den-id}[device identification]) and the classification order set the special controls for this class II device.
+To complete: the labeling statements and the special control list as authored in this record.
+
+[[open-items]]
+== Open Items
+
+* Authorship, reviewer and sign-off date are not assigned.
+* Limit of detection, limit of blank, precision, analytical specificity and population reference range are not authored.
+* Labeling and special controls are not authored.
+* This record is a draft and has not been checked by a reviewer.
