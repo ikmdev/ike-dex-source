@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>04015630940448</artifactId>
+    <packaging>pom</packaging>
+
+    <name>04015630940448: Elecsys HSV-2 IgG</name>
+    <description>Source documents for Roche Diagnostics GmbH Elecsys HSV-2 IgG (GUDID, 510(k) K121895 statement for the record and 510(k) summary), rebuilt from the topic library. The package insert is deferred and not ingested.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_04015630940448</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>

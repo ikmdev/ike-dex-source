@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>30382904420247</artifactId>
+    <packaging>pom</packaging>
+
+    <name>30382904420247: BD BACTEC Standard Anaerobic/F Culture Vials</name>
+    <description>Source documents for Becton, Dickinson and Company BD BACTEC Standard Anaerobic/F Culture Vials (GUDID, 510(k) K161306 decision memorandum and 510(k) summary), rebuilt from the topic library. No package insert was obtained.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_30382904420247</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
