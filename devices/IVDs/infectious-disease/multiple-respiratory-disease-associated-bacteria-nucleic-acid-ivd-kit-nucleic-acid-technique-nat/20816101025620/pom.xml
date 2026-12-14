@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>20816101025620</artifactId>
+    <packaging>pom</packaging>
+
+    <name>20816101025620: Simplexa Bordetella Direct (MOL2750)</name>
+    <description>Source documents for DiaSorin Simplexa Bordetella Direct (GUDID, 510(k) K173498 decision summary, and the clearance letter with 510(k) Summary), rebuilt from the topic library, with the device's DeX record.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_20816101025620</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
