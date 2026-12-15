@@ -1,0 +1,270 @@
+= DeX Record: Simplexa™ Bordetella Positive Control Pack (MOL2760)
+:toc: left
+:toclevels: 4
+:sectnums:
+:source-highlighter: none
+:record-name: Simplexa™ Bordetella Positive Control Pack (MOL2760)
+:primary-author: [To be entered]
+:reviewer: [To be entered]
+:review-date: [To be entered]
+:src-gudid: GUDIDRecord_20816101025637.adoc
+:src-510k: 510kDecisionSum_K173498.adoc
+
+[abstract]
+DeX record for the Simplexa™ Bordetella Positive Control Pack, catalog MOL2760, from DiaSorin Molecular LLC.
+This device is a control. It is not a test. It has no Test Performed Semantic.
+Each table represents a Semantic of the DeX record and lists a data element, its data type, its value in the record for this device, and its source.
+
+[[record-metadata]]
+== Record Metadata
+
+Primary Author::
+{primary-author}
+
+Reviewer::
+{reviewer}
+
+Reviewer Sign-off Date::
+{review-date}
+
+[[record-structure]]
+== Record Structure
+
+This device has one scope, the Device Scope. The control has no Test Performed scope of its own.
+The tests performed are those of the Simplexa Bordetella Direct kit, DI 20816101025620, which this control supports.
+
+[[sources]]
+== Sources
+
+Each Source cell in the tables below links to the source document,
+transformed into Asciidoc format,
+which is stored in the same folder as this record.
+
+GUDID::
+U.S. Food and Drug Administration and U.S. National Library of Medicine.
+AccessGUDID, device record for DI 20816101025637: Simplexa™ Bordetella Positive Control Pack, DIASORIN MOLECULAR LLC.
+Public Version 3, July 08, 2024.
+https://accessgudid.nlm.nih.gov/devices/20816101025637 +
+Document: xref:{src-gudid}#gudid-20816101025637[{src-gudid}]
+
+510(k) Decision Summary::
+U.S. Food and Drug Administration, Center for Devices and Radiological Health.
+510(k) Substantial Equivalence Determination Decision Summary, Assay and Instrument: K173498, Simplex Bordetella Direct and Simplexa Bordetella Positive Control Pack.
+Applicant: DiaSorin Molecular LLC. Decision letter dated August 13, 2018.
+https://www.accessdata.fda.gov/cdrh_docs/reviews/K173498.pdf +
+Document: xref:{src-510k}#dex-k173498[{src-510k}]
+
+Package Insert (IFU)::
+Not in the source folder. No IFU is ingested for this device.
+
+[[device]]
+== Device
+
+[[device-concept]]
+=== GUDID Device Concept
+
+[[description-semantics]]
+==== Description Semantic
+
+.Description Semantic: Brand Name
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Description Text
+| String
+| Simplexa™ Bordetella Positive Control Pack
+| xref:{src-gudid}#gudid-20816101025637[GUDID]
+
+| Description Type
+| Component Display Field
+| Brand Name
+| xref:{src-gudid}#gudid-20816101025637[GUDID]
+|===
+
+[[identifier-semantics]]
+==== Identifier Semantics
+
+.Identifier Semantic 1: GS1 Primary DI
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Identifier Source
+| Component Display Field
+| GS1
+| xref:{src-gudid}#gudid-20816101025637[GUDID]
+
+| Identifier Value
+| String
+| 20816101025637
+| xref:{src-gudid}#gudid-20816101025637[GUDID]
+|===
+
+.Identifier Semantic 2: Catalog and Version or Model
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Catalog Number
+| String
+| MOL2760
+| xref:{src-gudid}#gudid-20816101025637[GUDID]
+
+| Version or Model
+| String
+| MOL2760
+| xref:{src-gudid}#gudid-20816101025637[GUDID]
+|===
+
+.Identifier Semantic 3: FDA Premarket Submission Number
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Identifier Source
+| Component Display Field
+| FDA Premarket Submission Number
+| xref:{src-gudid}#gudid-20816101025637[GUDID]
+
+| FDA Submission / Clearance Number
+| String
+| K173498
+| xref:{src-510k}#dex-k173498[510(k) Decision Summary]
+|===
+
+[[device-company-semantic]]
+=== Device Company Semantic
+
+.Device Company Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Device Labeler
+| Component Display Field
+| DIASORIN MOLECULAR LLC
+| xref:{src-gudid}#gudid-20816101025637[GUDID]
+|===
+
+[[indication-for-use-semantic]]
+=== Indication for Use Semantic
+
+.Indication for Use Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Indication for Use
+| String
+| The Simplexa Bordetella Positive Control Pack MOL2760 is intended to be used as a control with the Simplexa Bordetella Direct kit. This control is not intended for use with other assays or systems.
+| xref:{src-510k}#dex-k173498[510(k) Decision Summary]
+|===
+
+[[predicate-device-semantic]]
+=== Predicate Device Semantic
+
+.Predicate Device Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Predicate Device Name
+| Component Display Field
+| ARIES Bordetella Assay (K163626). This is the predicate for the 510(k) that covers both the Simplexa Bordetella Direct kit and this control.
+| xref:{src-510k}#dex-k173498[510(k) Decision Summary]
+|===
+
+[[regulatory-classification-semantic]]
+=== Regulatory Classification Semantic
+
+.Regulatory Classification Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Prescription Status
+| Component Display Field
+| Prescription Use (Rx)
+| xref:{src-gudid}#gudid-20816101025637[GUDID]
+
+| Device Class
+| Component Display Field
+| Class II
+| xref:{src-510k}#dex-k173498[510(k) Decision Summary]
+
+| Regulation Number
+| String
+| 21 CFR 866.3980
+| xref:{src-510k}#dex-k173498[510(k) Decision Summary]
+
+| FDA Product Code
+| String
+| OZZ, OOI
+| xref:{src-510k}#dex-k173498[510(k) Decision Summary]
+
+| Panel
+| String
+| Microbiology (83)
+| xref:{src-510k}#dex-k173498[510(k) Decision Summary]
+|===
+
+[[storage-semantic]]
+=== Storage Semantic
+
+.Storage Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Storage Environment Temperature
+| String
+| Between -30 and -10 degrees Celsius
+| xref:{src-gudid}#gudid-20816101025637[GUDID]
+|===
+
+[[record-status-semantic]]
+=== Record Status Semantic
+
+.Record Status Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Commercial Distribution Status
+| Component Display Field
+| Not in Commercial Distribution
+| xref:{src-gudid}#gudid-20816101025637[GUDID]
+
+| Commercial Distribution End Date
+| String
+| August 24, 2018
+| xref:{src-gudid}#gudid-20816101025637[GUDID]
+|===
+
+[[associated-device-semantic]]
+=== Associated Device Semantic
+
+.Associated Device Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Associated Test Kit
+| Component Display Field
+| Simplexa Bordetella Direct MOL2750 (DI 20816101025620)
+| xref:{src-510k}#dex-k173498[510(k) Decision Summary]
+
+| Control Role
+| String
+| Positive control. Typical Ct values for the positive control range between 21 to 26.
+| xref:{src-510k}#dex-k173498[510(k) Decision Summary]
+|===
+
+[[tests-performed]]
+== Tests Performed
+
+This device is a control. It has no Test Performed Semantic.
+The test performed, its analyte, targets, specimen, and performance metrics belong to the Simplexa Bordetella Direct kit, DI 20816101025620.
+
+// Controlled-term links (k:uuid and k:sctid values) are not assigned in this record. A DeX curator must add them.
