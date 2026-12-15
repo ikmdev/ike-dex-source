@@ -6,26 +6,19 @@
 :topic-id: dex-k173498
 :topic-type: reference
 :topic-status: review
-:topic-keywords: 510(k), K173498, OZZ, OOI, Simplexa Bordetella Direct, Bordetella pertussis, Bordetella parapertussis, LIAISON MDX, DiaSorin, substantial equivalence
-:topic-summary: Whole-document DeX record of K173498: DiaSorin Molecular's Simplexa Bordetella Direct MOL2750 real-time PCR assay for Bordetella pertussis and Bordetella parapertussis DNA in frozen nasopharyngeal swabs on the LIAISON MDX instrument, compared with the Aries Bordetella Assay predicate (K163626), with analytical and clinical performance and the substantial equivalence conclusion.
-:topic-notes: DeX record — whole document, verbatim as converted, exempt from size bounds per IKE-DEX-INGEST. The source has no template line under its title, so none is given. Repeated comparison-table header rows on continuation pages are not reproduced, and three clipped text fragments on page 9 are not written (both kept as converted at ingest). Four ruled tables have a column grid that differs from the page (kept as converted). No copyright notice is stated in the document; the record is a public domain US federal work per IKE-DEX-INGEST.
-:topic-related: gudid-20816101025620, ext-simplexa-bordetella-direct-510k-summary-k173498
+:topic-keywords: 510(k), K173498, OZZ, OOI, Simplexa Bordetella Direct, Simplexa Bordetella Positive Control Pack, Bordetella pertussis, Bordetella parapertussis, LIAISON MDX, DiaSorin, substantial equivalence
+:topic-summary: Whole-document DeX record of K173498: DiaSorin Molecular's Simplexa Bordetella Direct MOL2750 real-time PCR assay for Bordetella pertussis and Bordetella parapertussis DNA in frozen nasopharyngeal swabs on the LIAISON MDX instrument, with its Simplexa Bordetella Positive Control Pack MOL2760, compared with the Aries Bordetella Assay predicate (K163626), with analytical and clinical performance and the substantial equivalence conclusion.
+:topic-notes: DeX record — whole document, verbatim as converted, exempt from size bounds per IKE-DEX-INGEST. The source has no template line under its title, so none is given. Repeated comparison-table header rows on continuation pages are not reproduced. Three clipped text fragments on page 9 (Run/Lot, Ct, V) are not written; the user chose to leave them as converted. Four ruled tables have a column grid that differs from the page (kept as converted). No copyright notice is stated in the document; the record is a public domain US federal work per IKE-DEX-INGEST.
+:topic-related: gudid-20816101025620, gudid-20816101025637, ext-simplexa-bordetella-direct-510k-summary-k173498
 :topic-provenance: external
-:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary: K173498, Simplexa Bordetella Direct MOL2750. Applicant: DiaSorin Molecular LLC. Accessed December 1, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K173498.pdf
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary: K173498, Simplexa Bordetella Direct MOL2750. Applicant: DiaSorin Molecular LLC. Accessed December 14, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K173498.pdf
 :topic-license: Public domain — US federal government work.
 
-[[dex-k173498]]
-= 510kDecisionSum_K173498
-
-// Editorial: all content below is verbatim from the FDA decision summary; layout mirrors the PDF.
 
 [.text-center]
-*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
-*DECISION SUMMARY*
+= *510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION*
 
 [.text-center]
-*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION*
-
 *DECISION SUMMARY*
 
 == A. 510(k) Number:
@@ -59,6 +52,7 @@ DiaSorin Molecular LLC
 
 == F. Proprietary and Established Names:
 
+indexterm:[Simplexa Bordetella Direct, MOL2750]
 Simplexa Bordetella Direct MOL2750
 
 Simplexa Bordetella Positive Control Pack MOL 2760
@@ -83,6 +77,8 @@ OZZ, OOI
 +
 Microbiology (83)
 
+indexterm:[intended use, LIAISON MDX]
+
 == H. Intended Use:
 
 . [.underline]##Intended use(s):##
@@ -97,7 +93,6 @@ acids from frozen nasopharyngeal (NPS) specimens from patients
 with signs and symptoms of Bordetella infection of the
 respiratory tract.
 +
-indexterm:[device identification, LIAISON MDX instrument]
 The Simplexa Bordetella Direct MOL2750 assay is performed on
 the LIAISON MDX instrument and utilizes real-time PCR
 amplification to detect B. pertussis by targeting the IS481
@@ -119,21 +114,18 @@ B. bronchiseptica_ is a rare cause of infection in humans.
 When clinical factors suggest that _B. pertussis_ may not be
 the cause of respiratory infection,
 other clinically appropriate investigation(s) should be carried
-out in accordance with published guidelines.
-+
-Negative results for the Simplexa Bordetella Direct MOL2750
-assay do not preclude Bordetella infection and positive results
-do not rule out co-infection with other respiratory pathogens.
+out in accordance with published guidelines. + Negative results
+for the Simplexa Bordetella Direct MOL2750 assay do not
+preclude Bordetella infection and positive results do not rule
+out co-infection with other respiratory pathogens.
 Results from the Simplexa Bordetella Direct assay MOL2750
 should be used with other clinical findings and epidemiological
 information as an aid in diagnosis of Bordetella infection.
 Test results should not be used as the sole basis for treatment
-or other patient management decisions.
-+
-Simplexa Bordetella Positive Control Pack MOL2760
-+
-The Simplexa Bordetella Positive Control Pack MOL2760 is
-intended to be used as a control with the Simplexa Bordetella Direct kit.
+or other patient management decisions. + Simplexa Bordetella
+Positive Control Pack MOL2760 + The Simplexa Bordetella
+Positive Control Pack MOL2760 is intended to be used as a
+control with the Simplexa Bordetella Direct kit.
 This control is not intended for use with other assays or systems.
 
 . [.underline]##Indication(s) for use:##
@@ -182,6 +174,8 @@ differentiate between _Bordetella holmesii_ and _Bordetella pertussis_.
 . Disposable, powder-free gloves.
 . Freezer capable of -70°C (for specimens).
 . Vortex for mixing patient samples.
+
+indexterm:[predicate device, ARIES Bordetella Assay, K163626]
 
 == J. Substantial Equivalence Information:
 
@@ -266,6 +260,8 @@ IS481 is also found in _Bordetella holmesii_ which can cause
 clinical symptoms similar to _Bordetella pertussis_.
 Additional testing should be performed if necessary to
 differentiate between _Bordetella holmesii_ and _Bordetella pertussis_.
+
+indexterm:[analytical sensitivity, limit of detection]
 
 == M. Performance Characteristics (if/when applicable):
 
@@ -366,9 +362,7 @@ regulations,
 and good laboratory practice.
 Typical Ct values for the positive control range between 21 to
 26. Detection of the Simplexa DNA internal Control is not
-required for a valid result.
-+
-Table 5. Mean Ct,
+required for a valid result. + Table 5. Mean Ct,
 SD and % CV for PC
 +
 [cols="<14,<5,^7,^7,^7,<6,^8,^7,^7,^7,^7,^7,^8",width=93%,options=header]
@@ -385,11 +379,9 @@ SD and % CV for PC
 
 |IC (Q670) |36 |29.6 |0.12 |0.4 |0.0 |0.0 |0.29 |1.0 |0.18 |0.6 |0.36 |1.2
 |===
-+
-*Inter-lot Precision Studies:*
-+
-The Simplexa Bordetella Direct assays was evaluated for
-lot-to-lot variability of the Simplexa Bordetella Direct Reaction Mix.
++ *Inter-lot Precision Studies:* + The Simplexa Bordetella
+Direct assays was evaluated for lot-to-lot variability of the
+Simplexa Bordetella Direct Reaction Mix.
 Three lots of Reaction Mix were used to test six sample panel members,
 specifically a positive control,
 a negative NPS pooled UTM,
@@ -403,8 +395,7 @@ In addition,
 a total of twelve sets of daily external controls were tested
 across four instruments during the study.
 A summary table of results is presented below:
-+
-Table 6. Inter-lot Statistics of PC
++ Table 6. Inter-lot Statistics of PC
 +
 [cols="^13,^8,^11,^11,^10,^11,^10,^11,<12,<1,<2",width=93%,options=noheader]
 |===
@@ -960,7 +951,6 @@ the storage conditions.
 +
 Prospective Study:
 +
-indexterm:[diagnostic accuracy, sensitivity]
 A total of one thousand one hundred thirteen (1,113) unique
 prospectively collected frozen nasopharyngeal swab specimens
 were obtained from female and male patients having signs and
