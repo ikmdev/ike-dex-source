@@ -1,0 +1,597 @@
+// ext-fda-k250856-510k-summary
+// Topic: ETEST Aztreonam/Avibactam (AZA) 510(k) Summary K250856
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k250856-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K250856, clearance letter, ETEST Aztreonam/Avibactam, AZA, antimicrobial susceptibility test, JWY, bioMérieux, indications for use, prescription use, Enterobacterales, ETEST CZA, K172150
+:topic-summary: Reproduces the FDA clearance letter of June 12, 2025, the Indications for Use form (FDA 3881) and the applicant's 510(k) Summary for K250856, the ETEST Aztreonam/Avibactam (AZA) manual antimicrobial susceptibility test for Enterobacterales (bioMérieux; product code JWY; predicate K172150).
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 11-page PDF (FDA clearance letter dated June 12, 2025, Indications for Use form FDA 3881 (8/23) and the applicant's 510(k) Summary, date of preparation June 11, 2025) is reproduced. Whole-document handling is a project decision; the standard default for external sources is decomposition. Not a DeX record: the decision document is the separate topic dex-k250856. Source PDF SHA-256 e586cf5419bf68cdbc3fd80598ffad752997600bb5bcc72f4f95a54c35abcd91 (file date December 15, 2026; not a scan, the text layer is real text). Applicant and submitter: bioMérieux SA (the letter writes bioMérieux, the 510(k) Summary writes bioMerieux SA). No copyright notice is stated and no license or use terms are stated; the text carries only product trademark marks (ETEST®, and Inoculator RETRO C80™, Vacuum Pen NEMA C88™ and Applicator SIMPLEX C76™ in the performance notes), whose owner is not named. The PDF carries no URL; the URL is the source tracker's download address and was not opened. By decision three hand changes were made after conversion and are not reproducible by re-running the converter. (1) Page 5: the submitter's phone number '(314) 731-8666', which the converter turned into a list item that lost the area code ('[start=314]' and '. 731-8666'), is written as printed. (2) Table 1, Similarities and Differences (pages 7 to 9): the converter made a 7-column table with the header rows repeated after each page break, rows split across pages and the organism lists flattened; it was rebuilt as one 3-column table (Item, Device, Predicate) with the same words, the header rows the PDF repeats at the top of pages 8 and 9 are not repeated, the rows split across pages are joined, and the Device organism list is nested under 'Enterobacterales:' as the page shows it (the converted text carries no italics, and none were added). (3) Table 2 (page 10): the converter made an 8-column table; it was rebuilt as the 4 columns the page draws (Organisms, Strains (N), % Essential Agreement (EA) with footnote mark a), % Category Agreement (CA)) with the same words. Left as converted by decision: the two comparator checks the converter flagged ('≤4' and '≤8', on the page-9 breakpoints) are false alarms from the spacing of the symbol in the text layer; the page image and the text layer both show S ≤ 4/4 once and S≤ 8/4 twice. Also left as converted: the mailto link dice@fda.hhs.gov that the checker reports unlinked (written as a link with an encoded space), the two pictures (the page-1 HHS seal and the page-3 signature, kept with their REVIEW comments removed), bold emphasis lost in the text (29 bold words in the PDF against 20), the converter's list lettering for sections A to G, and the notes a) to e) lettering after Table 2. The page-header bioMérieux logo repeated on pages 5 to 11 is page furniture and is not in the topic. As converted, before the hand changes, the automated fidelity check reported 99.8% content recall and 99.9% in-order recall, and flagged Tables 1 and 2 as 7 and 8 columns wide against 3 and 4 in the PDF; the PDF has 1 picture where the AsciiDoc has 2. Nine index terms.
+:topic-related: gudid-03573026631987, dex-k250856
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and bioMérieux SA. 510(k) clearance letter, Indications for Use and 510(k) Summary: K250856, ETEST Aztreonam/Avibactam (AZA) (0.016/4-256/4 µg/mL). FDA letter dated June 12, 2025 (Doc ID 04017.07.05; submission dated March 20, 2025, received March 21, 2025); 510(k) Summary date of preparation June 11, 2025; Indications for Use form FDA 3881 (8/23); 11 PDF pages. Accessed December 15, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250856.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k250856-510k-summary]]
+= ETEST Aztreonam/Avibactam (AZA) 510(k) Summary K250856
+
+indexterm:[510(k) number, K250856]
+indexterm:[clearance letter, FDA substantial equivalence]
+indexterm:[ETEST Aztreonam/Avibactam (AZA) strip]
+indexterm:[FDA product code JWY]
+indexterm:[predicate device, ETEST Ceftazidime/Avibactam (CZA), K172150]
+indexterm:[bioMérieux]
+indexterm:[indications for use, prescription use]
+indexterm:[Enterobacterales, antimicrobial susceptibility]
+indexterm:[essential agreement, category agreement]
+
+image::ext/etest-aza-510k-summary-k250856/k250856-510k-summary-image-01.jpg["Picture on page 1",width=256]
+
+June 12, 2025
+
+bioMérieux Stéphanie Millon-Serme Regulatory Affairs Specialist
+376 chemin de l'Orme Marcy-l'Etoile,
+69280 France
+
+Re: K250856 Trade/Device Name:
+ETEST Aztreonam/Avibactam (AZA) (0.016/4-256/4 µg/mL)
+Regulation Number:
+21 CFR 866.1640 Regulation Name:
+Antimicrobial Susceptibility Test Powder Regulatory Class:
+Class II Product Code:
+JWY Dated:
+March 20, 2025 Received:
+March 21, 2025
+
+Dear Stéphanie Millon-Serme:
+
+We have reviewed your section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (the Act) that do not require approval of a
+premarket approval application (PMA).
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+Although this letter refers to your product as a device,
+please be aware that some cleared products may instead be
+combination products.
+The 510(k) Premarket Notification Database available at
+link:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm[{empty}https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm]
+identifies combination product submissions.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+Please note:
+CDRH does not evaluate information related to contract
+liability warranties.
+We remind you,
+however, that device labeling must be truthful and not misleading.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to additional controls.
+Existing major regulations affecting your device can be found
+in the Code of Federal Regulations,
+Title 21, Parts 800 to 898. In addition,
+FDA may publish further announcements concerning your device in
+the Federal Register.
+
+FDA's substantial equivalence determination also included the
+review and clearance of your Predetermined Change Control Plan (PCCP).
+Under section 515C(b)(1) of the Act,
+a new premarket notification is not required for a change to a
+device cleared under section 510(k) of the Act,
+if such change is consistent with an
+
+U.S. Food & Drug Administration 10903 New Hampshire Avenue Doc
+ID++#++ 04017.07 . 05 Silver Spring,
+MD 20993 link:http://www.fda.gov/[{empty}www.fda.gov]
+
+K250856 - Stéphanie Millon-Serme Page 2
+
+established PCCP granted pursuant to section 515C(b)(2) of the Act.
+Under 21 CFR 807.81(a)(3),
+a new premarket notification is required if there is a major
+change or modification in the intended use of a device,
+or if there is a change or modification in a device that could
+significantly affect the safety or effectiveness of the device,
+e.g., a significant change or modification in design,
+material, chemical composition,
+energy source,
+or manufacturing process.
+Accordingly,
+if deviations from the established PCCP result in a major
+change or modification in the intended use of the device,
+or result in a change or modification in the device that could
+significantly affect the safety or effectiveness of the device,
+then a new premarket notification would be required consistent
+with section 515C(b)(1) of the Act and 21 CFR 807.81(a)(3).
+Failure to submit such a premarket submission would constitute
+adulteration and misbranding under sections 501(f)(1)(B) and
+502(o) of the Act,
+respectively.
+
+Additional information about changes that may require a new
+premarket notification are provided in the FDA guidance
+documents entitled "Deciding When to Submit a 510(k) for a
+Change to an Existing Device"
+link:https://www.fda.gov/media/99812/download[{empty}(https://www.fda.gov/media/99812/download)]
+and "Deciding When to Submit a 510(k) for a Software Change to
+an Existing Device"
+link:https://www.fda.gov/media/99785/download[{empty}(https://www.fda.gov/media/99785/download)].
+
+Your device is also subject to,
+among other requirements,
+the Quality System (QS) regulation (21 CFR Part 820),
+which includes,
+but is not limited to,
+21 CFR 820.30,
+Design controls;
+21 CFR 820.90,
+Nonconforming product;
+and 21 CFR 820.100,
+Corrective and preventive action.
+Please note that regardless of whether a change requires
+premarket review,
+the QS regulation requires device manufacturers to review and
+approve changes to device design and production (21 CFR 820.30
+and 21 CFR 820.70) and document changes and approvals in the
+device master record (21 CFR 820.181).
+
+Please be advised that FDA's issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies.
+You must comply with all the Act's requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Part 801 and Part 809);
+medical device reporting (reporting of medical device-related
+adverse events) (21 CFR Part 803) for devices or postmarketing
+safety reporting (21 CFR Part 4,
+Subpart B) for combination products (see
+link:https://www.fda.gov/combination-products/guidance-regulatory-information/postmarketing-safety-reporting-combination-products[{empty}https://www.fda.gov/combination-products/guidance-regulatory-information/postmarketing-safety-reporting-combination-products)];
+good manufacturing practice requirements as set forth in the
+quality systems (QS) regulation (21 CFR Part 820) for devices
+or current good manufacturing practices (21 CFR Part 4,
+Subpart A) for combination products;
+and, if applicable,
+the electronic product radiation control provisions (Sections
+531-542 of the Act);
+21 CFR Parts 1000-1050.
+
+All medical devices,
+including Class I and unclassified devices and combination
+product device constituent parts are required to be in
+compliance with the final Unique Device Identification System
+rule ("UDI Rule").
+The UDI Rule requires,
+among other things,
+that a device bear a unique device identifier (UDI) on its
+label and package (21 CFR 801.20(a)) unless an exception or
+alternative applies (21 CFR 801.20(b)) and that the dates on
+the device label be formatted in accordance with 21 CFR 801.18.
+The UDI Rule (21 CFR 830.300(a) and 830.320(b)) also requires
+that certain information be submitted to the Global Unique
+Device Identification Database (GUDID) (21 CFR Part 830 Subpart E).
+For additional information on these requirements,
+please see the UDI System webpage at
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/unique-device-identification-system-udi-system[{empty}https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/unique-device-identification-system-udi-system.]
+
+K250856 - Stéphanie Millon-Serme Page 3
+
+Also, please note the regulation entitled,
+"Misbranding by reference to premarket notification" (21 CFR 807.97).
+For questions regarding the reporting of adverse events under
+the MDR regulation (21 CFR Part 803),
+please go to
+link:https://www.fda.gov/medical-devices/medical-device-safety/medical-device-reporting-mdr-how-report-medical-device-problems[{empty}https://www.fda.gov/medical-devices/medical-device-safety/medical-device-reporting-mdr-how-report-medical-device-problems.]
+
+For comprehensive regulatory information about medical devices
+and radiation-emitting products,
+including information about labeling regulations,
+please see Device Advice
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance)]
+and CDRH Learn
+link:https://www.fda.gov/training-and-continuing-education/cdrh-learn[{empty}(https://www.fda.gov/training-and-continuing-education/cdrh-learn)].
+Additionally,
+you may contact the Division of Industry and Consumer Education
+(DICE) to ask a question about a specific regulatory topic.
+See the DICE website
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice)]
+for more information or contact DICE by email
+mailto:%20DICE@fda.hhs.gov[{empty}(DICE@fda.hhs.gov)] or phone
+(1-800-638-2041 or 301-796-7100).
+
+[.text-center]
+Sincerely,
+
+image::ext/etest-aza-510k-summary-k250856/k250856-510k-summary-image-02.png["Picture on page 3. Text in the picture: i Shaw",width=130]
+
+Ribh ar -S
+
+Ribhi Shawar,
+Ph.D. (ABMM) Chief General Bacteriology and Antimicrobial
+Susceptibility Branch Division of Microbiology Devices OHT7:
+Office of In Vitro Diagnostics Office of Product Evaluation and
+Quality Center for Devices and Radiological Health
+
+Enclosure
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES Form Approved:
+OMB No. 0910-0120 Food and Drug Administration Expiration Date:
+07/31/2026
+
+== Indications for Use
+
+_See PRA Statement below._
+
+510(k) Number _(if known)_
+
+K250856
+
+Device Name
+
+ETEST Aztreonam/Avibactam (AZA) (0.016/4-256/4 µg/mL)
+
+Indications for Use _(Describe)_
+
+ETEST is a manual,
+quantitative technique for the determination of antimicrobial
+susceptibility of non-fastidious Gram-negative and
+Gram-positive aerobic bacteria and fastidious bacteria.
+The system comprises a predefined antibiotic gradient which is
+used to determine the Minimum Inhibitory Concentration (MIC,
+in μg/mL) of different antimicrobial agents against
+microorganisms tested on agar media after overnight incubation.
+
+Testing with ETEST Aztreonam/Avibactam (AZA) (0.016/4-256/4
+μg/mL) is indicated for Enterobacterales,
+as recognized by the FDA Susceptibility Test Interpretive
+Criteria (STIC).
+
+The ETEST Aztreonam/Avibactam (AZA) (0.016/4-256/4 μg/mL)
+demonstrated acceptable performance with the following
+microorganisms:
+
+* Enterobacterales:
+** Escherichia coli
+** Klebsiella pneumoniae
+** Klebsiella aerogenes
+** Citrobacter freundii complex
+** Citrobacter koseri
+** Enterobacter cloacae complex
+** Proteus mirabilis
+** Proteus vulgaris
+** Morganella morganii
+** Providencia stuartii
+** Serratia marcescens
+
+Type of Use _(Select one or both,
+as applicable)_ Prescription Use (Part 21 CFR 801 Subpart D)
+Over-The-Counter Use (21 CFR 801 Subpart C)
+
+[.text-center]
+*CONTINUE ON A SEPARATE PAGE IF NEEDED.* +
+This section applies only to requirements of the Paperwork
+Reduction Act of 1995. +
+*++*++DO NOT SEND YOUR COMPLETED FORM TO THE PRA STAFF EMAIL
+ADDRESS BELOW.++*++*
+
+The burden time for this collection of information is estimated
+to average 79 hours per response,
+including the time to review instructions,
+search existing data sources,
+gather and maintain the data needed and complete and review the
+collection of information.
+Send comments regarding this burden estimate or any other
+aspect of this information collection,
+including suggestions for reducing this burden,
+to:
+
+Department of Health and Human Services Food and Drug
+Administration Office of Chief Information Officer Paperwork
+Reduction Act (PRA) Staff _PRAStaff@fda.hhs.gov_
+
+[.text-center]
+_“An agency may not conduct or sponsor,
+and a person is not required to respond to,
+a collection of information unless it displays a currently
+valid OMB number.”_
+
+*FORM FDA 3881 (8/23)*
+
+[.text-center]
+Page 1 of 1
+
+PSC Publishing Services (301) 443-6740 EF
+
+ETEST^®^ Aztreonam/Avibactam (AZA) (0.016/4-256/4 µg/mL)
+
+[upperalpha]
+. 510(k) Submission Information:
+
+Submitter’s Name:
+
+bioMerieux SA
+
+Address:
+
+376 Chemin de l’Orme
+
+69280 Marcy-l’Etoile,
+FRANCE
+
+Contact Person:
+
+Stéphanie MILLON-SERME
+
+Regulatory Affairs Specialist
+
+Phone Number:
+
+(314) 731-8666
+
+Date of Preparation:
+
+June, 11^th^,
+2025
+
+[upperalpha]
+[start=2]
+. Device Name: +
+Formal/Trade Name:
++
+ETEST^®^ Aztreonam/Avibactam (AZA) (0.016/4-256/4 µg/mL)
++
+Classification Name:
++
+21 CFR 866.1640
++
+Manual Antimicrobial Susceptibility Test Systems Product Code:
+JWY
++
+Common Name(s):
++
+ETEST^®^ Aztreonam/Avibactam (AZA)
+
+. Predicate Device: +
+ETEST^®^ Ceftazidime/Avibactam (CZA) (0.016-256/4 µg/mL)
+. Device Description:
+
+ETEST^®^ is a thin,
+inert and non-porous plastic strip carrying the MIC reading
+scale in μg/mL on one side and a predefined antibiotic gradient
+on the other side.
+
+When the strip is applied to an inoculated agar surface,
+the preformed antibiotic gradient immediately transfers into
+the agar matrix,
+then forming a stable,
+continuous and exponential gradient of antibiotic
+concentrations directly underneath the strip.
+Bacterial growth becomes visible during incubation,
+and a symmetrical inhibition ellipse centered along the strip appears.
+The MIC value is read from the scale in terms of μg/mL at
+complete inhibition of bacterial growth,
+where the pointed end of the ellipse intersects the strip.
+
+ETEST^®^ Aztreonam/Avibactam (AZA) (0.016/4-256/4 µg/mL)
+contains a range of Aztreonam from (0.016-256 µg/mL),
+overlaid with a fixed concentration of 4 µg/mL of Avibactam.
+
+[upperalpha]
+[start=5]
+. Intended Use:
+
+ETEST^®^ is a manual,
+quantitative technique for the determination of antimicrobial
+susceptibility of non-fastidious Gram-negative and
+Gram-positive aerobic bacteria and fastidious bacteria.
+The system comprises a predefined antibiotic gradient which is
+used to determine the Minimum Inhibitory Concentration (MIC,
+in μg/mL) of different antimicrobial agents against
+microorganisms tested on agar media after overnight incubation.
+
+Testing with ETEST^®^ Aztreonam/Avibactam (AZA) (0.016/4-256/4
+μg/mL) is indicated for Enterobacterales,
+as recognized by the FDA Susceptibility Test Interpretive
+Criteria (STIC).
+
+The ETEST^®^ Aztreonam/Avibactam (AZA) (0.016/4-256/4 μg/mL)
+demonstrated acceptable performance with the following
+microorganisms:
+
+* Enterobacterales:
+** Escherichia coli
+** Klebsiella pneumoniae
+** Klebsiella aerogenes
+** Citrobacter freundii complex
+** Citrobacter koseri
+** Enterobacter cloacae complex
+** Proteus mirabilis
+** Proteus vulgaris
+** Morganella morganii
+** Providencia stuartii
+** Serratia marcescens
+
+[upperalpha]
+[start=6]
+. Summary of the technological characteristics of the new device in comparison to those of the predicate device.
+
+A summary of the similarities and differences of important
+features of the device and predicate are provided in the table below:
+
+Table 1 - Similarities and Differences of Important Features of
+the Device and Predicate
+
+[cols="<20,<40,<40",width=100%,options=header]
+|===
+|Item |Device: ETEST^®^ Aztreonam/Avibactam (AZA) (0.016/4-256/4 µg/mL) |Predicate: ETEST^®^ Ceftazidime/Avibactam (CZA) (0.016-256/4 µg/mL)
+
+3+^h|General Device Characteristics Similarities
+
+|Intended Use
+a|ETEST^®^ is a manual, quantitative technique for the determination of antimicrobial susceptibility of non-fastidious Gram-negative and Gram-positive aerobic bacteria and fastidious bacteria. The system comprises a predefined antibiotic gradient which is used to determine the Minimum Inhibitory Concentration (MIC, in μg/mL) of different antimicrobial agents against microorganisms tested on agar media after overnight incubation.
+
+Testing with ETEST^®^ Aztreonam/Avibactam (AZA) (0.016/4-256/4 μg/mL) is indicated for Enterobacterales, as recognized by the FDA Susceptibility Test Interpretive Criteria (STIC)
+
+The ETEST^®^ Aztreonam/Avibactam (AZA) (0.016/4-256/4 μg/mL) demonstrated acceptable performance with the following microorganisms:
+
+* Enterobacterales:
+** Escherichia coli
+** Klebsiella pneumoniae
+** Klebsiella aerogenes
+** Citrobacter freundii complex
+** Citrobacter koseri
+** Enterobacter cloacae complex
+** Proteus mirabilis
+** Proteus vulgaris
+** Morganella morganii
+** Providencia stuartii
+** Serratia marcescens
+a|ETEST^®^ is a manual, quantitative technique for the determination of antimicrobial susceptibility of non-fastidious Gram-negative and Gram-positive aerobic bacteria and fastidious bacteria. The system comprises a predefined antibiotic gradient which is used to determine the Minimum Inhibitory Concentration (MIC, in μg/mL) of different antimicrobial agents against microorganisms tested on agar media after overnight incubation.
+
+Ceftazidime/Avibactam has been shown to be active against the Gram-negative aerobic microorganisms listed below according to the FDA label for this antimicrobial agent. ETEST^®^ CZA can be used to determine the MIC of Ceftazidime/Avibactam against the following microorganisms: (as listed in the “Differences” section)
+
+|Test Methodology |Quantitative antimicrobial susceptibility test to determine the in vitro susceptibility of microorganisms |Same
+
+|Inoculum |Suspension of organism |Same
+
+|Type of test |Quantitative |Same
+
+|Clinical & Challenge Performance Data |Essential Agreement & Category Agreement (overall species) EA = 95.7% CA = 98.0% |Essential Agreement & Category Agreement (overall species) EA = 99.1% CA = 99.6%
+
+|Reproducibility |Best case = 100% Worst case = 98.5 % |Best case = 100 % Worst case = 100 %
+
+|Quality Control |within the expected QC results range ++>++95% of the time |within the expected QC results range ++>++95% of the time
+
+|Meets Guidance Document Performance Requirements |Yes |Yes
+
+3+^h|Differences
+
+|Antimicrobial Agent |Aztreonam/Avibactam |Ceftazidime/Avibactam
+
+|Concentrations |Aztreonam: 0.016 to 256 μg/mL Avibactam: 4 μg/mL |Ceftazidime: 0.016 to 256 μg/mL Avibactam: 4 μg/mL
+
+|Indicated organisms
+a|Testing with ETEST^®^ Aztreonam/Avibactam (AZA) (0.016/4-256/4 μg/mL) is indicated for Enterobacterales, as recognized by the FDA Susceptibility Test Interpretive Criteria (STIC)
+
+The ETEST^®^ Aztreonam/Avibactam (AZA) (0.016/4-256/4 μg/mL) demonstrated acceptable performance with the following microorganisms:
+
+* Enterobacterales:
+** Escherichia coli
+** Klebsiella pneumoniae
+** Klebsiella aerogenes
+** Citrobacter freundii complex
+** Citrobacter koseri
+** Enterobacter cloacae complex
+** Proteus mirabilis
+** Proteus vulgaris
+** Morganella morganii
+** Providencia stuartii
+** Serratia marcescens
+a|Ceftazidime/Avibactam has been shown to be active against the Gram-negative aerobic microorganisms listed below according to the FDA label for this antimicrobial agent.
+
+ETEST^®^ CZA can be used to determine the MIC of Ceftazidime/Avibactam against the following microorganisms:
+
+Active both in vitro and in clinical infections:
+
+* Gram-negative aerobes:
+* Enterobacterales:
+* Citrobacter freundii
+* Enterobacter cloacae
+* Escherichia coli
+* Klebsiella oxytoca
+* Klebsiella pneumoniae
+* Proteus mirabilis
+* Pseudomonas aeruginosa
+
+In vitro data are available for the following microorganisms, but clinical significance is unknown:
+
+* Citrobacter koseri
+* Enterobacter aerogenes
+* Morganella morganii
+* Providencia rettgeri
+* Providencia stuartii
+* Serratia marcescens
+
+|Breakpoints
+a|Enterobacterales: S ≤ 4/4 I = 8/4 R ≥ 16/4
+a|Enterobacterales: S≤ 8/4 I= N/A R≥ 16/4
+
+Pseudomonas aeruginosa: S≤ 8/4 I= N/A R≥ 16/4
+|===
+
+[upperalpha]
+[start=7]
+. Performance Overview
+
+ETEST^®^ Aztreonam/Avibactam (AZA) (0.016/4-256/4 µg/mL)
+demonstrated substantially equivalent performance when compared
+with the CLSI M07-11^th^ Ed (January 2018) broth microdilution
+reference method,
+following rules as defined in the FDA Class II Special Controls
+Guidance Document:
+Antimicrobial Susceptibility Test (AST) Systems;
+Guidance for Industry and FDA,
+issued on August 28,
+2009 and following specifications as defined in CLSI M100
+35^th^ Ed. (January 2025).
+
+This Premarket Notification (510++[++k++]++) presents data in
+support of ETEST^®^ Aztreonam/Avibactam (AZA) (0.016/4-256/4 µg/mL).
+
+External evaluations were conducted with fresh and stock
+clinical isolates,
+as well as a set of challenge strains.
+The external evaluations were designed to establish the
+performance of ETEST^®^ Aztreonam/Avibactam (AZA)
+(0.016/4-256/4 µg/mL) by comparing with the CLSI broth
+microdilution reference method.
+
+ETEST^®^ Aztreonam/Avibactam (AZA) (0.016/4-256/4 µg/mL)
+demonstrated acceptable performance as presented in the table below:
+
+Table 2- Performance Characteristics for ETEST®
+Aztreonam/Avibactam (AZA)
+
+[cols="<31,^22,^21,^21",width=97%,options=header]
+|===
+|Organisms |Strains (N) |% Essential Agreement (EA) ^a)^ |% Category Agreement (CA)
+
+|Enterobacterales b), c), d), e) |602 |95.7 |98.0
+|===
+
+Notes:
+
+[loweralpha]
+. EA = % of MIC values within ± 1 dilution of the reference method.
+. The performance data presented for Enterobacterales include the following organisms: Escherichia coli (150), Klebsiella pneumoniae (118), Enterobacter cloacae complex++*++ (67), Citrobacter freundii complex++*++++*++ (50), Citrobacter koseri (30), Klebsiella aerogenes (32), Morganella morganii (30), Proteus mirabilis (32), Providencia stuartii (30), Proteus vulgaris (30) and Serratia marcescens (33).
+* ++*++ Enterobacter cloacae complex includes Enterobacter cloacae, Enterobacter hormaechei, Enterobacter asburiae, Enterobacter roggenkampii and Enterobacter ludwigii.
+* ++*++++*++Citrobacter freundii complex includes Citrobacter freundii, Citrobacter braakii, Citrobacter murliniae and Citrobacter portucalensis.
+. A total of 12 Enterobacterales resistant isolates with high MIC values ≥ 16 µg/mL were included in the ETEST^®^ Aztreonam/ Avibactam performance evaluation studies: Klebsiella pneumoniae (2), Escherichia coli (8), Serratia marcescens (1) and Enterobacter cloacae complex (1).
+. In the ETEST^®^ Aztreonam/Avibactam clinical studies, swabs were used for plate inoculation/streaking and forceps were used for ETEST^®^ strip application. Testing with the optional Inoculator RETRO C80™, Vacuum Pen NEMA C88™, and Applicator SIMPLEX C76™ was not evaluated during the clinical studies.
+. ETEST^®^ Aztreonam/Avibactam MIC values tended to be in exact agreement or at least one doubling dilution lower when testing Klebsiella pneumoniae, Morganella morganii, Proteus vulgaris and Providencia stuartii compared to the CLSI reference broth microdilution method. Limitations Due to unacceptable essential agreement, Klebsiella oxytoca should not be tested with the ETEST^®^ Aztreonam/Avibactam (AZA) (0.016/4-256/4 μg/mL) and should be tested by an alternative method. The ability of ETEST^®^ Aztreonam/Avibactam to detect the following resistant isolates is unknown because an insufficient number of resistant isolates were available at the time of comparative testing: Citrobacter freundii complex, Citrobacter koseri, Enterobacter cloacae complex, Klebsiella aerogenes, Morganella morganii, Proteus mirabilis, Proteus vulgaris, Providencia stuartii and Serratia marcescens.
+
+Reproducibility and Quality Control demonstrated acceptable results.
+
+Conclusion:
+
+The performance data presented in this submission support a
+substantial equivalence decision.
+ETEST^®^ Aztreonam/Avibactam (AZA) (0.016/4-256/4 µg/mL) is
+substantially equivalent to ETEST^®^ Ceftazidime/Avibactam
+(CZA) (0.016-256/4 µg/mL) (K172150).

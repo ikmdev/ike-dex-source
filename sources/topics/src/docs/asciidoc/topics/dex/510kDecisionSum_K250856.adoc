@@ -1,0 +1,718 @@
+// dex-k250856
+// Topic: 510kDecisionSum_K250856
+// Type: reference
+// Status: review
+:topic-id: dex-k250856
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K250856, JWY, ETEST, Aztreonam/Avibactam, AZA, bioMérieux, antimicrobial susceptibility test, Enterobacterales, MIC, essential agreement, category agreement, substantial equivalence, K172150
+:topic-summary: Whole-document DeX record of K250856: bioMérieux's ETEST Aztreonam/Avibactam (AZA) strip, a manual quantitative susceptibility test for Enterobacterales, compared with the ETEST Ceftazidime/Avibactam (CZA) predicate (K172150), with its performance data and the substantial equivalence conclusion.
+:topic-notes: DeX record: whole document, verbatim as converted except the hand changes listed below, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the 510(k) gate text (510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION, DECISION SUMMARY, ASSAY ONLY, and section I.A 510(k) Number K250856), so this is a DeX record and not a regulatory memo. Source PDF SHA-256 ffc6ec8e9eb8d3f5df5c8dccea6f8fbeb2326656edc5fbbf9f7a5fe1f367c157 (file date December 15, 2026; 12 pages; not a scan, the text layer is real text). The PDF asserts no copyright, trademark-ownership or license terms, and no reuse terms are stated. Applicant: bioMérieux. The PDF carries no URL; the URL is the source tracker's download address and was not opened. The PDF's document-properties title is 'K250856'; the page-1 title line 'ASSAY ONLY' names the form, and no date, revision or template number is printed. By decision four groups of changes were made by hand after conversion and are not reproducible by re-running the converter. (1) Pages 4 and 5, section V.C Comparison with Predicate(s): the converter made a 5-column table, injected the header row that the PDF repeats at the top of page 5 into the 'Inoculation' row and split that row in two, and ran each organism list together on one line; it was rebuilt as one 3-column table (Device & Predicate Device(s), Device: K250856, Predicate: K172150) with the same words, the repeated header row is not repeated, the Inoculation row is joined, and each organism of 'Indications for Use Organisms' is on its own line as a bullet, in italics as the page prints them. (2) Page 7, Table 1, Quality Control Test Results: the converter's cell spans put the concentration under 'QC Organism' and the counts under 'Expected Range'; it was rebuilt with the page's five columns, the organism and expected-range cells merged across their rows and 'NA' merged across the five P. aeruginosa rows, with the same numbers. (3) Page 8: the 0.5 McFarland bullet, which the converter split in two paragraphs with a continuation mark, was rejoined as one bullet; the footnote of Table 2, which it split in two paragraphs ('...M. morganii, P.' and 'mirabilis, P. vulgaris...'), was rejoined as one; the abbreviation list that it ran together two terms per line was put in a two-column borderless table (EA/Eval, CA/R, S/min, maj/vmj) as the page prints it. (4) The document title line and the :table-caption! attribute that the converter wrote were removed. Left as converted by decision: all level-1 and level-2 headings (the converter turned section lines and some numbered items into headings), the list numbering and the plus-sign continuations between list items and their paragraphs, the page-5 standards bullets (three Symbol-font bullet characters that the converter notes; the page image shows ordinary bullets), the page-1 FDA letterhead picture with its REVIEW comment removed, and the page furniture ('K250856 - Page N of 12' and the FDA letterhead address on page 1), which is not in the topic. As converted, before the hand changes, the automated fidelity check reported 99.7% content recall and 99.5% in-order recall, flagged the comparison table as 5 columns against 3 on pages 4 and 5, and counted 45 list items in the PDF against 30 in the AsciiDoc (all words are present); an independent word comparison of the PDF text layer with the converted file found nothing missing except the page furniture. Eleven index terms, within the 5-15 range for DeX.
+:topic-related: gudid-03573026631987, ext-fda-k250856-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary, Assay Only: K250856, ETEST Aztreonam/Avibactam (AZA) (0.016/4-256/4 µg/mL). Applicant: bioMérieux. Document K250856, 12 PDF pages. Accessed December 15, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K250856.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k250856]]
+= 510kDecisionSum_K250856
+
+indexterm:[510(k) number, K250856]
+indexterm:[ETEST Aztreonam/Avibactam (AZA) strip]
+indexterm:[antimicrobial susceptibility test, manual quantitative]
+indexterm:[FDA product code JWY]
+indexterm:[Class II device]
+indexterm:[predicate device, ETEST Ceftazidime/Avibactam (CZA)]
+indexterm:[predicate 510(k) number, K172150]
+indexterm:[Enterobacterales, MIC determination]
+indexterm:[essential agreement, category agreement]
+indexterm:[quality control, ATCC strains]
+indexterm:[breakpoint change protocol]
+
+image::dex/k250856/k250856-510k-decision-summary-image-01.jpg["Picture on page 1",width=255]
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY* +
+ASSAY ONLY
+
+== I Background Information:
+
+=== A 510(k) Number
+
+K250856
+
+=== B Applicant
+
+bioMérieux
+
+=== C Proprietary and Established Names
+
+ETEST Aztreonam/Avibactam (AZA) (0.016/4-256/4 µg/mL)
+
+=== D Regulatory Information
+
+[cols="^25,^25,^25,^25",width=100%,options=noheader]
+|===
+|*Product Code(s)* |*Classification* |*Regulation Section* |*Panel*
+
+|JWY |Class II |21 CFR 866.1640 - Antimicrobial Susceptibility Test Powder |MI - Microbiology
+|===
+
+== II Submission/Device Overview:
+
+=== A Purpose for Submission:
+
+To obtain a substantial equivalence determination for
+aztreonam/avibactam at concentrations of 0.016/4-256/4 µg/mL
+for susceptibility testing of non-fastidious gram-negative organisms.
+
+=== B Measurand:
+
+Aztreonam/Avibactam 0.016/4-256/4 µg/mL
+
+=== C Type of Test:
+
+Quantitative Antimicrobial Susceptibility Test growth-based detection
+
+== III Intended Use/Indications for Use:
+
+=== A Intended Use(s):
+
+See Indications for Use below.
+
+=== B Indication(s) for Use:
+
+ETEST is a manual,
+quantitative technique for the determination of antimicrobial
+susceptibility of non-fastidious Gram-negative and
+Gram-positive aerobic bacteria and fastidious bacteria.
+The system comprises a predefined antibiotic gradient which is
+used to determine the Minimum Inhibitory Concentration (MIC,
+in μg/mL) of different antimicrobial agents against
+microorganisms tested on agar media after overnight incubation.
+
+Testing with ETEST Aztreonam/Avibactam (AZA) (0.016/4-256/4
+μg/mL) is indicated for Enterobacterales,
+as recognized by the FDA Susceptibility Test Interpretive
+Criteria (STIC).
+
+The ETEST Aztreonam/Avibactam (AZA) (0.016/4-256/4 μg/mL)
+demonstrated acceptable performance with the following
+microorganisms:
+
+* Enterobacterales:
+** _Escherichia coli_
+** _Klebsiella pneumoniae_
+** _Klebsiella aerogenes_
+** _Citrobacter freundii_ complex
+** _Citrobacter koseri_
+** _Enterobacter cloacae_ complex
+** _Proteus mirabilis_
+** _Proteus vulgaris_
+** _Morganella morganii_
+** _Providencia stuartii_
+** _Serratia marcescens_
+
+=== C Special Conditions for Use Statement(s):
+
+Rx - For Prescription Use Only
+
+Due to unacceptable essential agreement,
+_Klebsiella oxytoca_ should not be tested with the ETEST
+Aztreonam/Avibactam (AZA) (0.016/4-256/4 μg/mL) and should be
+tested by an alternative method.
+
+The ability of ETEST Aztreonam/Avibactam to detect the
+following resistant isolates is unknown because an insufficient
+number of resistant isolates were available at the time of
+comparative testing:
+_Citrobacter freundii complex,
+Citrobacter koseri,
+Enterobacter cloacae complex,
+Klebsiella aerogenes,
+Morganella morganii,
+Proteus mirabilis,
+Proteus vulgaris,
+Providencia stuartii_ and _Serratia marcescens._
+
+=== D Special Instrument Requirements:
+
+Manual reading only
+
+== IV Device/System Characteristics:
+
+=== A Device Description:
+
+ETEST is a thin,
+inert and non-porous plastic strip carrying the MIC reading
+scale in µg/mL on one side and a predefined antibiotic gradient
+on the other side.
+
+The ETEST gradient technology is based on a combination of the
+concepts of dilution and diffusion principles for
+susceptibility testing.
+
+The ETEST consists of a thin,
+inert, nonporous plastic strip that is used to determine the
+
+antimicrobial susceptibility of bacteria.
+One side of the strip carries the minimum inhibitory
+concentration (MIC) reading scale expressed in µg/mL.
+The other side of the strip contains a predefined continuous
+exponential gradient of antibiotic concentrations.
+
+ETEST Aztreonam/Avibactam contains a range of aztreonam from
+0.016 to 256 µg/mL and avibactam at a fixed concentration of 4 μg/mL.
+
+=== B Principle of Operation:
+
+When the ETEST strip is applied to an inoculated agar surface,
+the preformed antibiotic gradient immediately transfers into
+the agar matrix,
+then forming a stable,
+continuous and exponential gradient of antibiotic
+concentrations directly underneath the strip.
+Bacteria growth becomes visible during incubation,
+and a symmetrical inhibition ellipse centered along the strip appears.
+After incubation,
+the MIC value is read from the scale in terms of μg/mL at
+complete inhibition of bacterial growth,
+where the pointed end of the ellipse intersects the strip.
+Since ETEST generates MIC values which fall between two-fold
+dilutions for interpretation,
+the MIC value read must be recorded to the next two-fold dilution.
+
+== V Substantial Equivalence Information:
+
+=== A Predicate Device Name(s):
+
+ETEST Ceftazidime/Avibactam (CZA) (0.016 - 256 µg/mL)
+
+=== B Predicate 510(k) Number(s):
+
+K172150
+
+=== C Comparison with Predicate(s):
+
+[cols="<30,<35,<35",options=header]
+|===
+|*Device & Predicate Device(s):* ^|[.underline]##Device: K250856## ^|[.underline]##Predicate: K172150##
+
+|Device Trade Name |ETEST Aztreonam/Avibactam (AZA) (0.016/4-256/4 µg/mL) |ETEST Ceftazidime/Avibactam (CZA) (0.016-256 µg/mL)
+
+3+|*General Device Characteristic Similarities*
+
+|Intended Use |ETEST is a manual, quantitative technique for the determination of antimicrobial susceptibility of non-fastidious Gram-negative and Gram-positive aerobic bacteria and fastidious bacteria. The system comprises a predefined antibiotic gradient which is used to determine the Minimum Inhibitory Concentration (MIC, in μg/mL) of different antimicrobial agents against microorganisms tested on agar media after overnight incubation. |Same
+
+|Test Design |Predefined exponential gradient of the dried and stabilized antibiotic covers a continuous concentration range across 15 two-fold dilutions of a conventional MIC method |Same
+
+|Antimicrobial Concentration Range |0.016-256 µg/mL (Avibactam: fixed at 4 μg/mL) |Same
+
+|Inoculation |Isolated colonies from culture in a suspension equivalent to 0.5 McFarland. Inoculum is applied to agar with swab manually or with rotation plate for even distribution of inoculum. |Same
+
+|Incubation |35±2°C for 16-20 hours |Same
+
+|Reading |Manual; the point where the edge of inhibition ellipse intersects the MIC Test Strip |Same
+
+|Results |MIC (µg/mL) |Same
+
+3+|*General Device Characteristic Differences*
+
+|Antimicrobial Agent |Aztreonam/Avibactam |Ceftazidime/Avibactam
+
+|Indications for Use Organisms
+a|* _Escherichia coli_
+* _Klebsiella pneumoniae_
+* _Enterobacter cloacae complex_
+* _Citrobacter freundii complex_
+* _Klebsiella aerogenes_
+* _Proteus mirabilis_
+* _Proteus vulgaris_
+* _Citrobacter koseri_
+* _Morganella morganii_
+* _Serratia marcescens_
+* _Providencia stuartii_
+a|* _Citrobacter freundii_
+* _Citrobacter koseri_
+* _Enterobacter aerogenes_
+* _Enterobacter cloacae_
+* _Escherichia coli_
+* _Klebsiella oxytoca_
+* _Klebsiella pneumoniae_
+* _Morganella morganii_
+* _Proteus mirabilis_
+* _Providencia rettgeri_
+* _Providencia stuartii_
+* _Pseudomonas aeruginosa_
+* _Serratia marcescens_
+|===
+
+== VI Standards/Guidance Documents Referenced:
+
+* Guidance for Industry and FDA - Class II Special Controls Guidance Document: Antimicrobial Susceptibility Test (AST) Systems – August 28, 2009.
+* CLSI M07 11th Edition, _Methods for Dilution Antimicrobial Susceptibility Tests for Bacteria That Grow Aerobically_ (09/17/2018)
+* CLSI M100 35^th^ ed. _Performance Standards for Antimicrobial Susceptibility Testing_ (January 2025)
+
+== VII Performance Characteristics (if/when applicable):
+
+=== A Analytical Performance:
+
+. [.underline]##Precision/Reproducibility:##
++
+Reproducibility testing was conducted at three sites using 10
+on-scale Enterobacterales isolates (one _C. freundii_,
+two _C. koseri_,
+two _E. cloacae_,
+one _E. coli_,
+one _K. oxytoca_,
+two _K. pneumoniae_,
+and one _S. marcescens_).
+Each isolate was tested in triplicate over three days for a
+total of 270 data points.
+The mode MIC value was determined for each isolate and the
+reproducibility was calculated based on the number of MIC
+values that fell within ±1 doubling dilution of the mode.
+Four isolates provided off-scale results.
+The testing resulted in overall reproducibility of ++>++95% for
+both the best and worst cases.
+The results were acceptable.
+
+. [.underline]##Linearity:##
++
+Not applicable.
+
+. [.underline]##Analytical Specificity/Interference:##
++
+Not applicable.
+
+. [.underline]##Assay Reportable Range:##
++
+Not applicable.
+
+. [.underline]##Traceability, Stability, Expected Values (Controls, Calibrators, or Methods):##
++
+*Inoculum Density Check*:
++
+The inoculum was prepared to achieve turbidity equivalent to a
+0.5 McFarland standard.
+Colony counts were performed periodically at each site for all QC replicates,
+from at least one replicate of each reproducibility isolate on
+each of the three days of testing,
+and from a minimum of 10% of the contemporary clinical tested.
+The inoculum densities were acceptable.
++
+*Purity Check:*
++
+Verification of isolate purity was conducted on all clinical,
+challenge,
+QC and reproducibility organism suspensions for each ETEST and
+from each growth control well of the broth microdilution
+reference panel.
+All organism suspensions for both the broth microdilution
+reference panels and ETEST were pure.
++
+*Growth or Device Failure:*
++
+No device failures occurred in the ETEST Aztreonam/Avibactam
+(AZA) (0.016/4-256/4 µg/mL) clinical trial.
++
+*Quality Control Testing:*
++
+The CLSI-recommended quality control (QC) strain _K.
+pneumoniae_ ATCC 700603 and CLSI QC strains _E. coli_ ATCC
+25922 and _P. aeruginosa_ ATCC 27853 were tested at a minimum
+of 20 times per site at four sites.
+The QC strains _E. coli_ ATCC 25922,
+and _K. pneumoniae_ ATCC 700603 were tested using both ETEST
+and broth microdilution (BMD) reference methods.
+The QC strain _P. aeruginosa_ ATCC 27853 was tested for BMD only.
+The results are summarized in *Table 1*.
++
+[[table-1]]
+.Table 1. Quality Control Test Results for ETEST Aztreonam/Avibactam
+[cols="^21,<18,<25,<19,<16",width=88%,options=header]
+|===
+|QC Organism ^|Expected Range (µg/mL) |Concentration (µg/mL) ^|Reference BMD (All sites) |ETEST (All sites)
+
+.5+^.^h|_E. coli_ ATCC 25922 .5+^.^|0.032-0.125 |++<++0.032 | |
+|0.032 ^|26 ^|14
+|0.064 ^|47 ^|69
+|0.125 ^|10 ^|1
+|++>++0.125 ^|1 |
+
+.6+^.^h|_K. pneumoniae_ ATCC 700603 .6+^.^|0.064-0.5 |++<++0.064 | |
+|0.064 ^|18 |
+|0.125 ^|49 ^|76
+|0.25 ^|17 ^|8
+|0.5 | |
+|++>++0.5 | |
+
+.5+^.^h|_P. aeruginosa_ ATCC 27853 .5+^.^|2-8 |++<++2 | .5+^.^|NA
+|2 ^|3
+|4 ^|75
+|8 ^|6
+|++>++8 ^|1
+|===
++
+The Quality Control results were within the recommended range
+++>++95% of the time which is acceptable.
+
+. [.underline]##Detection Limit:##
++
+Not applicable.
+
+. [.underline]##Assay Cut-Off:##
++
+Not applicable.
+
+=== B Comparison Studies:
+
+. [.underline]##Method Comparison with Predicate Device:##
++
+Results obtained with ETEST Aztreonam/Avibactam (AZA)
+(0.016/4-256/4 µg/mL) were compared to results obtained with
+the CLSI broth microdilution reference panel.
+The reference panel,
+prepared and interpreted according to recommendations outlined
+in the CLSI M07 _Methods for Dilution Antimicrobial
+Susceptibility Tests for Bacteria That Grow Aerobically_ 11th ed.,
+contained two-fold serial dilutions of aztreonam/avibactam with
+a concentration range of 0.016/4-256/4 μg/mL.
+At the end of incubation,
+the MIC value obtained from the ETEST (determined based on
+where the complete inhibition of growth intersects the strip)
+was compared to MIC results obtained with the reference method.
++
+The testing conditions for ETEST consisted of the following:
+
+* Inoculum: Direct colony suspension to achieve a suspension equivalent to a 0.5 McFarland standard suspension
+
+* Medium: Cation-adjusted Mueller Hinton agar
+* Incubation: 35±2ºC for 16-20 hours in aerobic conditions
++
+Clinical testing was performed at three external sites (two US
+sites and one OUS site) and one internal site with both
+aztreonam/avibactam (AZA) and the reference method.
+A total of 602 Enterobacterales isolates (528 clinical isolates
+and 74 challenge isolates) were tested (including 50
+_Citrobacter freundii,_ 30 _Citrobacter koseri,_ 67
+_Enterobacter cloacae,_ 150 _Escherichia coli,_ 32 _Klebsiella aerogenes_,
+118 _Klebsiella pneumoniae_,
+30 _Morganella morganii,_ 32 _Proteus mirabilis_,
+30 _Proteus vulgaris_,
+30 _Providencia stuartii_,
+and 33 _Serratia marcescens_).
+The clinical testing included 47% contemporary (283/602;
+isolated no longer than 6 months prior to testing) and 40.7%
+stock (245/602;
+no time limit on time from isolation prior to testing) clinical isolates.
+A total of 74 challenge isolates were also evaluated at one
+internal site using ETEST Aztreonam/Avibactam (AZA) and the
+reference method.
++
+The performance of 602 clinical and challenge isolates is
+summarized in *Table 2.*
++
+[[table-2]]
+.Table 2. Performance of ETEST Aztreonam/Avibactam with Enterobacterales
+[cols="<13,^6,<7,^6,^8,^6,<7,^9,^7,^6,^6,^6,^7,^6",width=100%,options=header]
+|===
+| |Tot^++*++^ |No. EA |EA % |Eval Tot |No. Eval EA ^|Eval EA % |CA Tot |CA % |No. R |No. S |min |maj |vmj
+
+14+^h|[.underline]##Enterobacterales##^++*++^ ++[++[.underline]##Breakpoints (μg/mL): ≤ 4/4(S),## 8[.underline]##/4 (I), ≥16/4 ++(R)++++]++##
+
+h|Clinical |528 |504 |95.5 |528 |504 |95.5 |521 |98.7 |5 |516 |6 |1 h|0
+
+h|Challenge |74 ^|72 |97.3 |74 |72 |97.3 |69 |93.2 |7 |58 |5 |0 h|0
+
+h|Combined |602 |576 |95.7 |602 |576 |95.7 |590 |98.0 |12 |574 |11 |1 h|0
+|===
++
+^++*++^ Includes isolates of _C. freundii,
+C. koseri,
+E. cloacae,
+E. coli, K. aerogenes,
+K. pneumoniae,
+M. morganii,
+P. mirabilis,
+P. vulgaris,
+P. stuartii,_ and _S. marcescens._
++
+[cols="1,1",width=70%,frame=none,grid=none,options=noheader]
+|===
+|EA – Essential Agreement |Eval – Evaluable MICs
+
+|CA – Categorical Agreement |R – Resistant
+
+|S – Susceptible |min – Minor Errors
+
+|maj – Major Errors |vmj – Very Major Errors
+|===
++
+Essential agreement (EA) occurs when the MIC result of the
+reference method and that of the ETEST Aztreonam/Avibactam
+(AZA) are within plus or minus one serial two-fold dilution of
+the antibiotic.
+Evaluable results are those that are on scale for both the
+reference method and the ETEST Aztreonam/Avibactam (AZA) or
+those in which an off-scale result is at least two doubling
+dilutions from the on-scale result.
+Category agreement (CA) occurs when the interpretation of the
+result of the reference method agrees exactly with the
+interpretation of the ETEST Aztreonam/Avibactam (AZA).
++
+ETEST Aztreonam/Avibactam (AZA) (0.016/4-256/4 μg/mL)
+performance for all Enterobacterales isolates (clinical and
+challenge) is acceptable with an EA of 95.7% and CA of 98.0%.
+There was one (1) major error among 574 susceptible isolates
+(1/574 = 0.2%) which is acceptable.
+There were no very major errors.
++
+An insufficient number of resistant strains were evaluated for
+the following species:
+_Citrobacter freundii_ complex__,
+Citrobacter koseri,
+Enterobacter cloacae__ complex,
+_Klebsiella aerogenes,
+Morganella morganii,
+Proteus mirabilis,
+Proteus vulgaris,
+Providencia stuartii_ and _Serratia marcescens._ The sponsor
+included the following limitation in the device labeling:
++
+_The ability of ETEST Aztreonam/Avibactam to detect the
+following resistant isolates is unknown because an insufficient
+number of resistant isolates were available at the time of
+comparative testing:
+Citrobacter freundii complex,
+Citrobacter koseri,
+Enterobacter cloacae complex,
+Klebsiella aerogenes,
+Morganella morganii,
+Proteus mirabilis,
+Proteus vulgaris,
+Providencia stuartii and Serratia marcescens_
++
+During the clinical study,
+48 clinical and challenge isolates of _K. oxytoca_ were tested
+with ETEST Aztreonam/Avibactam.
+However, the EA obtained for this species was not acceptable (77.1%).
+The sponsor removed this organism from the Indications of Use
+and included the following limitation in the device labeling to
+address testing of this species:
++
+_Due to unacceptable essential agreement,
+Klebsiella oxytoca should not be tested with the ETEST
+Aztreonam/Avibactam (AZA) (0.016/4-256/4 μg/mL) and should be
+tested by an alternative method_.
++
+*Testing/Reporting Non-Indicated Species*
++
+For this review,
+the interpretative criteria are applied to the
+organisms/organism groups according to the FDA STIC website.
+As required under 511A(2)(2)(B) of the Federal Food,
+Drug and Cosmetic Act,
+the following statement is added in the precautions section of labeling:
++
+_Per the FDA-Recognized Susceptibility Test Interpretive
+Criteria website,
+the safety and efficacy of antimicrobial drugs for which
+antimicrobial susceptibility is tested by this AST device,
+may or may not have been established in adequate and
+well-controlled clinical trials for treating clinical
+infections due to microorganisms outside of those found in the
+indications and usage in the drug label.
+The clinical significance of susceptibility information in
+those instances is unknown.
+The approved labelling for specific antimicrobial drugs
+provides the uses for which the antimicrobial drug is approved._
++
+*Inoculator and ETEST Strip Applicator Options*
++
+Culture media plates for ETEST can be inoculated and streaked
+by swabs manually or with the RETRO C80 inoculator.
+ETEST strips can be applied onto inoculated media using forceps,
+the NEMA C88 vacuum pen or the automatic Applicator SIMPLEX C76.
++
+The ETEST studies for aztreonam/avibactam used manual
+inoculation with swabs and applied ETEST strips with forceps at
+all test sites.
+The following statement is included as a footnote to the
+performance table in the device labeling:
++
+_In the ETEST Aztreonam/Avibactam clinical studies,
+swabs were used for plate inoculation/streaking and forceps
+were used for ETEST strip application.
+Testing with the optional Inoculator RETRO C80,
+Vacuum Pen NEMA C88,
+and Applicator SIMPLEX C76 was not evaluated during the
+clinical studies._
++
+*MIC Trending Analysis*
++
+Using the combined clinical and challenge data,
+an analysis of trending was conducted for Enterobacterales isolates.
+Results are to determine if species-related trends were
+observed (*Table 3*).
+This trending calculation considers MIC values that are
+determined to be one or more doubling dilutions lower or higher
+compared to the reference method irrespective of whether the
+device MIC values are on-scale or not.
+Results that are not clearly at least one dilution lower,
+at least one dilution higher or in exact agreement with the
+CLSI reference method are not considered in the trending analysis.
++
+Species for which the difference between the percentage of
+isolates with higher vs. lower readings was ≥ 30% and for which
+the confidence interval was determined to be statistically
+significant were considered to show evidence of trending.
+Trending that provides higher or lower MIC values compared to
+the reference is addressed in labeling.
++
+[[table-3]]
+.Table 3. Trending Observed with ETEST Aztreonam/Avibactam
+[cols="^25,^13,^11,^9,^13,^17,^13",width=100%,options=header]
+|===
+|Organism Name |Total Evaluable for Trending |≥ 1 Dilution lower No. (%) |Exact No. |≥ 1 Dilution Higher No. (%) |Percent Difference (CI)++*++ |Trending Noted
+
+h|_Citrobacter freundii_ |49 |17, (34.6) |24 |8, (16.3) |-18% , (-34%, -1%) |No
+
+h|_Citrobacter koseri_ |27 |6, (22.2) |14 |7, (25.9) |4% , (-19%, 26%) |No
+
+h|_Enterobacter cloacae_ |66 |25, (37.9) |31 |10, (15.2) |-23% , (-37%, -8%) |No
+
+h|_Escherichia coli_ |143 |41, (28.7) |81 |21, (14.7) |-14% , (-23%, -4%) |No
+
+h|_Klebsiella aerogenes_ |31 |6, (19.4) |20 |5, (16.1) |-3% , (-22%, 16%) |No
+
+h|_Klebsiella pneumoniae_ |116 |48, (41.4) |61 |7, (6.0) |-35% , (-45%, -25%) |Yes
+
+h|_Morganella morganii_ |20 |9, (45.0) |9 |2, (10.0) |-35% , (-57%, -7%) |Yes
+
+h|_Proteus mirabilis_ |7 |3, (42.9) |2 |2, (28.6) |-14% , (-52%, 30%) |No
+
+h|_Proteus vulgaris_ |4 |4, (100) |0 |0, (0) |-100% , (-100%, -31%) |Yes
+
+h|_Providencia stuartii_ |12 |6, (50.0) |5 |1, (8.3) |-42% , (-67%, -5%) |Yes
+
+h|_Serratia marcescens_ |33 |10, (30.3) |22 |1, (3.0) |-27% , (-44%, -9%) |No
+|===
++
+Analysis of trending indicated that MIC values for _K. pneumoniae,
+Morganella morganii,
+Proteus vulgaris,_ and _Providencia stuartii_ tended to be at
+least one doubling dilution lower than the reference MIC values.
+The following statement is added as footnote to the AST
+performance table:
++
+_ETEST Aztreonam/Avibactam MIC values tended to be in exact
+agreement or at least one doubling dilution lower when testing
+Klebsiella pneumoniae,
+Morganella morganii,
+Proteus vulgaris and Providencia stuartii compared to the CLSI
+reference broth microdilution method._
++
+*Resistant Isolates:*
++
+A total of 12 Enterobacterales resistant isolates were
+available in the ETEST Aztreonam/Avibactam performance
+evaluation studies:
+_Klebsiella pneumoniae_ (2),
+_Escherichia coli_ (8),
+_Serratia marcescens_ (1) and _Enterobacter cloacae_ complex (1).
++
+*Resistance Mechanism Characterization*
++
+Challenge isolates of Enterobacterales harboring various
+molecular mechanisms of resistance were evaluated with ETEST
+Aztreonam/Avibactam (AZA) (0.016/4-256/4 μg/mL).
+The following antimicrobial resistance mechanisms were evaluated:
+acquired cephalosporinase,
+carbapenemases (MBL,
+NDM, OXA-48 like,
+KPC), overproduction of natural cephalosporinase and reduced permeability,
+ESBL, etc.
+For identifying the resistance mechanisms,
+a number of antimicrobial resistance marker genes (e.g.,
+DHA, TEM,
+KPC, VEB,
+OXA, SHV,
+ACT, NDM,
+OXA-like, ampH,
+Ompk, GES,
+CTX-M, CMY,
+FOX, etc.) were tested.
+
+. [.underline]##Matrix Comparison:##
++
+Not applicable.
+
+=== C Clinical Studies:
+
+. [.underline]##Clinical Sensitivity:##
++
+Not applicable.
+
+. [.underline]##Clinical Specificity:##
++
+Not applicable.
+
+. [.underline]##Other Clinical Supportive Data (When 1. and 2. Are Not Applicable):##
++
+Not applicable.
+
+=== D Clinical Cut-Off:
+
+Not applicable.
+
+=== E Expected Values/Reference Range:
+
+The FDA recognized susceptibility interpretive criteria for
+aztreonam/avibactam are listed in *Table 4*.
+
+[[table-4]]
+.Table 4. FDA Identified Interpretive Criteria for Aztreonam/Avibactam
+[cols="^38,<20,<21,<21",width=75%,options=header]
+|===
+<| 3+^|Minimum Inhibitory Concentration (µg/mL)^a^
+
+h|Organisms ^|*S* ^|*I* ^|*R*
+
+h|Enterobacterales ^|≤4/4 ^|8/4 ^|≥16/4
+|===
+
+^a^According to the
+link:https://www.fda.gov/drugs/development-resources/fda-recognized-antimicrobial-susceptibility-test-interpretive-criteria[FDA STIC Webpage]
+
+== VIII Proposed Labeling:
+
+The labeling supports the finding of substantial equivalence
+for this device.
+
+== IX Conclusion:
+
+The submitted information in this premarket notification is
+complete and supports a substantial equivalence decision.
+
+To support the implementation of changes to FDA-recognized
+susceptibility test interpretive criteria (i.e.,
+breakpoints),
+this submission included a breakpoint change protocol that was
+reviewed and accepted by FDA.
+This protocol addresses future revisions to device labeling in
+response to breakpoint changes that are recognized on the FDA
+STIC webpage
+(https://www.fda.gov/Drugs/DevelopmentApprovalProcess/DevelopmentResources/ucm410971. htm).
+The protocol outlined the specific procedures and acceptance
+criteria that bioMérieux intends to use to evaluate the
+bioMérieux ETEST Aztreonam/Avibactam (AZA) (0.016/4-256/4
+μg/mL) when revised breakpoints for Aztreonam/Avibactam are
+published on the FDA STIC webpage.
+The breakpoint change protocol included with the submission
+indicated that if specific criteria are met,
+bioMérieux will update the ETEST Aztreonam/Avibactam device
+label to include (1) the new breakpoints,
+(2) an updated performance section after re-evaluation of data
+in this premarket notification with the new breakpoints,
+and (3) any new limitations as determined by their evaluation.

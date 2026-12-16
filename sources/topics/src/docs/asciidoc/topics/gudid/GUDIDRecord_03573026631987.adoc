@@ -1,0 +1,194 @@
+// gudid-03573026631987
+// Topic: GUDIDRecord_03573026631987
+// Type: reference
+// Status: review
+:topic-id: gudid-03573026631987
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, JWY, BIOMERIEUX, ETEST, Aztreonam Avibactam, AZA, antimicrobial susceptibility test, K250856, prescription use
+:topic-summary: Describes the AccessGUDID device record for DI 03573026631987: ETEST Aztreonam Avibactam (AZA) from BIOMERIEUX SA, a prescription antimicrobial susceptibility test strip with a 15-dilution gradient for MIC determination, GMDN term 44447, FDA product code JWY and premarket submission K250856.
+:topic-notes: GUDID record: whole document, as converted from the PDF except the hand changes listed below, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 918f9beb6ee66ade04b86701c44ed9fdfd8654b05ae9a1dea224d7e621758a0a (file date December 15, 2026; 3 pages; not a scan, the text layer is real text). The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (the AccessGUDID logo and an information icon; no text layer). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record names K250856 (supplement 000) as its FDA premarket submission, product code JWY. The Catalog Number field is blank and the Version or Model field says only ETEST®. The printed GMDN term is 'Antifungal minimum inhibitory concentration (MIC) IVD' (code 44447) although the device is an antibacterial susceptibility strip; kept as printed, and the device folder uses that term. The PDF carries no URL; the URL is the source tracker's download address and was not opened. By decision one group of changes was made by hand after conversion and is not reproducible by re-running the converter: the converter dropped two passages that the PDF's own text layer holds in full (read with pdfium and pdfplumber, not OCR; the page images agree), so they were restored from that text layer: the end of the Device Description, 'gradient of 15 doubling dilutions for MIC determination', and the rest of the GMDN Term Definition for term 44447, from 'specific antifungal/antimycotic' to 'by culture.' (the restored words use plain letters, while the converted text keeps the PDF's ﬁ ligatures). The converter corrected one item by itself, marked in its output and confirmed against the page image: the Package DI 03573026631994, which the PDF wraps across two lines in its cell, was joined (the DATA-CHECK comments were removed). Left as converted by decision: page-1 text out of reading order (the 'DEVICE: ETEST® Aztreonam Avibactam (AZA)' title block is interleaved with the Notice, the Device Identifier fields run across the two columns, and the GMDN notice sits inside the first table), which the pilot records re-ordered by hand and this topic does not. As converted, before the hand changes, the automated fidelity check reported 99.6% content recall and 90.6% in-order recall, 3 PDF pictures against 2 in the AsciiDoc, 13 level-1 headings and one bold Notice label that is not an admonition, all left as converted. Six index terms.
+:topic-related: dex-k250856, ext-fda-k250856-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 03573026631987: ETEST® Aztreonam Avibactam (AZA), BIOMERIEUX SA. Public Version Number 1, Public Version Date October 03, 2025, DI Record Publish Date September 25, 2025. Accessed December 15, 2026. https://accessgudid.nlm.nih.gov/devices/03573026631987
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-03573026631987]]
+= GUDIDRecord_03573026631987
+
+indexterm:[primary DI, 03573026631987]
+indexterm:[GMDN term, Antifungal minimum inhibitory concentration (MIC) IVD]
+indexterm:[labeler, bioMérieux]
+indexterm:[ETEST Aztreonam Avibactam (AZA) strip]
+indexterm:[FDA product code JWY]
+indexterm:[premarket submission K250856]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/03573026631987/03573026631987-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: ETEST® Aztreonam Avibactam *Notice:* Any discrepancies with this record compared to the label? (AZA) (03573026631987) If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/03573026631987/03573026631987-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## ETEST® Aztreonam Avibactam (AZA) [.underline]##Primary DI Number:## 03573026631987 [.underline]##Version or Model:## ETEST® [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: [.underline]##Device Count:## 1 Company Name: BIOMERIEUX SA [.underline]##Labeler D-U-N-S® Number++*++:## 276816717 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: ETEST is a quantitative technique for determining susceptibility of clinically signiﬁcant bacteria. It provides a gradient of 15 doubling dilutions for MIC determination
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |Yes
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|44447 |Antifungal minimum inhibitory concentration (MIC) IVD |A graduated test strip or collection of reagents containing a speciﬁed concentration gradient of a specific antifungal/antimycotic (i.e., a drug intended for treatment and/or prevention of a fungal infection) intended to be used to determine the minimum inhibitory concentration (MIC) for a particular microorganism, isolated from a clinical specimen by culture. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<23,<77",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|JWY |Manual antimicrobial susceptibility test systems
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K250856 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between -20 and 8 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+aeeecece-9b5a-48d8-9456-db1baf8c3d58
+
+[.underline]##Public Version Date:## October 03,
+2025
+
+[.underline]##Public Version Number:## 1
+
+[.underline]##DI Record Publish Date:## September 25,
+2025
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<16,<17,<16,<19,<21,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+|03573026631994 |30 |03573026631987 | |In Commercial Distribution |
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently deﬁned
