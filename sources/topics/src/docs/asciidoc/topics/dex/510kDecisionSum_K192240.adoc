@@ -1,0 +1,124 @@
+// dex-k192240
+// Topic: 510kDecisionSum_K192240
+// Type: reference
+// Status: review
+:topic-id: dex-k192240
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), Special 510(k), K192240, CHL, KHP, JGS, CEM, JFP, CGZ, CGA, GKR, MQM, RAPIDPoint 500e Blood Gas System, Siemens Healthcare Diagnostics, blood gas analyser, RAPIDPoint 500 System, K122539, device modification, substantial equivalence
+:topic-summary: Whole-document DeX record of Special 510(k) K192240: Siemens' RAPIDPoint 500e Blood Gas System, a modification of the cleared RAPIDPoint 500 System (K122539) with a Windows 10 IoT operating system, 1D and 2D barcode support, cybersecurity and QC changes, found substantially equivalent with unchanged intended use.
+:topic-notes: DeX record: whole document, verbatim as converted except the hand changes listed below, exempt from size bounds per IKE-DEX-INGEST. Page 1 is titled 'SPECIAL 510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION' and 'DECISION SUMMARY' and carries 'I Background Information: A 510(k) Number K192240', so it matches the 510(k) gate text (with 'SPECIAL' in the title) and is a DeX record, not a regulatory memo; the user confirmed this classification. Its second page is a short review summary of modifications to the submitter's own cleared device (RAPIDPoint 500 System, K122539), not a 'Review Memorandum'. Source PDF SHA-256 93311f8ba439940534eae0d2741b04c0198afabfe6cb35ee5f7cc430cacdd701 (file date December 15, 2026; 3 pages, not a scan, the text layer is real text). Applicant: Siemens Healthcare Diagnostics, Inc. PDF properties: title 'K192240', subject 'RAPIDPoint® 500e Blood Gas System', keywords 'K192240', author 'Panico, Carolina', Acrobat PDFMaker 17 for Word, created April 2, 2020; the page prints no date, reviewer name or signature. The PDF asserts no copyright, trademark-ownership or license terms, and no reuse terms are stated. The PDF carries no URL; the URL is the source tracker's download address and was not opened. By decision two groups of changes were made by hand after conversion and are not reproducible by re-running the converter. (1) Page 1: the converter's document title '= K192240' was replaced by the topic title, and the four letterhead lines (Food and Drug Administration, address, www.fda.gov), which the converter made four separate paragraphs, were joined into one paragraph with line breaks. (2) Page 2: under item 3 the three sub-items 'EXT', 'FPGA' and 'CPLD', which the converter wrote as '~o~' text lines joined with '+', were made a nested bullet list (the PDF's 'o' bullets). Left as converted: the Regulatory Information table header row keeps the converter's alignment markers and has no grey shading; the page-3 sub-items a) and b) render as 'a.' and 'b.'; the numbered list 1 to 5 is one list with the bullets nested under item 3. The PDF prints 'EXT (Embedded Technology Extended)', which is kept; the 510(k) summary of the same submission prints 'ETX (Embedded Technology eXtended)' for the same part. The fidelity check reports 99.7% content recall and 99.7% in-order recall (the only words missing are the list numbers 4 and 5, which the AsciiDoc list renders), 28 PDF list items against 19 in the AsciiDoc, no pictures and one information finding about the Symbol-font bullets on page 2, which read correctly. The converter's OCR (read tables stored as pictures) had nothing to read; no OCR was needed. Ten index terms.
+:topic-related: gudid-00630414286143, ext-fda-k192240-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Special 510(k) Substantial Equivalence Determination Decision Summary: K192240, RAPIDPoint 500e Blood Gas System. Applicant: Siemens Healthcare Diagnostics, Inc. Document K192240, 3 PDF pages, PDF created April 2, 2020. Accessed December 15, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K192240.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k192240]]
+= 510kDecisionSum_K192240
+
+indexterm:[510(k) number, K192240]
+indexterm:[Special 510(k) device modification]
+indexterm:[RAPIDPoint 500e Blood Gas System]
+indexterm:[FDA product code CHL]
+indexterm:[Class II device, blood gases and blood pH test system 21 CFR 862.1120]
+indexterm:[predicate device, RAPIDPoint 500 System]
+indexterm:[predicate 510(k) number, K122539]
+indexterm:[applicant, Siemens Healthcare Diagnostics]
+indexterm:[Windows 10 IoT operating system update]
+indexterm:[encrypted data transmission, cybersecurity enhancement]
+
+Food and Drug Administration +
+10903 New Hampshire Avenue +
+Silver Spring,
+MD 20993-0002 +
+www.fda.gov
+
+[.text-center]
+*SPECIAL 510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY*
+
+== I Background Information:
+
+=== A 510(k) Number
+
+K192240
+
+=== B Applicant
+
+Siemens Healthcare Diagnostics,
+Inc.
+
+=== C Proprietary and Established Names
+
+RAPIDPoint® 500e Blood Gas System
+
+=== D Regulatory Information
+
+[cols="^18,^18,<43,^21",width=100%,options=noheader]
+|===
+|*Product Code(s)* <|*Classification* ^|*Regulation Section* |*Panel*
+
+|CHL |Class II |21 CFR 862.1120 - Blood gases (__p__CO2, __p__O2) and Blood pH Test System |CH - Clinical Chemistry
+
+|JGS |Class II |21 CFR 862.1665 - Sodium Test System |CH - Clinical Chemistry
+
+|CEM |Class II |21 CFR 862.1600 -Potassium Test System |CH - Clinical Chemistry
+
+|JFP |Class II |21 CFR 862.1145 - Calcium Test System |CH - Clinical Chemistry
+
+|CGZ |Class II |21 CFR 862.1170 - Chloride Test System |CH - Clinical Chemistry
+
+|CGA |Class II |21 CFR 862.1345 - Glucose Test System |CH - Clinical Chemistry
+
+|GKR |Class II |21 CFR 864.5620 -Total hemoglobin Test System |CH - Clinical Chemistry
+
+|MQM |Class I reserved |21 CFR - 862.1113 Bilirubin in the neonate Test System |CH - Clinical Chemistry
+
+|KHP |Class I |21 CFR 862.1450 - Lactic Acid Test System |CH - Clinical Chemistry
+|===
+
+== II Review Summary:
+
+This 510(k) submission contains information/data on
+modifications made to the submitter's own:
+CLASS II, device requiring 510(k).
+The following items are present and acceptable:
+
+. The name and 510(k) number of the SUBMITTER'S previously cleared device are RAPIDPoint 500 System and K122539.
+. Submitter's statement that the *INDICATIONS FOR USE/INTENDED USE* of the modified device as described in its labeling *HAS NOT CHANGED* along with the proposed labeling which includes instructions for use, package labeling, and, if available, advertisements or promotional materials (labeling changes are permitted as long as they do not affect the intended use).
+. A description of the device *MODIFICATION(S)*, including clearly labeled diagrams, engineering drawings, photographs, user's and/or service manuals in sufficient detail to demonstrate that the *FUNDAMENTAL SCIENTIFIC TECHNOLOGY* of the modified device *has not changed. The changes included the following:*
+* A design change was made to update the Operating System (OS) software from Microsoft Windows 7 Embedded to Windows 10 IoT (internet of Things).
+* Upgraded Barcode to support external and onboard 1D and 2D barcode scanners.
+* Updated selected instrument main board parts due to obsolescence:
+** EXT (Embedded Technology Extended)
+** FPGA (Field Programmable Gate Array)
+** CPLD (Complex programmable Logic Device)
+
+* Solid state Hard Drive will have a different model due to obsolescence.
+* Sodium sensor interferent detected message
+* Encrypted data transmission with POCcelerator (Cybersecurity enhancement)
+* USB port ON/OFF capability
+* Required QC after cartridge change
+* Notification when (Automatic quality control) AQC is disabled.
+* AQC automatic printing.
+* Restricted QC override.
+* Updated exterior and display screen design with new color scheme.
+. Comparison Information (i.e., similarities and differences) to the submitter's legally marketed predicate device including, labeling, intended use, and physical characteristics.
+. A Design Control Activities Summary which includes:
+
+[loweralpha]
+.. Identification of Risk Analysis method(s) used to assess the impact of the modification on the device and its components, and the results of the analysis.
+.. Based on the Risk Analysis, an identification of the verification and/or validation activities required, including methods or tests used and acceptance criteria to be applied.
+
+The labeling for this modified subject device has been reviewed
+to verify that the indication/intended use for the device is
+unaffected by the modification.
+In addition,
+the submitter's description of the particular modification(s)
+and the comparative information between the modified and
+unmodified devices demonstrate that the fundamental scientific
+technology has not changed.
+The submitter has provided the design control information as
+specified in The New 510(k) Paradigm and on this basis,
+I recommend the device be determined substantially equivalent
+to the previously cleared (or their preamendment) device.
