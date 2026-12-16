@@ -1,0 +1,197 @@
+// gudid-00365702609105
+// Topic: GUDIDRecord_00365702609105
+// Type: reference
+// Status: review
+:topic-id: gudid-00365702609105
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, NBW, Roche Diagnostics, Accu-Chek Guide, blood glucose meter, glucose analyser IVD home-use, K160944, over the counter
+:topic-summary: Describes the AccessGUDID device record for DI 00365702609105: the Accu-Chek Guide mg/dL meter (version or model 07398794001) from Roche Diagnostics Operations, Inc., an over-the-counter glucose analyser under GMDN term 62645, FDA product code NBW and premarket submission K160944.
+:topic-notes: GUDID record: whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (no text layer). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record names K160944 as its FDA premarket submission (supplement 000). The PDF carries no URL; the URL follows the AccessGUDID pattern and was not opened. By decision, after conversion the page-1 text was re-ordered by hand to read the left block then the right block: the 'DEVICE: Accu-Chek Guide (00365702609105)' title block before the Notice, the Device Identifier fields in left-then-right column order, and the GMDN notice moved out of the first table to follow the Device Characteristics table. This was not what the converter produced, so re-running the converter will not reproduce it; the words are unchanged. After it the automated fidelity check passes with 100% content and in-order recall; the checker still reports 3 PDF pictures against 2 in the AsciiDoc, one bold Notice label that is not an admonition and 13 level-1 headings, all left as converted. Six index terms.
+:topic-related: ext-fda-k160944-510k-summary, ext-fda-k160944-decision-memo
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00365702609105: Accu-Chek Guide, Roche Diagnostics Operations, Inc. Public Version Number 1, Public Version Date March 11, 2019, DI Record Publish Date February 28, 2019. Accessed December 1, 2026. https://accessgudid.nlm.nih.gov/devices/00365702609105
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-00365702609105]]
+= GUDIDRecord_00365702609105
+
+indexterm:[primary DI, 00365702609105]
+indexterm:[GMDN term, glucose analyser IVD, home-use]
+indexterm:[labeler, Roche Diagnostics Operations]
+indexterm:[Accu-Chek Guide meter]
+indexterm:[FDA product code NBW]
+indexterm:[premarket submission K160944]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/00365702609105/00365702609105-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: Accu-Chek Guide (00365702609105) *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/00365702609105/00365702609105-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## Accu-Chek Guide [.underline]##Version or Model:## 07398794001 [.underline]##Commercial Distribution Status:## In Commercial Distribution Catalog Number: Company Name: Roche Diagnostics Operations, Inc. [.underline]##Primary DI Number:## 00365702609105 [.underline]##Issuing Agency:## GS1 Commercial Distribution End Date: [.underline]##Device Count:## 1 [.underline]##Labeler D-U-N-S® Number++*++:## 141608724 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: ACCU-CHEK GUIDE MG/DL METER 923 (US)
+
+DEVICE CHARACTERISTICS
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |No
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<100",width=100%,options=noheader]
+|===
+|GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|62645 |Glucose analyser IVD, home-use |An electrically-powered instrument intended to be used for the quantitative in vitro measurement of glucose levels in whole blood; it is designed to be used for self-testing by a layperson in the home, and some types may in addition be used at the point-of-care. Measured glucose values are used to manage blood glucose levels, primarily by persons with diabetes mellitus. This analyser is typically included in a blood glucose monitoring system. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<23,<77",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|NBW |System, Test, Blood Glucose, Over The Counter
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K160944 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|No storage/handling found
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+8652adf3-2a0e-4467-add4-5706a74318e6
+
+[.underline]##Public Version Date:## March 11,
+2019
+
+[.underline]##Public Version Number:## 1
+
+[.underline]##DI Record Publish Date:## February 28,
+2019
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+No
+
+Serial Number:
+Yes
+
+Expiration Date:
+No
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently deﬁned
