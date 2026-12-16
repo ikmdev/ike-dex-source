@@ -1,0 +1,194 @@
+// gudid-04015630932443
+// Topic: GUDIDRecord_04015630932443
+// Type: reference
+// Status: review
+:topic-id: gudid-04015630932443
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, KQO, cobas u 601 urine analyzer, urine analyser IVD laboratory, automated urinalysis system, Roche Diagnostics GmbH, prescription use, 06390498001, K183432
+:topic-summary: Describes the AccessGUDID device record for DI 04015630932443: the cobas u 601 urine analyzer (version or model and catalog number 06390498001) from Roche Diagnostics GmbH, a prescription laboratory urine analyser IVD under GMDN term 35918 and FDA product code KQO, with no premarket submission number listed.
+:topic-notes: GUDID record: whole document, as converted from the PDF except the one hand change listed below, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 b5b4f95cb1a8c03366b9dc6ba86d61cba721e16948a70d2dc5b0ec8c0de301be (file date December 15, 2026; not a scan, the text layer is real text). The record lists no premarket submission ('Premarket Submission Number Not Available/Not Released'); K183432 is the number the source tracker assigns to this device and is not printed in the record. The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (no text layer). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The PDF carries no URL; the URL is the source tracker's download address and was not opened. One change was made by hand after conversion, by decision, and is not reproducible by re-running the converter: the GMDN Term Definition cell, which the converter cut off at 'speciﬁc', was completed with the words 'gravity, blood, red cells, white cells, casts, crystals, sperm, and/or microorganisms (e.g., bacteria). The device uses technology which may include electrical impedance, conductivity, enzyme spectrophotometry, nephelometry and/or photometry.' taken from page 2 of the PDF and checked against a three-engine OCR vote (RapidOCR, Tesseract, EasyOCR), which read the same words; the automated fidelity check did not report the loss (content recall 100%). Left as converted by decision: the page-1 text is out of reading order (the 'DEVICE: cobas u 601 urine analyzer' title block is interleaved with the Notice, the Device Identifier fields run across the two columns, and the GMDN notice sits inside the first table), and ligature characters such as in 'Deﬁnition' stay as the PDF encodes them. The automated fidelity check reports 91% in-order recall, 3 PDF pictures against 2 in the AsciiDoc, 13 level-1 headings and one bold Notice label that is not an admonition, all left as converted. The document title line the converter wrote was replaced by the topic header. Six index terms.
+:topic-related: dex-k183432, ext-fda-k183432-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 04015630932443: cobas u 601 urine analyzer, Roche Diagnostics GmbH. Public Version Number 2, Public Version Date September 16, 2022, DI Record Publish Date September 05, 2019. Accessed December 15, 2026. https://accessgudid.nlm.nih.gov/devices/04015630932443
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-04015630932443]]
+= GUDIDRecord_04015630932443
+
+indexterm:[primary DI, 04015630932443]
+indexterm:[GMDN term, Urine analyser IVD, laboratory]
+indexterm:[labeler, Roche Diagnostics GmbH]
+indexterm:[cobas u 601 urine analyzer]
+indexterm:[FDA product code KQO]
+indexterm:[automated urinalysis system]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/04015630932443/04015630932443-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: cobas u 601 urine analyzer *Notice:* Any discrepancies with this record compared to the label? (04015630932443) If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/04015630932443/04015630932443-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## cobas u 601 urine analyzer [.underline]##Primary DI Number:## 04015630932443 [.underline]##Version or Model:## 06390498001 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: 06390498001 [.underline]##Device Count:## 1 Company Name: Roche Diagnostics GmbH [.underline]##Labeler D-U-N-S® Number++*++:## 315028860 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: No description.
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|35918 |Urine analyser IVD, laboratory |An electrically-powered automated or semi-automated laboratory instrument intended to be used for the qualitative and/or quantitative in vitro determination of various chemical and cellular constituents of a clinical urine specimen, which typically include bilirubin, glucose, haemoglobin, ketones, nitrites, pH, protein, urobilinogen, speciﬁc gravity, blood, red cells, white cells, casts, crystals, sperm, and/or microorganisms (e.g., bacteria). The device uses technology which may include electrical impedance, conductivity, enzyme spectrophotometry, nephelometry and/or photometry. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<28,<72",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|KQO |AUTOMATED URINALYSIS SYSTEM
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+2+|Premarket Submission Number Not Available/Not Released
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|No storage/handling found
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+16c71a5c-410e-456d-b5e4-187483ﬀ5a49
+
+[.underline]##Public Version Date:## September 16,
+2022
+
+[.underline]##Public Version Number:## 2
+
+[.underline]##DI Record Publish Date:## September 05,
+2019
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+No
+
+Serial Number:
+Yes
+
+Expiration Date:
+No
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently deﬁned
