@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>30796918001901</artifactId>
+    <packaging>pom</packaging>
+
+    <name>30796918001901: INSTANT-VIEW FOB Test - complete kit, 50 test</name>
+    <description>Source documents for Alfa Scientific Designs INSTANT-VIEW FOB Test - complete kit, 50 test (GUDID, 510(k) K070660 decision summary and 510(k) summary with clearance letter), rebuilt from the topic library.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_30796918001901</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>

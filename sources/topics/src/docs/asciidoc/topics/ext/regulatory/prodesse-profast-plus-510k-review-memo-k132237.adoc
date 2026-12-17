@@ -1,0 +1,443 @@
+// ext-fda-k132237-review-memo
+// Topic: Prodesse ProFAST+ Assay Special 510(k) Review Memorandum K132237
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k132237-review-memo
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K132237, special 510(k), device modification, review memorandum, Prodesse ProFAST+, Gen-Probe Prodesse, Hologic, internal control, positive control, K101855
+:topic-summary: Reproduces the FDA Special 510(k) Device Modification Review Memorandum for K132237, the Prodesse ProFAST+ Assay (Gen-Probe Prodesse, Inc.), covering the previously cleared device K101855, the unchanged intended use, the outsourced internal control and positive-control changes, and the conclusion.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records. By decision it is handled as a regulatory source, not a DeX record: it is a Special 510(k) review memorandum with no '510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION' or 'DECISION SUMMARY' heading and no '510(k) Number' line, so the 510(k) gate text is absent. The file is rebuilt in the device folder under the name 510kDecisionSum_K132237. The PDF asserts no copyright, trademark-ownership or license terms, and no reuse terms are stated. The PDF carries no printed date. The URL follows the pattern recorded in the source tracker and was not opened. Automated fidelity gates were run on the converter output and several fail: content recall 98.8% (gate 99.5%) and in-order recall 98.4%; 1 of 4 tables differ from the PDF tags (1 tagged in the PDF, 4 in the AsciiDoc); 3 of 4 ruled tables have a different column count. The converter flagged one DATA-CHECK item and one hidden-text item (clipped text '(K110968)' on page 2, dropped from the output). By decision nothing was hand-edited, so these results stand as deviations. Nine index terms.
+:topic-related: gudid-15420045506374, ext-fda-k132237-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Special 510(k) Device Modification Review Memorandum: K132237, Prodesse ProFAST+ Assay. Submitter: Hologic, Inc. (Gen-Probe Prodesse, Inc.). Previously cleared device K101855. Accessed December 1, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K132237.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k132237-review-memo]]
+= Prodesse ProFAST+ Assay Special 510(k) Review Memorandum K132237
+
+indexterm:[510(k) number, K132237]
+indexterm:[special 510(k), device modification]
+indexterm:[review memorandum, substantial equivalence]
+indexterm:[Prodesse ProFAST+ Assay]
+indexterm:[influenza A virus subtypes]
+indexterm:[internal control, universal]
+indexterm:[positive control handling]
+indexterm:[predicate device, ProFAST+ K101855]
+indexterm:[Gen-Probe Prodesse, Inc.]
+
+*SPECIAL 510(k):
+Device Modification*
+
+[.text-center]
+*Review Memorandum*
+
+*To:* Hologic,
+Inc. (Gen-Probe Prodesse,
+Inc.) *RE:* K132237
+
+This 510(k) submission contains information/data on
+modifications made to the SUBMITTER’S own
+
+Class II devices requiring 510(k).
+The following items are present and acceptable:
+
+. The name and 510(k) number of the SUBMITTER’S previously cleared device: +
+Prodesse^®^ ProFAST^TM^+ Assay
++
+510(k) number:
+K101855
+
+. Submitter’s statement that the *INDICATION/INTENDED USE* of the modified device as described in
++
+its labeling *HAS NOT CHANGED* along with the proposed labeling
+which includes instructions for use
++
+and package labeling.
+
+. A description of the device *MODIFICATION(S)* to demonstrate that the *FUNDAMENTAL*
++
+*SCIENTIFIC TECHNOLOGY* of the modified device *has not changed*_._
++
+The 510k submission contained modifications to the Internal
+Control and Positive Control as well as
++
+expanded Reactivity table to include one additional strain of
+Influenza A virus,
+Influenza
++
+A/Indiana/10/2011 (H3N2v).
+The modifications are summarized as follows:
+
+[loweralpha]
+.. Outsourcing of the manufacturing of the Internal Control and subsequent minor changes to 5’ and
++
+3’ ends of the internal control sequence.
++
+The current Internal Control (RIC) in ProFAST+ Assay contains a
+RNA _in vitro_ transcript (IVT).
++
+The new Universal Internal Control (UIC-A) will contain a RNA
+_in vitro_ transcript (IVT) and a DNA
++
+plasmid to allow users to perform one nucleic acid extraction
+and test with any combination of the
++
+Pro{plus} Series Assays including ProFlu{plus},
+ProhMPV{plus},
+ProParaflu{plus},
+ProFAST{plus},
+and ProAdeno{plus}.
++
+Due to the different vector being used in the Universal
+Internal Control (UIC-A),
+minor changes
++
+were made to the 5’ and 3’ ends of the UIC-A sequence.
++
+The concentration of the RNA IVT in the Universal Internal
+Control (UIC-A) is the same as in the
++
+current Internal RNA Control (RIC).
+Handling of Universal Internal Control is identical to that of
++
+the current Internal RNA Control (RIC) included in the ProFAST+ Assay.
+
+.. The handling of the Positive Control for the ProFAST+ Assay will be changed to eliminate the
++
+customer dilution that occurs immediately prior to RT-PCR setup,
+effectively raising the testing
++
+concentration one log.
+
+.. Revise the reactivity table to include one additional strain of Influenza A, Influenza
++
+A/Indiana/10/2011 (H3N2v).
++
+The Influenza A/H3N2v can be detected at 10^3^ TCID50/mL.
+
+. *Comparison Information* (similarities and differences) to applicant’s legally marketed predicate
++
+device including,
+labeling, intended use,
+and physical characteristics.
++
+[cols="<1,<9,<16,<1,<1,<18,<2,<6,<1,<1,<42,<1",width=94%,options=noheader]
+|===
+| 10+^h|Similarities |
+
+| h|Element | | .2+| 2+h|Modified Prodesse | .2+| .2+| h|Current Prodesse ProFst+ Assay .2+|
+
+4+| h|ProFAST+ Assay 2+| h|(K101855)
+
+12+|Organisms Same Influenza A/H1, Influenza A/H3, Influenza Detected A/2009 H1N1 Analyte Same RNA Technological Same Multiplex nucleic acid amplification Principles Specimen Same Nasopharyngeal Swab Types User Complexity Same High Sample Preparation Same Up front sample processing is required to Method extract nucleic acid. Instrumentation Same bioMérieux NucliSENS easyMAG or Roche MagNA Pure and Cepheid SmartCycler II Instrument Time to result Same Approximately 4 hours Controls Same Internal control in each sample. External control processed with each batch of samples. (see below for differences)
+|===
++
+[cols="<14,<16,<35,<35",width=95%,options=header]
+|===
+4+^|Differences
+
+2+h|Element h|Modified ProFAST+ Assay ^h|Current Prodesse ProFAST+ Assay
+
+.2+|Controls
+|Internal
+a|* Universal Internal Control
+* Contains DNA plasmid in addition to RNA IVT
+* Control Stocks outsourced
+* Change in manufacturer leading to change in control vectors and minor sequence changes at the 5’ and 3’ ends of RNA IVT
+a|* Internal RNA Control
+* Contains RNA IVT
+* Control stocks manufactured in house
+
+|Positive
+a|* PC does not require dilution;
+* PC is provided as “at use concentration”
+a|* End user must dilute PC 1:10 prior to use for RT-PCR
+
+|Reactivity++*++ |Influenza A/ Indiana/10/2011 (H3N2v) a|* 10^3^ TCID50/mL a|* none
+|===
++
+++*++Although this test has been shown to detect influenza
+A/Indiana/10/2011 (H3N2v) cultured from positive
++
+human respiratory specimens,
+the performance characteristics of this device with clinical specimens that
++
+are positive for H3N2v influenza viruses have not been established.
+
+== 5. A Design Control Activities Summary:
+
+[loweralpha]
+. Identification of Risk Analysis method used to assess the impact of the modification on the device
++
+and its components,
+and the results of the analysis;
++
+Failure Mode and Effects Analysis (FMEA) was performed to
+determine whether the current
++
+design changes create new risks or failure modes or affect the
+risk priority number (RPN) value.
+
+[.text-center]
+No additional risk or change in RPN value was identified in the Risk Analysis.
+
+[loweralpha]
+[start=2]
+. To demonstrate that the modifications in Internal Control do not change the assay performance,
++
+Analytical Studies and a Comparison Study were conducted.
+
+* [.underline]##Analytical Performances:##
+** Analytical Sensitivity Confirmation
++
+The LoD, which was established in K101855,
+was confirmed for Influenza A/H1,
+Influenza
++
+A/H3, and Influenza A/2009 H1N1 when tested with the UIC-A side by side with the
++
+current RIC.
+The confirmed LoDs are as follows:
++
+Influenza A/H1 5X 10^-1^ TCID50/mL
++
+Influenza A/H3 5X 10^-1^ TCID50/mL
++
+Influenza A/2009 H1N1 1X 10^2^ TCID50/mL
+
+** IC Interference Study
++
+The IC Interference Study demonstrated that the new control,
+UIC-A, did not inhibit the
++
+detection of target organisms at levels close to LoD.
+
+** Sample Stability Study
++
+The study demonstrated that the stability of the samples would
+not be affected by a
++
+change in the internal control.
+
+** Extractor Equivalency Studies
++
+The equivalency of nucleic acid extraction methods between the
+bioMérieux NucliSENS
++
+easyMAG automated extractor and Roche MagNA Pure LC extractor
+were evaluated by
++
+spiking the cultured and tittered strain of Influenza A into a
+negative nasopharyngeal
++
+swab (NPS) matrix pool at the confirmed LoD concentration.
+The study demonstrated
++
+equivalency between the two extraction methods.
+
+* [.underline]##Comparison Study:##
++
+The comparison study was conducted for all Pro{plus} Series
+Assays including ProFlu{plus},
+ProhMPV{plus},
++
+ProParaflu{plus},
+ProFAST{plus},
+and ProAdeno{plus} using 366 positive samples and 66 negative samples.
++
+Among the 366 positive samples,
+330 were retrospective pre-selected archived NPS specimens
++
+with 30 positive samples per target (11 targets total) and 36
+were contrived samples,
+generated
++
+by spiking individual negative retrospective NPS samples with
+whole organism (Influenza
++
+A/Seasonal H1 or Parainfluenza 2).
+Each sample was split into 3 aliquots;
+one aliquot was tested
++
+using the current Internal RNA Control (RIC),
+one aliquot was tested using the Universal Internal
++
+Control (UIC-A),
+and one aliquot was tested using the current Universal Internal
+Control (UIA-P)
++
+for ProAdeno+ Assay.
+All samples were then split into 72 panels with 6 samples per panel,
++
+extracted and tested by four different operators.
+Half of the panel samples were extracted using
++
+the bioMérieux NucliSENS easyMAG method and the other half
+using the Roche MagNA Pure
++
+LC method.
+Of the 432 samples utilized in the study,
+23 samples were removed from analysis
++
+due to the invalid controls or incomplete test results.
+The results for ProFAST+ Assay are
++
+summarized in the following tables:
++
+[cols="<1,<11,<13,<13,<13,<11,<37,<1",width=91%,options=noheader]
+|===
+| 6+|ProFAST+ Assay IA/Seasonal H1 Results |
+
+3+| 3+|Samples with RIC 2+|
+
+2.3+|Samples with UIC-A | |Positive |Negative |Total 2+|Comments
+
+|Positive |30 |0 |30 2+|Percent Positive Agreement 100% (88.7% - 100%) 95% CI
+
+|Negative |0 |379 |379 2+|Percent Negative Agreement 100% (99.0% - 100%) 95% CI
+
+3+|Total |30 |379 |409 2+|
+
+| 6+|ProFAST+ Assay IA/Seasonal H3 Results |
+
+3+| 3+|Samples with RIC 2+|
+
+2.3+|Samples with UIC-A | |Positive |Negative |Total 2+|Comments
+
+|Positive |37 |2++*++ |39 2+|Percent Positive Agreement 100% (90.6% - 100.0%) 95% CI
+
+|Negative |0 |370 |370 2+|Percent Negative Agreement 99.5% (98.1% - 99.9%) 95% CI
+
+3+|Total |37 |372 |409 2+|
+|===
++
+++*++Samples Influenza A/H1 positive with original source
+laboratory method (Luminex RVP)
++
+[cols="<1,<11,<13,<13,<13,<11,<37,<1",width=91%,options=noheader]
+|===
+| 6+|ProFAST+ Assay IA/2009 H1N1 Results |
+
+3+| 2+|Samples with RIC |Total 2+|
+
+2.3+|Samples with UIC-A | |Positive |Negative |Total 2+|Comments
+
+|Positive |48 |0 |48 2+|Percent Positive Agreement 100% (92.6% - 100%) 95% CI
+
+|Negative |0 |361 |361 2+|Percent Negative Agreement 100% (99.0% - 100.0%) 95% CI
+
+3+|Total |48 |361 |409 2+|
+|===
++
+The results of analytical studies and the clinical study
+confirmed the original performance claims
++
+of the ProFAST+ Assay and demonstrated that assay performance
+was not affected by the
++
+incorporation of the modified Universal Internal Control (UIC-A).
+The ProFAST+ Assay package
++
+insert has been updated to reflect the changes in the controls
+
+. To evaluate whether eliminating customer dilution prior to RT-PCR setup will affect the
++
+effectiveness of the Positive Control at detecting any errors
+occurred in the target channels,
++
+several defective mixtures that either lacked the _Taq_
+polymerase or MMLV,
+or did not include
++
+sufficient concentration of reverse primers,
+or contained a PCR inhibitor were tested with Positive
++
+Control at supplied concentration without customer dilution.
+The study demonstrated that the
++
+Positive Control used at the supplied concentration could
+effectively detect any global errors in
++
+the target channels.
+The ProFAST+ Assay package insert has been updated to reflect the
++
+changes in the Positive Control.
+
+. To assess the reactivity of the ProFAST+ Assay with influenza A (IA) H3N2v virus, a cultured and
++
+tittered strain of H3N2v,
+obtained from CDC,
+was diluted in series to near the assay cutoff.
+The
++
+study results showed that the ProFAST+ Assay can detect
+Influenza A/H3N2v at 10^3^ TCID50/mL.
++
+Although this test has been shown to detect influenza
+A/Indiana/10/2011 (H3N2v) virus cultured
++
+from positive human respiratory specimens,
+the performance characteristics of this device with
++
+clinical specimens that are positive for H3N2v influenza virus
+have not been established.
++
+The ProFAST+ Assay package insert has been updated to include
+the revised reactivity table.
+
+. A declaration of conformity with design controls was submitted for the manufacturing facility which
++
+includes:
+
+[lowerroman]
+.. A statement signed by the Senior Director of R & D, Gen-Probe Prodesse, Inc., was
++
+submitted confirming that,
+as required by the risk analysis,
+all verification and validation
++
+activities were performed by the designated individual(s) and
+the results demonstrated that
++
+the predetermined acceptance criteria were met,
+and
+
+.. A “Declaration of Conformity” statement signed by the Associate Director of Quality and
++
+Regulatory,
+Gen-Probe Prodesse,
+Inc., was submitted stating that the manufacturing facility
++
+is in conformance with design control procedure requirements as
+specified in 21 CFR 820.30
++
+and the records are available for review.
+
+[start=6]
+. A *Truthful and Accurate Statement*, a *510(k) Summary or Statement* and the *Indications for*
++
+*Use Enclosure.*
++
+The labeling for this modified subject device has been reviewed
+to verify that the indication/intended
++
+use for the device is unaffected by the modification.
+In addition,
+the submitter’s description of the
++
+particular modification(s) and the comparative information
+between the modified and unmodified
++
+devices demonstrate that the fundamental scientific technology
+has not changed.
+The submitter has
++
+provided the design control information as specified in The New
+510(k) Paradigm and on this basis,
+I
++
+recommend the device be determined substantially equivalent to
+the previously cleared (or their
++
+preamendment) device.

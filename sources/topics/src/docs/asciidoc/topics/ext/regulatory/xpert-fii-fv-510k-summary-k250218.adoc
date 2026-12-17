@@ -1,0 +1,542 @@
+// ext-fda-k250218-510k-summary
+// Topic: Xpert FII & FV 510(k) Summary K250218
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k250218-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K250218, clearance letter, Cepheid, Xpert FII & FV, GeneXpert, Factor II, Factor V Leiden, NPR, NPQ, OOI, Special 510(k), predicate K223046, indications for use
+:topic-summary: Reproduces the FDA clearance letter of February 21, 2025, the Indications for Use form (FDA 3881) and the applicant's 510(k) Summary for K250218, the modified Xpert FII & FV test (Cepheid; product codes NPR, NPQ, OOI), a Special 510(k) that removes an erroneous pediatric limitation statement and updates the instrument name and catalog number.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 9-page PDF (FDA clearance letter dated February 21, 2025, Indications for Use form FDA 3881 (6/20) and the applicant's 510(k) Summary, date of preparation January 24, 2025, Attachment 78) is reproduced. Whole-document handling is a project decision; the standard default for external sources is decomposition. Source file K250218_510k_summary.pdf, SHA-256 a3d8a27978f4ecc7ace2a60bec8463a506d23b7e2d28168cce8a75e0cce6aee2. Not a DeX record: the decision document is the separate DeX topic dex-k250218. No copyright notice is stated and no license or use terms are stated. Pages 5 to 9 (the applicant's 510(k) Summary) carry the footer 'CONFIDENTIAL 510(k) Summary Attachment 78 Page N of 7 / Confidential - Company Proprietary' and the running header 'Xpert FII & FV Special 510(k) Submission' with the Cepheid logo; the converter dropped these as page furniture, so they are not in the text, and reuse beyond what the holder permits may need Cepheid's permission. By decision the text is reproduced verbatim although those pages are marked confidential, since the document is the public copy published by FDA. Trademark claims in the text: Xpert, GeneXpert, I-CORE and Scorpion are marked with a registered-trademark sign. The PDF carries no URL; the URL is the source URL recorded in the project's document tracker (the address the file was downloaded from) and follows the FDA pattern; it was not opened. The PDF has a text layer and is not a scan. By decision four changes were made by hand after conversion, and re-running the converter will not reproduce them: (1) on page 4 (Form FDA 3881) the two Type of Use check boxes are drawings, so they were written as '[X] Prescription Use' and '[ ] Over-The-Counter Use', read from the page image, each as its own paragraph (the converter had run both labels into one); (2) on page 3 the electronic signature 'Min Wu -S', which the converter split into the text 'Min W' and a small picture reading 'u -S', was written as the text 'Min Wu -S' and the picture (image-02) was dropped, so the FDA watermark behind the signature is not reproduced; (3) in Table 1 the word 'Same' that the converter split as 'Sam e' in the Product Code row was joined; (4) the letter's page-1 footer 'Doc ID# 04017.07.04', which the converter garbled into spaced characters, was restored (the converter's DECIMAL-SPLIT data check). The converter's data-check comment block and inline comment were removed after these decisions. Left as converted by decision: the clearance letter's page-1 footer text is run on into one paragraph; the PDF's own spelling 'similartities' in section 4; the one remaining picture (the HHS seal and FDA logo on page 1, no text layer) with the converter's REVIEW comment. The converter marks 17 bullet characters on pages 7 to 9 as Symbol-font (SymbolMT) with no decoded text; they are written as list bullets, as printed. Automated fidelity gates on the converter output: content recall 99.8% with in-order recall 99.7%. The checker's two number-count mismatches are explained by running headers and repeated table header rows: '510' 13 in the PDF against 8 (the running header 'Special 510(k) Submission' on pages 5 to 9 was dropped as furniture) and 'K223046' 6 against 4 (the predicate column header is repeated where Tables 1 and 2 continue on the next page). The link 'DICE@fda.hhs.gov' is reported missing because the PDF breaks it across a line, but it is present as a mailto link. The two tables are rebuilt with cell recall 100%; the checker's shape match is 95% for Table 1 and 86% for Table 2 (continued header rows), left as converted. Nine index terms.
+:topic-related: gudid-07332940009519, dex-k250218
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Cepheid. 510(k) clearance letter, Indications for Use and 510(k) Summary: K250218, Xpert FII & FV. FDA letter dated February 21, 2025; submission dated January 24, 2025, received January 24, 2025; 510(k) Summary date of preparation January 24, 2025 (Attachment 78); FDA Doc ID# 04017.07.04; Form FDA 3881 (6/20); 9 PDF pages. Accessed December 1, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250218.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k250218-510k-summary]]
+= Xpert FII & FV 510(k) Summary K250218
+
+indexterm:[510(k) number, K250218]
+indexterm:[clearance letter, FDA substantial equivalence]
+indexterm:[Xpert FII & FV]
+indexterm:[Cepheid, 510(k) applicant]
+indexterm:[FDA product codes NPR, NPQ, OOI]
+indexterm:[predicate device, K223046]
+indexterm:[Factor II G20210A and Factor V Leiden G1691A mutations]
+indexterm:[GeneXpert Instrument Systems]
+indexterm:[Special 510(k) submission]
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/xpert-fii-fv-510k-summary-k250218/k250218-510k-summary-image-01.jpg["Picture on page 1",width=256]
+
+February 21,
+2025
+
+Cepheid Sruti Krishna Regulatory Affairs Principal,
+New Product Development 904 Caribbean Drive Sunnyvale,
+California 94089
+
+Re: K250218 Trade/Device Name:
+Xpert FII & FV Regulation Number:
+21 CFR 864.7280 Regulation Name:
+Factor V Leiden DNA Mutation Detection Systems Regulatory Class:
+Class II Product Code:
+NPR, NPQ,
+OOI Dated:
+January 24,
+2025 Received:
+January 24,
+2025
+
+Dear Sruti Krishna:
+
+We have reviewed your section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (the Act) that do not require approval of a
+premarket approval application (PMA).
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+Although this letter refers to your product as a device,
+please be aware that some cleared products may instead be
+combination products.
+The 510(k) Premarket Notification Database available at
+link:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm[{empty}https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm]
+identifies combination product submissions.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+Please note:
+CDRH does not evaluate information related to contract
+liability warranties.
+We remind you,
+however, that device labeling must be truthful and not misleading.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to additional controls.
+Existing major regulations affecting your device can be found
+in the Code of Federal Regulations,
+Title 21, Parts 800 to 898. In addition,
+FDA may publish further announcements concerning your device in
+the Federal Register.
+
+U.S. Food & Drug Administration 10903 New Hampshire Avenue Doc
+ID++#++ 04017.07.04 Silver Spring,
+MD 20993 link:http://www.fda.gov/[{empty}www.fda.gov]
+
+K250218 - Sruti Krishna Page 2
+
+Additional information about changes that may require a new
+premarket notification are provided in the FDA guidance
+documents entitled "Deciding When to Submit a 510(k) for a
+Change to an Existing Device"
+link:https://www.fda.gov/media/99812/download[{empty}(https://www.fda.gov/media/99812/download)]
+and "Deciding When to Submit a 510(k) for a Software Change to
+an Existing Device"
+link:https://www.fda.gov/media/99785/download[{empty}(https://www.fda.gov/media/99785/download)].
+
+Your device is also subject to,
+among other requirements,
+the Quality System (QS) regulation (21 CFR Part 820),
+which includes,
+but is not limited to,
+21 CFR 820.30,
+Design controls;
+21 CFR 820.90,
+Nonconforming product;
+and 21 CFR 820.100,
+Corrective and preventive action.
+Please note that regardless of whether a change requires
+premarket review,
+the QS regulation requires device manufacturers to review and
+approve changes to device design and production (21 CFR 820.30
+and 21 CFR 820.70) and document changes and approvals in the
+device master record (21 CFR 820.181).
+
+Please be advised that FDA's issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies.
+You must comply with all the Act's requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Part 801 and Part 809);
+medical device reporting (reporting of medical device-related
+adverse events) (21 CFR Part 803) for devices or postmarketing
+safety reporting (21 CFR Part 4,
+Subpart B) for combination products (see
+link:https://www.fda.gov/combination-products/guidance-regulatory-information/postmarketing-safety-reporting-combination-products[{empty}https://www.fda.gov/combination-products/guidance-regulatory-information/postmarketing-safety-reporting-combination-products)];
+good manufacturing practice requirements as set forth in the
+quality systems (QS) regulation (21 CFR Part 820) for devices
+or current good manufacturing practices (21 CFR Part 4,
+Subpart A) for combination products;
+and, if applicable,
+the electronic product radiation control provisions (Sections
+531-542 of the Act);
+21 CFR Parts 1000-1050.
+
+All medical devices,
+including Class I and unclassified devices and combination
+product device constituent parts are required to be in
+compliance with the final Unique Device Identification System
+rule ("UDI Rule").
+The UDI Rule requires,
+among other things,
+that a device bear a unique device identifier (UDI) on its
+label and package (21 CFR 801.20(a)) unless an exception or
+alternative applies (21 CFR 801.20(b)) and that the dates on
+the device label be formatted in accordance with 21 CFR 801.18.
+The UDI Rule (21 CFR 830.300(a) and 830.320(b)) also requires
+that certain information be submitted to the Global Unique
+Device Identification Database (GUDID) (21 CFR Part 830 Subpart E).
+For additional information on these requirements,
+please see the UDI System webpage at
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/unique-device-identification-system-udi-system[{empty}https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/unique-device-identification-system-udi-system.]
+
+Also, please note the regulation entitled,
+"Misbranding by reference to premarket notification" (21 CFR 807.97).
+For questions regarding the reporting of adverse events under
+the MDR regulation (21 CFR Part 803),
+please go to
+link:https://www.fda.gov/medical-devices/medical-device-safety/medical-device-reporting-mdr-how-report-medical-device-problems[{empty}https://www.fda.gov/medical-devices/medical-device-safety/medical-device-reporting-mdr-how-report-medical-device-problems.]
+
+For comprehensive regulatory information about medical devices
+and radiation-emitting products,
+including information about labeling regulations,
+please see Device Advice
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance)]
+and CDRH Learn
+link:https://www.fda.gov/training-and-continuing-education/cdrh-learn[{empty}(https://www.fda.gov/training-and-continuing-education/cdrh-learn)].
+Additionally,
+you may contact the Division of Industry and Consumer Education
+(DICE) to ask a question about a specific regulatory topic.
+See the DICE website
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-]K250218
+- Sruti Krishna Page 3
+
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice[assistance/contact-us-division-industry-and-consumer-education-dice)]
+for more information or contact DICE by email
+mailto:%20DICE@fda.hhs.gov[{empty}(DICE@fda.hhs.gov)] or phone
+(1-800-638-2041 or 301-796-7100).
+
+[.text-center]
+Sincerely,
+
+Min Wu -S
+
+Min Wu, Ph.D.
+
+Branch Chief Division of Immunology and Hematology Devices
+OHT7: Office of In Vitro Diagnostics Office of Product
+Evaluation and Quality Center for Devices and Radiological Health
+
+Enclosure
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES Form Approved:
+OMB No. 0910-0120 Food and Drug Administration Expiration Date:
+06/30/2023
+
+*Indications for Use*
+
+_See PRA Statement below._
+
+510(k) Number _(if known)_
+
+K250218
+
+Device Name
+
+Xpert® FII & FV
+
+Indications for Use _(Describe)_
+
+The Xpert® FII & FV test is a qualitative in vitro diagnostic
+genotyping test for the detection of Factor II and Factor V
+alleles from sodium citrate or EDTA anticoagulated whole blood.
+The test is performed on the GeneXpert® Instrument Systems.
+This test is intended to provide results for Factor II
+(G20210A) and Factor V Leiden (G1691A) mutations as an aid in
+the diagnosis in individuals with suspected thrombophilia.
+
+Type of Use _(Select one or both,
+as applicable)_
+
+[X] Prescription Use (Part 21 CFR 801 Subpart D)
+
+[ ] Over-The-Counter Use (21 CFR 801 Subpart C)
+
+[.text-center]
+*CONTINUE ON A SEPARATE PAGE IF NEEDED.* +
+This section applies only to requirements of the Paperwork
+Reduction Act of 1995. +
+*++*++DO NOT SEND YOUR COMPLETED FORM TO THE PRA STAFF EMAIL
+ADDRESS BELOW.++*++*
+
+The burden time for this collection of information is estimated
+to average 79 hours per response,
+including the time to review instructions,
+search existing data sources,
+gather and maintain the data needed and complete and review the
+collection of information.
+Send comments regarding this burden estimate or any other
+aspect of this information collection,
+including suggestions for reducing this burden,
+to:
+
+Department of Health and Human Services Food and Drug
+Administration Office of Chief Information Officer Paperwork
+Reduction Act (PRA) Staff _PRAStaff@fda.hhs.gov_
+
+[.text-center]
+_“An agency may not conduct or sponsor,
+and a person is not required to respond to,
+a collection of information unless it displays a currently
+valid OMB number.”_
+
+*FORM FDA 3881 (6/20)*
+
+[.text-center]
+Page 1 of 1
+
+PSC Publishing Services (301) 443-6740 EF
+
+*510(k) Summary*
+
+As required by 21 CFR Section 807.92(c).
+
+Submitted by:
+
+Cepheid 904 Caribbean Drive Sunnyvale,
+CA 90489 Phone number:
+(408) 541-4191
+
+Contact :
+
+Sruti Krishna,
+Ph.D.
+
+Date of Preparation :
+
+January 24,
+2025
+
+Device:
+
+Trade Name:
+
+Xpert^®^ FII & FV
+
+Common Name:
+
+Xpert Factor II & Factor V
+
+Type of Test:
+
+Test, Factor II G20210A Mutations,
+Genomic DNA PCR
+
+Regulation Number:
+
+21 CFR 864.7280
+
+Regulation Description:
+Factor V Leiden DNA Mutation Detection Systems Product Codes:
+
+NPR (primary),
+NPQ, OOI
+
+Classification:
+
+Class II
+
+Review Panel:
+
+Pathology
+
+Prescription Use:
+
+Yes
+
+Predicate Device:
+
+Xpert FII & FV (K223046)
+
+== 1. Device Description
+
+Xpert FII & FV is an automated genotyping test for detecting
+Factor II and Factor V normal and mutant alleles directly from
+sodium citrate or EDTA anticoagulated whole blood specimens.
+Blood specimens are drawn into either sodium citrate or EDTA
+anticoagulant tubes.
+Following brief mixing of the sample,
+50 µL of the blood sample is transferred to the bottom wall of
+the Sample opening of the Xpert FII & FV test cartridge.
+The user initiates a test from the system user interface and
+places the cartridge into the GeneXpert Instrument System.
+
+The Xpert FII & FV test includes reagents for the detection of
+Factor II and Factor V normal and mutant alleles.
+The primers and probes in the Xpert FII & FV test determine the
+genotype of the Factor II gene (at position 20210) and/or the
+Factor V gene (at position 1691).
+The test includes a Sample Processing Control (SPC) to confirm
+adequate processing and to monitor the presence of inhibitor(s)
+in the PCR assay.
+The Probe Check Control (PCC) verifies reagent rehydration,
+PCR tube filling in the cartridge,
+probe integrity,
+and dye stability.
+
+The GeneXpert Instrument Systems family is comprised of
+GeneXpert Dx System,
+GeneXpert Infinity System,
+and GeneXpert System with Touchscreen.
+The GeneXpert Instrument Systems automate and integrate sample processing,
+nucleic acid amplification and detection of the target
+sequences in simple or complex samples using real-time
+polymerase chain reaction (PCR).
+The systems consist of an instrument,
+computer or touchscreen,
+and preloaded software for running the tests and viewing the results.
+The GeneXpert Instrument Systems require the use of single-use
+disposable cartridges that hold the PCR reagents and host the PCR process.
+Because the cartridges are self-contained,
+cross-contamination between samples is minimized.
+
+The GeneXpert Instrument Systems have 1 to 80 modules
+(depending upon the instrument) that are each capable of
+performing separate sample preparation and real-time PCR tests.
+Each module contains a syringe drive for dispensing fluids (i.e.,
+the syringe drive activates the plunger that works in concert
+with the rotary valve in the cartridge to move fluids between chambers),
+an ultrasonic horn for lysing cells or spores,
+and a proprietary I-CORE^®^ thermocycler for performing
+real-time PCR and detection.
+
+The Xpert FII & FV test performed on the GeneXpert Instrument
+Systems provides results in approximately 30 minutes.
+
+== 2. Device Intended Use
+
+The Xpert^®^ FII & FV test is a qualitative _in vitro_
+diagnostic genotyping test for the detection of Factor II and
+Factor V alleles from sodium citrate or EDTA anticoagulated whole blood.
+The test is performed on the GeneXpert^®^ Instrument Systems.
+This test is intended to provide results for Factor II
+(G20210A) and Factor V Leiden (G1691A) mutations as an aid in
+the diagnosis in individuals with suspected thrombophilia.
+
+== 3. Technical Characteristics
+
+The Xpert FII & FV test has the same technological
+characteristics as the predicate device.
+
+== 4. Substantial Equivalence
+
+The purpose of this Special 510(k) submission is to support the
+removal of the following erroneous limitation statement from
+the Instructions for Use of an on-market device (Xpert FII & FV):
+“The performance of the Xpert Factor II & Factor V test has not
+been evaluated with samples from pediatric patients.”
+Two additional modifications to the test are:
+(i) an update from “Cepheid GeneXpert^®^ Instrument Systems” to
+“GeneXpert^®^ Instrument Systems” in the Intended Use Statement,
+from a branding simplification perspective,
+and (ii) the creation of a new catalog number (GXFIIFV-US-10)
+for the modified device that is the subject of this Special
+510(k) submission.
+
+The following tables shows the similartities and differences
+between the Xpert FII& FV test and the predicate device.
+The differences between Xpert FII & FV and the predicate device
+do not raise different questions of safety and effectiveness.
+
+[[table-1]]
+.Table 1. Similarities between Xpert FII & FV and the Predicate Device
+[cols="^14,^44,^42",width=95%,options=header]
+|===
+3+|Similarities
+
+.2+h|Attribute h|Subject Device h|Predicate Device
+
+h|Xpert^®^ FII & FV (Modified) h|Xpert^®^ FII & FV (K223046)
+
+<h|Regulation
+|*21 CFR 864.7280* Factor V Leiden DNA Mutation Detection Systems
+
+*21 CFR 862.2570* Instrumentation for Clinical Multiplex Test systems
+|Same
+
+h|Product Code
+|*NPR* Test, Factor II G20210A Mutations, Genomic DNA PCR
+
+*NPQ* Test, Factor V Leiden Mutations, Genomic DNA PCR
+
+*OOI* [.underline]##Real Time Nucleic Acid Amplification System##
+|Same
+
+h|Device Class |Class II |Same
+
+h|Indications for Use |Aid in the diagnosis of FII and FV Leiden mutations in individuals with suspected thrombophilia |Same
+
+h|Technology/ Detection |Fully automated nucleic acid amplification (DNA); real-time PCR |Same
+
+h|Test Cartridge |Disposable single-use, multi-chambered, fluidic cartridge |Same
+
+h|Fluidics |Self-contained and automated after specimen is added to the cartridge |Same
+
+h|Specimen Type |Sodium citrate or EDTA anticoagulated whole blood |Same
+
+h|Probes |Scorpion^®^ Probes |Same
+
+h|Internal Controls
+<a|* Sample Processing Control (SPC)
+* Probe Check Control (PCC)
+|Same
+
+h|DNA Target Sequence |Sequence specific for Factor II (G20210A) and Factor V Leiden (G1691A) mutations |Same
+
+h|Time to Result |Approximately 30 minutes to result |Same
+
+h|Assay Format |Amplification: PCR Detection: Fluorogenic target-specific hybridization |Same
+
+h|Interpretation of Test Results |Automated (Diagnostic software) |Same
+
+h|Users |Trained users |Same
+
+h|Instrument Systems
+<a|* GeneXpert Dx Systems
+* GeneXpert Infinity-48s and Infinity-80 Systems
+* GeneXpert Systems with Touchscreen
+|Same
+
+h|Software
+<a|* GeneXpert Dx software version 4.0 or higher
+* GeneXpert Xpertise software version 6.6 or higher
+* CEP OS version 2.1 or higher
+|Same
+|===
+
+[[table-2]]
+.Table 2. Differences between Xpert FII & FV and the Predicate Device
+[cols="^14,<44,^42",width=95%,options=header]
+|===
+3+|Differences
+
+.2+h|Attribute ^h|Subject Device h|Predicate Device
+
+h|Xpert^®^ FII & FV (Modified) ^h|Xpert^®^ FII & FV (K223046)
+
+h|Intended Use |The Xpert^®^ FII & FV test is a qualitative _in vitro_ diagnostic genotyping test for the detection of Factor II and Factor V alleles from sodium citrate or EDTA anticoagulated whole blood. Performed on the GeneXpert^®^ Instrument Systems, the test is intended to provide results for Factor II (G20210A) and Factor V Leiden (G1691A) mutations and indicated as an aid in the diagnosis in individuals with suspected thrombophilia. <|The Xpert^®^ FII & FV test is a qualitative _in vitro_ diagnostic genotyping test for the detection of Factor II and Factor V alleles from sodium citrate or EDTA anticoagulated whole blood. Performed on the *Cepheid* GeneXpert^®^ Instrument Systems, the test is intended to provide results for Factor II (G20210A) and Factor V Leiden (G1691A) mutations and indicated as an aid in the diagnosis in individuals with suspected thrombophilia.
+
+h|Catalog Number |GXFIIFV-US-10 |GXFIFV-10
+
+.2+h|Instructions for Use - Limitations of the Procedure Section a|* The performance of the Xpert Factor II & Factor V test was validated using the procedures provided in this Instructions for Use only. Modifications to these procedures may alter the performance of the test. Results from the Xpert Factor II & Factor V test should be interpreted in conjunction with other laboratory and clinical data available to the clinician. <a|* The performance of the Xpert Factor II & Factor V test was validated using the procedures provided in this Instructions for Use only. Modifications to these procedures may alter the performance of the test. Results from the Xpert Factor II & Factor V test should be interpreted in conjunction with other laboratory and clinical data available to the clinician.
+
+<a|* Rare Factor V mutations (A1696G, G1689A, and A1692C) and any additional SNPs in the probe binding region may interfere with the target detection and yield an INVALID result.
+* Other rare Factor II mutations in the probe binding region may interfere with the target detection and could yield an INVALID result, or a false HOMOZYGOUS mutant result when occurring concordantly with the Factor II c.++*++97G++>++A (G20210A) mutation.
+* Erroneous test results might occur from improper specimen collection, handling, or storage or sample mix-up. Careful compliance to the instructions in this package is necessary to avoid erroneous results.
+a|* Rare Factor V mutations (A1696G, G1689A, and A1692C) and any additional SNPs in the probe binding region may interfere with the target detection and yield an INVALID result.
+* Other rare Factor II mutations in the probe binding region may interfere with the target detection and could yield an INVALID result, or a false HOMOZYGOUS mutant result when occurring concordantly with the Factor II c.++*++97G++>++A (G20210A) mutation.
+* *The performance of the Xpert Factor II & Factor V test has not been evaluated with samples from pediatric patients.*
+* Erroneous test results might occur from improper specimen collection, handling, or storage or sample mix-up. Careful compliance to the instructions in this package is necessary to avoid erroneous results.
+|===
+
+== 5. Summary of Performance Data
+
+No new performance data were provided in this submission.
+Removal of the erroneous limitation statement – which states
+that the performance of the test has not been evaluated with
+samples from pediatric patients - from the Instructions for Use
+is supported by clinical validation data that was submitted and
+reviewed as part of the original device clearance (K082118).
+The change from “Cepheid GeneXpert^®^ Instrument Systems” to
+“GeneXpert^®^ Instrument Systems” in the intended use statement,
+and from GXFIIFV-10 to GXFIIFV-US-10 for the catalog number,
+have no impact on device performance,
+safety or effectiveness.
+
+== 6. Conclusion
+
+The intended use of the modified Xpert FII & FV test and the
+legally marketed predicate device (Xpert FII & FV;
+K223046) are identical other than a minor update from a
+branding simplification perspective.
+The technological characteristics of the modified Xpert FII &
+FV test are identical to those of the predicate device.
+The performance of the modified Xpert FII & FV test is
+acceptable for its intended use and substantially equivalent to
+the predicate device.

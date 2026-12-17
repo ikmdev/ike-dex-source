@@ -1,0 +1,949 @@
+// dex-k173909
+// Topic: 510kDecisionSum_K173909
+// Type: reference
+// Status: review
+:topic-id: dex-k173909
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K173909, PDJ, HbA1c, glycosylated hemoglobin, Dimension Hemoglobin A1c Assay, Siemens Healthcare Diagnostics, Dimension RxL, turbidimetric inhibition immunoassay, NGSP, IFCC, hemoglobin variants, substantial equivalence, Cobas c513
+:topic-summary: Whole-document DeX record of K173909: Siemens Healthcare Diagnostics' Dimension Hemoglobin A1c Assay, a quantitative turbidimetric inhibition assay for HbA1c in whole blood on the Dimension RxL system, compared with the Roche Cobas c513 Tina-Quant HbA1cDx Gen.3 predicate (K160571), with performance data and the substantial equivalence conclusion.
+:topic-notes: DeX record: whole document, verbatim as converted except the hand changes listed below, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the 510(k) gate text (510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION, DECISION SUMMARY, ASSAY ONLY TEMPLATE, A. 510(k) Number k173909), so this is a DeX record and not a regulatory memo; the PDF's document-properties title reads 'Decision Memorandum Assay Only Template', but the printed first page decides. Source PDF SHA-256 b6203925f79241b2478632070821a0d21b9bd89ee2f625897c933363298a4f12 (file date December 15, 2026). The PDF asserts no copyright, trademark-ownership or license terms, and no reuse terms are stated; its properties mention only accessibility conformance (Section 508, WCAG 2.0 AA, PDF/UA). Applicant: Siemens Healthcare Diagnostics Inc. The PDF carries no URL; the URL is the source tracker's download address, which the tracker lists with the http scheme (http://www.accessdata.fda.gov/cdrh_docs/reviews/K173909.pdf); the scheme was changed to https here and the address was not opened. By decision two changes were made by hand after conversion and are not reproducible by re-running the converter. (1) Pages 3 and 4: the Similarities and Differences comparison tables, which the converter made 6 and 9 columns wide with empty spacer columns, the header text split over several rows, and the Intended Use row split across the page break, were rebuilt as two 3-column tables (Item, Device, Predicate) with the same words (the printed 'the the' in the Intended Use text is kept); the Intended Use row split across pages 3 and 4 is joined. (2) The document title line that the converter wrote from the PDF's properties was removed. Left as converted by decision: the other 18 tables that the automated check reports with more columns than the page draws (pages 6 to 16; for example the three precision tables on page 6 are 28 to 30 columns wide instead of 11 and the two anticoagulant tables on page 15 are 15 wide instead of 5, with empty spacer columns), and the four scatter-plot pictures on pages 12 and 13 (image-01 to image-04) with the converter's REVIEW comments. The '146' and '130' mismatches that the checker lists for page 4 are false alarms: both values are in the text (and in the rebuilt Differences table). On the converter's own output the automated fidelity check reported 96.4% content recall and 96.0% in-order recall (the items it lists as missing are single characters and numbers that I did not trace to a cause); it counts 4 PDF pictures and 4 in the AsciiDoc. Twelve index terms, within the 5-15 range for DeX.
+:topic-related: gudid-00630414006659, ext-fda-k173909-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary (Assay Only Template, as printed on page 1): K173909, Dimension Hemoglobin A1c Assay. Applicant: Siemens Healthcare Diagnostics Inc. Document K173909, 16 PDF pages, PDF created July 18, 2018. Accessed December 15, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K173909.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k173909]]
+= 510kDecisionSum_K173909
+
+indexterm:[510(k) number, K173909]
+indexterm:[Dimension Hemoglobin A1c Assay]
+indexterm:[Hemoglobin A1c test system, 21 CFR 862.1373]
+indexterm:[FDA product code PDJ]
+indexterm:[Class II device]
+indexterm:[predicate device, Roche Cobas c513 Tina-Quant HbA1cDx Gen.3 Assay]
+indexterm:[predicate 510(k) number, K160571]
+indexterm:[turbidimetric inhibition immunoassay]
+indexterm:[Dimension RxL clinical chemistry system]
+indexterm:[NGSP and IFCC traceability]
+indexterm:[hemoglobin variant interference, HbF]
+indexterm:[method comparison, Passing-Bablok and Deming regression]
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY* +
+*ASSAY ONLY TEMPLATE*
+
+== A. 510(k) Number:
+
+k173909
+
+== B. Purpose for Submission:
+
+Addition of a diagnostic claim to an existing device
+
+== C. Measurand:
+
+Glycosylated Hemoglobin (HbA1c).
+
+== D. Type of Test:
+
+Quantitative turbidimetric inhibition assay
+
+== E. Applicant:
+
+Siemens Healthcare Diagnostics Inc.
+
+== F. Proprietary and Established Names:
+
+Dimension Hemoglobin A1c Assay
+
+== G. Regulatory Information:
+
+. [.underline]##Regulation section:##
++
+21 CFR 862.1373
+
+. [.underline]##Classification:##
++
+Hemoglobin A1c Test System.
+
+. [.underline]##Product code:##
++
+PDJ
+
+. [.underline]##Panel:##
++
+Clinical Chemistry,
+75
+
+== H. Intended Use:
+
+. [.underline]##Intended use(s):##
++
+See indications for use below.
+
+. [.underline]##Indication(s) for use:##
++
+The Dimension Hemoglobin A1c assay is an in vitro diagnostic
+assay for the quantitative determination of %HbA1c (DCCT/NGSP)
+and mmol/mol HbA1c (IFCC) in human anticoagulated venous whole
+blood for use on the Dimension clinical chemistry system.
+Measurement of Hemoglobin A1c is used as an aid in diagnosis of
+diabetes and monitoring of long-term blood glucose control in
+patients with diabetes mellitus and as an aid in the
+identification of patients at risk for developing diabetes mellitus.
+
+. [.underline]##Special conditions for use statement(s)##
++
+The Dimension Hemoglobin A1c assay has significant interference
+with fetal hemoglobin (HbF).
+Samples containing HbF may produce a negative bias (lower than
+actual results) with the Dimension Hemoglobin A1c assay.
+Hemoglobin A1c results are invalid for patients with abnormal
+amounts of HbF,
+including those with known Hereditary Persistence of Fetal Hemoglobin.
+For additional information on the interference of the HbF variant,
+refer to Interfering Substances.
++
+For prescription use only
++
+The Dimension Hemoglobin A1C Assay is designed only for
+accurate and precise measurement of mmol/mol HbA1c (IFCC) and %
+HbA1c (DCCT/NGSP).
+The individual results for total Hb and HbA1c concentration are not reported.
++
+The Dimension A1C assay should not be used to diagnose diabetes
+during pregnancy.
+Hemoglobin A1c reflects the average blood glucose levels over
+the preceding 3 months (the average life span of a red blood
+cell) and therefore may be falsely low during pregnancy or any
+other condition associated with recent onset of hyperglycemia
+and/or decreased red blood cell survival.
++
+The Dimension A1C assay should not be used to diagnose or
+monitor diabetes in patients with the following conditions:
+hemoglobinopathies except as demonstrated to produce acceptable
+performance (such as,
+sickle cell trait),
+abnormal red blood cell turnover (such as,
+anemias from hemolysis and iron deficiency),
+malignancies,
+and severe chronic hepatic and renal disease.
++
+In cases of rapidly evolving Type 1 diabetes,
+the increase of HbA1c values might be delayed compared to the
+acute increase in glucose concentrations.
+In these conditions,
+diabetes mellitus must be diagnosed based on plasma glucose
+concentrations and/or the typical clinical symptoms.
++
+This test should not replace glucose testing for patients with
+Type 1 diabetes,
+pediatric patients or pregnant women.
++
+Any cause of shortened red blood cell survival (for example,
+hemolytic anemia or other
++
+hemolytic diseases,
+pregnancy,
+or recent significant blood loss) will reduce the exposure of
+red blood cells to glucose with a consequent decrease in A1c values,
+Results of HbA1c are not reliable in patients with chronic
+blood loss and consequent variable erythrocyte lifespan
+
+. [.underline]##Special instrument requirements##
++
+Performance data below was collected on the Dimension RxL
+Clinical Chemistry System.
+
+== I. Device Description:
+
+The Dimension Hemoglobin A1c assay consists of three reagents
+packaged in Dimension Flex cartridges,
+that contain the antibody,
+buffers and reagents,
+are used with the Dimension RxL instrument.
+The HbA1c measurement is based on a turbidimetric inhibition
+immunoassay principle,
+and the measurement of total hemoglobin is based on a
+modification of the alkaline hematin reaction.
+Using the values obtained for each of these two analytes,
+the relative proportion of the total hemoglobin that is
+glycated is calculated and reported.
+
+== J. Substantial Equivalence Information:
+
+. [.underline]##Predicate device name(s):##
++
+Roche Diagnostics Cobas c513 Tina-Quant HbA1cDx Gen.3 Assay
+
+. [.underline]##Predicate 510(k) number(s):##
++
+k160571
+
+. [.underline]##Comparison with predicate:##
++
+[cols="<24,<38,<38",width=91%,options=header]
+|===
+3+^h|Similarities
+
+^h|Item ^h|Device (Dimension Hemoglobin A1c Assay) ^h|Predicate (Roche Diagnostics Cobas c513 Tina-Quant HbA1cDx Gen.3 Assay)
+
+|Intended Use |Intended for the the quantitative determination of mmol/mol HbA1c (IFCC) and % HbA1c (DCCT/NGSP) as an aid in the diagnosis of diabetes mellitus, as an aid to identify patients who may be at risk for developing diabetes mellitus, and for the monitoring of longterm blood glucose control in individuals with diabetes mellitus. |Same
+
+|Instrument platform |Absorbance spectroscopy |Same.
+
+|Assay principle |Quantitative turbidimetric inhibition immunoassay |Same
+
+|Traceability |The assigned HbA1c and total hemoglobin values are certified with the National Glycohemoglobin Standardization Program |Same
+
+|Reporting Units |% HbA1c NGSP/DCCT and mmol/mol IFCC |Same
+|===
++
+[cols="<24,<38,<38",width=91%,options=header]
+|===
+3+^h|Differences
+
+^h|Item ^h|Device ^h|Predicate
+
+|Measuring range |%HbA1c (NGSP units) 3.8 to 14.0%
+
+HbA1c (IFCC units) 18 to 130 mmol/mol |%HbA1c 4.2 to 15.5%
+
+HbA1c 23 to 146 mmol/mol
+
+|Sample Type |Anticoagulated venous whole blood. Acceptable anticoagulants include: K2-EDTA K3-EDTA Na Fluoride/Na2-EDTA Lithium Heparin Na Fluoride/K-Oxalate |Anticoagulated whole blood or hemolysate Acceptable anticoagulants for both the hemolysate and whole blood applications include: Li-Heparin K2-EDTA K3-EDTA NaF/K-Oxalate
+|===
+
+== K. Standard/Guidance Document Referenced (if applicable):
+
+CLSI EP05-A3 Evaluation of Precision of Quantitative
+Measurement Procedures;
+Approved Guideline – Third Edition
+
+CLSI EP06-A Evaluation of the Linearity of Quantitative
+Measurement Procedures:
+A Statistical Approach;
+Approved Guideline
+
+CLSI EP07-A2 Interference Testing in Clinical Chemistry;
+Approved Guideline – Second Edition
+
+CLSI EP17-A2 Evaluation of Detection Capability for Clinical
+Laboratory Measurement Procedures;
+Approved Guideline – Second Edition
+
+CLSI EP25-A Evaluation of Stability of In Vitro Diagnostic Reagents;
+Approved Guideline
+
+== L. Test Principle:
+
+HbA1c determination is based on the turbidimetric inhibition
+immunoassay (TINIA) for hemolyzed whole blood.
+Glycohemoglobin in the sample reacts with anti-HbA1c to form
+soluble antigen-antibody complexes.
+Polyhaptens react with excess anti-HbA1c to form an insoluble
+antibody-polyhapten complex which can be measured
+turbidimetrically.
+This method uses tetradecyltrimethylammonium bromide (TTAB) as
+the detergent in the hemolyzing reagent.
+Sample pretreatment to remove labile HbA1c is not necessary.
+The instrument calculates the %HbA1c from the HbA1c/Hb ratio
+according to a user selected protocol and the percentage of
+HbA1c is displayed as the % HbA1c (DCCT/NGSP).
+
+== M. Performance Characteristics (if/when applicable):
+
+. [.underline]##Analytical performance:##
+
+[loweralpha]
+.. _Precision/Reproducibility:_
++
+Samples consisted of two (2) commercial quality controls
+(BioRad QC) and four (4) venous whole blood patient pools in
+K2-EDTA with target values of 5.0%,
+6.5%, 8.0%,
+and 12.0% HbA1c.
++
+Testing was performed at one site over twenty (20) testing days
+by two (2) operators using three (3) instruments and three (3)
+reagent lots on each instrument.
+One (1) calibration was performed over the duration of the study.
+Each testing day,
+two (2) runs were performed (with a minimum of 2 hours in
+between) each with two replicates for a total of 720 results
+for each sample.
+Results are summarized in the tables below:
++
+[.underline]##*Precision*## **(All Instr**[.underline]##*uments,
+all reagent lots,
+%HbA1c)*##
++
+[cols="<12,^9,^8,<8,<7,^8,<7,^8,<7,^8,<7,^8,<7",width=88%,options=noheader]
+|===
+.2+|Mean %HbA1c 2+|Repeatability 2+^|Between Run 2+|Between Day 2+|Between Lot 2+|Between Instrument 2+|Total
+
+^|SD |CV <|SD |CV ^|SD <|CV ^|SD <|CV ^|SD <|CV ^|SD <|CV
+
+|Human1, 5.3% |0.05 |0.9 |0.04 |0.7 |0.01 |0.1 |0.07 |1.4 |0.09 |1.6 |0.13 |2.4
+
+|Human2, 6.4% |0.05 |0.7 |0.03 |0.5 |0.03 |0.4 |0.09 |1.4 |0.00 |0.0 |0.11 |1.7
+
+|Human3, 7.8% |0.06 |0.8 |0.04 |0.5 |0.03 |0.3 |0.10 |1.3 |0.00 |0.0 |0.13 |1.6
+|===
++
+[cols="<12,^9,^8,<7,<7,<8,<7,<8,<5,<10,<7,<8,<6",width=88%,options=noheader]
+|===
+.2+|Mean %HbA1c 2+|Repeatability 2+|Between Run 2+^|Between Day 2+|Between Lot 2+|Between Instrument 2+^|Total
+
+^|SD <|CV <|SD |CV |SD |CV |SD |CV |SD |CV |SD |CV
+
+|Human4, 11.9% |0.09 |0.8 |0.05 |0.0 |0.05 |0.0 |0.06 |0.0 |0.18 |0.3 |0.22 |1.8
+
+|QC 1, 5.2% |0.05 |1.0 |0.04 |0.8 |0.02 |0.4 |0.03 |0.5 |0.11 |2.1 |0.13 |2.6
+
+|QC 2, 9.5% |0.08 |0.8 |0.06 |0.7 |0.03 |0.3 |0.12 |1.2 |0.03 |0.3 |0.16 |1.7
+|===
++
+*Precision (Instrument 1,
+all reagent lots,
+%HbA1c)*
++
+[cols="<21,<2,<6,<2,<6,<1,<1,<5,<1,<1,<5,<2,<5,<1,<1,<4,<3,<5,<1,<1,<4,<1,<1,<5,<1,<1,<7,<1",width=89%,options=noheader]
+|===
+.2+|Mean %HbA1c 5+|Repeatability | 4+|Between Run | 4+|Between Day | 4+|Between Lot | 6+|Total
+
+| |SD | |CV | | |SD | | |CV | |SD | | |CV | |SD | | |CV | | |SD | | |CV |
+
+|Human1, 5.4% 2+|0.05 3+|0.9 3+|0.04 2+|0.7 3+|0.02 3+|0.3 2+|0.11 3+|2.1 3+|0.13 3+|2.4
+
+|Human2, 6.5% 2+|0.05 3+|0.8 3+|0.04 2+|0.6 3+|0.02 3+|0.3 2+|0.07 3+|1.1 3+|0.10 3+|1.5
+
+|Human3, 8.0% 2+|0.06 3+|0.8 3+|0.05 2+|0.7 3+|0.01 3+|0.2 2+|0.01 3+|0.2 3+|0.08 3+|1.0
+
+|Human4, 11.9% 2+|0.10 3+|0.8 3+|0.04 2+|0.4 3+|0.04 3+|0.3 2+|0.24 3+|2.0 3+|0.27 3+|2.3
+
+|QC 1, 5.3% 2+|0.06 3+|1.1 3+|0.06 2+|1.2 3+|0.01 3+|0.1 2+|0.12 3+|2.3 3+|0.15 3+|2.8
+
+|QC 2, 9.6% 2+|0.07 3+|0.8 3+|0.05 2+|0.5 3+|0.03 3+|0.4 2+|0.00 3+|0.0 3+|0.09 3+|1.0
+|===
++
+**Precision (Inst**[.underline]##*rument 2,
+all reagent*## *lots,
+%HbA1c)*
++
+[cols="<23,<1,<5,<3,<1,<7,<1,<2,<4,<1,<2,<3,<2,<2,<4,<1,<2,<5,<6,<1,<2,<3,<1,<2,<4,<1,<2,<4,<1",width=87%,options=noheader]
+|===
+.2+|Mean %HbA1c 6+|Repeatability | 4+|Between Run | | 4+|Between Day 4+|Between Lot | 6+|Total
+
+| |SD | | |CV | |S |D | | |CV | | |SD | | |CV |SD | | |CV | | |SD | | |CV |
+
+|Human1, 5.4% 3+|0.05 3+|0.9 3+|0.04 3+|0.7 3+|0.00 2+|0.0 2+|0.07 3+|1.3 3+|0.09 3+|1.7
+
+|Human2, 6.4% 3+|0.04 3+|0.7 3+|0.03 3+|0.5 3+|0.04 2+|0.6 2+|0.03 3+|0.4 3+|0.07 3+|1.1
+
+|Human3, 7.8% 3+|0.06 3+|0.7 3+|0.04 3+|0.6 3+|0.04 2+|0.5 2+|0.05 3+|0.6 3+|0.09 3+|1.2
+
+|Human4, 11.9% 3+|0.09 3+|0.7 3+|0.07 3+|0.6 3+|0.07 2+|0.6 2+|0.16 3+|1.3 3+|0.21 3+|1.8
+
+|QC 1, 5.2% 3+|0.04 3+|0.8 3+|0.02 3+|0.4 3+|0.03 2+|0.6 2+|0.08 3+|1.6 3+|0.10 3+|1.9
+
+|QC 2, 9.5% 3+|0.08 3+|0.8 3+|0.07 3+|0.7 3+|0.04 2+|0.4 2+|0.03 3+|0.3 3+|0.12 3+|1.2
+|===
++
+*Precision (Instrument 3,
+all* [.underline]##*reagent lots,
+%HbA1c)*##
++
+[cols="<21,<6,<2,<6,<1,<2,<1,<1,<2,<1,<1,<5,<3,<2,<4,<1,<1,<5,<3,<5,<1,<1,<5,<1,<2,<4,<1,<2,<5,<1",width=89%,options=noheader]
+|===
+.2+|Mean %HbA1c 6+|Repeatability | 5+|Between Run | 5+|Between Day 5+|Between Lot | 5+|Total
+
+|SD | |CV | | 3+|SD | | |CV | 2+|SD | | |CV | |SD | | |CV | |S |D | | |CV |
+
+|Human1, 5.3% 2+|0.05 2+|1.0 5+|0.04 3+|0.7 3+|0.00 3+|0.0 2+|0.11 3+|2.1 3+|0.13 3+|2.4
+
+|Human2, 6.4% 2+|0.05 2+|0.8 5+|0.02 3+|0.4 3+|0.02 3+|0.3 2+|0.05 3+|0.8 3+|0.08 3+|1.3
+
+|Human3, 7.8% 2+|0.07 2+|0.9 5+|0.01 3+|0.2 3+|0.03 3+|0.3 2+|0.04 3+|0.5 3+|0.08 3+|1.0
+
+|Human4, 1.9% 2+|0.08 2+|0.7 5+|0.03 3+|0.3 3+|0.04 3+|0.3 2+|0.15 3+|1.3 3+|0.18 3+|1.5
+
+|QC 1, 5.1% 2+|0.05 2+|1.0 5+|0.04 3+|0.7 3+|0.02 3+|0.4 2+|0.12 3+|2.4 3+|0.14 3+|2.7
+
+|QC 2, 9.4% 2+|0.09 2+|0.9 5+|0.07 3+|0.7 3+|0.02 3+|0.2 2+|0.03 3+|0.3 3+|0.12 3+|1.2
+|===
+
+.. _Linearity/assay reportable range:_
++
+Linearity testing was conducted in accordance with CLSI EP06-A,
+Evaluation of the Linearity of Quantitative Measurement Procedures:
+A Statistical Approach;
+Approved Guideline.
+Nine (9) samples were used with %HbA1c levels that spanned the assay range.
+The sponsor performed first order linear regression.
++
+The following table summarizes the [.underline]##linear
+regression## results.
++
+[cols="^31,^22,^24,<2,<21,<2",width=73%,options=noheader]
+|===
+h|Units h|Slope h|y-intercept | h|Correlation coeffecient |
+
+|NGSP (%HbA1c) |0.9719 |0.3264 3+^|0.9986
+
+|IFCC (mmol/mol) |0.9774 |2.1431 3+^|0.9976
+|===
++
+The linearity results support the claimed reportable measuring
+range of 3.8-14.0 % HbA1c (18 to 130 mmol/mol).
+
+.. _Traceability, Stability, Expected values (controls, calibrators, or methods):_
++
+_Traceability:_
++
+The Hemoglobin A1C assay on the Dimension RxL system is
+certified with the National Glycohemoglobin Standardization
+Program (NGSP).
+See NGSP website for current certification at
+http://www.ngsp.org.
++
+The International Federation of Clinical Chemistry (IFCC) units
+of mmol/mol are calculated using the Master Equation NGSP (%) =
+0.09148 x IFCC (mmol/mol) + 2.152. HbA1c results are provided
+to the customers using two different units:
+NGSP equivalent units (%) and IFCC equivalent units (mmol/mol).
+
+.. _Detection limit:_
++
+Limit of Blank (LoB) and Limit of Detection (LoD) testing was
+conducted in accordance with CLSI EP17-A2,
+Evaluation of Detection Capability for Clinical Laboratory
+Measurement Procedures.
+LoB and LoD were determined for HbA1c (%),
+total hemoglobin (tHb) (g/dL) and HbA1c (g/dL).
++
+LoB testing was performed over three testing days by one
+operator using one instrument and two kit lots.
+One calibration was performed for each kit lot (total of two).
+On each testing day,
+five replicate measurements were taken for each of five blank
+samples for a total of 75 replicates for each kit lot.
++
+LoD testing was performed over three testing days by one
+operator using one instrument and two kit lots.
+One calibration was performed for each kit lot (total of two).
+On each testing day,
+four replicate measurements were taken for each of five (5) low
+level patient samples for a total of 75 total replicates for each kit lot.
++
+Calculations were performed following the classical approach
+described in EP17-A2. LoB was calculated using the
+Nonparametric Option and LoD was calculated using Parametric Analysis.
++
+The detection [.underline]##limits are summarized in## the table below:
++
+[cols="<26,<35,<38",width=65%,options=noheader]
+|===
+| h|Limit of Blank h|Limit of Detection
+
+|tHb |0.0 g/dL |0.5 g/dL
+
+|HbA1c |0.21 g/dL |0.23 g/dL
+
+|% HbA1c |3.6 % |3.7 %
+|===
+
+.. _Analytical specificity:_
+
+[lowerroman]
+... Endogenous interferents
++
+Interference studies were performed to assess endogenous
+substances that could interfere with the Dimension Hemoglobin A1c Assay.
+The interfering substances were evaluated in venous whole blood
+K2 EDTA samples.
+Four replicates for each interferent were tested on the
+Dimension Hemoglobin A1c Assay at each of 2 target HbA1c levels:
+6.5 ± 1% and 8.0 ± 1%.
+The sponsor’s definition of definition of non-significant
+interference is ≤5.0% mean relative deviation between the
+tested and the control samples.
++
+*Concentrations at which no significant*
+[.underline]##*interference (≤5.0%) was*## *observed.*
++
+[cols="<2,<59,<2,<2,<34,<2",width=70%,options=noheader]
+|===
+| h|Endogenous interfering factor | | h|Concentration |
+
+3+|Bilirubin (Conjugated) 3+|66 mg/dL
+
+3+|Bilirubin (Unconjugated) 3+|66 mg/dL
+
+3+|Glucose 3+|2000 mg/dL
+
+3+|Rheumatoid Factor 3+|750 IU/mL
+
+3+|Protein: Total 3+|22 g/dL
+
+3+|Triglycerides 3+|600 mg/dL
+|===
+
+[lowerroman]
+[start=2]
+... Exogenous Interference
++
+Interference studies were performed to assess common or known
+exogenous substances that could interfere with the Dimension
+Hemoglobin A1c Assay.
+The interfering substances were evaluated in venous whole blood
+K2-EDTA samples.
+Four replicates for each interferent were tested on the
+Dimension Hemoglobin A1c Assay at each of 2 target HbA1c levels:
+6.5 ± 1% and 8.0 ± 1%.
+The sponsor’s definition of non-significant interference is
+≤5.0% mean relative deviation between the tested and the
+control samples.
+Results demonstrated that no significant interference was
+observed with the following substances up to the listed
+concentrations:
++
+[cols="^56,<2,^41,<2",width=74%,options=noheader]
+|===
+h|Substance | h|Highest Concentration Tested with no Significant Interference |
+
+|Acetaminophen 3+^|20 mg/dL
+
+|Ampicillin 3+^|100 mg/dL
+
+|Acetylsalicylic acid 3+^|100 mg/dL
+
+|Ascorbic acid 3+^|30 mg/dL
+
+|Calcium dobesilate 3+^|20 mg/dL
+
+|Cefoxin sodium 3+^|250 mg/dL
+
+|Cholesterol 3+^|503 mg/dL
+
+|Cyclosporin 3+^|1.66 mg/dL
+
+|Doxycycline hyclate 3+^|5 mg/dL
+
+|Heparin 3+^|5 U/mL
+
+|Ibuprofen 3+^|50 mg/dL
+
+|Insulin 3+^|593 μU/mL
+
+|Intralipid 3+^|1000 mg/dL
+
+|Levodopa 3+^|2 mg/dL
+
+|Metformin 3+^|4 mg/dL
+
+|Methyldopa 3+^|2 mg/dL
+
+|Metronidazole 3+^|20 mg/dL
+
+|N-acetylcysteine 3+^|166.3 mg/dL
+
+|Phenylbutazone 3+^|40 mg/dL
+
+|Rifampicin 3+^|6 mg/dL
+
+|Rosiglitazone 3+^|0.8mg/dL
+
+|Salicylic acid 3+^|60 mg/dL
+
+|Theophylline 3+^|10 mg/dL
+|===
+
+[lowerroman]
+[start=3]
+... Cross Reactivity with Hemoglobin Derivatives
++
+Testing to evaluate potential interference of hemoglobin
+derivatives on the Dimension Hemoglobin A1c Assay was performed
+according to CLSI EP07-A2,
+Interference Testing in Clinical Chemistry;
+Approved Guideline – Second Edition.
++
+The effect of each hemoglobin derivative was evaluated using a
+paired difference
++
+analysis that compared HbA1c values between control samples
+(Anticoagulated K2-EDTA venous whole blood) and test samples
+(Anticoagulated K2-EDTA venous whole blood spiked with the
+derivative being tested).
+Four replicates were tested for each sample at three HbA1c levels:
+5.0 ± 1.0%,
+6.5 ± 1.0%,
+and 8.0 ± 1.0%.
+The results demonstrate no significant cross reactivity with
+Acetylated Hb up to 50 mg/dL of acetylsalicylic acid,
+Carbamylated Hb up to 10 mmol/L of Cyanate,
+or Labile Hb up to 1500 mg/dL of Glucose.
++
+To verify that HbA1a,
+HbA1b, or HbA0 derivatives did not interfere with assay
++
+performance,
+the sponsor evaluated the assay’s HbA1c recovery of venous
+whole blood K2-EDTA patient samples with known HbA1c,
+HbA1a, HbA1b,
+and HbA0 concentrations.
+The highest concentrations tested with no interference were 2.2,
+1.0, and 84.1% for HbA1a,
+HbA1b, and HbA0,
+respectively.
+The data support the sponsor’s claim that HbA0,
+HbA1a, and HbA1b do not interfere with assay results.
+
+... Hemoglobin Variants
++
+Interference testing to determine the effect of hemoglobin
+variants on the Dimension Hemoglobin A1c Assay was performed in
+accordance with CLSI EP07-A2,
+Interference Testing in Clinical Chemistry;
+Approved Guideline – Second Edition.
++
+Anticoagulated (K2-EDTA) human venous whole blood samples with
+known concentrations of hemoglobin variant were obtained from
+several commercial sources.
+The effect of each hemoglobin variant on assay performance was
+evaluated by analyzing these samples and comparing the %HbA1c
+values obtained by using the candidate assay on the Dimension
+RxL system to comparator %HbA1c values obtained on the Trinity
+Biotech Ultra 2 (HbC,
+HbD, HbE,
+HbS, HbA2),
+Tosoh HLC-723G8 (HbA2,
+HbF), and Bio-Rad Variant II Turbo (HbC).
+Four replicates were tested for each sample.
+Results are shown below:
++
+*Hb Variant Distribution*
++
+[cols="^23,^21,<1,^26,<1,<1,^24,<1",width=79%,options=noheader]
+|===
+h|Hb Variant h|Number of Samples | h|% Concentration of Variant in Sample | | h|%HbA1c Concentration Range |
+
+|HbC |37 3+^|26.1 – 40.0% 3+^|4.4 – 15.7 %
+
+|HbD |20 3+^|24.8 – 38.4% 3+^|5.0 – 13.0%
+
+|HbE |22 3+^|19.7 – 30.4% 3+^|4.7 – 11.0%
+
+|HbS |22 3+^|27.2 – 36.3% 3+^|5.3 – 14.0%
+
+|HbA2 |23 3+^|4.3 – 6.2% 3+^|5.1 – 8.4%
+
+|HbF |20 3+^|4.3 – 29.3% 3+^|4.3 – 10.1%
+|===
++
+*Hb Variant Results*
++
+[cols="^21,<2,^35,<1,<1,^38,<1",width=88%,options=noheader]
+|===
+h|Hb Variant | h|% Bias (Range of % Bias) for ++~++6% HbA1c | | h|% Bias (Range of % Bias) for ++~++8% HbA1c |
+
+|HbC 3+^|-1.0% ++[++-5.0% to 4.9%++]++ 3+^|-0.9% ++[++-4.6% to 4.4%++]++
+
+|HbD 3+^|-2.2% ++[++-4.9% to 4.4%++]++ 3+^|-2.5% ++[++-4.4% to -1.3%++]++
+
+|HbE 3+^|-2.1% ++[++-4.9% to 3.1%++]++ 3+^|-2.5% ++[++-4.3% to -1.0%++]++
+
+|HbS 3+^|-1.3% ++[++-4.7% to 4.9%++]++ 3+^|-2.0% ++[++-4.9% to 3.5%++]++
+
+|HbA2 3+^|0.1% ++[++-4.8% to 3.6%++]++ 3+^|-2.0% ++[++-3.0% to -1.1%++]++
+
+|HbF 6+^|HbF interferes with this assay
+|===
++
+Significant interference was defined by the sponsor as ≥ ±5%
+change in HbA1c value in the presence of the hemoglobin variant
+relative to control.
+The results show there was no significant interference for HbS (≤36.3%),
+HbC (≤40.0%),
+HbD (≤38.4%),
++
+HbE (≤30.4%),
+and HbA2 (≤6.2%) at the concentrations tested in this study.
++
+The labeling contains the following limitation:
++
+_This device has significant negative interference with fetal
+hemoglobin (HbF).
+HbA1c results are invalid for patients with abnormal amounts of
+HbF including those with known Hereditary Persistence of Fetal Hemoglobin._
+
+.. _Assau cut-off:_
++
+Not applicable
+
+[start=2]
+. [.underline]##Comparison studies:##
+
+[loweralpha]
+.. _Method comparison with predicate device:_
++
+Method comparison testing was performed in accordance with CLSI EP09-A3,
+Measurement Procedure Comparison and Bias Estimation Using
+Patient Samples;
+Approved Guideline – Third Edition. 147 human venous K2-EDTA
+whole blood samples with values spanning the assay range (4.5
+to 12.6%) were tested.
+The candidate device results were compared to those obtained
+from testing at a NGSP secondary reference laboratory on the
+Tosoh G8 method.
+The distribution of samples spanning the measuring interval
+were as follows:
++
+*Distribution of Samples*
++
+[cols="<1,^28,<1,^35,^34",width=88%,options=noheader]
+|===
+| h|Range of Results (%HbA1c) | h|Percentage of Samples h|Number of Samples
+
+3+^|++<++5 |4.8% |7
+
+3+^|5 – 6 |12.2 |18
+
+3+^|6 – 6.5 |20.4 |30
+
+3+^|6.5 – 7 |21.8 |32
+
+3+^|7 – 8 |14.3 |21
+
+3+^|8 – 9 |8.2 |12
+
+3+^|++>++9 |18.4 |27
+
+3+^|Total |100% |147
+|===
++
+Deming and Passing-Bablok regression analysis was performed for
+the candidate system results versus the NGSP assigned
+comparator value.
+A summary is provided below:
++
+N=147, sample range 4.8 – 13.2% HbA1c and 25.7 – 120.8 mmol/mol.
++
+*Method Comparison* [.underline]##*Regression*##
++
+[cols="^12,^16,^13,^14,^14,^14,<1,^15,<1",width=89%,options=noheader]
+|===
+h|Units h|Regression h|Slope h|95 % CI h|y-intercept h|95 % CI | h|Pearson correlation coefficient (r) |
+
+.2+|NGSP |Passing-Bablok |0.983 |++[++0.966; 1.001++]++ |0.030 |++[++-0.095; 0.144++]++ 3.2+^|0.996
+
+|Deming |0.978 |++[++0.957; 1.000++]++ |0.052 |++[++-0.094; 0.198++]++
+
+.2+|IFCC |Passing-Bablok |0.973 |++[++0.955; 0.992++]++ |0.437 |++[++-0.474; 1.450++]++ 3.2+^|0.996
+
+|Deming |0.970 |++[++0.948; 0.992++]++ |0.532 |++[++-0.603; 1.666++]++
+|===
++
+*Scatter plot with Passing-Bablok*
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
++
+image::dex/k173909/k173909-510k-decision-summary-image-01.png["Picture on page 12",width=488]
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
++
+image::dex/k173909/k173909-510k-decision-summary-image-02.png["Picture on page 12",width=489]
++
+*Scatter plot with Deming*
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
++
+image::dex/k173909/k173909-510k-decision-summary-image-03.png["Picture on page 13",width=499]
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
++
+image::dex/k173909/k173909-510k-decision-summary-image-04.png["Picture on page 13",width=501]
+
+[lowerroman]
+... Bias Estimation Table
++
+*Bias Estimation Table,
+Passing-Bablok*
++
+[cols="<2,<20,<2,<2,^32,<2,<2,^34,<2",width=50%,options=noheader]
+|===
+| h|%HbA1c | | h|Bias | | h|% Bias |
+
+3+^|5.00 3+^|-0.05 3+^|-1.10
+
+3+^|6.50 3+^|-0.08 3+^|-1.24
+
+3+^|8.00 3+^|-0.11 3+^|-1.33
+
+3+^|12.00 3+^|-0.17 3+^|-1.45
+|===
++
+*Bias Estimation Table,
+Deming*
++
+[cols="<2,<21,<5,^32,<2,<2,^34,<2",width=50%,options=noheader]
+|===
+| h|%HbA1c | h|Bias | | h|% Bias |
+
+3+^|5.00 2+|-0.06 3+^|-1.16
+
+3+^|6.50 2+|-0.09 3+^|-1.40
+
+3+^|8.00 2+|-0.12 3+^|-1.55
+
+3+^|12.00 2+|-0.21 3+^|-1.77
+|===
+
+... Total Error Calculation and Estimation Table
++
+The bias estimation values determined in the method comparison
+study and precision estimates determined in the precision study
+were used to determine the total error at each of the levels
+listed in the tables below.
+Total error was calculated by the following equation:
++
+%TE = |%Bias| {plus} (1.96 x %CV) x (1 {plus} %Bias/100)
++
+*Total Error* [.underline]##*Summary,
+Passing-Bablok*##
++
+[cols="<2,<18,<3,^20,<2,<2,^24,<2,<2,^26",width=69%,options=noheader]
+|===
+| h|%HbA1c | h|% Bias | | h|% CV | | h|% TE
+
+2+^|5.0 3+^|-1.10 3+^|2.4 2+^|5.8
+
+2+^|6.5 3+^|-1.24 3+^|1.7 2+^|4.5
+
+2+^|8.0 3+^|-1.33 3+^|1.6 2+^|4.4
+
+2+^|12.0 3+^|-1.45 3+^|1.8 2+^|4.9
+|===
++
+*Total Error Summary,
+Deming*
++
+[cols="<2,<18,<3,^20,<2,<2,^24,<2,<2,^26",width=69%,options=noheader]
+|===
+| h|%HbA1c | h|% Bias | | h|% CV | | h|% TE
+
+2+^|5.0 3+^|-1.16 3+^|2.4 2+^|5.8
+
+2+^|6.5 3+^|-1.40 3+^|1.7 2+^|4.7
+
+2+^|8.0 3+^|-1.55 3+^|1.6 2+^|4.6
+
+2+^|12.0 3+^|-1.77 3+^|1.8 2+^|5.2
+|===
+
+.. _Matrix comparison:_
++
+Matrix comparison testing was conducted to demonstrate
+equivalence between five different anticoagulants using 79
+matched sets of whole human blood collected in all five
+anticoagulant tubes containing K2 EDTA,
+K3 EDTA, Na Fluoride/Na2 EDTA,
+Lithium Heparin,
+and Na Fluride/K-Oxalate.
+Regression analysis was used to analyze the measured values
+with K2-EDTA values as the comparator.
+Pearson correlation coefficient between K2-EDTA compared to the
+five other anticoagulants was 0.999 for each pair.
++
+*Deming Regression Analysis*
++
+[cols="<1,<18,<2,<1,<18,<1,<1,^16,<1,<1,<18,^19,<1",width=91%,options=noheader]
+|===
+| h|Anticoagulant | | h|Comparator | | h|N | | h|Slope h|y-intercept |
+
+3+^|K3 EDTA 3+^|K2 EDTA 3+^|79 2+^|0.997 2+|0.011
+
+3+^|Na Fluoride/Na2 EDTA 3+^|K2 EDTA 3+^|79 2+^|1.003 2+|-0.033
+|===
++
+[cols="<1,<19,<1,<1,<18,<1,<1,^16,<1,<1,^17,<1,<1,^18,<1",width=91%,options=noheader]
+|===
+| h|Anticoagulant | | h|Comparator | | h|N | | h|Slope | | h|y-intercept |
+
+3+|Lithium Heparin 3+^|K2 EDTA 3+^|79 3+^|1.008 3+^|-0.042
+
+3+^|Na Fluoride/K-Oxalate 3+^|K2 EDTA 3+^|79 3+^|1.007 3+^|-0.018
+|===
++
+*Passing-Bablok Regression Analysis*
++
+[cols="<1,<19,<1,<1,<18,<1,<1,^16,<1,<1,^17,<1,<1,^18,<1",width=91%,options=noheader]
+|===
+| h|Anticoagulant | | h|Comparator | | h|N | | h|Slope | | h|y-intercept |
+
+3+^|K3 EDTA 3+^|K2 EDTA 3+^|79 3+^|0.994 3+^|0.030
+
+3+^|Na Fluoride/Na2 EDTA 3+^|K2 EDTA 3+^|79 3+^|0.997 3+^|0.006
+
+3+|Lithium Heparin 3+^|K2 EDTA 3+^|79 3+^|1.006 3+^|-0.038
+
+3+^|Na Fluoride/K-Oxalate 3+^|K2 EDTA 3+^|79 3+^|1.010 3+^|-0.037
+|===
++
+These results support the use of the Dimension Hemoglobin A1c
+Assay with samples collected in K2-EDTA,
+K3-EDTA, Na Fluoride/Na2-EDTA,
+Na Fluoride/K-Oxalate or Lithium Heparin tubes.
+
+[start=3]
+.. [.underline]##Clinical studies:##
+
+[loweralpha]
+... _Clinical Sensitivity:_
++
+Not applicable
+
+... _Clinical specificity_*_:_*
++
+Not applicable
+
+... _Other clinical supportive data (when a. and b. are not applicable):_
++
+Not applicable
+
+.. [.underline]##Clinical cut-off##[.underline]##*:*##
++
+Not applicable
+
+.. [.underline]##Expected values/Reference range:##
++
+The reference interval was taken from the American Diabetes Association,
+Diagnosis and Classification of Diabetes Mellitus. _Diabetes Care_ 2017;
+40 (Supplement 1):
+S11-S24.7
++
+[cols="^46,<2,^20,<2,<2,^25,<2",width=56%,options=noheader]
+|===
+|Suggested Diagnosis | |HbA1c (%) | | |HbA1c (mmol/mol) |
+
+|Diabetic 3+^|≥ 6.5 3+^|≥ 48
+
+|Prediabetic 3+^|5.7-6.4 3+^|39-47
+
+|Normal 3+^|++<++5.7 3+^|++<++39
+|===
+
+== N. Proposed Labeling:
+
+The labeling is sufficient and it satisfies the requirements of
+21 CFR Parts 801 and 809,
+as applicable,
+and the special controls for this device type under 21 CFR 862.1373.
+
+== O. Conclusion:
+
+The submitted information in this premarket notification is
+complete and supports a substantial equivalence decision.

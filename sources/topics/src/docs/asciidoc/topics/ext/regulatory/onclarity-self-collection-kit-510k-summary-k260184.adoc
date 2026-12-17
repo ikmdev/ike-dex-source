@@ -1,0 +1,1058 @@
+// ext-fda-k260184-510k-summary
+// Topic: Onclarity Self-Collection Kit 510(k) Summary K260184
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k260184-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K260184, clearance letter, Onclarity Self-Collection Kit, Viper LT, COR, SEP, Teal Wand, DEN240045, indications for use, prescription use, BD Integrated Diagnostic Solutions, HPV, self-collection, Becton Dickinson
+:topic-summary: Reproduces the FDA clearance letter (April 2, 2026), the Indications for Use form (Form FDA 3881) and the applicant's 510(k) Summary (preparation date printed 1/21/2025) for K260184, the Onclarity Self-Collection Kit of Becton, Dickinson and Company (product code SEP; prescription use), with its predicate comparison and performance studies.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 17-page PDF (FDA clearance letter, pages 1 to 3; Form FDA 3881 Indications for Use, page 4; the applicant's 510(k) Summary, pages 5 to 17, printed 'Page 1 of 13' to 'Page 13 of 13') is reproduced. Whole-document handling is a project decision; the standard default for external sources is decomposition. Not a DeX record: the decision document is the separate topic dex-k260184. Source PDF SHA-256 9a89247e3285bd47c6473c58890b60f087c2de47c22d4df66d2de3e9a907ae15 (file date December 15, 2026; not a scan, the text layer is real text). The PDF asserts no copyright, trademark-ownership or license terms and no reuse terms are stated; the product names carry only trademark marks (Onclarity, Viper, COR). The PDF carries no URL; the URL is the source tracker's download address and was not opened. The PDF's metadata names no author or title (producer: iText, DHHS/FDA, creation date April 3, 2026, not printed). Dates: the summary prints 'Summary Preparation Date: 1/21/2025' while the FDA letter gives the submission as 'Dated: January 21, 2026' and 'Received: January 21, 2026' (letter dated April 2, 2026); the difference of one year is reported here and was not corrected; the citation gives the preparation date as printed. The device is the Onclarity Self-Collection Kit in two configurations (Viper LT, manual workflow, and COR, automated workflow); the summary covers both, GUDID record 00382904454456 is the Viper LT kit. By decision the text was corrected by hand after conversion in three places, so the hand changes below are not reproducible by re-running the converter: (1) Table 1 'Comparison to Predicate Device' (pages 8 and 9, converter output lines 209 to 247): the end of the 'Kit Content' row, which continues on page 9, was merged into its row (the Viper LT column gains the bullet 'Return shipping instructions (provided by laboratory)'; the COR column gains the lines '1 Biohazard bag (with a label attached for recording collection date and patient information)' and the same bullet), and the repeated header row and the empty-first-cell continuation row that the converter had made of it were dropped; (2) in the header rows of the clinical-study table (lines 429 and 443, page 13) the signs '<CIN1' and '>CIN2' were written '≤CIN1' and '≥CIN2', as the page prints them with underlined signs (four one-character changes); (3) the converter's file-level title line and its ':figure-caption!:' and ':table-caption!:' attributes were removed as the standards require. No other word changed. Converter issues left as converted by decision, found in a test of the experimental converter fixes (converter output lines, PDF pages in brackets): wrapped body text is joined into one paragraph in every place checked; of the 7 [.text-center] blocks 6 are right (the form's three centred lines with its two ' +' breaks, the centred PRA quotation and 'Page 1 of 1' on page 4, the footnote under the table on page 12, and the table titles on page 16) and 1 is wrong: 'Sincerely,' (line 40, page 3), which is left-aligned at the signature indent on the page; both ' +' hard breaks (the form lines on page 4) are right (0 of 2 wrong); no [start=N] markers occur; the two numbered items '1)' and '2)' on page 14 are right. Letter, page 1: the addressee block (line 11), the 'Re:' block (line 13) and the 'Submitted by' and 'Contact' blocks on page 5 (lines 105 and 109) are each one paragraph; the page-1 footer address with 'Doc ID# 04017.08.04' (printed with spaced digits, line 21) and the running headers 'K260184 - Joseph Basore Page 2' and 'Page 3' (lines 23 and 35, the second inside a sentence that continues at line 37) stay in the text; page 3: the typed signature 'HIMANI BISHT -S' reads 'HIMA HT -S' (line 42, the picture's alt text says 'NI BIS'), 'Sincerely,' is centred, and the six-line signatory block is one paragraph (line 48); page 4 (Form FDA 3881): the marked box 'Prescription Use' and the empty box 'Over-The-Counter Use' are not in the converted text (line 72), and the five-line PRA address is one paragraph (line 81); page 16: '(261 /314)' has a space that the page does not (line 619); the repeated page-furniture lines 'Page n of 13' stay in the text. The automated fidelity check reports 99.9% content recall and 99.8% in-order recall, 9 of 13 column checks wrong (tables with spanning header cells), 12 pictures in the PDF against 10 in the AsciiDoc, 10 links in the PDF against 9, and 3 data findings (the two underlined comparators of change 2 and the '261/314' space) and one information item (the bullet glyphs of the symbol font on page 8). Ten pictures (the FDA logo, the signature stamp, the three figures of page 7 and the five kit pictures of page 9) were moved to images/ext/onclarity-self-collection-kit-510k-summary-k260184/. Eight index terms.
+:topic-related: gudid-00382904454456, dex-k260184
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Becton, Dickinson and Company (BD Integrated Diagnostic Solutions). 510(k) Summary, clearance letter and Indications for Use: K260184, Onclarity Self-Collection Kit. 510(k) Summary Preparation Date 1/21/2025 (as printed; the FDA letter gives the submission as dated and received January 21, 2026); FDA letter dated April 2, 2026 (FDA Doc ID# 04017.08.04); Form FDA 3881 (6/20); 17 PDF pages. Accessed December 15, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260184.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k260184-510k-summary]]
+= Onclarity Self-Collection Kit 510(k) Summary K260184
+
+indexterm:[510(k) number, K260184]
+indexterm:[clearance letter, FDA substantial equivalence]
+indexterm:[Onclarity Self-Collection Kit]
+indexterm:[FDA product code SEP]
+indexterm:[predicate device, Teal Wand DEN240045]
+indexterm:[indications for use, prescription use]
+indexterm:[applicant, BD Integrated Diagnostic Solutions]
+indexterm:[BD Onclarity HPV Assay]
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/onclarity-self-collection-kit-510k-summary-k260184/k260184-510k-summary-image-01.jpg["Picture on page 1",width=256]
+
+April 2, 2026
+
+Becton, Dickinson and Company Joseph Basore Sr. Staff Regulatory
+Affairs Specialist 7 Loveton Circle Sparks,
+Maryland 21152
+
+Re: K260184 Trade/Device Name:
+Onclarity Self-Collection Kit Regulation Number:
+21 CFR 866.2920 Regulation Name:
+Device for home collection and transportation of clinical
+specimens by lay users for infectious disease testing
+Regulatory Class:
+Class II Product Code:
+SEP Dated:
+January 21,
+2026 Received:
+January 21,
+2026
+
+Dear Joseph Basore:
+
+We have reviewed your section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (the Act) that do not require approval of a
+premarket approval application (PMA).
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+Although this letter refers to your product as a device,
+please be aware that some cleared products may instead be
+combination products.
+The 510(k) Premarket Notification Database available at
+link:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm[{empty}https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm]
+identifies combination product submissions.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+Please note:
+CDRH does not evaluate information related to contract
+liability warranties.
+We remind you,
+however, that device labeling must be truthful and not misleading.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to additional controls.
+Existing major regulations affecting your device can be found
+in the Code of Federal Regulations,
+Title 21, Parts 800 to 898. In addition,
+FDA may publish further announcements concerning your device in
+the Federal Register.
+
+U.S. Food & Drug Administration 10903 New Hampshire Avenue D o
+c I D ++#++ 0 4 0 17 . 0 8 . 04 Silver Spring,
+MD 20993 link:http://www.fda.gov/[{empty}www.fda.gov]
+
+K260184 - Joseph Basore Page 2
+
+Additional information about changes that may require a new
+premarket notification are provided in the FDA guidance
+documents entitled "Deciding When to Submit a 510(k) for a
+Change to an Existing Device"
+link:https://www.fda.gov/media/99812/download[{empty}(https://www.fda.gov/media/99812/download)]
+and "Deciding When to Submit a 510(k) for a Software Change to
+an Existing Device"
+link:https://www.fda.gov/media/99785/download[{empty}(https://www.fda.gov/media/99785/download)].
+
+Your device is also subject to,
+among other requirements,
+the Quality Management System Regulation (QMSR) (21 CFR Part 820),
+which includes,
+but is not limited to,
+ISO 13485 clause 7.3 (Design controls),
+ISO 13485 clause 8.3 (Nonconforming product),
+and ISO 13485 clause 8.5 (Corrective and preventative action).
+Please note that regardless of whether a change requires
+premarket review,
+the QMSR requires device manufacturers to review and approve
+changes to device design and production and process controls
+(ISO 13485 clause 7.3 and 21 CFR 820.70) and document changes
+and approvals in the device master record (21 CFR 820.181).
+
+Please be advised that FDA's issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies.
+You must comply with all the Act's requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Part 801 and Part 809);
+medical device reporting (reporting of medical device-related
+adverse events) (21 CFR Part 803) for devices or postmarketing
+safety reporting (21 CFR Part 4,
+Subpart B) for combination products (see
+link:https://www.fda.gov/combination-products/guidance-regulatory-information/postmarketing-safety-reporting-combination-products[{empty}https://www.fda.gov/combination-products/guidance-regulatory-information/postmarketing-safety-reporting-combination-products)];
+good manufacturing practice requirements as set forth in the
+Quality Management System Regulation (QMSR) (21 CFR Part 820)
+for devices or current good manufacturing practices (21 CFR Part 4,
+Subpart A) for combination products;
+and, if applicable,
+the electronic product radiation control provisions (Sections
+531-542 of the Act);
+21 CFR Parts 1000-1050.
+
+All medical devices,
+including Class I and unclassified devices and combination
+product device constituent parts are required to be in
+compliance with the final Unique Device Identification System
+rule ("UDI Rule").
+The UDI Rule requires,
+among other things,
+that a device bear a unique device identifier (UDI) on its
+label and package (21 CFR 801.20(a)) unless an exception or
+alternative applies (21 CFR 801.20(b)) and that the dates on
+the device label be formatted in accordance with 21 CFR 801.18.
+The UDI Rule (21 CFR 830.300(a) and 830.320(b)) also requires
+that certain information be submitted to the Global Unique
+Device Identification Database (GUDID) (21 CFR Part 830 Subpart E).
+For additional information on these requirements,
+please see the UDI System webpage at
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/unique-device-identification-system-udi-system[{empty}https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/unique-device-identification-system-udi-system.]
+
+Also, please note the regulation entitled,
+"Misbranding by reference to premarket notification" (21 CFR 807.97).
+For questions regarding the reporting of adverse events under
+the MDR regulation (21 CFR Part 803),
+please go to
+link:https://www.fda.gov/medical-devices/medical-device-safety/medical-device-reporting-mdr-how-report-medical-device-problems[{empty}https://www.fda.gov/medical-devices/medical-device-safety/medical-device-reporting-mdr-how-report-medical-device-problems.]
+
+For comprehensive regulatory information about medical devices
+and radiation-emitting products,
+including information about labeling regulations,
+please see Device Advice
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance)]
+and CDRH Learn
+link:https://www.fda.gov/training-and-continuing-education/cdrh-learn[{empty}(https://www.fda.gov/training-and-continuing-education/cdrh-learn)].
+Additionally,
+you may contact the Division of Industry and Consumer Education
+(DICE) to ask a question about a specific regulatory topic.
+See K260184 - Joseph Basore Page 3
+
+the DICE website
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice)]
+for more information or contact DICE by email
+mailto:%20DICE@fda.hhs.gov[{empty}(DICE@fda.hhs.gov)] or phone
+(1-800-638-2041 or 301-796-7100).
+
+[.text-center]
+Sincerely,
+
+HIMA HT -S
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/onclarity-self-collection-kit-510k-summary-k260184/k260184-510k-summary-image-02.png["Picture on page 3. Text in the picture: NI BIS",width=119]
+
+Himani Bisht Branch Chief Division of Microbiology Devices
+OHT7: Office of In Vitro Diagnostics Office of Product
+Evaluation and Quality Center for Devices and Radiological Health
+
+Enclosure
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES Form Approved:
+OMB No. 0910-0120 Food and Drug Administration Expiration Date:
+06/30/2023
+
+== Indications for Use
+
+_See PRA Statement below._
+
+510(k) Number _(if known)_
+
+K260184
+
+Device Name
+
+Onclarity™ Self-Collection Kit
+
+Indications for Use _(Describe)_
+
+The Onclarity™ Self-Collection Kit is intended for the
+self-collection and transport of vaginal specimens for use with
+an FDA approved HPV molecular assay with which the collection
+device has been validated.
+The Onclarity™ Self-Collection Kit contains all of the
+necessary components for the self-collection of a vaginal
+specimen in a home or private setting.
+Specimen can be collected and shipped dry.
+
+Type of Use _(Select one or both,
+as applicable)_
+
+Prescription Use (Part 21 CFR 801 Subpart D) Over-The-Counter
+Use (21 CFR 801 Subpart C)
+
+[.text-center]
+*CONTINUE ON A SEPARATE PAGE IF NEEDED.* +
+This section applies only to requirements of the Paperwork
+Reduction Act of 1995. +
+*++*++DO NOT SEND YOUR COMPLETED FORM TO THE PRA STAFF EMAIL
+ADDRESS BELOW.++*++*
+
+The burden time for this collection of information is estimated
+to average 79 hours per response,
+including the time to review instructions,
+search existing data sources,
+gather and maintain the data needed and complete and review the
+collection of information.
+Send comments regarding this burden estimate or any other
+aspect of this information collection,
+including suggestions for reducing this burden,
+to:
+
+Department of Health and Human Services Food and Drug
+Administration Office of Chief Information Officer Paperwork
+Reduction Act (PRA) Staff _PRAStaff@fda.hhs.gov_
+
+[.text-center]
+_“An agency may not conduct or sponsor,
+and a person is not required to respond to,
+a collection of information unless it displays a currently
+valid OMB number.”_
+
+*FORM FDA 3881 (6/20)*
+
+[.text-center]
+Page 1 of 1
+
+PSC Publishing Services (301) 443-6740 EF
+
+*510(k) Summary*
+
+Onclarity™ Self-Collection Kit
+
+K260184
+
+*Summary Preparation Date:*
+
+1/21/2025
+
+*Submitted by:*
+
+BD Integrated Diagnostic Solutions Becton,
+Dickinson and Company 7 Loveton Circle Sparks,
+MD 21152
+
+*Contact:*
+
+Joseph Basore,
+Ph.D., RAC Senior Staff Regulatory Affairs Specialist Becton Dickinson
+and Company 7 Loveton Circle,
+Sparks, MD 21152 USA Tel:
+616-301-4068 Email:
+Joseph.Basore@bd.com
+
+*Proprietary Names:*
+
+Onclarity™ Self-Collection Kit
+
+*Common Names:*
+
+HPV at Home Self-Collection Kit
+
+[.underline]##*Regulatory Information*##
+
+_Regulation section_:
+21 CFR 866.2920 – Device for home collection and transportation
+of clinical specimens by lay users for infectious disease testing
+
+_Classification_:
+Class II (Special Controls)
+
+_Panel_: Microbiology (83)
+
+_Product Code(s)_:
+SEP
+
+Page 1 of 13
+
+[.underline]##*Predicate Device*##
+
+Teal Wand (DEN240045)
+
+[.underline]##*Device Establishment*##
+
+Registration Number:
+1119779
+
+[.underline]##*Intended Use*##
+
+The Onclarity™ Self-Collection Kit is intended for the
+self-collection and transport of vaginal specimens for use with
+an FDA-approved HPV molecular assay with which the collection
+device has been validated.
+The Onclarity™ Self-Collection Kit contains all of the
+necessary components for the self-collection of a vaginal
+specimen in a home or private setting.
+Specimens can be collected and shipped dry.
+
+*Special Conditions for Use Statement:* For Prescription Use Only
+
+Performance of this device has only been validated with the BD
+Onclarity HPV Assay (P160037/S017 and P160037/S024).
+
+*Special Instrument Requirements:* None
+
+[.underline]##*Device Description*##
+
+The Onclarity Self-Collection Kit is a prescription device that
+is used to collect and transport self-collected vaginal
+specimens from female patients in unsupervised home or similar
+private environments.
+Kits will be shipped to the patient when a valid prescription is obtained.
+Each kit can be used for collection of one vaginal specimen.
+The collected specimen is intended for testing with the BD
+Onclarity HPV assay on the BD Viper LT System or BD COR System
+and has two configurations to support the available collection
+and testing workflows (“Manual Workflow” and “Automated Workflow”).
+
+[.underline]##*Test Principle*##
+
+The Onclarity Self-Collection Kit includes a flocked swab
+consisting of a molded plastic applicator stick (comprised of a
+copolyester shaft).
+The tip of the applicator is coated with short nylon fibers
+arranged in a perpendicular fashion (Figure 1).
+Utilization of the this flocked swab entails the patient
+inserting the swab into the vaginal canal up to the colored
+demarcation line (also referred to as score mark) on the swab.
+The user subsequently turns the swab clockwise or
+counterclockwise for 10-30 seconds to collect the specimen,
+then removes the swab from the vaginal canal.
+For patients using the Onclarity™ Self-Collection Kit - Viper™
+LT (Manual Workflow),
+the user then places the swab back into the plastic sheath
+packaging and mails to a designated laboratory for testing (Figure 2).
+For patients using the Onclarity™ Self-Collection Kit - COR™
+(Automated Workflow),
+the user places the swab into the Onclarity™ Self-Collection
+Tube and breaks the swab at the red breakpoint shown in Figure
+1 and then places the cap on the tube and mails to a designated
+laboratory for testing (Figure 3).
+
+Page 2 of 13
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+[[figure-1]]
+.Figure 1. Swab for Automated Workflow
+image::ext/onclarity-self-collection-kit-510k-summary-k260184/k260184-510k-summary-image-03.png["Picture on page 7",width=500]
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+[[figure-2]]
+.Figure 2. Swab for Manual Workflow
+image::ext/onclarity-self-collection-kit-510k-summary-k260184/k260184-510k-summary-image-04.jpg["Picture on page 7",width=496]
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+[[figure-3]]
+.Figure 3. BD Onclarity HPV Self-Collection Tube for Automated Workflow
+image::ext/onclarity-self-collection-kit-510k-summary-k260184/k260184-510k-summary-image-05.png["Picture on page 7",width=365]
+
+[.underline]##**Substantial Equivalence**##^1^
+
+Table 1 provides the similarities and differences between the
+submitted device and the
+
+legally marketed predicate device.
+
+^1^ The term “substantial equivalence” as used in this 510(k)
+notification is limited to the definition of substantial
+equivalence as found in the Federal Food,
+Drug and Cosmetic Act,
+as amended and as applied under 21 CFR 807,
+Subpart E under which a device can be marketed without
+pre-market approval or reclassification.
+A determination of substantial equivalency under this
+notification is not intended to have any bearing whatsoever on
+the resolution of patent infringement suits or any other patent matters.
+No statements related to,
+or in support of substantial equivalence herein shall be
+construed as an admission against interest under the US Patent
+Laws or their application by the courts.
+
+Page 3 of 13
+
+[[table-1]]
+.Table 1: Comparison to Predicate Device
+[cols="<18,<1,<19,<1,<30,<30",width=100%,options=header]
+|===
+|Item | |Predicate: Teal Wand (DEN240045) | 2+^|Onclarity™ Self-Collection Kit
+
+|Intended Use/Indications for Use Statement
+3+|The Teal Wand is a device for the self-collection of vaginal specimens for the purpose of collecting and transporting specimens for use in an FDA approved HPV molecular assay with which the collection device has been validated.
+
+The Teal Wand can be used at-home or in any private setting. Specimens can be collected, stored, and shipped dry in an empty vial.
+2+|The Onclarity™ Self-Collection Kit is intended for the self-collection and transport of vaginal specimens for use with an FDA approved HPV molecular assay with which the collection device has been validated. The Onclarity™ Self-Collection Kit contains all of the necessary components for the self-collection of a vaginal specimen in a home or private setting. Specimens can be collected and shipped dry.
+
+|Regulation 3+|21 CFR 866.2920 2+^|Same
+
+|Product Code 3+|SEP 2+^|Same
+
+|Collection Type 3+|Vaginal 2+^|Same
+
+|Collection Setting 3+|At Home or Private 2+^|Same
+
+|Prescription Required 3+|Yes 2+^|Same
+
+|Kit Content
+3+a|* Instructions Booklet (2), in English (1) and Spanish (1)
+* Product Information with Warnings, Precautions, and FAQs (1)
+* Teal Wand (1)
+* Empty Vial (with a label attached) (1)
+* Gloves (2)
+* Pen (1)
+* Rigid Safety Bag (1)
+* Return Mailer (with a US Postal Service mailing label attached) (1)
+a|*Onclarity™ Self-Collection Kit*
+
+* *Viper™ LT (Manual Workflow)*
+* A reclosable box (UN 3373 Compliant Shipper to be used for transport of collected specimen to laboratory) containing:
+
+▫ 1 Swab (packaged in plastic sheath. Sheath serves as the container for collected swab)
+
+▫ 1 Instructions for Use (for self-collection)
+
+▫ 1 Biohazard bag (with a label attached for recording collection date and patient information)
+
+* Return shipping instructions (provided by laboratory)
+a|*Onclarity™ Self-Collection Kit*
+
+* *COR™ (Automated Workflow)*
+* A reclosable box (UN 3373 Compliant Shipper to be used for transport of collected specimen to laboratory) containing:
+
+▫ 1 Swab (packaged in a peel pouch)
+
+▫ 1 empty BD Onclarity HPV Self Collection Tube
+
+▫ 1 Instructions for Use (for self-collection)
+
+▫ 1 Biohazard bag (with a label attached for recording collection date and patient information)
+
+* Return shipping instructions (provided by laboratory)
+
+|Kit Image 3+|image:ext/onclarity-self-collection-kit-510k-summary-k260184/k260184-510k-summary-image-06.jpg["Picture on page 9",width=130] |image:ext/onclarity-self-collection-kit-510k-summary-k260184/k260184-510k-summary-image-07.jpg["Picture on page 9",width=143] |image:ext/onclarity-self-collection-kit-510k-summary-k260184/k260184-510k-summary-image-08.jpg["Picture on page 9",width=142]
+
+|Collection Device Image 3+| |image:ext/onclarity-self-collection-kit-510k-summary-k260184/k260184-510k-summary-image-09.png["Picture on page 9",width=187] |image:ext/onclarity-self-collection-kit-510k-summary-k260184/k260184-510k-summary-image-10.jpg["Picture on page 9",width=184]
+
+|Swab Rotations for Sample Collection 3+|10 Rotations 2+^|Rotate for 10-30 seconds
+
+|Specimen Return (by lay user) Timeframe 3+|24 hrs 2+^|Same
+
+|Sample Storage Conditions 3+|59 F to 86 F 2+^|Ambient
+
+|Shipment Type 3+|Dry 2+^|Same
+
+|Shelf-Life 3+|12 months 2+^|36 months
+|===
+
+[.underline]##*Analytical Performance*##
+
+_Specimen Shipping Stability_
+
+A specimen shipping stability study was conducted for a
+duration of 37.8 days to evaluate the stability of dry swab
+specimens for an anticipated 30-day dry storage period.
+The tested 37.8-day period included 10.1 days’ exposure to
+conditions representing extreme cold and hot temperatures from
+collection to the point of receipt at the laboratory,
+and 27.7 days’ dry storage at the laboratory after receipt.
+Additionally,
+following the above dry storage,
+samples were subjected to storage at different in-process steps
+(please refer to the last three rows under “Specimen
+Configuration” in the table below for these steps) to simulate
+possible wait time during testing.
+Positive swab samples were prepared by co-spiking SiHa (HPV 16)
+and Hela (HPV 18) cells at low positive concentrations in the
+negative clinical vaginal matrix and then spiked directly onto swabs.
+Negative swab samples were prepared by spiking the negative
+clinical matrix directly onto swabs.
+Replicates of positive and negative samples were tested at
+baseline as well as at various storage stages.
+Specimens may be stored within the temperatures and timeframes
+defined below (Table 2).
+
+[[table-2]]
+.Table 2: Transport and Storage Conditions for Self-Collected Vaginal Specimen in Plastic Sheath or BD Onclarity™ HPV Self Collection Tube
+[cols="<65,^18,^18",width=100%,options=header]
+|===
+|Specimen Configuration <|Temperature <|Time
+
+|Dry swab in plastic sheath or empty BD Onclarity™ HPV Self Collection Tube, _in transit_ ^a^ |Ambient |7 days
+
+.2+|Dry swab in plastic sheath or empty BD Onclarity™ HPV Self Collection Tube^a^ |2-30 °C |30 days
+
+^|-20°C |30 days
+
+|In BD Onclarity™ HPV Self-Collection Tube or BD Onclarity™ HPV Self Collection Tube filled with diluent (after specimen transfer and prior to pre-warm) |Ambient |3 days
+
+.2+|In BD Onclarity™ HPV Self-Collection Tube or BD Onclarity™ HPV Self Collection Tube filled with diluent, capped post pre-warm (after specimen transfer and sample pre-warm) |2-30 °C |3 days
+
+^|-20°C |3 days
+
+|In BD Onclarity™ HPV Self-Collection Tube or BD Onclarity™ HPV Self Collection Tube filled with diluent, punctured cap post pre-warm (after specimen transfer and sample pre-warm with punctured cap) ^b^ |2-30°C |3 days
+|===
+
+^a^ The date of specimen collection on the biohazard bag should
+be checked upon receipt.
+Specimens must be received by the laboratory within 7 days of
+the specimen collection date.
+Specimens received greater than 7 days from the specimen
+collection date should be rejected,
+and a new specimen should be requested.
+Specimens may be received at any time of day within the 7 days.
+Specimens received within the aforementioned transit duration
+may be tested up to 30 days from the date of collection.
+
+^b^ Punctured caps do not need to be replaced prior to retesting.
+
+_Onclarity Self-Collection Kit Swab Sterility and Shelf-life Stability_
+
+The flocked swab contained in the Onclarity Self-Collection Kit
+is sterilized using Ethylene Oxide (EO).
+Sterility Assurance Level and EO residues level of the tested
+devices meet required specifications.
+Real time aging and shelf-life stability tests,
+including visual inspection,
+seal strength,
+dye penetration,
+microbial barrier,
+and sterility,
+were performed and support a shelf-life stability of 36 months.
+
+_Linearity_
+
+Not applicable.
+
+_Limit of Detection at the Clinical Cutoff (hereafter referred to as LoD)_
+
+The LoD at the clinical cutoff for vaginal specimen are
+presented in the table below.
+HPV positive samples were prepared by using SiHa (HPV16),
+HeLa (HPV18),
+and MS751 (HPV45) cell lines and plasmids for the remaining 11 genotypes.
+Studies were performed on both BD Viper LT and BD COR Systems
+and results are the same between the two systems.
+
+[cols="^28,^21,^21,^31",width=96%,options=noheader]
+|===
+.2+h|Target .2+h|LOD (Cells or Copies/mL)^a^ 2+h|95% Confidence Interval
+
+h|Lower h|Upper
+
+|SiHa (HPV16) |9.7 |7.7 |13.4
+
+|HeLa (HPV18) |51 |46 |56
+
+|MS751 (HPV45) |305 |284 |343
+
+|HPV31 |692 |650 |817
+
+|HPV33 |1,376 |1,272 |1,451
+
+|HPV35 |1,552 |1,317 |1,780
+
+|HPV39 |1,531 |1,419 |1,685
+
+|HPV51 |1,229 |1,155 |1,353
+
+|HPV52 |833 |744 |934
+
+|HPV56 |836 |737 |911
+
+|HPV58 |2,990 |2,656 |7,818
+
+|HPV59 |772 |722 |899
+
+|HPV66 |701 |646 |767
+
+|HPV68 |2,079 |1,995 |2,125
+|===
+
+a&#46; Concentrations are provided in cells/mL (for HPV 16,
+18, and 45) or copies/mL (for 11 other HR HPV genotypes) in the 3.0
+mL sample input tube for BD Onclarity HPV Self Collection Diluent.
+
+_Interfering Substances_
+
+A study was performed to evaluate whether substances commonly
+used by lay users in home settings may interfere with the
+detection of HPV using Onclarity Self-Collection Kit collected samples.
+Both positive and negative contrived samples were tested with
+and without the potential interfering substances.
+The positive samples were prepared by co-spiking SiHa (HPV16),
+HeLa (HPV18),
+and MS751 (HPV45) cell lines at 3xLoD.
+A subset of interfering substances study data was leveraged
+from P160037-S017. Substances tested are described in the
+following table.
+The indicated concentrations represent the tested concentration
+of a substance,
+when assessed with the BD Onclarity HPV Assay,
+that did not result in interference.
+
+[cols="<55,<45",width=92%,options=header]
+|===
+|Potential Interfering Substance |Concentration without Interference
+
+|KY Jelly Personal Lubricant |8% (w/v) ^a^
+
+|VCF Vaginal Contraceptive Film |3% (w/v)
+
+|Nonoxynol-9 Contraceptive Gel, 4% |1% (w/v) ^a^
+
+|Monistat 3 |1.8% (w/v)
+
+|Clotrimazole 7 |10% (w/v)
+
+|Tioconazole Ointment, 6.5% |1% (w/v)
+
+|Clindamycin Vaginal Cream |9% (w/v)
+
+|Summer’s Eve Douche |10% (v/v)
+
+|Zovirax (Acyclovir) Cream |10% (w/v)
+
+|Vandazole Gel (Metronidazole Vaginal Gel, 0.75%) |10% (w/v)
+
+|Summer’s Eve Deodorant |1% (w/v) ^a^
+
+|Replens Moisturizer |2.8% (w/v) ^a^
+
+|Bovine Mucin |7.8% (w/v) ^a^
+
+|Progesterone |20 ng/mL
+
+|Estradiol |1.2 ng/mL
+
+|Whole Blood |1% (v/v) ^a^
+
+|Leukocytes |1x10^6^ cells/mL
+
+|Semen |10% (v/v)
+
+|Estrace, 0.01% |7% (w/v) ^a^
+
+|Crinone, 4% |2% (w/v) ^a^
+
+|Preparation H |6% (w/v) ^a^
+
+|Hand Soap (Softsoap) |0.1% (w/v) ^a^
+
+|Hand Sanitizer (Purell) |7.1% (w/v)
+
+|Lotion (Gold Bond) |1% (w/v) ^a^
+
+|Sunscreen (Wegmans Sport) |1% (w/v) ^a^
+
+|Water |5% (w/v)
+|===
+
+[.text-center]
+^a^ May interfere with the detection of HPV when present at
+higher concentration than what is indicated in the table.
+
+_Assay Cutoff_
+
+Not applicable.
+
+_Traceability_
+
+Not applicable.
+
+_Usability and Comprehension study_
+
+Device usability and user comprehension of the Onclarity
+Self-Collection Kit-COR was assessed in female participants
+aged 25 to 64 years old in a simulated home environment to
+evaluate user’s ability to self-collect a vaginal sample and
+prepare the vaginal sample for mailing according to the
+provided instructions.
+The study involved 60 participants representing a range of
+education levels.
+Usability and comprehension study results demonstrated high
+user comprehension and ability to execute procedural steps
+across the study participants.
+A second usability study was conducted in 58 female
+participants aged at 25 or above to evaluate the users’ ability
+to follow the collection instructions to self-collect vaginal swab at home.
+All participants demonstrated success in completing the at home
+collection tasks.
+Vaginal self-collection procedure has been demonstrated to be
+easy to perform and safe for the users.
+
+[.underline]##*Clinical Performance*##
+
+_Study ++#++1_
+
+A prospective clinical study (LMI-001-A-S01) was conducted to
+provide data supporting the performance of the Onclarity
+Self-Collection Kit for use with the BD Onclarity HPV Assay.
+Vaginal swabs were self-collected in a simulated home
+environment in a U.S. population.
+This study was conducted under the NCI-sponsored Cervical
+Cancer “Last Mile” Initiative “Self-collection for HPV testing
+to Improve Cervical Cancer Prevention” (SHIP) trial.
+A total of 554 subjects,
+from 13 colposcopy clinics across the continental United States
+and Puerto Rico,
+were enrolled in the study from September 2024 through February
+2025. The study enrolled women referred for colposcopy or
+direct cervical excisional procedures (without intermediate
+colposcopy) based on abnormal cervical cancer screening
+conducted within 12 months preceding the referral visit.
+Women who were attending clinic for excisional procedures due
+to prior abnormal biopsy/colposcopy were excluded.
+Out of the 554 enrolled,
+495 subjects were eligible for the study.
+The population of study subjects and their disease outcomes are
+listed in the following table.
+
+[cols="<1,^12,<1,<1,^9,<1,<1,^17,<1,<1,^13,<1,<1,^11,<1,<1,^9,<1,<1,^10,<1",width=98%,options=noheader]
+|===
+3+| 3+| 3+^h|Clinician-collected Cervical (CC) HR-HPV 3+^h|Self-collected Vaginal (SV) HR-HPV 9+^h|Disease Outcomes
+
+| h|Age category (years) | | h|Subjects N (%) | | h|Positive N (%) | | h|Positive N (%) | | h|≤CIN1 N (%) | | h|≥CIN2 N (%) | | |≥*CIN3 N (%)* |
+
+3+h|Total 3+|495 (100.0%) 3+^|311 (100.0%) 3+^|348 (100.0%) 3+^|388 (100.0%) 3+^|95 (100.0%) 3+^|72 (100.0%)
+
+3+h|24-29 3+^|76 (15.4%) 3+^|49 (15.8%) 3+^|55 (15.8%) 3+^|58 (14.9%) 3+^|17 (17.9%) 3+^|10 (13.9%)
+
+3+h|30-39 3+^|182 (36.8%) 3+^|111 (35.7%) 3+^|125 (35.9%) 3+^|139 (35.8%) 3+^|41 (43.2%) 3+^|32 (44.4%)
+
+3+h|40-49 3+^|105 (21.2%) 3+^|65 (20.9%) 3+^|77 (22.1%) 3+^|82 (21.1%) 3+^|18 (18.9%) 3+^|14 (19.4%)
+
+3+h|50-59 3+^|75 (15.2%) 3+^|51 (16.4%) 3+^|57 (16.4%) 3+^|61 (15.7%) 3+^|11 (11.6%) 3+^|10 (13.9%)
+
+3+h|60{plus} 3+^|57 (11.5%) 3+^|35 (11.3%) 3+^|34 (9.8%) 3+^|48 (12.4%) 3+^|8 (8.4%) 3+^|6 (8.3%)
+
+| h|Colposcopy Clinic Locations | | h|Subjects N (%) | | h|Positive N (%) | | h|Positive N (%) | | h|≤CIN1 N (%) | | h|≥CIN2 N (%) | | |≥*CIN3 N (%)* |
+
+3+h|Total 3+|495 (100.0%) 3+^|311 (100.0%) 3+^|348 (100.0%) 3+^|388 (100.0%) 3+^|95 (100.0%) 3+^|72 (100.0%)
+
+3+h|Atlanta, GA 3+^|73 (14.7%) 3+^|33 (10.6%) 3+^|35 (10.1%) 3+^|59 (15.2%) 3+^|13 (13.7%) 3+^|9 (12.5%)
+
+3+h|Chapel Hill, NC 3+^|67 (13.5%) 3+^|46 (14.8%) 3+^|48 (13.8%) 3+^|50 (12.9%) 3+^|16 (16.8%) 3+^|15 (20.8%)
+
+3+h|Pittsburgh, PA 3+^|59 (11.9%) 3+^|32 (10.3%) 3+^|40 (11.5%) 3+^|47 (12.1%) 3+^|9 (9.5%) 3+^|2 (2.8%)
+
+3+h|Cincinnati, OH 3+^|52 (10.5%) 3+^|35 (11.3%) 3+^|46 (13.2%) 3+^|46 (11.9%) 3+^|4 (4.2%) 3+^|4 (5.6%)
+
+3+h|Birmingham, AL 3+^|38 (7.7%) 3+^|30 (9.6%) 3+^|27 (7.8%) 3+^|31 (8.0%) 3+^|7 (7.4%) 3+^|5 (6.9%)
+
+3+h|Bronx, NY 3+^|50 (10.1%) 3+^|25 (8.0%) 3+^|34 (9.8%) 3+^|44 (11.3%) 3+^|6 (6.3%) 3+^|4 (5.6%)
+
+3+h|Oklahoma City, OK 3+^|50 (10.1%) 3+^|39 (12.5%) 3+^|40 (11.5%) 3+^|36 (9.3%) 3+^|14 (14.7%) 3+^|13 (18.1%)
+
+3+h|New Orleans, LA 3+^|26 (5.3%) 3+^|16 (5.1%) 3+^|20 (5.7%) 3+^|19 (4.9%) 3+^|6 (6.3%) 3+^|6 (8.3%)
+
+3+h|Baltimore, MD 3+^|27 (5.5%) 3+^|17 (5.5%) 3+^|19 (5.5%) 3+^|23 (5.9%) 3+^|4 (4.2%) 3+^|3 (4.2%)
+
+3+h|Richmond, VA 3+^|27 (5.5%) 3+^|17 (5.5%) 3+^|19 (5.5%) 3+^|20 (5.2%) 3+^|7 (7.4%) 3+^|4 (5.6%)
+
+3+h|Houston, TX 3+^|18 (3.6%) 3+^|14 (4.5%) 3+^|14 (4.0%) 3+^|8 (2.1%) 3+^|7 (7.4%) 3+^|5 (6.9%)
+
+3+h|San Juan, PR 3+^|6 (1.2%) 3+^|5 (1.6%) 3+^|4 (1.1%) 3+^|3 (0.8%) 3+^|2 (2.1%) 3+^|2 (2.8%)
+
+3+h|Miami, FL 3+^|2 (0.4%) 3+^|2 (0.6%) 3+^|2 (0.6%) 3+^|2 (0.5%) 3+^|0 (0.0%) 3+^|0 (0.0%)
+|===
+
+Once informed consent was obtained,
+each subject provided self-collected vaginal (SV) swab specimen
+followed by a clinician-collected cervical specimen (CC).
+For the SV specimen,
+participants were provided packaged self-collection kits with
+an instruction sheet on how to collect the vaginal specimens.
+No instruction was provided by the study staff.
+After collecting the vaginal swab,
+the subject broke the swab off into the empty BD Onclarity HPV
+Self Collection Tube.
+The clinician collected the cervical specimen using a cervical
+cytobrush/spatula or broom device and transferred the collected
+specimen into 20 mL of PreservCyt liquid-based-cytology (LBC)
+medium (Hologic,
+Inc., Bedford,
+MA, USA).
+The vaginal specimens were transported dry at ambient
+temperature to the laboratory where they were resuspended in
+3mL of BD Onclarity HPV Assay diluent and tested on the BD COR System.
+The CC specimens in PreservCyt solution were shipped to one
+testing laboratory for testing with BD Onclarity HPV Assay.
+The linkage between CC and SV specimens were blinded.
+Cervical disease status was based on standard of care (SOC)
+colposcopy and/or histopathology outcomes as reported by study sites.
+
+The clinical sensitivity,
+clinical specificity and false positive rate in detecting
+precancer/cancer as well as the corresponding ratio between
+vaginal and cervical specimens were calculated.
+In addition,
+the Positive Percent Agreement (PPA) and Negative Percent
+Agreement (NPA) of the BD Onclarity HPV Assay results between
+the two specimen types were calculated.
+The above study endpoints were calculated along with two-sided
+95% confidence intervals (95% CI).
+Of the 495 eligible subjects,
+33 were excluded due to the following reasons:
+
+. 21 subjects were not tested for HPV due to various reasons (CC not collected, specimen collection errors and specimen contamination issues).
+. 12 subjects (eight with SV and four with CC specimens) had invalid HPV test results.
+
+Therefore,
+the PPA and NPA between CC and SV specimen was evaluated based
+on results from 462 subjects.
+For an additional 12 subjects,
+colposcopy was not possible due to clinical reasons or patient factors.
+Therefore,
+these 12 subjects were excluded from the analyses of clinical sensitivity,
+clinical specificity,
+and clinical false positive rate as well as the corresponding
+ratio between vaginal and cervical specimens.
+
+The study results are presented in the following tables.
+
+[cols="^11,<10,<13,<1,<9,^12,^13,^12,^11,<8,<1",width=100%,options=noheader]
+|===
+3.3+h|≥CIN3 | 6+h|CC |
+
+2.2+<h|HPV16 and/or HPV18 .2+h|12 Other HR HPV 2+h|HR HPV Negative .2+<h|Invalid 2.2+<h|Total
+
+<h|HPV DNA Detected h|HPV DNA Undetected
+
+.6+h|SV 2+h|HPV16 and/or HPV18 2+^|19 |0 |0 |0 |0 2+^|19
+
+2+<h|12 Other HR HPV 2+^|0 ^|37 |2 |0 |0 2+|39
+
+.2+<h|HR HPV Negative h|HPV DNA Detected 2+^|0 ^|5 |0 |0 |0 2.2+|7
+
+<h|HPV DNA Undetected 2+^|1 ^|1 ^|0 |0 |0
+
+2+<h|Invalid 2+^|0 ^|3 |0 |0 |0 2+|3
+
+2+<h|Total 2+^|20 ^|46 2+|2 |0 2+|68
+
+11+<|Sensitivity (SV): HR HPV = 89.2% (58/65) (95% CI: 79.4%-94.7%) Sensitivity (CC): HR HPV = 96.9% (63/65) (95% CI: 89.5%-99.2%) Ratio of Sensitivity (SV:CC): HR HPV = 0.921 (89.2%/96.9%); (95% CI: 0.814-1.018)
+|===
+
+[cols="^11,<10,<13,<1,<9,^12,^13,^12,^11,<8,<1",width=100%,options=noheader]
+|===
+3.3+h|≥CIN2 | 6+h|CC |
+
+2.2+<h|HPV16 and/or HPV18 .2+h|12 Other HR HPV 2+h|HR HPV Negative .2+<h|Invalid 2.2+<h|Total
+
+<h|HPV DNA Detected h|HPV DNA Undetected
+
+.6+h|SV 2+h|HPV16 and/or HPV18 2+^|20 |0 |0 |0 |0 2+^|20
+
+2+<h|12 Other HR HPV 2+^|1 ^|49 |2 |0 |0 2+|52
+
+.2+<h|HR HPV Negative h|HPV DNA Detected 2+^|0 ^|6 |1 |2 |0 2.2+|14
+
+<h|HPV DNA Undetected 2+^|1 ^|1 ^|0 |3 |0
+
+2+<h|Invalid 2+^|0 ^|3 |0 |0 |0 2+|3
+
+2+<h|Total 2+^|22 ^|59 2+|8 |0 2+|89
+|===
+
+Sensitivity (SV):
+HR HPV = 83.7% (72/86) (95%CI:
+74.5%-90.0%) Sensitivity (CC):
+HR HPV = 90.7% (78/86) (95%CI:
+82.7%-95.2%) Ratio of Sensitivity (SV:CC):
+HR HPV = 0.923 (83.7%/90.7%);
+(95%CI: 0.832-1.003)
+
+[cols="^11,^17,<1,<12,^16,^16,^14,<12,<1",width=99%,options=noheader]
+|===
+2.2+h|≤CIN1 | 5+h|CC |
+
+2+h|HPV16 and/or HPV18 ^h|12 Other HR HPV ^h|HR HPV Negative h|Invalid 2+h|Total
+
+.5+h|SV h|HPV16 and/or HPV18 2+^|33 |6 |12 |0 2+^|51
+
+h|12 Other HR HPV 2+|2 ^|162 |33 |3 2+|200
+
+h|HR HPV Negative 2+|3 ^|12 |101 |1 2+|117
+
+h|Invalid 2+|0 ^|3 |2 |0 2+|5
+
+h|Total 2+|38 ^|183 |148 |4 2+|373
+
+9+<|Specificity (SV): HR HPV = 31.9% (116/364) (95%CI: 27.3%-36.8%) Specificity (CC): HR HPV = 40.1% (146/364) (95%CI: 35.2%-45.2%) Ratio of Specificity (SV:CC): HR HPV = 0.795 (31.9%/40.1%); (95%CI: 0.702-0.890)
+
+False Positive Rate (FPR) (SV): HR HPV = 68.1% (248/364) (95%CI: 63.2%-72.7%) False Positive Rate (FPR) (CC): HR HPV = 59.9% (218/364) (95%CI: 54.8%-64.8%) Ratio of False Positive Rate (FPR) (SV:CC): HR HPV = 1.138 (68.1%/59.9%); (95%CI: 1.068-1.220)
+|===
+
+[cols="^11,^24,^16,^16,^17,^15",width=99%,options=noheader]
+|===
+2.2+h|Total 4+<h|CC
+
+h|HPV16 and/or HPV18 h|Other 12 HR-HPV h|HR-HPV Negative h|Total
+
+.4+h|SV .2+h|HPV16 and/or HPV18 Other 12 HR-HPV |57 |6 |13 |76
+
+|3 |214 |38 |255
+
+h|HR-HPV Negative |4 |19 |108 |131
+
+h|Total |64 |239 |159 |462
+
+6+<|PPA (HR HPV) = 92.4% (280/303); (95%CI: 88.9%- 94.9%) NPA (HR HPV) = 67.9% (108/159); (95%CI: 60.3%-74.7%)
+|===
+
+The final HPV assay invalid rate for SV is 1.63% (8/490;
+95% CI: 0.83,
+3.19%). The final HPV assay invalid rate for CC is 0.83% (4/480;
+95% CI: 0.32,
+2.12%)
+
+A total of 17 Adverse Device Effects (ADEs) were reported in the study.
+All were mild and all resolved.
+No serious adverse events (SAEs) or unanticipated ADEs (UADEs) were reported.
+
+_Study ++#++2_
+
+A second prospective clinical study was conducted to provide
+data supporting the performance of Onclarity Self-Collection
+Kit for use with the BD Onclarity HPV Assay.
+This study was conducted in a simulated home environment with
+individuals representative of the general cervical cancer
+screening population in the U.S. 406 subjects were enrolled at
+two locations in the eastern and western regions of the U.S. Subjects,
+aged between 25-65 years old,
+who met routine cervical cancer screening guidelines and had no
+previous history of abnormal cervical cancer screening results
+were consented for the study. 5 subjects were excluded due to
+pelvic pain and not meeting the required age range.
+Each participant was provided an individually packaged
+self-collection kit and an instruction sheet on how to collect
+the vaginal specimen.
+No instruction was provided by the study staff.
+After collecting the vaginal swab,
+subjects broke the swab off into the empty BD Onclarity HPV
+Self Collection Tube.
+A clinician then collected a cervical specimen using a cervical
+broom and expressed it in 20 mL of PreservCyt
+liquid-based-cytology (LBC) medium (Hologic,
+Inc., Bedford,
+MA, USA).
+The vaginal specimens were transported dry at ambient
+temperature to the laboratory where they were resuspended in 3
+mL of BD Onclarity HPV Assay diluent and tested on the BD COR System.
+The clinician-collected specimens were shipped to a laboratory
+and tested with BD Onclarity HPV Assay on BD COR System.
+
+The Positive Percent Agreement was 93.1% (95% CI:
+85.8%, 96.8%).
+The Negative Percent Agreement was 83.1% (95% CI:
+78.6%, 86.9%).
+The age distribution of the participants and study results are
+presented in tables below.
+
+The final HPV assay invalid rate for SV and CC is 0%.
+No adverse events were reported in the study.
+
+[.text-center]
+*Age Distribution of Study Participants*
+
+[cols="<2,<40,<2,<2,^50,<2",width=49%,options=noheader]
+|===
+| h|Age category (years) | | h|Subjects N (%) |
+
+3+^h|Total 3+^|401
+
+3+^h|24-29 3+^|19 (4.74%)
+
+3+^h|30-39 3+^|62 (15.46%)
+
+3+^h|40-49 3+^|98 (24.44%)
+
+3+^h|50-59 3+^|141 (35.16%)
+
+3+^h|60{plus} 3+^|81 (20.20%)
+|===
+
+[.text-center]
+*Concordance:
+Cross-Tabulation of CC vs. SV Results and Key Performance Metrics*
+
+// Cell spans were placed by where cells start; compare with the page.
+[cols="^1,<12,<1,<22,<1,<1,<18,<1,<1,<20,<1,<1,<18,<1",width=95%,options=noheader]
+|===
+5+<h|Total | 7+h|CC |
+
+5+<| | ^h|HR HPV Positive | | h|HR HPV Negative | | ^h|Total |
+
+2+h|SV | ^h|HR HPV Positive | | ^|81 | | ^|53 | | ^|134 |
+
+2+<| | ^h|HR HPV Negative | | ^|6 | | ^|261 | | ^|267 |
+
+2+<| | ^h|Total | | ^|87 | | ^|314 | | ^|401 |
+
+<| 13+^|PPA (HR HPV) =93.1% (81/87); 95% CI: 85.8%, 96.8%
+
+<| 13+^|NPA (HR HPV) =83.1% (261 /314); 95% CI: 78.6%, 86.9
+|===
+
+Please refer to P160037-S017 and P160037-S024 for additional
+information on self-collected vaginal specimen testing.
+
+The results from the studies submitted in this premarket
+notification demonstrate that the Onclarity Self-Collection kit
+is substantially equivalent to the predicate device.

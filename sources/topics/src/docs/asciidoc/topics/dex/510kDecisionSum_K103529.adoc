@@ -1,0 +1,442 @@
+// dex-k103529
+// Topic: 510kDecisionSum_K103529
+// Type: reference
+// Status: review
+:topic-id: dex-k103529
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K103529, LIAISON XL Analyzer, LIAISON Anti-HAV, DiaSorin, chemiluminescence immunoassay, product codes LOL, JJF, hepatitis A, analyzer, substantial equivalence
+:topic-summary: Whole-document DeX record of K103529: DiaSorin Inc.'s addition of the LIAISON XL Analyzer for the LIAISON Anti-HAV chemiluminescence immunoassay, with the comparison to the predicate LIAISON Analyzer (K032844/K082050), the five-day precision and method-comparison studies, the system description and the substantial equivalence conclusion.
+:topic-notes: DeX record: whole document, as converted apart from the hand changes listed here, exempt from size bounds per IKE-DEX-INGEST. Classified by its first page: it reads '510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION / DECISION SUMMARY' and 'A. 510(k) Number: K103529', so it passes the 510(k) gate and is a DeX record, not a regulatory memorandum, although the PDF's embedded title is 'REVIEW MEMORANDUM' (the converter used it as its title line, replaced here by the topic title). Lettered sections A to R are level-2 headings as converted. The PDF asserts no copyright, trademark-ownership or license terms, and no reuse terms are stated. It prints no date; the file metadata gives creation and modification January 28, 2011 (Acrobat PDFMaker 8.1 for Word, author CDRH, company FDA/CDRH). It carries no URL: the download tracker lists http://www.accessdata.fda.gov/cdrh_docs/reviews/K103529.pdf and the https form is used here (scheme changed by decision; the address was not opened). Source PDF SHA-256 33a47ebe47b73f19cec4f47583bbfc58d866162f03ff2969ed6721e1bd9e64f8; the file date is December 15, 2026, used as the retrieval date. By decision four changes were made by hand after conversion, and re-running the converter will not reproduce them: (1) the page-5 precision table, a picture in the PDF that the converter read by OCR into three cells holding whole columns of values, was rebuilt as an 8-row, 11-column table from a line-by-line vote of the PDF page by the pilot OCR scripts (RapidOCR, Tesseract and EasyOCR; ocr_vote.py and ocr_charvote.py in the shared notes folder of the ingest session), corrected from the page image where the vote was wrong (Sample #2 mean concentration read 23 and Sample 5 within-run %CV read 24, the page prints 2.3 and 2.4; the headers SD read S0 and 30), with the heading 'Dav Precision Studv' corrected to 'Day Precision Study' and the footnote 'asstay' to 'assay'; the converter's OCR check comments for that table were removed with it; (2) the page-6 method-comparison table was rebuilt from 12 to the 8 columns of the page with the same counts (27, 1, 28; 32, 33; 1, 1, 19, 21; 1, 17, 18; totals 1, 28, 32, 20, 18, 1, 100); (3) section N 'Instrument Name: LIAISON XL Analyzer', which the converter made a list item numbered 14 under section M, was made a level-2 heading like the other lettered sections; (4) the section P heading, which the converter split into a heading and a bold paragraph, was rejoined into one heading and 'Not applicable' left as a paragraph. The converter's comment blocks were removed. Left as converted: the page-1 title block, which is a single bold line; the section M sub-lists with their [loweralpha] and [start=...] markers and the 'Calibration' line centred; the page-3 and page-4 comparison tables with the converter's column spans (the checker reports 12 columns against 4 on page 1 and 9 against 3 on pages 3 and 4); the item 3 numbering '[start=6]' under Quality Control. The automated fidelity check on the converter output reports content recall 99.1% with in-order recall 98.3%, 17 level-1 headings, and the data report lists 52 numeric or identifier tokens as check items, none individually reviewed beyond the two rebuilt tables. Eleven index terms.
+:topic-related: gudid-08056771102148, ext-fda-k103529-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary: K103529, LIAISON Anti-HAV and LIAISON XL Analyzer (Hepatitis A Test, Antibody). Applicant: DiaSorin, Inc. Document K103529, 7 pages; no date printed. Accessed December 15, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K103529.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k103529]]
+= 510kDecisionSum_K103529
+
+indexterm:[510(k) number, K103529]
+indexterm:[LIAISON XL Analyzer]
+indexterm:[LIAISON Anti-HAV assay]
+indexterm:[hepatitis A virus serological assays, 21 CFR 866.3310]
+indexterm:[FDA product codes LOL, JJF]
+indexterm:[chemiluminescence immunoassay (CLIA)]
+indexterm:[predicate device, LIAISON Analyzer K032844/K082050]
+indexterm:[five-day precision study]
+indexterm:[method comparison study]
+indexterm:[Class II device]
+indexterm:[applicant, DiaSorin Inc.]
+
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION DECISION SUMMARY*
+
+== A. 510(k) Number:
+
+K103529
+
+== B. Purpose for Submission:
+
+Addition of new assay instrument,
+the LIAISON XL Analyzer.
+
+== C. Measurand:
+
+Antibodies to Hepatitis A (anti-HAV,
+total)
+
+== D. Type of Test:
+
+Chemiluminescence Immunoassay
+
+== E. Applicant:
+
+DiaSorin, Inc.
+
+1951 Northwestern Ave.
+
+Stillwater,
+MN 55082
+
+== F. Proprietary and Established Names:
+
+LIAISON^®^ Anti-HAV,
+Hepatitis A Test (Antibody)
+
+== G. Regulatory Information:
+
+[cols="<1,<23,<1,<1,<23,<1,<1,<23,<1,<1,<23,<1",width=95%,options=noheader]
+|===
+| h|Product Code | | h|Classification | | h|Regulation Section | | h|Panel |
+
+3+|LOL 3+|Class II 3+|21 CFR 866.3310 3+|Microbiology (83)
+
+3+|JJF 3+|Class I 3+|21 CFR 862.2170 3+|Chemistry (75)
+|===
+
+== H. Intended Use:
+
+. [.underline]##Intended use(s):##
++
+The LIAISON^®^ Anti-HAV assay is an _in vitro_ chemiluminescent
+immunoassay intended for the qualitative detection of total
+antibodies to hepatitis A (anti-HAV) in human serum and sodium
+heparin plasma samples using the LIAISON^®^ Analyzer family.
+The assay is indicated as an aid in the laboratory diagnosis of
+current or previous HAV infections in conjunction with other
+serological and clinical information and to determine the
+presence of an antibody response to HAV in vaccine recipients.
++
+This assay is not intended for screening blood or solid or soft tissue donors.
+Assay performance characteristics have not been established for
+immunocompromised or immunosuppressed patients.
+The user is responsible for establishing assay performance
+characteristics in these populations.
+Caution: U.S. Federal Law restricts this device to sale by or on the
+order of a physician.
++
+The LIAISON^®^ XL Analyzer is an automated discrete continuous
+loading chemiluminescent immunoassay (CLIA) analyzer for _in
+vitro_ diagnostic analysis of CLIAs on human serum or plasma.
+The system menu includes infectious disease,
+bone and mineral,
+and endocrinology CLIAs.
+It is to be used only with FDA cleared chemiluminescence
+immunoassays that are marketed by DiaSorin for the LIAISON XL Analyzer.
++
+The LIAISON^®^ Control Anti-HAV (negative and positive) is
+intended for use as assayed quality control samples to monitor
+the performance of the LIAISON^®^ Anti-HAV assay.
++
+The performance characteristics of LIAISON^®^ controls have not
+been established for any other assays or instrument platforms
+different from LIAISON^®^ and LIAISON^®^ XL.
+
+. [.underline]##Indication(s) for use:##
++
+Same as Intended Use
+
+. [.underline]##Special conditions for use statement(s):##
++
+Prescription Use
+
+. [.underline]##Special instrument requirements:##
++
+For use with the LIAISON Analyzer family
+
+== I. Device Description:
+
+The method for qualitative determination of anti-HAV is a
+competitive sandwich chemiluminescence immunoassay (CLIA) based
+on neutralization.
+The assay uses magnetic particles (solid phase) coated with IgG
+antibodies to HAV (mouse monoclonal),
+and a mouse monoclonal anti- HAV antibody conjugate linked to
+an isoluminol derivative (isoluminol-antibody conjugate).
+
+The first incubation step consists of adding the HAV antigen to calibrators,
+samples or controls,
+during which anti-HAV present in calibrators,
+samples or controls binds to a fixed and limited amount of HAV,
+thus forming an HAV-anti-HAV immune complex.
+After this step the second incubation follows and it involves
+addition of magnetic microparticles and conjugate into the
+reaction module,
+during which the antibody conjugate and the solid-phase
+antibody compete with anti-HAV present in the specimen for HAV,
+that allows the conjugate to bind to the solid phase and thus
+formation of a sandwich.
+If all HAV added is sequestered in an HAV-anti-HAV immune
+complex during the first incubation,
+no sandwich is formed during the second incubation.
+After the second incubation,
+the unbound material is removed with a wash cycle.
+
+Subsequently,
+the starter reagents are added and a flash chemiluminescence
+reaction is thus induced.
+The light signal,
+and hence the amount of isoluminol-antibody conjugate,
+is measured by a photomultiplier as relative light units (RLU)
+and is inversely indicative of anti-HAV present in calibrators,
+samples or controls.
+
+The LIAISON XL Analyzer is an automated discrete continuous
+loading chemiluminescent immunoassay analyzer for _in vitro_
+diagnostic use.
+The analyzer consists of loading areas (for samples,
+reagents, cuvettes,
+and disposable tips),
+an incubator,
+wash station,
+photomultiplier reader,
+and a bar code reader for reagents and samples.
+The analyzer uses proprietary reagents in which
+chemiluminescence of an analyte is measured in a sample by the
+reaction of a magnetic particle solid phase coated with antigen
+or antibody and a chemiluminescent tracer.
+The LIAISON® XL Analyzer is intended for use in professional
+clinical laboratories only.
+
+== J. Substantial Equivalence Information:
+
+. [.underline]##Predicate device name(s):##
++
+LIAISON Analyzer
+
+. [.underline]##Predicate 510(k) number(s):##
++
+K032844/K082050
+
+. [.underline]##Comparison with predicate:##
++
+[cols="<1,^18,<1,<1,^37,<1,<1,^37,<1",width=92%,options=header]
+|===
+9+^|Similarities
+
+| |Item | | |Predicate | | |LIAISON XL Analyzer |
+
+3.3+|Optical System 3+|High-sensitive, low-noise photomultiplier tube (PMT) operating as an ultra-fast photon counter. Pulses are amplified by a rapid electronic amplifier. 3+|Same
+
+3+|Circuit that suppresses PMT signal noise. 3+|Same
+
+3+|Light peak of chemiluminescence emitted at 450 nm 3+|Same
+
+3.3+|Test Processing 3+|Random Access & Batch 3+|Same
+
+3+|Continuous operation 3+|Same
+
+3+|Sample scheduling optimized for throughput 3+|Same
+
+3.2+|Assay Protocols 3+|1-Step assays: 1 incubation sequence / 1 wash sequence; average incubation time = 10 minutes 3+|Same
+
+3+|2-Step assays: 2 incubation sequence / 1 or 2 wash sequence(s); average incubation time = 10 minutes 3+|Same
+
+| |Item | | |Predicate | | |LIAISON XL Analyzer |
+
+3+| 3+|Two-point assay calibration 3+|Same
+
+3.2+|Sample Handling
+3+a|Tube types:
+
+* primary tube
+* aliquot tube
+* pediatric
+3+|Same
+
+3+|Sample presence, sample type (calibrator, control, patient), tube size, and processing completion tracked by operating software and sample barcode 3+|Same
+
+3+|Dispense System 3+|Automated pipetting of samples and reagents. Left pipetting unit used for samples; right pipetting unit used for reagents 3+|Same
+
+3+| 3+| 3+|
+|===
++
+[cols="<1,^18,<1,<1,^37,<1,<1,^37,<1",width=92%,options=header]
+|===
+9+^|Differences
+
+| |Item | | |Predicate | | |LIAISON XL Analyzer |
+
+3+|Temperature Control: o Reaction Temperature o Reagent Storage Temperature
+3+|36°C ± 1°C
+
+12-19°C
+3+|36°C ± 1°C
+
+11-15°C
+
+3.2+|Dispense Probes
+3+a|Sample Probe:
+
+* Liquid Level Detection (capacitive)
+* Clot Detection feature (software algorithm based on capacitive signal)
+3+a|Sample Probe (disposable tip):
+
+* Liquid Level Detection and Clot Detection feature (pressure)
+
+3+a|Reagent Probes:
+
+* Liquid Level Detection (capacitive), with software tracking of reagent level
+3+a|Reagent Probes:
+
+* Liquid Level Detection (capacitive), with software tracking of reagent level
+* Optical Liquid Verification (real-time monitoring of liquid flow inside the probe)
+
+3.2+|Reagent Handling 3+|Capacity: 15 Reagent Integrals (RI) 3+|Capacity: 25 Reagent Integrals (RI), plus 4 positions for Ancillary Reagents
+
+3+|Assay-specific processing and analysis parameters, calibration, lot number, expiration date, and usage (number of tests run) are controlled by operating software as communicated by barcode. 3+|Assay-specific processing and analysis parameters, calibration, lot number, expiration date, and usage (number of tests run) are controlled by operating software as communicated by RF-Tag (RF-ID).
+
+3.3+|Reaction Modules 3+|Capacity: 6 individual reaction compartments per Reaction Module 3+|Single-cavity Cuvettes
+
+3+|Storage capacity: maximum 120 strips stored in LIAISON stacker 3+|Storage capacity: ++>++600 Cuvettes
+
+3+|Sensors detect presence of Reaction Modules, and loading and occupancy of stacker. 3+|Inventory monitoring through software counter. Sensors detect actual presence of Cuvettes
+|===
+
+== K. Standard/Guidance Document referenced (if applicable):
+
+CLSI EP15-A2,
+User Verification of Performance for Precision and Trueness;
+2006
+
+== L. Test Principle:
+
+Chemiluminescence Immunoassay (CLIA)
+
+== M. Performance Characteristics (as applicable):
+
+. [.underline]##Analytical performance:##
+
+[loweralpha]
+.. _Precision/Reproducibility:_
++
+A five-day reproducibility study was conducted at two external
+sites and at DiaSorin Inc. to assess the precision of the
+LIAISON XL Analyzer with the LIAISON Anti-HAV Assay.
+
+.5-Day Precision Study Results (3 sites)
+[cols="<4,>1,>3,>3,>2,>3,>2,>3,>2,>3,>2",options="header"]
+|===
+.2+|Sample ID++#++ .2+|N .2+|mean conc ng/mL 2+|Within run 2+|Between run (day) 2+|Between site 2+|overall
+|SD |%CV |SD |%CV |SD |%CV |SD |%CV
+|KC 1++*++ |60 |148692.5 |1737.0 |1.2 |4857.5 |3.3 |6217.41 |4.2 |7223.8 |4.9
+|KC 2 |60 |0.5 |0.01 |1.3 |0.02 |3.6 |0.004 |0.9 |0.02 |5.1
+|Sample ++#++1 |59 |2.5 |0.03 |1.2 |0.08 |3.1 |0.06 |2.2 |0.09 |3.6
+|Sample ++#++2 |60 |2.3 |0.04 |1.7 |0.06 |2.7 |0.05 |2.3 |0.10 |4.4
+|Sample ++#++3 |60 |1.2 |0.02 |1.7 |0.05 |3.7 |0.03 |2.3 |0.05 |4.0
+|Sample ++#++4 |60 |0.8 |0.01 |1.5 |0.02 |3.1 |0.00 |0.4 |0.03 |3.9
+|Sample 5 |60 |0.6 |0.01 |2.4 |0.06 |10.0 |0.01 |1.6 |0.09 |14.9
+|Sample ++#++6 |60 |0.3 |0.01 |2.8 |0.03 |8.4 |0.01 |2.4 |0.05 |15.0
+|===
+
+++*++KC 1 dose was above the reading range of the assay.
+Precision calculations are based on signal (RLU) for this sample.
+
+[loweralpha]
+[start=2]
+. _Linearity/assay reportable range:_
++
+See K082049
+
+. _Traceability, Stability, Expected values (controls, calibrators, or methods):_ See K082049
+. _Detection limit:_
++
+See K082049
+
+. _Analytical specificity:_
++
+See K082049
+
+. _Assay cut-off:_
++
+See K082049
+
+[start=2]
+. [.underline]##Comparison studies:##
+
+[loweralpha]
+.. _Method comparison with predicate device:_
++
+A method comparison study was conducted testing 100 frozen
+serum or plasma samples on the LIAISON XL and the LIAISON
+Analyzers with the LIAISON Anti-HAV Assay.
+The samples were either selected or prepared by DiaSorin Inc.
+to reach different levels of anti-HAV antibody.
+The samples were randomly divided among 3 sites for testing.
+LIAISON XL testing was performed at 2 external sites and at DiaSorin Inc.,
+with the LIAISON Analyzer testing performed internally at DiaSorin Inc.
++
+[cols="<3,^2,^2,^2,^2,^2,^2,^2",width=92%,options=noheader]
+|===
+| 7+^h|LIAISON Analyzer
+h|LIAISON XL Analyzer h|Eqv (≥0.90 to ≤1.10) h|High Neg (≥1.10 to <2.50) h|High Pos (<0.100) h|Low Pos (≥0.50 to <0.90) h|Mod Pos (≥0.10 to <0.50) h|Neg (>2.50) h|Grand Total
+h|High Neg (>1.10 to ≤2.50) | |27 | | | |1 |28
+h|High Pos (<0.100) | | |32 | | | |33
+h|Low Pos (≥0.50 to <0.90) |1 |1 | |19 | | |21
+h|Mod Pos (≥0.10 to <0.50) | | | |1 |17 | |18
+h|Neg (>2.50) | | | | | | |
+h|Grand Total |1 |28 |32 |20 |18 |1 |100
+|===
+
+
+[loweralpha]
+[start=2]
+.. _Matrix comparison:_
++
+See K082049
+
+. [.underline]##Clinical studies:##
+
+[loweralpha]
+.. _Clinical Sensitivity:_
++
+See K082049
+
+.. _Clinical specificity_*_:_*
++
+See K082049
+
+.. _Other clinical supportive data (when a. and b. are not applicable_)_:_
++
+See K082049
+
+. [.underline]##Clinical cut-off##[.underline]##*:*##
++
+See K082049
+
+. [.underline]##Expected values/Reference range:##
++
+See K082049
+
+== N. Instrument Name: LIAISON XL Analyzer
+
+== O. System Descriptions:
+
+. [.underline]##Modes of Operation:##
++
+Operates in batch or random access mode.
+
+. [.underline]##Software:##
++
+FDA has reviewed applicant’s Hazard Analysis and software
+development processes for this line of product types:
++
+Yes ++___++[.underline]##X##++___++ or No ++________++
+
+. [.underline]##Specimen Identification:##
++
+Barcode
+
+. [.underline]##Specimen Sampling and Handling:##
++
+Sample presence,
+sample type (calibrator,
+control, patient),
+tube size,
+and processing completion tracked by operating software and
+sample barcode.
+
+. [.underline]##Calibration:##
+
+[.text-center]
+Assay-specific calibrations are performed as required per
+package insert instructions.
+
+[start=6]
+. [.underline]##Quality Control:##
++
+The use of quality control material is described in each
+specific assay package insert that uses the LIAISON® XL Analyzer.
+
+== P. Other Supportive Instrument Performance Characteristics Data Not Covered In The “Performance Characteristics” Section above:
+
+Not applicable
+
+== Q. Proposed Labeling:
+
+The labeling is sufficient and it satisfies the requirements of
+21 CFR Part 809.10.
+
+== R. Conclusion:
+
+The submitted information in this premarket notification is
+complete and supports a substantial equivalence decision.

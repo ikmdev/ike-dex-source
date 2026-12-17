@@ -1,0 +1,196 @@
+// gudid-00630414006659
+// Topic: GUDIDRecord_00630414006659
+// Type: reference
+// Status: review
+:topic-id: gudid-00630414006659
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, PDJ, Siemens Healthcare Diagnostics, Dimension Clinical Chemistry System A1C Kit, glycated haemoglobin HbA1c IVD kit, nephelometry, turbidimetry, K173909, prescription use, DF105B
+:topic-summary: Describes the AccessGUDID device record for DI 00630414006659: the Dimension Clinical Chemistry System A1C Kit (version or model 10720883, catalog DF105B) from Siemens Healthcare Diagnostics Inc., a prescription HbA1c reagent kit under GMDN term 59090, FDA product code PDJ and premarket submission K173909.
+:topic-notes: GUDID record: whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 8b9354b5b302a7a17c864961c9321950813468f7b1db603c5e8fc527a6b8e30a (file date December 15, 2026). The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (no text layer). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record names K173909 as its FDA premarket submission (supplement 000). The PDF carries no URL; the URL is the source tracker's download address and was not opened. The GMDN term name is wrapped in the PDF's table as 'nephelometry/turb idimetry' and is written as converted; the term is 'nephelometry/turbidimetry', as spelled in its definition on the same page. By decision nothing was changed by hand after conversion, so re-running the converter reproduces this topic (the converter's title line was replaced by the topic title, as the standard requires); as converted, the page-1 text is out of reading order (the 'DEVICE: Dimension Clinical Chemistry System A1C Kit' title block is interleaved with the Notice, the Device Identifier fields run across the two columns, and the GMDN notice sits inside the first table), which the pilots re-ordered by hand and this topic does not. The automated fidelity check reports 100% content recall and 91% in-order recall, 3 PDF pictures against 2 in the AsciiDoc, 13 level-1 headings and one bold Notice label that is not an admonition, all left as converted. Six index terms.
+:topic-related: dex-k173909, ext-fda-k173909-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00630414006659: Dimension Clinical Chemistry System A1C Kit, Siemens Healthcare Diagnostics Inc. Public Version Number 5, Public Version Date November 18, 2021, DI Record Publish Date December 06, 2018. Accessed December 15, 2026. https://accessgudid.nlm.nih.gov/devices/00630414006659
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-00630414006659]]
+= GUDIDRecord_00630414006659
+
+indexterm:[primary DI, 00630414006659]
+indexterm:[GMDN term, Glycated haemoglobin (HbA1c) IVD, kit, nephelometry/turbidimetry]
+indexterm:[labeler, Siemens Healthcare Diagnostics]
+indexterm:[Dimension Clinical Chemistry System A1C Kit]
+indexterm:[FDA product code PDJ]
+indexterm:[premarket submission K173909]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/00630414006659/00630414006659-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: Dimension Clinical Chemistry *Notice:* Any discrepancies with this record compared to the label? System A1C Kit (00630414006659) If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/00630414006659/00630414006659-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## Dimension Clinical Chemistry System A1C Kit [.underline]##Primary DI Number:## 00630414006659 [.underline]##Version or Model:## 10720883 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: DF105B [.underline]##Device Count:## 1 Company Name: Siemens Healthcare Diagnostics Inc. [.underline]##Labeler D-U-N-S® Number++*++:## 005088112 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: A1C Reagent Kit
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|59090 |Glycated haemoglobin (HbA1c) IVD, kit, nephelometry/turb idimetry |A collection of reagents and other associated materials intended to be used for the qualitative and/or quantitative detection of glycated haemoglobin (HbA1c) in a clinical specimen, using a nephelometry/turbidimetry method. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<32,<68",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|PDJ |Hemoglobin A1c test system
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K173909 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 8 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+110a0dd9-f385-4995-9513-bfa508b1b3a7
+
+[.underline]##Public Version Date:## November 18,
+2021
+
+[.underline]##Public Version Number:## 5
+
+[.underline]##DI Record Publish Date:## December 06,
+2018
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: +1(800)441-9250
+
+Email: CONTACT@SIEMENS-HEALTHINEERS.COM

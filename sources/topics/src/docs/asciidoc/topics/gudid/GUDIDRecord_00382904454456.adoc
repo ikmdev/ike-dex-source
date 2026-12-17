@@ -1,0 +1,218 @@
+// gudid-00382904454456
+// Topic: GUDIDRecord_00382904454456
+// Type: reference
+// Status: review
+:topic-id: gudid-00382904454456
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 64387, SEP, Onclarity Self-Collection Kit-Viper LT, Becton Dickinson and Company, 445445, K260184, specimen collection kit, home-use, HPV, prescription use, single-use, in commercial distribution
+:topic-summary: Describes the AccessGUDID device record for DI 00382904454456: the Onclarity Self-Collection Kit-Viper LT (version or model and catalog number 445445) from BECTON, DICKINSON AND COMPANY, a single-use prescription home-use STI testing specimen collection kit under GMDN term 64387 and FDA product code SEP, premarket submission K260184, in commercial distribution.
+:topic-notes: GUDID record: whole document, as converted from the PDF except the one hand change listed below, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 acda68e602bd22ad29791d0a057ca12ec851b2dd54ff64bd2470f52b022e244d (file date December 15, 2026; the PDF was printed from a web browser and has a real text layer, not a scan). The record states premarket submission K260184 (supplement 000) and lists FDA product code SEP. The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (no text layer). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The PDF carries no URL; the URL is the source tracker's download address and was not opened. Hand change after conversion, approved: the end of the GMDN Term Definition was missing from the converted table cell (converter output line 80) and was restored from the PDF text layer, 361 characters from '(HIV)].' to 'This is a single-use device.', so re-running the converter does not reproduce that cell. Converter issues left as converted by decision, found in a test of the experimental converter fixes (PDF page 1, converter output lines 12 to 53): the converter still wraps the page-1 banner, logo, title, Notice, both Device Identifier columns and the GMDN notice in one invented single-column table; 'Device Description' (the last line of the left column in the PDF) follows the right-column fields (line 48); the GMDN notice (line 52) comes before the MRI-safety table (line 55) although it follows it in the PDF; 'DEVICE IDENTIFIER (DI) INFORMATION' and 'DEVICE CHARACTERISTICS' are plain text, not headings; the PDF's fi ligatures are kept (for example in 'Definition'); the heading 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' repeats a word. The title and the Notice are in separate cells, every field label sits with its own value, no other field is missing or duplicated, and no words are split. Two numbers split over two lines in a table cell on page 3 were joined by the converter (its automatic correction) and confirmed against the page: Package DI 30382904454457 (3038290445445 and 7) and Contains DI 00382904454456; both GS1 check digits are valid. No hard line breaks (' +') and no [.text-center] blocks occur in this file (0 of 0 wrong). The automated fidelity check reports 99.3% content recall and 94.0% in-order recall (the four missing items are the two split numbers), 3 PDF pictures against 2 in the AsciiDoc, 13 level-1 headings and no data findings. Edits that the standards require, not changes to the text: the converter's title line was replaced by the topic title, its data-check comments were removed after the user had decided on them, the header, anchor and index terms were added, and the two pictures were moved to images/gudid/00382904454456/. Six index terms.
+:topic-related: dex-k260184, ext-fda-k260184-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00382904454456: Onclarity Self-Collection Kit-Viper LT, BECTON, DICKINSON AND COMPANY. Public Version Number 1, Public Version Date June 25, 2026, DI Record Publish Date June 17, 2026. Accessed December 15, 2026. https://accessgudid.nlm.nih.gov/devices/00382904454456
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-00382904454456]]
+= GUDIDRecord_00382904454456
+
+indexterm:[primary DI, 00382904454456]
+indexterm:[GMDN term, STI testing specimen collection kit IVD, home-use]
+indexterm:[labeler, Becton, Dickinson and Company]
+indexterm:[Onclarity Self-Collection Kit-Viper LT]
+indexterm:[FDA product code SEP]
+indexterm:[premarket submission number, K260184]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/00382904454456/00382904454456-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: Onclarity™ Self-Collection Kit-Viper™ LT (00382904454456)
+
+*Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/00382904454456/00382904454456-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## Onclarity™ Self-Collection Kit-Viper™ LT
+
+[.underline]##Version or Model:## 445445
+
+[.underline]##Commercial Distribution Status:## In Commercial Distribution
+
+Catalog Number: 445445
+
+Company Name: BECTON, DICKINSON AND COMPANY
+
+[.underline]##Primary DI Number:## 00382904454456
+
+[.underline]##Issuing Agency:## GS1
+
+Commercial Distribution End Date:
+
+[.underline]##Device Count:## 1
+
+[.underline]##Labeler D-U-N-S® Number++*++:## 122561087 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use]
+
+Device Description: Onclarity™ Self-Collection Kit-Viper™ LT
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |Yes
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|64387 |Sexually transmitted infection (STI) testing specimen collection kit IVD, home-use |A collection of devices intended to be used by a layperson in the home to collect a clinical specimen for subsequent in vitro diagnostic investigation of sexually transmitted infections (STI) ++[++e.g., Chlamydia trachomatis, Neisseria gonorrhoeae, Trichomonas vaginalis, syphilis and human immunodeﬁciency virus (HIV)++]++. It consists of one or multiple transport containers, with or without an additive/medium ++[++e.g., preservative solution, microbiological medium (e.g., Amies, Stuart, anaerobic, viral transport/inactivation medium)++]++, and sampling/collection tool(s) ++[++e.g., vaginal, rectal or oropharyngeal swab, brush, spatula, lancet, pipette++]++. This is a single-use device. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<12,<88",width=100%,options=header]
+|===
+|Product Code |Product Code Name
+
+|SEP |Device for home collection and transport of vaginal specimens by lay users for use in an approved HPV molecular assay
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K260184 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 30 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+a3b11874-6742-4ab2-83f3-11e6360cc270
+
+[.underline]##Public Version Date:## June 25,
+2026
+
+[.underline]##Public Version Number:## 1
+
+[.underline]##DI Record Publish Date:## June 17,
+2026
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<15,<16,<15,<19,<20,<15",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+|30382904454457 |44 |00382904454456 | |In Commercial Distribution |Pack or Inner Pack
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: +1(800)638-8663
+
+Email: ++Technical_services@bd.com++

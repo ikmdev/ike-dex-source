@@ -1,0 +1,1795 @@
+// ext-fda-p240040s005-pma-ssed
+// Topic: Oncomine Dx Express Test PMA Supplement Summary of Safety and Effectiveness Data P240040/S005
+// Type: reference
+// Status: review
+:topic-id: ext-fda-p240040s005-pma-ssed
+:topic-type: reference
+:topic-status: review
+:topic-keywords: SSED, summary of safety and effectiveness data, PMA supplement, P240040/S005, Oncomine Dx Express Test, ODxET, companion diagnostic, sevabertinib, ERBB2, HER2, panel-track supplement, clinical bridging study, SOHO-01
+:topic-summary: Reproduces the 33-page FDA Summary of Safety and Effectiveness Data for panel-track PMA supplement P240040/S005 of the Oncomine Dx Express Test (ODxET), which adds an ERBB2/HER2 companion diagnostic indication for sevabertinib in NSCLC: device description, analytical and clinical bridging studies (SOHO-01), and the CDRH decision of September 9, 2026.
+:topic-notes: Whole-document topic (33 pages), verbatim as converted, size bounds exempt; decomposition was declined by the user. The converter's document attributes were removed. Not placed in any assembly (ext). Hand fix by decision: Figure 1 (page 23, sample accountability chart; text not in the PDF text layer) is kept as the picture and transcribed into a table after it, checked against the page image. Left as converted: Tables 5 and 17 (pages 10 and 26) have a wider cell grid than the page (7 and 5 columns against 6 and 4; spanning cells), which the user compared with the page images and chose to leave; all their values are present. The SSED incorporates the original PMA SSED (ext-fda-p240040-pma-ssed) by reference and links it as https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240040B.pdf. The FDA PMA database page could not be read (accessdata.fda.gov is blocked in the conversion session); the source URL follows the FDA PDF pattern and was not fetched, so the folder year pdf24 for the supplement is a guess. The PDF asserts no copyright or license terms (it carries trademark marks of Oncomine, Genexus, ZEGFROVY and HYRNUO). Fidelity checker: content recall 100.0%, in-order recall 100.0%, 21 tagged tables and 21 in the AsciiDoc, data integrity 0 items to review. Converter comments: the REVIEW comment for Figure 1 was replaced by the transcription. Seven index terms.
+:topic-related: gudid-10190302017305, ext-fda-p240040-pma-approval-order, ext-fda-p240040-pma-ssed, ext-fda-p240040s005-pma-approval-order
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Life Technologies Corporation (PMA applicant). PMA P240040/S005: FDA Summary of Safety and Effectiveness Data (SSED), Oncomine Dx Express Test panel-track supplement; date of FDA Notice of Approval September 9, 2026; 33 pages. Retrieved December 1, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240040S005B.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated. The SSED states that no proprietary interest in the product tested is held by the investigator.
+
+[[ext-fda-p240040s005-pma-ssed]]
+= Oncomine Dx Express Test PMA Supplement Summary of Safety and Effectiveness Data P240040/S005
+
+== SUMMARY OF SAFETY AND EFFECTIVENESS DATA (SSED)
+
+== I. [.underline]##GENERAL INFORMATION##
+
+Device Generic Name:
+Next generation sequencing oncology panel,
+somatic or germline variant detection system
+
+Device Trade Name:
+Oncomine^TM^ Dx Express Test
+
+Device Procode:
+PQP
+
+Applicant’s Name and Address:
+Life Technologies Corporation
+
+7305 Executive Way
+
+Frederick,
+MD 21704
+
+Date(s) of Panel Recommendation:
+None
+
+Premarket Approval Application (PMA) Number:
+P240040/S005
+
+Date of FDA Notice of Approval:
+indexterm:[summary of safety and effectiveness data, PMA supplement P240040/S005]
+September 9,
+2026
+
+The original PMA (P240040) for Oncomine^TM^ Dx Express Test was
+approved on July 2,
+2025, for the detection of genetic alterations from formalin-fixed
+paraffin-embedded (FFPE) tumor specimens in patients who may
+benefit from treatment with an FDA-approved therapy for
+non-small cell lung cancer (NSCLC).
+The SSED to support the original indication is available on the
+CDRH website and is incorporated by reference
+
+link:https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240040B.pdf[{empty}here.]
+
+The current panel-track supplement was submitted to expand the
+indexterm:[panel-track supplement, expanded indications]
+indications for use of Oncomine^TM^ Dx Express Test to include
+a companion diagnostic indication for the identification of
+_ERBB2/HER2_ activating mutations (SNVs in exons 18-21 within
+the tyrosine kinase domain and exon 20 insertions) in patients
+with NSCLC who may benefit from treatment with HYRNUO^®^
+(sevabertinib).
+indexterm:[sevabertinib, HYRNUO companion diagnostic]
+
+== II. [.underline]##INDICATIONS FOR USE##
+
+The Oncomine^TM^ Dx Express Test is a qualitative _in vitro_
+diagnostic test that uses targeted next-generation sequencing
+(NGS) technology to detect substitutions,
+insertions,
+and deletions in 42 genes from DNA,
+copy number variants (CNVs) in 10 genes from DNA,
+and fusions or splice variants in 18 genes from RNA isolated
+from formalin-fixed,
+paraffin-embedded (FFPE) tumor samples,
+using the Genexus^TM^ Dx Integrated Sequencer.
+
+The test is intended to be used as a companion diagnostic to
+identify patients who may benefit from treatment with the
+targeted therapies listed in Table 1 in accordance with the
+approved therapeutic product labeling.
+
+[[table-1]]
+.Table 1. Companion Diagnostic Indications
+[cols="^21,^18,<27,<35",width=95%,options=header]
+|===
+|Tissue Type |Gene ^|Variant ^|Targeted Therapy
+
+.2+<h|Non-small cell lung cancer (NSCLC) <|_EGFR_ |_EGFR_ exon 20 insertions |ZEGFROVY™ (sunvozertinib)
+
+h|_ERBB2/HER2_ <|_ERBB2/HER2_ activating mutations (SNVs in exons 18-21 within the tyrosine kinase domain and exon 20 insertions) |HYRNUO^®^ (sevabertinib)
+|===
+
+Additionally,
+the test is intended to provide tumor mutation profiling
+information to be used by qualified health care professionals
+in accordance with professional guidelines in oncology for
+cancer patients with solid malignant neoplasms.
+Genomic findings other than those listed in Table 1 are not
+prescriptive or conclusive for labeled use of any specific
+therapeutic product.
+
+== III. [.underline]##CONTRAINDICATIONS##
+
+There are no known contraindications.
+
+== IV. [.underline]##WARNINGS AND PRECAUTIONS##
+
+The warnings and precautions can be found in the Oncomine^TM^
+Dx Express Test labeling.
+
+== V. [.underline]##DEVICE DESCRIPTION##
+
+The Oncomine Dx Express Test (ODxET) is a distributed _in
+vitro_ diagnostic test that provides primer panels,
+assay controls and interpretative software (an Assay Definition
+File ++[++ADF++]++) designed for use with the Ion Torrent™
+Genexus Dx System (including Ion Torrent™ Genexus Dx Integrated Sequencer,
+Ion Torrent™ Genexus Dx Purification System,
+and Reagents & Consumables) for detection of alterations in
+deoxyribonucleic acid (DNA) and ribonucleic acid (RNA) isolated
+from FFPE tumor specimens.
+The test is intended to detect substitutions,
+insertions,
+and deletions in 42 genes;
+CNVs in 10 genes;
+and fusions or splice variants in 18 genes,
+as outlined in Table 2,
+across solid tumors.
+
+ODxET Panel provides a set of Ion AmpliSeq HD primers that
+target key regions of 46 cancer-related genes.
+The ODxET reports targeted variants from the following genes:
+
+[[table-2]]
+.Table 2. ODxET Reportable Gene List
+[cols="<28,<72",width=92%,options=header]
+|===
+|Alteration Type ^|Genes
+
+h|Deletions, insertions, substitutions from DNA (42 genes) |_AKT1, AKT2, AKT3, ALK, AR, ARAF, BRAF, CDK4, CHEK2, CTNNB1, EGFR, ERBB2, ERBB3, ERBB4, ESR1, FGFR1, FGFR2, FGFR3, FGFR4, FLT3, GNAS, HRAS, IDH1, IDH2, KEAP1, KIT, KRAS, MAP2K1, MAP2K2, MET, NRAS, NTRK1, NTRK2, NTRK3, PDGFRA, PIK3CA, PTEN, RAF1, RET, ROS1, STK11, TP53_
+
+h|Copy number variants from DNA (10 genes) |_AR, EGFR, ERBB2, ERBB3, FGFR1, FGFR2, FGFR3, KRAS, MET, PIK3CA_
+
+h|Gene fusions and splice variants from RNA (18 genes) |_ALK, AR, BRAF, EGFR, ESR1, FGFR1, FGFR2, FGFR3, MET, NRG1, NTRK1, NTRK2, NTRK3, NUTM1, RET, ROS1, RSPO2, RSPO3_
+|===
+
+=== A. Test Output
+
+The test report includes variants reported in the following levels:
+
+* Level 1: Companion Diagnostics (CDx) biomarkers noted in Table 1 of the Intended Use
+* Level 2: Cancer mutations with evidence of clinical significance
+* Level 3: Cancer mutations with potential clinical significance
+
+Genomic findings (i.e.,
+Levels 2 and 3) other than those listed in Table 1 of the
+companion diagnostic indications table of the intended use
+statement are not prescriptive or conclusive for labeled use of
+any specific therapeutic product.
+
+=== B. Test Kit Contents and Instruments
+
+The ODxET consists of the following:
+
+* Oncomine™ Dx Express Test and Controls Kit: +
+~o~ Oncomine™ Dx Express Test Panel
++
+~o~ Oncomine™ Dx Express Test FFPE DNA Control
++
+~o~ Oncomine™ Dx Express Test FFPE RNA Control
++
+~o~ Oncomine™ Dx Express Test No Template Control
+
+* Genexus™ Dx FFPE DNA/RNA Purification Combo Kit: +
+~o~ Genexus™ Dx FFPE DNA/RNA Purification Combo Kit Ion Torrent™ Dx cDNA Synthesis Kit
++
+~o~ Genexus™ Dx Nucleic Acid Quantitation
++
+~o~ Genexus™ Dx Purification Supplies 2
+
+* Genexus™ Dx Integrated Sequencer Reagents and Consumables: +
+~o~ Genexus™ Dx Library Strips 1 and 2-HD
++
+~o~ Genexus™ Dx Templating Strips 3-GX5 and 4 ~o~ Genexus™ Dx Sequencing Kit
++
+~o~ Genexus™ Dx Barcodes 1-32 HD
++
+~o~ Genexus™ Dx GX5 Chip and Genexus Coupler
++
+~o~ Genexus™ Dx Pipette Tips
++
+~o~ Genexus™ Dx Filter
++
+~o~ Genexus™ Dx Conical Bottles
+
+* Instrumentation and Software: +
+~o~ Genexus™ Dx Purification System
++
+~o~ Genexus™ Dx Integrated Sequencer
++
+~o~ Genexus™ Dx Software
+
+The ODxET User Guide and ADF are provided as electronic files
+delivered to users through Thermo Fisher Connect (TFC).
+Users receive the specific ODxET product SKUs they have ordered.
+The packaging label includes URLs for further information:
+www.thermofisher.com/GXDxDocs and
+www.thermofisher.com/ODxETDocs,
+which direct users to an online PDF with detailed instructions
+on accessing the User Guides and ADF.
+
+=== C. Test Workflow
+
+==== a. Sample and Assay Run Setup
+
+Information about each sample is entered into Genexus™ Dx Software,
+which directs the progress of the sample from creation of a run
+plan through automated sample preparation (as applicable),
+library preparation,
+template preparation,
+sequencing,
+and analysis.
+During creation of a run plan,
+samples are selected and assigned to the run plan.
+The assay selected in the run plan specifies instrument run and
+analysis parameters and directs the reporting output of sample results.
+
+==== b. Nucleic Acid Extraction
+
+Nucleic acid extraction is performed with the Genexus™ Dx
+Purification System or other IVD-labeled extraction chemistries.
+When using the Genexus™ Dx Purification System specimens are
+treated with protease,
+then loaded into a sample input plate.
+The Genexus™ Dx Purification System is loaded with the sample
+plate and consumables specific for the sample and run type.
+During the automated run,
+the instrument purifies samples using a magnetic bead-based procedure,
+quantifies sample concentration,
+then loads the purified samples in a sequencer-ready output plate.
+
+==== c. Library Preparation
+
+In the first stage of a Genexus™ Dx Integrated Sequencer run,
+complementary DNA (cDNA) is prepared from RNA sample,
+then sample and control amplicon libraries are prepared from DNA or cDNA.
+Oncomine™ Dx Express Test panel primers,
+reagents in Genexus™ Dx Strip 1 and Genexus™ Dx Strip 2-HD,
+and barcode adapters from the Genexus™ Dx Barcodes 1–32 HD
+plate are used in library preparation.
+Each library that is generated in a run has a distinguishing
+nucleic acid sequence barcode that is incorporated into each
+amplified molecule.
+
+==== d. Template Preparation
+
+In the template preparation stage of the automated Genexus™ Dx
+Integrated Sequencer run,
+library molecules are bound onto Ion Sphere Particles (ISPs),
+and each nucleic acid sequence is amplified over the ISP
+surface using reagents in the Genexus™ Dx Strip 3-GX5™ and
+Genexus™ Dx Strip 4. The templated ISPs are enriched and
+collected using magnetic beads,
+then the enriched ISPs are magnetically loaded into wells of
+the sequencing chip.
+A second amplification step is then carried out with ISPs
+loaded on the chip,
+one ISP per well.
+After amplification,
+sequencing primer is annealed to the single-stranded template,
+and sequencing enzyme is added.
+
+==== e. Sequencing
+
+In the sequencing stage of the run,
+the sequencer flows one of four nucleotides over the Genexus™
+Dx GX5™ Chip surface in a programmed series of flows.
+A base that is incorporated into the newly synthesized strands
+of an ISP during a flow,
+results in a release of protons and a concomitant pH change in the well.
+The change in pH is detected by sensors at the base of each
+well on the chip.
+Electrical signals that correspond to pH changes generated in
+each well during sequencing are processed and stored in data
+files on the system.
+Throughout this procedure,
+as the sample is processed by the instrument,
+sample and reagent information is recorded and tracked by
+Genexus™ Dx Software.
+
+==== f. Data Analysis
+
+On the internal server of the Genexus™ Dx Integrated Sequencer,
+the initial signals are processed and each base in a sequence
+is called (identified).
+Base calls are assembled into files representing the reads,
+which are strings of nucleotide bases in the order found in the
+original library molecules.
+The reads are then mapped to the reference files provided with the test.
+Finally, Genexus™ Dx Software assesses the mapped reads at specific
+nucleotide locations and detects variation in sequence
+information in comparison to a human reference sequence.
+
+=== D. [.underline]##Assay Validity Criteria—FFPE Samples (DNA and RNA)##
+
+Quality control (QC) specifications for the templating control,
+sample, no-template control (NTC),
+and purification are provided in Table 3.
+
+[[table-3]]
+.Table 3. FFPE Workflow—Quality Control specifications for Templating Control, Sample, No-Template Control, and Purification
+[cols="^50,^50",width=88%,options=header]
+|===
+|Metric |Criteria
+
+2+h|Templating Control QC - CF-1 (Run Level Control)
+
+h|Average Reads per Lane h|≥ 2383
+
+h|Mean AQ20 Read Length (bp) h|≥ 82
+
+2+h|Sample QC – DNA
+
+h|Median Absolute Pairwise Difference h|≤ 0.5
+
+h|DNA Mapped Reads h|≥ 100,000
+
+h|DNA Mean AQ20 Read Length (bp) h|≥ 64
+
+2+h|Sample QC – RNA
+
+h|Mapped Fusion Reads h|≥ 6,000
+
+h|RNA Expression Controls Detected h|≥ 5
+
+2+h|NTC QC – DNA
+
+h|Hotspot Calls h|0
+
+h|Average Base Coverage Depth h|≤ 15
+
+2+h|NTC QC – RNA
+
+h|Mapped Reads h|≤ 2848
+
+h|Total Fusion Calls h|0
+
+2+h|Purification QC
+
+h|Sample Concentration DNA h|0.5 ng/µL minimum – 512 ng/µL maximum
+
+h|Sample Concentration RNA h|0.5 ng/µL minimum – 512 ng/µL maximum
+|===
+
+=== [.underline]##E. Variant Calling Criteria##
+
+In addition to the run and clinical sample validity criteria listed above,
+several variant calling criteria established separately for
+different biomarkers are used to determine which biomarkers are
+reportable in a passing sample in a successful run.
+
+Primary parameters evaluated to produce each variant call
+include number of reads supporting a variant call,
+allele frequency,
+chromosomal strand coverage,
+and ultimately,
+alignment with known and targeted hotspots by the panel
+included in the ADF.
+The variant caller algorithm calls variants using either
+read-based evidence or molecular family-based evidence.
+
+==== a. [.underline]##Variant Calling Criteria for Companion Diagnostic Biomarkers##
+
+EGFR exon 20 insertions:
+
+A targeted _EGFR_ exon 20 insertion mutation will be called
+‘positive’ if it meets the variant calling criteria specified in the ADF.
+The ODxET covers codons E762 to R776 and Q787 to L814 of _EGFR_
+exon 20. The _EGFR_ exon 20 insertion annotation is applied
+only to in-frame insertions (or in-frame block substitutions
+with a net nucleotide gain) affecting codons 762–775.
+
+ERBB2/HER2 activating mutations (SNVs in exons 18-21 within the
+tyrosine kinase domain and exon 20 insertions):
+
+A targeted _ERBB2_/_HER2_ activating mutation will be called
+‘positive’ if it meets the variant calling criteria specified in the ADF.
+The _ERBB2/HER2_ exon 20 insertion annotation is applied only
+to in-frame insertions (or in-frame block substitutions with a
+net nucleotide gain) affecting codons 770-778. The _ERBB2/HER2_
+single nucleotide variant (SNV) annotation is applied only to
+variants occurring at specified codons in exons 18-21 within
+the tyrosine kinase domain:
+codon 733 in exon 18;
+codons 755,
+767, and 769 in exon 19;
+codons 776,
+777, and 798 in exon 20;
+and codons 842,
+868, and 869 in exon 21.
+
+==== b. [.underline]##Variant Calling Criteria for Tumor Profiling Variants##
+
+The variant calling approach for tumor profiling incorporates
+multiple algorithms tailored to each variant class.
+Single nucleotide variants (SNVs),
+insertions,
+and deletions are identified by the variant caller algorithm
+using criteria such as read depth,
+quality score,
+and allele frequency.
+Copy number variants (CNVs) are evaluated using a separate
+algorithm that considers sample-specific tumor cellularity.
+Gene fusions and RNA splice variants are detected based on
+minimum thresholds for unique molecule counts or reads.
+In certain cases,
+variant-specific criteria are also applied.
+
+== VI. [.underline]##ALTERNATIVE PRACTICES AND PROCEDURES##
+
+There are other FDA approved CDx alternatives for the detection
+of genetic alterations using NSCLC FFPE tissue specimens,
+compared to those listed in Table 1 of the ODxET intended use statement.
+These approved alternative CDx tests are shown in Table 4 below.
+A patient should fully discuss these alternatives with his/her
+physician to select the method that best meets expectations and lifestyle.
+
+[[table-4]]
+.Table 4. FDA-Approved CDx Alternatives for Genes and Therapies Targeted by ODxET for NSCLC
+[cols="^16,^22,^13,^13,^14,^22",width=100%,options=header]
+|===
+|Gene |Variant |Device |Company |Technology |Therapy
+
+h|_EGFR_ |EGFR exon 20 insertion |Oncomine Dx Target Test |Thermo Fisher Scientific |Next Generation Sequencing (NGS) |RYBREVANT^™^ (amivantamab-vmjw) (P160045/S027)
+
+h|_ERBB2/HER2_ |_ERBB2/HER2_ activating mutations (SNVs in exons 18-21 within the tyrosine kinase domain and exon 20 insertions) |Oncomine Dx Target Test |Thermo Fisher Scientific |Next Generation Sequencing (NGS) |HYRNUO^®^ (sevabertinib) (P160045/S050)
+
+h|_ERBB2/HER2_ |_ERBB2_ activating mutations (SNVs and exon 20 insertions) |Oncomine Dx Target Test |Thermo Fisher Scientific |Next Generation Sequencing (NGS) |ENHERTU (fam-transtuzumab deruxtecan-nxki) (P160045/S035)
+
+h|_ERBB2/HER2_ |activating mutations in the tyrosine kinase domain (SNVs in exons 18-21 and exon 20 insertions) |Oncomine Dx Target Test |Thermo Fisher Scientific |Next Generation Sequencing (NGS) |HERNEXEOS (zongertinib) (P160045/S049)
+|===
+
+[.text-center]
+For additional details,
+see FDA List of Cleared or Approved Companion Diagnostic
+
+Devices at:
+link:https://www.fda.gov/medical-devices/in-vitro-diagnostics/list-cleared-or-approved-companion-diagnostic-devices-in-vitro-and-imaging-tools[{empty}https://www.fda.gov/medical-devices/in-vitro-diagnostics/list-cleared-or-approved-companion-diagnostic-devices-in-vitro-and-imaging-tools.]
+
+== VII. [.underline]##MARKETING HISTORY##
+
+The ODxET was introduced into interstate commerce in the United
+States (US) on July 2,
+2025, and is commercially available in 17 countries in Europe (Austria,
+Denmark, France,
+Germany, Greece,
+Hungary, Ireland,
+Italy, Malta,
+Netherlands,
+Norway, Poland,
+Romania, Slovenia,
+Spain, Sweden,
+and United Kingdom),
+and Malaysia.
+The ODxET has not been withdrawn from these markets for any
+reasons related to its safety or effectiveness.
+
+The expansion of the indications for use of ODxET described
+above in Section I have not been previously marketed in the
+United States or any foreign country.
+
+== VIII. [.underline]##POTENTIAL ADVERSE EFFECTS OF THE DEVICE ON HEALTH##
+
+Failure of the device to perform as expected or failure to
+correctly interpret test results may lead to incorrect ODxET
+results and subsequently improper patient management and
+treatment decisions for patients with NSCLC.
+Patients with false positive results may undergo treatment with
+the therapies listed in the intended use statement without
+clinical benefit and may experience adverse reactions
+associated with the therapies.
+Patients with false negative results may not be considered for
+treatment with the indicated therapies.
+There is also a risk of delayed results,
+which may lead to delay of treatment with the indicated therapies.
+
+No device-related adverse events were reported in connection
+with the clinical studies used to support the original PMA or
+this supplement as the studies were performed retrospectively
+using banked samples.
+
+For the specific adverse events that occurred in the clinical studies,
+please see the FDA approved package inserts available at Drugs@FDA.
+
+== IX. [.underline]##SUMMARY OF NON-CLINICAL STUDIES##
+
+=== A. [.underline]##Laboratory Studies##
+
+Analytical validation studies demonstrating the performance of
+the ODxET for the detection of _ERBB2/HER2_ activating
+mutations (SNVs in exons 18-21 within the tyrosine kinase
+domain and exon 20 insertions) in FFPE specimens are listed below.
+All studies were performed using intended use specimens and sample blends.
+
+==== 1. [.underline]##Analytical Accuracy/Concordance – Comparison to an Orthogonal Method##
+
+The accuracy of the ODxET for detecting _ERBB2/HER2_ activating
+mutations in the tyrosine kinase domain (TKD) in FFPE tumor
+specimens from patients with NSCLC was evaluated by comparing
+the test results of the ODxET with those of a validated
+NGS-based orthogonal method.
+indexterm:[analytical concordance, orthogonal method]
+A total of 92 tissue samples were obtained from subjects
+enrolled in the HYRNUO^®^ (sevabertinib) clinical trial (SOHO-01;
+NCT05099172).
+Additionally,
+150 tissue samples were procured from commercial vendors and
+screened using NGS-based assays representative of the
+technologies commonly used for patient enrollment in the
+SOHO-01 trial to identify _ERBB2/HER2_ activating
+mutation-negative cases.
+Of these, 130 samples that were negative were included for the analysis.
+
+A total of 219 samples were tested with the ODxET:
+89 _ERBB2/HER2_ variant-positive samples (three samples were
+invalid) and 130 variant-negative samples.
+All 89 variant-positive samples were confirmed as positive and
+all 130 variant-negative samples were confirmed as negative.
+
+All 219 samples tested with the ODxET were submitted for
+testing with the orthogonal method.
+Of these, only 61 variant-positive samples and 125 variant-negative
+samples produced valid results.
+
+The analytical concordance between the ODxET and the orthogonal
+method for detecting _ERBB2/HER2_ activating mutations,
+based on a total of 222 samples (92 _ERBB2/HER2_
+variant-positive samples and 130 _ERBB2/HER2_ variant-negative
+samples) is summarized in Table 5.
+
+[[table-5]]
+.Table 5. Analytical Concordance Between ODxET and Orthogonal Method for _ERBB2/HER2_ TKD Activating Mutations in FFPE-Tumor Specimens
+[cols="^19,^14,^12,^15,^12,^14,^14",width=85%,options=noheader]
+|===
+2+<h| 4+h|Orthog[.underline]##onal Method## .2+h|Total
+
+<| <| |*Positive* <|*Negative* |**TNP**^1^ h|Invalid^2^
+
+.3+h|ODxET <|*Positive* |58 |3 |25 |3 h|89
+
+h|Negative |0 |125 |0 |5 h|130
+
+h|TNP^1^ |0 |0 |3 |0 h|3
+
+<h| |*Total* |58 |128 |28 |8 h|222
+
+7+<h|^1^ TNP= Test Not Performed due to DNA concentration fail, tumor content fail, insufficient material, or DNA. ^2^ Invalid considered unknown or unevaluable.
+|===
+
+All three discordant samples were detected by the ODxET at
+frequencies below the LoD of the orthogonal method which likely
+accounts for the observed discordance.
+The positive percent agreement (PPA),
+indexterm:[positive percent agreement, negative percent agreement]
+negative percent agreement (NPA),
+overall percent agreement (OPA),
+and their corresponding two-sided 95% Wilson Score confidence
+intervals (CIs),
+using the orthogonal method as the reference,
+are provided in Table 6.
+
+// Cell spans were placed by where cells start; compare with the page.
+[[table-6]]
+.Table 6. Agreement Between ODxET and Orthogonal Method for _ERBB2/HER2_ TKD Activating Mutations in FFPE-Tumor Specimens
+[cols="^35,<14,<13,<38",width=86%,options=header]
+|===
+|Parameter ^|Agreed ^|Total ^|Percent Agreement (Wilson Score 95% CIs)
+
+h|PPA Excluding or Including Unknowns ^h|58 ^h|58 ^h|100.0% (93.8%, 100.0%)
+
+h|NPA Excluding or Including Unknowns ^h|125 ^h|128 ^h|97.7% (93.3%, 99.2%)
+
+h|OPA Excluding or Including Unknowns ^h|183 ^h|186 ^h|98.4% (95.4%, 99.4%)
+|===
+
+In the SOHO-01 trial,
+the study population was enriched for cases positive for
+_ERBB2/HER2_ TKD activating mutations.
+Consequently,
+the analytical concordance between ODxET and the orthogonal
+method was re-evaluated by calculating prevalence-adjusted
+values for PPA and NPA,
+with corresponding two-sided 95% CI calculated using the
+percentile-bootstrap method,
+except for when the point estimate was 100%,
+in which case the Wilson Score method was used with adjusted proportions.
+At a prevalence of 1.8%,
+the adjusted point estimates for PPA and NPA were 100.0% (95% CI:
+93.8%, 100.0%) and 99.1% (95% CI:
+95.4%, 100.0%),
+respectively,
+demonstrating high analytical concordance between the ODxET and
+the comparator method.
+
+==== 2. [.underline]##Analytical Sensitivity##
+
+===== a. [.underline]##Limit of Blank##
+
+A Limit of Blank (LoB) study was conducted for the ODxET for
+P240040. Please refer to Section IX.A.2.a of the Summary of
+Safety and Effectiveness Data of P240040 for study details.
+Data from the LoB study was reanalyzed for 43 _ERBB2/HER2_ SNV
+variants and 44 _ERBB2/HER2_ exon 20 insertion variants.
+No false positive variants were detected,
+establishing a false positive rate of zero.
+The LoB of ODxET for _ERBB2/HER2_ SNVs and _ERBB2/HER2_ exon 20
+insertions is therefore zero.
+
+===== b. [.underline]##Limit of Detection##
+
+The limit of detection (LoD) of the ODxET for _ERBB2/HER2_ SNV
+indexterm:[limit of detection, ERBB2 HER2 variants]
+and exon 20 insertion variants was previously determined for a
+total of 5 clinical NSCLC specimens.
+The variants included four exon 20 insertions (3,
+6, 9,
+and 12 bp) and one TKD SNV in exon 20. The LoD for these
+samples ranged from 2.98% VAF to 4.07% VAF (Table 7).
+Please refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.2.b) for study details.
+
+[[table-7]]
+.Table 7. Summary of LoD Results for _ERBB2/HER2_ SNVs and Exon 20 Insertion Variants
+[cols="<17,<16,<8,<27,<16,<17",width=99%,options=header]
+|===
+|Variant Type |Gene |Exon |Variant ID |COSMIC ID |LoD (%VAF)
+
+h|Insertion |_ERBB2/HER2_ |20 |Exon 20 insertion (3bp) |COSM12553 |2.98
+
+h|Insertion |_ERBB2/HER2_ |20 |Exon 20 insertion (6bp) |COSM303939 |3.91
+
+h|Insertion |_ERBB2/HER2_ |20 |Exon 20 insertion (9bp) |COSM12556 |4.07
+
+h|Insertion |_ERBB2/HER2_ |20 |Exon 20 insertion (12bp) |COSM12558 |3.87
+
+h|SNV |_ERBB2/HER2_ |20 |p.G776V |COSM18609 |3.24
+|===
+
+The previously determined LoD of the ODxET for platform level
+SNVs (ranging from 3.24% to 4.78% VAF),
+robust sequencing coverage of the _ERBB2/HER2_ regions of
+interest amongst NSCLC samples,
+and the established LoD for a single TKD SNV (Table 7)
+collectively provided sufficient evidence to support the LoD
+for TKD SNVs in NSCLC.
+
+===== c. [.underline]##DNA Input##
+
+Please refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.2.c) for platform level DNA input data for ODxET.
+
+===== d. [.underline]##Tissue Input##
+
+Please refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.2.d) for platform level tissue input data for ODxET.
+
+===== e. [.underline]##Tumor Content##
+
+Please refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.2.e) for platform level tumor content
+data for ODxET.
+
+==== 3. [.underline]##Analytical Specificity##
+
+===== a. [.underline]##Interference##
+
+Please refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.2.e) for platform level interference data for ODxET.
+
+===== b. [.underline]##Tumor Necrosis##
+
+Please refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.3.b) for platform level necrosis data for ODxET.
+
+===== c. [.underline]##Carryover and Cross-Contamination##
+
+Please refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.3.c) for platform level carryover and
+cross-contamination data for ODxET.
+
+===== d. [.underline]##Primer Specificity –## [.underline]##_in-silico_## [.underline]##Analysis##
+
+Please refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.3.d) for platform level primer
+specificity data for ODxET.
+
+==== 4. [.underline]##Precision##
+
+Two reproducibility studies were conducted to evaluate the
+precision and reproducibility of the ODxET:
+a sample processing reproducibility study and an external panel
+reproducibility study.
+The sample processing reproducibility study began with the
+nucleic acid extraction step to assess the reproducibility and
+repeatability of the entire sample processing workflow.
+The panel reproducibility study began with extracted nucleic acid.
+
+===== a. [.underline]##Panel Reproducibility##
+
+Panel reproducibility,
+starting from DNA,
+was previously established for three NSCLC FFPE clinical
+samples with _ERBB2/HER2_ exon 20 insertions (3bp,
+6bp and 12bp),
+and two NSCLC FFPE clinical samples WT for _ERBB2/HER2_.
+Please see Tables 8-10 for variant data and refer to the
+Summary of Safety and Effectiveness Data of P240040 (Section
+IX.A.4.b) for study details.
+
+[[table-8]]
+.Table 8. Call Rates for _ERBB2/HER2_ Exon 20 Insertions by Sample
+[cols="^14,^13,<6,^8,^6,^8,^6,<9,^9,^9,^10",width=100%,options=noheader]
+|===
+.2+h|Variant .2+h|Variant ID .2+h|Variant Level (xLoD) .2+h|Total Calls .2+h|Positive Calls .2+h|Negative Calls .2+h|No Calls 2+^h|Positive Call Rate (95%CI) 2+h|Negative Call Rate (95%CI)
+
+<h|No Calls included h|No Calls excluded h|No Calls included h|No Calls excluded
+
+.2+h|_ERBB2/HER2_ Exon 20 insertion (3bp) .2+|COSM12553 |1.38 |72 |72 |0 |0 |100% (94.9%- 100.0%) |100% (94.9%- 100.0%) |0.0% (0.0%- 5.1%) |0.0% (0.0%- 5.1%)
+
+<|2.66 |72 ^|72 |0 |0 <|100% (94.9%- 100.0%) |100% (94.9%- 100.0%) ^|0.0% (0.0%- 5.1%) |0.0% (0.0%- 5.1%)
+
+.2+h|_ERBB2/HER2_ Exon 20 insertion (9bp) .2+|COSM12556 |1.31 |72 |72 |0 |0 |100% (94.9%- 100.0%) |100% (94.9%- 100.0%) |0.0% (0.0%- 5.1%) |0.0% (0.0%- 5.1%)
+
+<|2.53 |72 ^|72 |0 |0 <|100% (94.9%- 100.0%) |100% (94.9%- 100.0%) ^|0.0% (0.0%- 5.1%) |0.0% (0.0%- 5.1%)
+
+.2+h|_ERBB2/HER2_ Exon 20 insertion (12bp) .2+|COSM20959 |1.00 |72 |72 |0 |0 |100% (94.9%- 100.0%) |100% (94.9%- 100.0%) |0.0% (0.0%- 5.1%) |0.0% (0.0%- 5.1%)
+
+<|1.41 |72 ^|72 |0 |0 <|100% (94.9%- 100.0%) |100% (94.9%- 100.0%) ^|0.0% (0.0%- 5.1%) |0.0% (0.0%- 5.1%)
+
+11+<h|95% CI calculated with Wilson Score Method
+|===
+
+[[table-9]]
+.Table 9. Within Run Repeatability Estimates for _ERBB2/HER2_ Exon 20 Insertions
+[cols="^16,^7,^8,^8,^8,^8,^8,^18,^17",width=100%,options=noheader]
+|===
+.2+h|Variant .2+h|Variant ID .2+<h|Variant Level (xLoD) 2+h|Total Pairs 2+h|Concordant Pairs 2+h|Within-Run Repeatability (95% CI)
+
+h|No Calls Included h|No Calls Excluded h|No Calls Included h|No Calls Excluded h|No Calls included h|No Calls Excluded
+
+.2+h|_ERBB2/HER2_ Exon 20 insertion (3bp) .2+|COSM12553 |1.38 |36 |36 |36 |36 |100.0% (90.3%-100.0%) |100.0% (90.3%-100.0%)
+
+|2.66 |36 |36 |36 |36 |100.0% (90.3%-100.0%) |100.0% (90.3%-100.0%)
+
+.4+h|_ERBB2/HER2_ Exon 20 insertion (9bp) .2+|COSM12556 |1.31 |36 |36 |36 |36 |100.0% (90.3%-100.0%) |100.0% (90.3%-100.0%)
+
+|2.53 |36 |36 |36 |36 |100.0% (90.3%-100.0%) |100.0% (90.3%-100.0%)
+
+.2+h|Variant ID .2+<h|Variant Level (xLoD) 2+h|Total Pairs 2+h|Concordant Pairs 2+h|Within-Run Repeatability (95% CI)
+
+h|No Calls Included h|No Calls Excluded h|No Calls Included h|No Calls Excluded h|No Calls included h|No Calls Excluded
+
+.2+h|_ERBB2/HER2_ Exon 20 insertion (12bp) .2+|COSM20959 |1.00 |36 |36 |36 |36 |100.0% (90.4%-100.0%) |100.0% (90.4%-100.0%)
+
+|1.41 |36 |36 |36 |36 |100.0% (90.4%-100.0%) |100.0% (90.4%-100.0%)
+
+9+h|95% CI Calculated with Wilson Score method
+|===
+
+*Variant*
+
+[[table-10]]
+.Table 10. Variant Component Analysis for _ERBB2/HER2_ Exon 20 Insertions
+[cols="^17,^7,^8,^5,^7,^6,^7,^6,^9,^5,^7,^6,^7",width=100%,options=noheader]
+|===
+.2+h|Variant .2+h|Variant ID .2+<h|Variant Level (xLoD) 2+h|Operator / Instrument 2+h|Reagent Lot 2+h|Within-Run (Repeatability) 2+h|Between-Run (Between operator) 2+h|Overall (Within-Lab)
+
+|*SD* |*% CV* |*SD* |*% CV* |*SD* |*% CV* |*SD* |*% CV* |*SD* |*% CV*
+
+.2+h|__ERBB2/HER2 E__xon 20 insertion (12 bp) ++[++3++]++ .2+|COSM20959 |1.00 |0 |0.00 |0 |0.00 |0.95 |18.30 |0 |0.00 |0.95 |18.30
+
+|1.41 |0 |0.00 |0.3 |4.06 |0.93 |12.56 |0 |0.00 |0.98 |13.20
+
+.2+h|_ERBB2/HER2_ Exon 20 insertion (9 bp) .2+|COSM12556 |1.31 |0 |0.00 |0.33 |6.46 |0.93 |18.16 |0 |0.00 |0.99 |19.27
+
+|2.53 |0 |0.00 |0 |0.00 |0.93 |11.27 |0 |0.00 |0.93 |11.27
+
+.2+h|_ERBB2/HER2_ Exon 20 insertion (3 bp) .2+|COSM12553 |1.38 |0 |0.00 |0.37 |9.05 |0.56 |13.60 |0 |0.00 |0.73 |17.71
+
+|2.66 |0.0 5 |0.66 |0.16 |2.07 |0.97 |12.24 |0 |0.00 |0.98 |12.43
+|===
+
+An additional study was conducted,
+starting from DNA,
+to further evaluate the repeatability and reproducibility of
+the ODxET workflow for detecting _ERBB2/HER2_ SNVs in FFPE
+tissue samples.
+The study included two FFPE clinical samples harboring
+_ERBB2/HER2_ SNVs in exon 20 and exon 22,
+and two NSCLC FFPE clinical samples WT for _ERBB2/HER2_ variants.
+One of the variant positive samples was from a NSCLC FFPE
+clinical specimen (exon 20 ++[++TKD++]++),
+and the other (exon 22 ++[++non-TKD++]++) was from non-NSCLC
+tissue blended with DNA from an NSCLC FFPE clinical specimen WT
+for _ERBB2/HER2_ variants.
+Robust sequencing coverage of the _ERBB2/HER2_ regions of
+interest amongst NSCLC samples and across TKD and non-TKD
+ERBB2/HER2 regions supported the use of a non-NSCLC,
+non-TKD SNV for this rare biomarker.
+The study was designed to assess reproducibility (variability
+across three testing sites,
+operators,
+and instruments) and repeatability (within-run variability)
+using three lots of ODxET reagents,
+controls, and Genexus^TM^ Dx Integrated Sequencer reagents and consumables.
+Each of the three test sites included two operators,
+two instruments,
+and used two of the three lots.
+DNA blends containing _ERBB2/HER2_ SNVs were prepared to
+represent two variant levels:
+1–1.5x LoD and 2–3x LoD.
+For each DNA sample blend,
+a total of 72 replicates were generated per LoD level.
+
+The call rate,
+no call rate,
+positive call rate,
+and negative call rate were calculated for each variant of
+interest (summarized in Table 11).
+The positive call rate was 100% for the _ERBB2/HER2_ SNV,
+with no instances of no calls observed.
+The negative call rate,
+evaluated using two WT NSCLC samples and calculated for
+relevant hotspots,
+ranged from 99.6% to 100%,
+excluding no-calls.
+
+[[table-11]]
+.Table 11. Call rates for _ERBB2/HER2_ SNVs by Sample
+[cols="^15,^8,^7,^7,^7,^7,^9,^10,^9,^11,^11",width=100%,options=noheader]
+|===
+.2+h|Variant .2+h|Variant ID .2+h|Total Calls .2+h|Positive Calls .2+h|Negative Calls .2+h|No Calls .2+h|Variant Level (xLoD) 2+h|Positive Call Rate (95%CI) 2+h|Negative Call Rate (95%CI)
+
+h|No Calls included h|No Calls excluded h|No Calls included h|No Calls excluded
+
+.2+h|_ERBB2/HER2_ Exon 20 SNV (p.G776V) |COSM18609 |72 |72 |0 |0 |1.7 |100% (94.9%, 100.0%) |100% (94.9%, 100.0%) |0% (0.0%, 5.1%) |0% (0.0%, 5.1%)
+
+<| |72 |72 |0 |0 |3.0 |100% (94.9%, 100.0%) |100% (94.9%, 100.0%) |0% (0.0%, 5.1%) |0% (0.0%, 5.1%)
+
+.2+h|_ERBB2/HER2_ Exon 22 SNV (p.R896H) |COSM119971 |72 |72 |0 |0 |1.2 |100% (94.9%, 100.0%) |100% (94.9%, 100.0%) |0% (0.0%, 5.1%) |0% (0.0%, 5.1%)
+
+<| |72 |72 |0 |0 |2.6 |100% (94.9%, 100.0%) |100% (94.9%, 100.0%) |0% (0.0%, 5.1%) |0% (0.0%, 5.1%)
+
+h|WT1 |N/A |144 |1 |142 |1 |N/A |0.7% (0.1%, 3.8%) |0.7% (0.1%, 3.9%) |98.6% (95.1%, 99.6%) |99.3% (96.1%, 99.9%)
+
+h|WT2 |N/A |144 |0 |144 |0 |N/A |0% (0.0%, 2.6%) |0% (0.0%, 2.6%) |100% (97.4%, 100.0%) |100% (97.4%, 100.0%)
+|===
+
+Repeatability for the detection of _ERBB2/HER2_ SNVs was
+evaluated across within-run,
+between run / day,
+between tech / system,
+between-lot,
+between-site,
+within-site,
+and total variability.
+When including or excluding no calls from the reproducibility study data,
+the within-run repeatability was 100% (Table 12).
+
+[[table-12]]
+.Table 12. Within Run Repeatability Estimates for _ERBB2/HER2_ SNVs
+[cols="^16,^15,^7,^6,^6,^6,^6,^18,^18",width=100%,options=noheader]
+|===
+.2+h|Variant .2+h|Variant ID .2+h|Variant Level (xLoD) 2+h|Total Pairs 2+h|Concorda nt Pairs 2+h|Within-Run Repeatability (95%CI)
+
+h|No Calls Included h|No Calls excluded h|No Calls Included h|No Calls excluded h|No Calls included h|No Calls excluded
+
+.2+<h|ERBB2/HER2 exon 20 SNV (p.G776V) .2+|COSM18609 |1.7 |36 |36 |36 |36 |100% (90.4%, 100.0%) |100% (90.4%, 100.0%)
+
+|3.0 |36 |36 |36 |36 |100% (90.4%, 100.0%) |100% (90.4%, 100.0%)
+
+.2+<h|ERBB2/HER2 exon 22 SNV (p.R896H) .2+|COSM119971 |1.2 |36 |36 |36 |36 |100% (90.4%, 100.0%) |100% (90.4%, 100.0%)
+
+|2.6 |36 |36 |36 |36 |100% (90.4%, 100.0%) |100% (90.4%, 100.0%)
+
+.2+h|WT1 |COSM119971 |N/A |36 |36 |34 |35 |94.4% (90.4%, 100.0%) |97.2% (85.8%, 99.5%)
+
+h|COSM18609 |N/A |36 |36 |36 |36 |100% (90.4%, 100.0%) |100% (90.4%, 100.0%)
+
+.2+h|WT2 |COSM18609 |N/A |36 |36 |36 |36 |100% (90.4%, 100.0%) |100% (90.4%, 100.0%)
+
+h|COSM119971 |N/A |36 |36 |36 |36 |100% (90.4%, 100.0%) |100% (90.4%, 100.0%)
+|===
+
+Variance component analysis for target variants is summarized in Table 13.
+
+[[table-13]]
+.Table 13. Variance Component Analysis Results for _ERBB2/HER2_ SNVs
+[cols="^12,<4,^8,^5,^5,^5,^5,^5,^5,^5,^5,^5,^6,^5,^5,^5,^5",width=100%,options=noheader]
+|===
+.2+h|Variant .2+h|Variant ID .2+<h|Variant Level (xLoD) 2+h|Within Run 2+h|Between Run / Day 2+h|Between Tech / System 2+h|Between Lot 2+h|Within Site (Intermediate Precision) 2+h|Between Site 2+h|Overall
+
+h|SD ^h|% CV h|SD h|% CV h|SD h|% CV h|SD h|% CV h|SD h|% CV h|SD h|% CV h|SD h|% CV
+
+.2+h|_ERBB2/HER2_ exon 20 SNV (p.G776V) .2+|COSM18609 |1.7 |0.82 |15.3 |0.00 |0.0 |0.00 |0.0 |0.00 |0.0 |0.82 |15.3 |0.26 |4.8 |0.86 |16.0
+
+|3 ^|1.06 |10.8 |0.00 |0.0 |0.00 |0.0 |0.00 |0.0 |1.06 |10.8 |0.17 |1.8 |1.08 |11.0
+
+.2+h|_ERBB2/HER2_ exon 22 SNV (p.R896H) .2+|COSM119971 |1.2 |0.81 |17.6 |0.00 |0.0 |0.00 |0.0 |0.03 |0.7 |0.81 |17.7 |0.00 |0.00 |0.81 |17.7
+
+|2.6 ^|0.91 |9.6 |0.33 |3.5 |0.32 |3.3 |0.40 |4.2 |1.10 |11.6 |0.00 |0.00 |1.10 |11.6
+|===
+
+===== b. [.underline]##Sample Processing Reproducibility##
+
+ODxET sample processing reproducibility was previously
+evaluated for three NSCLC FFPE clinical samples with
+_ERBB2/HER2_ exon 20 insertions (3bp,
+6bp and 12bp) and two NSCLC FFPE clinical samples WT for
+_ERBB2/HER2_ (Table 14).
+As the sample processing reproducibility study began at the
+nucleic acid extraction step,
+it was conducted using neat (undiluted) samples.
+Consequently,
+the VAF levels in these samples were relatively high,
+and samples with VAFs near the LoD were not assessed in this study.
+To evaluate reproducibility at or near the assay’s LoD,
+samples with variant levels close the LoD (1-1.5x LoD) were
+evaluated separately in the panel reproducibility study.
+Please refer to Section IX.A.4.a for details on the panel
+reproducibility study.
+Please refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.4.a) for study details.
+
+[[table-14]]
+.Table 14. Sample Reproducibility Results for ERBB2/HER2 Exon 20 Insertions
+[cols="^16,^7,^8,^8,^8,^8,^7,^19,^19",width=98%,options=noheader]
+|===
+.2+h|Variant ID .2+h|COSMIC ID .2+h|Variant Level (xLoD) .2+h|Total Calls .2+h|Positive Calls .2+h|Negative Calls .2+h|No Calls 2+h|No Calls Excluded
+
+h|Positive Call Rate (95% CI) h|Negative Call Rate (95% CI)
+
+h|_ERBB2/HER2_ Exon 20 insertion (12bp) ++[++1++]++ |COSM20959 |4.29 |12 |12 |0 |0 |100.0% (75.8%, 100.0%) |0.0% (0.0%, 24.2%)
+
+h|_ERBB2/HER2_ Exon 20 insertion (3bp) |COSM12552 |2.17 |12 |12 |0 |0 |100.0% (73.5%, 100.0% |0.0% (0.0%, 26.5%)
+
+h|_ERBB2/HER2_ Exon 20 insertion (6bp) |COSM303939 |6.11 |12 |12 |0 |0 |100.0% (73.5%, 100.0% |0.0% (0.0%, 26.5%)
+
+h|_ERBB2/HER2_ Exon 20 insertion (12bp) ++[++2++]++ |COSM20959 |1.92 |12 |12 |0 |0 |100.0% (73.5%, 100.0% |0.0% (0.0%, 26.5%)
+
+h|WT |N/A |N/A |132 |0 |132 |0 |0.0% (0.0%, 2.8%) |100.0% (97.2%, 100.0%)
+|===
+
+Platform-level SNV reproducibility data,
+reproducibility data from two _ERBB2/HER2_ SNVs in non-NSCLC tissues,
+and robust sequencing coverage of _ERBB2/HER2_ regions of
+interest amongst NSCLC samples collectively provided sufficient
+evidence to support sample processing reproducibility for
+_ERBB2/HER2_ TKD SNVs in NSCLC.
+Please refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.4.a) for platform-level SNV data for the ODxET.
+
+==== 5. [.underline]##Stability##
+
+===== a. [.underline]##Stability of Assay Intermediates##
+
+Please refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.5.a) for platform level stability of
+assay intermediates data for ODxET.
+
+===== b. [.underline]##FFPE Tissue Block, Curl, and Slide Stability##
+
+The platform level stability of FFPE tissue blocks,
+tissue sections (curls),
+and slide-mounted sections was evaluated for P240040. Please
+refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.5.b) for full study details.
+
+===== c. [.underline]##Extracted Nucleic Acid Stability##
+
+Please refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.5.b) for platform-level nucleic acid stability.
+
+===== d. [.underline]##Reagent Stability##
+
+Please refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.5.d) for platform level reagent stability
+data for ODxET.
+
+==== 6. [.underline]##Reagent Lot Interchangeability – ODxET and Genexus Sequencing Reagents##
+
+Please refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.6) for platform level reagent lot
+interchangeability data for ODxET.
+
+==== 7. [.underline]##Contrived Sample Functional Characterization Study##
+
+Please refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.7).
+
+==== 8. [.underline]##FFPE Slide vs Curl Equivalency Study##
+
+Please refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.8) for platform level FFPE slide vs. curl
+equivalency data for ODxET.
+
+==== 9. [.underline]##Extraction Method Equivalency Study##
+
+Please refer to the Summary of Safety and Effectiveness Data of
+P240040 (Section IX.A.9) for platform level extraction level
+equivalency data for ODxET.
+
+=== B. [.underline]##Animal Studies##
+
+No animal studies were conducted using ODxET.
+
+== X. [.underline]##SUMMARY OF PRIMARY CLINICAL STUDY(IES)##
+
+Life Technologies Corporation conducted a clinical validation
+study to support the reasonable assurance of safety and
+effectiveness of the ODxET for detecting _ERBB2/HER2_
+activating mutations (SNVs in exons 18-21 within the tyrosine
+kinase domain and exon 20 insertions) in tumor tissue specimens
+to identify patients with NSCLC who may benefit from treatment
+with HYRNUO^®^ (sevabertinib).
+A summary of the clinical study is provided below.
+
+=== A. [.underline]##Study Design##
+
+The clinical performance of ODxET was established through a
+retrospective analysis of samples from patients enrolled in the
+SOHO-01 clinical trial (NCT05099172),
+an open-label,
+multicenter study that evaluated the safety,
+tolerability,
+pharmacokinetics,
+and anti-tumor activity of sevabertinib in participants with
+advanced non-squamous NSCLC and documented _ERBB2/HER2_ TKD
+activating mutations.
+
+A clinical bridging study was performed to assess the
+indexterm:[clinical bridging study, SOHO-01]
+concordance between _ERBB2/HER2_ TKD activating mutation
+results generated by the ODxET and those obtained from clinical
+trial assays (CTAs) used for patient enrolment in the SOHO-01 trial.
+The study also evaluated the clinical effectiveness of ODxET in
+identifying patients with _ERBB2/HER2_ TKD activating mutations
+who were likely to benefit from treatment with HYRNUO^®^
+(sevabertinib).
+
+Retrospective testing was performed using ODxET on _ERBB2/HER2_
+TKD activating mutation positive samples from SOHO-01 trial
+participants as well as on commercially sourced NSCLC samples
+that were negative for _ERBB2/HER2_ TKD activating mutations as
+screened using NGS-based assays representative of the CTAs.
+
+The clinical bridging study included a total of 242 FFPE tissue samples:
+92 samples positive for _ERBB2/HER2_ activating mutations from
+subjects enrolled in the SOHO-01 trial and 150 commercially
+sourced biomarker negative samples.
+
+==== 1. [.underline]##Clinical Inclusion and Exclusion Criteria##
+
+Inclusion criteria for FFPE clinical trial samples consisted of the following:
+
+* FFPE sample is available from a patient who was enrolled in the SOHO-01 study, Group D or E, received at least one dose of sevabertinib treatment at 20 mg BID and was included in the sevabertinib NDA full analysis set;
+* Sample meets ODxET samples requirement criteria (tumor presence and content);
+* Sample meets ODxET tissue input requirements;
+* Extracted DNA meets ODxET minimum nucleic concentration requirements.
+
+Inclusion criteria for FFPE supplemental biomarker negative
+samples consisted of the following:
+
+* Pathology diagnosis of NSCLC;
+* FFPE sample is available and meets ODxET sample and tissue input requirement criteria;
+* Extracted DNA meets ODxET minimum nucleic concentration requirements;
+* Mutation status screening result is _ERBB2/HER2_ negative.
+
+Exclusion criteria for FFPE samples consisted of the following:
+
+* Samples with patient consent restrictions for participation in the clinical bridging study.
+
+==== 2. [.underline]##Follow-up Schedule##
+
+The ODxET clinical bridging study involved retrospective
+testing of samples;
+as such, no patient follow-up was conducted in regard to the study.
+
+==== 3. [.underline]##Clinical Endpoints##
+
+The primary clinical endpoint used to assess HYRNUO^®^
+(sevabertinib) efficacy in the SOHO-01 clinical study was
+objective response rate (ORR;
+complete response ++[++CR++]++ or partial response ++[++PR++]++).
+ORR was based on Response Evaluation Criteria in Solid Tumors,
+version 1.1 (RECIST v1.1),
+as assessed by blinded independent central review,
+and was calculated for patients with non-squamous NSCLC who
+were treated with sevabertinib in Group D or Group E of SOHO-01.
+
+The clinical effectiveness of the ODxET in the SOHO-01 clinical
+trial was evaluated by measuring the SOHO-01 primary clinical
+trial endpoint,
+ORR, for patients that tested positive for __ERBB2/HER__2 TKD
+activating mutations by the ODxET.
+
+=== B. [.underline]##Accountability of PMA Cohort##
+
+A total of 122 subjects were enrolled in the primary analysis
+set (PAS) ++[++Group D++]++ and the supportive analysis set
+(SAS) ++[++Group E++]++ of the SOHO-01 clinical trial.
+Subjects were enrolled based on detection of _ERBB2/HER2_ TKD
+activating mutations using various NGS-based or PCR-based CTAs.
+Of these, 80 samples were tested with ODxET,
+and 42 samples were not available for testing (Figure 1).
+An additional 150 commercially sourced NSCLC FFPE tissue
+samples were screened using representative CTAs to identify
+specimens negative for _ERBB2/HER2_ TKD activating mutations-
+for use in the clinical validation of ODxET.
+Of these, 130 samples were tested with ODxET (Figure 1).
+
+[[figure-1]]
+.Figure 1. Tissue Sample Accountability Chart for Clinical Bridging Study Samples
+image::ext/oncomine-dx-express-pma-ssed-p240040s005/p240040s005-pma-ssed-image-01.png["Picture on page 23",width=605]
+
+// Hand transcription of Figure 1 from the page image; the picture is kept above.
+[cols="<28,<24,<24,<24",width=100%,options=header]
+|===
+|Step |SOHO-01 Group D (PAS) |SOHO-01 Group E (SAS) |Supplemental negatives
+
+|Population
+|ERBB2/HER2 positive by CTA, N=70
+|ERBB2/HER2 positive by CTA, N=52
+|ERBB2/HER2 mutation negative by rCTA, N=130
+
+|Samples not available for testing by CDx
+|N=24
+|N=18
+|none shown
+
+|Tested by CDx
+|N=46 (46 CDx+, 0 CDx-)
+|N=34 (34 CDx+, 0 CDx-)
+|N=130 (129 CDx-, 1 CDx+)
+
+|Analysis
+|CDx efficacy analyses, PAS: N=46
+|CDx efficacy analyses, SAS: N=34
+|CDx/CTA concordance analysis, N=210 (all three groups together)
+|===
+
+=== C. [.underline]##Study Population Demographics and Baseline Parameters##
+
+A comparison of subject demographics,
+disease characteristics,
+and prior cancer treatment showed that the ODxET-evaluable and
+ODxET-unevaluable populations were similar.
+Data summaries for biomarker positive subjects are presented in
+Table 15 and Table 16. All commercially sourced biomarker
+negative NSCLC FFPE tissue samples were ODxET-evaluable.
+
+// Cell spans could not be recovered from the page borders; row layout may differ.
+[[table-15]]
+.Table 15. Baseline Demographic Characteristics of ODxET Evaluable and ODxET Non-Evaluable CTA _ERBB2/HER2_ Positive Patients.
+[cols="^29,<17,<23,<11,<20",width=98%,options=header]
+|===
+<| ^|ODxET Evaluable N=80 ^|ODxET Unevaluable N=42 ^|P-value ^|Total N=122
+
+<h|Age group 1 ^|- ^|- ^|0.794 |
+
+<h|18-64 ^|50 (62.5%) ^|24 (57.1%) ^|- ^|74 (60.7%)
+
+<h|65-84 ^|29 (36.3%) ^|17 (40.5%) ^|- ^|46 (37.7%)
+
+<h|++>++=85 ^|1 (1.3%) ^|1 (2.4%) ^|- ^|2 (1.6%)
+
+<h|Age group 2 ^|- ^|- ^|0.566 |
+
+<h|++<++65 ^|50 (62.5%) ^|24 (57.1%) ^|- ^|74 (60.7%)
+
+<h|++>++=65 ^|30 (37.5%) ^|18 (42.9%) ^|- ^|48 (39.3%)
+
+<h|Gender ^|- ^|- ^|0.686 |
+
+<h|Female ^|55 (68.8%) ^|27 (64.3%) ^|- ^|82 (67.2%)
+
+<h|Male ^|25 (31.3%) ^|15 (35.7%) ^|- ^|40 (32.8%)
+
+<h|Ethnicity ^|- ^|- ^|0.350 |
+
+<h|Hispanic or Latino ^|1 (1.3%) ^|2 (4.8%) ^|- ^|3 (2.5%)
+
+<h|Not Hispanic or Latino ^|74 (92.5%) ^|36 (85.7%) ^|- ^|110 (90.2%)
+
+<h|Not Reported ^|5 (6.3%) ^|4 (9.5%) ^|- ^|9 (7.4%)
+
+<h|Race ^|- ^|- ^|0.453 |
+
+<h|Asian ^|56 (70.0%) ^|25 (59.5%) ^|- ^|81 (66.4%)
+
+<h|Black or African American ^|3 (3.8%) ^|1 (2.4%) ^|- ^|4 (3.3%)
+
+<h|White ^|18 (22.5%) ^|12 (28.6%) ^|- ^|30 (24.6%)
+
+<h|Not Reported ^|3 (3.8%) ^|4 (9.5%) ^|- ^|7 (5.7%)
+
+5+<h|P-values were calculated using the two-sided Fisher’s exact test.
+|===
+
+[[table-16]]
+.Table 16. Baseline Clinical Characteristics of ODxET Evaluable and ODxET Non-Evaluable CTA _ERBB2/HER2_ Positive Patients
+[cols="<41,^16,^15,^12,^15",width=100%,options=header]
+|===
+| |ODxET Evaluable N=80 |ODxET Unevaluable N=42 |P-value |Total N=122
+
+h|Smoking habits at informed consent |- |- |0.591 |-
+
+h|Current |1 (1.3%) |1 (2.4%) |- |2 (1.6%)
+
+h|Former |27 (33.8%) |11 ( 26.2%) |- |38 (31.1%)
+
+h|Never |52 (65.0%) |30 ( 71.4%) |- |82 (67.2%)
+
+h|NSCLC Histology – adenocarcinoma |- |- |NC |-
+
+h|Yes |80 (97.5%) |42 (100.0%) <| |122 (100.0%)
+
+h|Stage at Study Entry |- |- |0.288 |-
+
+h|Stage III A |0 |1 (2.4%) |- |1 (0.8%)
+
+h|Stage III B |1 (1.3%) |1 (2.4%) |- |2 (1.6%)
+
+h|Stage IV A |24 (30.0%) |9 (21.4%) |- |33 (27.0%)
+
+h|Stage IV B |46 (57.5%) |29 (69.0%) |- |75 (61.5%)
+
+h|Missing |9 (11.3%) |2 (4.8%) |- |11 (9.0%)
+
+h|ECOG Performance Status at Baseline |- |- |0.843 |-
+
+h|0 - Fully Active |27 (33.8%) |15 (35.7%) |- |42 (34.4%)
+
+h|1 - Restricted Active |53 (66.3%) |27 (64.3%) |- |80 (65.6%)
+
+h|Prior Brain Metastases at Baseline |- |- |0.823 |-
+
+h|Yes |20 (25.0%) |9 (21.4%) |- |29 (23.8%)
+
+h|No |60 (75.0%) |33 (78.6%) |- |93 (76.2%)
+
+h|Prior systemic anti-cancer treatments |- |- |NC |-
+
+h|Yes |80 (100.0%) |42 (100.0%) |- |122 (100.0%)
+
+h|Number of prior systemic anti-cancer therapy regimens |- |- |0.397 |-
+
+h|1 |37 (46.3%) |15 (35.7%) |- |52 (42.6%)
+
+h|2 |20 (25.0%) |10 (23.8%) |- |30 (24.6%)
+
+h|++>++=3 |23 (28.8%) |17 (40.5%) |- |40 (32.8%)
+
+h|Best response to the most recent prior systemic anti-cancer therapy |- |- |0.697 |-
+
+h|NA |5 (6.3%) |2 (4.8%) |- |7 (5.7%)
+
+h|No Response / Treatment Failure |2 (2.5%) |0 |- |2 (1.6%)
+
+h|Not Assessed |0 |1 (2.4%) |- |1 (0.8%)
+
+h|Stable Disease |28 (35.0%) |14 (33.3%) |- |42 (34.4%)
+
+h|Partial Remission |4 (5.0%) |2 (4.8%) |- |6 (4.9%)
+
+h|Progressive Disease By Clinical Judgement |2 (2.5%) |0 |- |2 (1.6%)
+
+h|Progressive Disease By Response Assessment Criteria |1 (1.3%) |2 (4.8%) |- |3 (2.5%)
+
+h|Progressive Disease Measurement Proven |8 (10.0%) |6 (14.3%) |- |14 (11.5%)
+
+h|Partial Response |23 (28.8%) |9 (21.4%) |- |32 (26.2%)
+
+h|Unknown |7 (8.8%) |6 (14.3%) |- |13 (10.7%)
+
+h|Prior _EGFR_ Ex20ins-targeted Therapy |- |- |0.607 |-
+
+h|Yes |2 (2.5%) |2 (4.8%) |- |4 (3.3%)
+
+h|No |78 (97.5%) |40 (95.2%) |- |118 (96.7%)
+
+h|Prior _ERBB2/HER2_ Ex20ins-targeted therapy |- |- |0.848 |-
+
+h|Yes |34 (42.5%) |19 (45.2%) |- |53 (43.4%)
+
+h|No |46 (57.5%) |23 (54.8%) |- |69 (56.6%)
+
+h|Prior _ERBB2/HER2_ Ex20ins-targeted TKI |- |- |1.000 |-
+
+h|Yes |1 (1.3%) |1 (2.4%) |- |2 (1.6%)
+
+h|No |79 (98.8%) |41 (97.6%) |- |120 (98.4%)
+
+h|Prior Surgery Pneumonectomy |- |- |1.000 |-
+
+h|Yes |1 (1.3%) |0 |- |1 (0.8%)
+
+h|No |79 (98.8%) |42 (100.0%) |- |121 (99.2%)
+
+h|Prior Chemotherapy |- |- |1.000 |-
+
+h|Yes |71 (88.8%) |38 (90.5%) |- |109 (89.3%)
+
+h|No |9 (11.3%) |4 (9.5%) |- |13 (10.7%)
+
+h|Use of prior Enhertu |- |- |0.419 |-
+
+h|Yes |24 (30.0%) |16 (38.1%) |- |40 (32.8%)
+
+h|No |56 (70.0%) |26 (61.9%) |- |82 (67.2%)
+
+h|Prior Platinum |- |- |0.574 |-
+
+h|Yes |68 (85.0%) |38 (90.5%) |- |106 (86.9%)
+
+h|No |12 (15.0%) |4 (9.5%) |- |16 (13.1%)
+
+h|Prior Anti-PD(L)1 |- |- |0.843 |-
+
+h|Yes |51 (63.8%) |28 (66.7%) |- |79 (64.8%)
+
+h|No |29 (36.3%) |14 (33.3%) |- |43 (35.2%)
+
+5+h|Abbreviations: CDx = Companion Diagnostic, CTA = Clinical Trial Assay (Local Test), ECOG = Eastern Cooperative Oncology Group, _EGFR_ = Epidermal Growth Factor Receptor, Ex20ins = Exon 20 Insertion, _ERBB2_ = erb-b2 receptor tyrosine kinase 2, _HER2_ = Human Epidermal Growth Factor Receptor 2, NSCLC = Non-Small Cell Lung Cancer, PD(L)1 = Programmed Death Ligand1, TKI = Tyrosine Kinase Inhibitor. P-values were calculated using the two-sided Fisher’s exact test. NC: p-value not calculated due to a single category.
+|===
+
+=== D. [.underline]##Safety and Effectiveness Results##
+
+==== 1. [.underline]##Safety Results##
+
+Safety with respect to treatment with HYRNUO^®^ (sevabertinib)
+was addressed during the review of the new drug application
+(NDA) and is summarized in the drug label.
+Please refer to Drugs@FDA for complete safety information on
+HYRNUO^®^ (sevabertinib).
+
+No adverse events were reported in connection with the clinical
+bridging study used to support this PMA,
+as the study was performed retrospectively using banked samples.
+
+==== 2. [.underline]##Effectiveness Results##
+
+===== a. [.underline]##Concordance Analysis##
+
+Concordance between the CTA results and the ODxET results was
+evaluated using 210 samples:
+80 _ERBB2/HER2_ activating mutation-positive samples from the
+SOHO-01 clinical study and 130 biomarker-negative samples from
+commercial vendors (Table 13. ODxET demonstrated a PPA of 100%
+(95.4%- 100.0%) and NPA of 99.2% (95.8%-99.9%) (Table 17).
+
+[[table-17]]
+.Table 17. Concordance Summary of ODxET and CTA results
+[cols="^15,<18,^24,^22,^21",width=86%,options=header]
+|===
+2+<| 3+|CTA
+
+<| | h|Positive |*Negative* h|Total
+
+.3+h|ODxET |*Positive* |80 |1 h|81
+
+<h|Negative ^|0 |129 h|129
+
+<h|Total ^|80 |130 h|210
+
+2+h|PPA (95% CI++*++) 3+h|100.0% (95.4%-100.0%)
+
+2+h|NPA (95% CI++*++) 3+h|99.2% (95.8%-99.9%)
+
+2+h|OPA (95% CI++*++) 3+h|99.5% (97.4%-99.9%)
+
+5+<h|++*++95% CI calculated with Wilson score method
+|===
+
+The clinical study samples were enrolled by CTAs,
+resulting in an enriched CTA-positive population.
+Therefore,
+to account for potential bias due to enrichment,
+the positive predictive value (PPV) and negative predictive
+value (NPV) were adjusted based on the _ERBB2/HER2_ TKD
+activating mutation frequency of 1.8% in non-squamous NSCLC.
+The point estimates of PPV and NPV were 70.4% (25.5%-94.4%) and
+100.0% (95% CI not evaluable),
+respectively.
+
+Missing ODxET results for CTA-positive patients were imputed
+using a logistic regression model.
+When including imputed values,
+the PPA was 100% (100.0% - 100.0%),
+the NPA was 99.2% (97.7% - 100.0%),
+and the OPA was 99.6% (98.8% - 100.0%).
+
+===== b. [.underline]##Clinical Efficacy##
+
+The efficacy population included 70 patients from Group D,
+and 52 patients from Group E,
+with advanced non-squamous NSCLC with _ERBB2/HER2_ activating
+mutations (SNVs in exons 18-21 within the tyrosine kinase
+domain and exon 20 insertions) based on prospective local testing.
+
+====== i. [.underline]##NSCLC Previously Treated, Naïve to HER2-Targeted Therapy: Group D##
+
+Efficacy was evaluated in 70 patients who had received prior
+systemic therapy but were naïve to therapy targeting activating
+_ERBB2/HER2_ mutations.
+As shown in Table 18 below,
+the ORR in the clinical trial assay (CTA)-positive Group D
+population was 71.4% (50/70) (95% CI:
+59.4%, 81.6%).
+Among these,
+46 patients were both CTA-positive and tested positive for
+_ERBB2/HER2_ TKD activating mutations using the ODxET
+(ODxET{plus} | CTA{plus}) with an ORR of 80.4% (37/46) (95% CI:
+66.1%, 90.6%).
+The remaining 24 samples were not available for testing by the ODxET.
+
+The median DOR from Group D was 9.2 months (95% CI:
+6.3, 15.0).
+
+[[table-18]]
+.Table 18. Group D Objective Response Rates in the Bridging Study Populations
+[cols="<27,<18,<16,<20,<19",width=94%,options=header]
+|===
+|Clinical Efficacy |ODxET{plus} \| CTA{plus} |ODxET evaluable \| CTA{plus} |ODxET unevaluable \| CTA{plus} |CTA{plus}
+
+h|Total patients, n |46 .3+|See ODxET{plus} \| CTA{plus} |24 |70
+
+h|Patients with CR+PR, n |37 |13 |50
+
+h|ORR (%) (95% CI) |80.4% (66.1%, 90.6%) |54.2% (32.8%, 74.4%) |71.4% (59.4%, 81.6%)
+
+5+h|95% CI for ORR was calculated based on the two-sided Copper-Pearson exact CI method.
+|===
+
+==== 1. [.underline]##Sensitivity Analysis for the Total ODxET+ Population##
+
+The ORRs in the total ODxET{plus} population was estimated
+using a weighted ORR based on two subgroups:
+1) patients who were both CTA-positive and ODxET-positive
+(CTA{plus} | ODxET{plus}),
+and 2) patients who were CTA-negative but ODxET-positive (CTA-
+| ODxET{plus}).
+The ORRs for the CTA{plus} | ODxET{plus} subgroup was directly
+observed from the clinical study.
+Because clinical trial enrollment required CTA positivity,
+no efficacy data were available for the CTA−/ODxET{plus} subgroup.
+Therefore,
+a sensitivity analysis was conducted to evaluate the potential
+impact of this unobserved subgroup on the overall efficacy
+estimate in the total ODxET{plus} population.
+The sensitivity analysis explored a range of scenarios
+(sensitivity factor,
+c ranging from 0 to 1),
+assuming the efficacy in CTA- | ODxET{plus} patients to be
+equivalent to that in CTA{plus} | ODxET{plus} patients
+(best-case scenario,
+c=1), or that there would be no therapeutic effect (worst-case scenario,
+c=0).
+
+The ORR for the total ODxET+ population was calculated using an
+assumed frequency of _ERBB2/HER2_ activating mutations in
+non-squamous NSCLC of 1.8%,
+and the observed PPA of 100.0% and NPA of 99.2% (as determined
+from the concordance analysis).
+As c increased from 0 to 1,
+the estimated ORRs with two-sided CIs ranged from 56% (22% to
+90%) at c=0 to 80% (71% to 90%) at c=1 (Table 19).
+
+// Cell spans were placed by where cells start; compare with the page.
+[[table-19]]
+.Table 19. Estimated efficacy for ODxET+ population (Group D)
+[cols="<20,<20,<20,<20,<20",width=77%,options=header]
+|===
+5+|Estimated ORR in the total ODxET+ population with 95% CIs++*++
+
+h|c=0 h|c=0.25 h|c=0.5 h|c=0.75 h|c=1
+
+h|56% (22%, 90%) h|62% (36%, 88%) h|68% (49%, 87%) h|74% (62%, 87%) h|80% (71%, 90%)
+
+5+h|++*++The two-sided 95% CI was calculated using the delta method
+|===
+
+==== 2. [.underline]##Sensitivity Analysis for Clinical Efficacy in the total ODxET+ Population after Imputation for Missing ODxET results##
+
+To assess the potential impact of missing data on drug efficacy estimates,
+additional sensitivity analyses were conducted.
+These analyses addressed both unevaluable ODxET results (n=24)
+and the absence of efficacy data for CTA- | ODxET{plus} population.
+Missing ODxET results were estimated using a multiple
+imputation approach,
+incorporating covariates associated with the imbalance between
+ODxET-evaluable and ODxET-unevaluable patients,
+covariates associated with clinical response,
+and covariates associated with ODxET results.
+The ORRs in the ODxET{plus} population were then re-estimated
+under various scenarios based on the imputed data.
+As the sensitivity factor (c) increased from 0 to 1,
+the estimated ORRs with two-sided 95% CIs ranged from 50% (19%,
+80%) at c=0 to 71% (61%,
+82%) at c=1.
+
+===== ii. [.underline]##NSCLC Previously Treated, Including Prior HER2 Targeted Antibody Drug Conjugates (ADCs): Group E##
+
+Efficacy was evaluated in 52 patients who had received prior
+systemic therapy and had documented progression with
+_ERBB2/HER2_-targeted antibody-drug conjugates.
+As shown in Table 20 below,
+the ORR in the clinical trial assay (CTA)-positive population
+was 38.5% (20/52) (95% CI:
+25.3%, 53.0%).
+Among these,
+34 patients were both CTA-positive and tested positive for
+_ERBB2/HER2_ activating mutations using the ODxET (ODxET{plus}
+| CTA{plus}) with an ORR of 41.2% (14/34) (95% CI:
+24.6%, 59.3%).
+
+[[table-20]]
+.Table 20. Group E Objective Response Rates in the Bridging Study Populations
+[cols="<28,<19,<15,<19,<19",width=91%,options=header]
+|===
+|Clinical Efficacy |ODxET{plus} \| CTA{plus} |ODxET evaluable \| CTA{plus} |ODxET unevaluable \| CTA{plus} |CTA{plus}
+
+h|Total patients, n |34 .3+|See ODxET{plus} \| CTA{plus} |18 |52
+
+h|Patients with CR+PR, n |14 |6 |20
+
+h|ORR (%) (95% CI) |41.2% (24.6%, 59.3%) |33.3% (13.3%, 59.0%) |38.5% (25.3%, 53.0%)
+
+5+h|95% CI for ORR was calculated based on the two-sided Copper-Pearson exact CI method.
+|===
+
+==== 1. [.underline]##Sensitivity Analysis for the Total ODxET+ Population##
+
+Using the same methodology described above for Group D (Section X.D.b.i.1),
+the ORR for the total ODxET+ population was calculated using an
+assumed frequency of _ERBB2/HER2_ activating mutations in
+non-squamous NSCLC of 1.8%,
+and the observed PPA of 100.0% and NPA of 99.2% (as determined
+from the concordance analysis).
+As c increased from 0 to 1,
+the estimated ORRs with two-sided CIs ranged from 29% (8% to
+49%) at c=0 to 41% (28% to 55%) at c=1 (Table 21).
+
+// Cell spans were placed by where cells start; compare with the page.
+[[table-21]]
+.Table 21. Estimated efficacy for ODxET+ population (Group E)
+[cols="<20,<20,<20,<20,<20",width=77%,options=header]
+|===
+5+|Estimated ORR in the total ODxET+ population with 95% CIs++*++
+
+h|c=0 |c=0.25 |c=0.5 |c=0.75 |c=1
+
+h|29% (8%, 49%) |32% (13%, 50%) |35% (19%, 51%) |38% (24%, 52%) |41% (28%, 55%)
+
+5+h|++*++The two-sided 95% CI was calculated using the delta method
+|===
+
+==== 2. [.underline]##Sensitivity Analysis for Clinical Efficacy in the total ODxET+ Population after Imputation for Missing ODxET results##
+
+Using the same methodology described above for Group D (Section X.D.b.i.2),
+the potential impact of missing data on drug efficacy estimates were assessed.
+These analyses addressed both unevaluable ODxET results (n=18)
+and the absence of efficacy data for CTA- | ODxET+ population.
+The estimated ORRs with two-sided 95% CIs ranged from 27% (7%,
+46%) at c=0 to 39% (25%,
+52%) at c=1.
+
+==== 3. [.underline]##Pediatric Extrapolation##
+
+In this premarket application,
+existing clinical data was not leveraged to support approval of
+a pediatric patient population.
+
+Patients aged 18 years and older were eligible for enrollment
+into the SOHO-01. trial if they fulfilled other inclusion criteria.
+The youngest patient included in the primary or supportive
+analysis set was 29 years old.
+For the SOHO-01 study,
+data from adult patients aged 29 and older are considered
+generalizable to the pediatric population aged 18-21 years and
+can be relied on to establish safety and effectiveness within
+the 18-21 years age group.
+
+== XI. [.underline]##FINANCIAL DISCLOSURE##
+
+The Financial Disclosure by Clinical Investigators regulation
+(21 CFR 54) requires applicants who submit a marketing
+application to include certain information concerning the
+compensation to,
+and financial interests and arrangement of,
+any clinical investigator conducting clinical studies covered
+by the regulation.
+The pivotal clinical study included two investigators of which
+one was a full-time employee of the sponsor and had disclosable
+financial interests/arrangements as defined in 21 CFR 54.2(a),
+(b), (c) and (f) and described below:
+
+* Compensation to the investigator for conducting the study where the value could be influenced by the outcome of the study: 0
+* Significant payment of other sorts: 0
+* Proprietary interest in the product tested held by the investigator: 0
+* Significant equity interest held by investigator in sponsor of covered study: 0
+
+The applicant has adequately disclosed the financial
+interest/arrangements with clinical investigators.
+Statistical analyses were conducted by FDA to determine whether
+the financial interests/arrangements had any impact on the
+clinical study outcome.
+The information provided does not raise any questions about the
+reliability of the data.
+
+== XII. [.underline]##SUMMARY OF SUPPLEMENTAL CLINICAL INFORMATION##
+
+Not applicable.
+
+== XIII. [.underline]##PANEL MEETING RECOMMENDATION AND FDA’S POST-PANEL ACTION##
+
+In accordance with the provisions of section 515(c)(3) of the
+act as amended by the Safe Medical Devices Act of 1990,
+this PMA was not referred to the Molecular Clinical and
+Genetics Panel,
+an FDA advisory committee,
+for review and recommendation because the information in the
+PMA substantially duplicates information previously reviewed by this panel.
+
+== XIV. [.underline]##CONCLUSIONS DRAWN FROM PRECLINICAL AND CLINICAL STUDIES##
+
+=== A. [.underline]##Effectiveness Conclusions##
+
+The effectiveness of ODxET in identifying _ERBB2/HER2_
+activating mutations (SNVs in exons 18-21 within the tyrosine
+kinase domain and exon 20 insertions) in patients with
+non-squamous NSCLC who may benefit from treatment with
+HYRNUO^®^ (sevabertinib) was demonstrated through a clinical
+bridging study using specimens from patients enrolled in the SOHO-01 trial.
+Data from both nonclinical (analytical) and clinical validation
+studies provide a reasonable assurance of the safety and
+effectiveness of ODxET when used in accordance with the
+indications for use.
+Results from the SOHO-01 trial showed that patients with
+locally advanced or metastatic non-squamous NSCLC harboring
+_ERBB2/HER2_ activating mutations (SNVs in exons 18-21 within
+the tyrosine kinase domain and exon 20 insertions) and who have
+received a prior systemic therapy derived clinical benefit from
+treatment with HYRNUO^®^ (sevabertinib).
+These findings support the addition of the CDx indication to ODxET.
+
+=== B. [.underline]##Safety Conclusions##
+
+The risks of the device are based on nonclinical laboratory
+studies as well as data collected in a clinical study conducted
+to support PMA approval as described above.
+The ODxET is an in vitro diagnostic test,
+which involves testing of DNA and RNA extracted from FFPE tumor samples.
+
+Failure of the device to perform as expected or failure to
+correctly interpret test results may lead to incorrect test results,
+and subsequently,
+inappropriate patient management decisions in cancer treatment.
+Patients with false positive results may undergo treatment with
+a therapy listed in Table 1 of the intended use statement
+without clinical benefit and may experience adverse reactions
+associated with the therapy.
+Patients with false negative results may not be considered for
+treatment with an indicated therapy.
+There is also a risk of delayed results,
+which may lead to delay of treatment with indicated therapy.
+
+=== C. [.underline]##Benefit-Risk Determination##
+
+The probable benefits of the device are based on data collected
+in the SOHO-01clinical study,
+the analytical validation,
+and the clinical bridging study conducted to support PMA
+approval as described above.
+Treatment with HYRNUO^®^ (sevabertinib) is anticipated to
+provide meaningful clinical benefit to previously treated adult
+patients with locally advanced or metastatic non-squamous NSCLC
+with _ERBB2/HER2_ activating mutations (SNVs in exons 18-21
+within the tyrosine kinase domain and exon 20 insertions)
+selected for therapy based on the results of testing with the ODxET.
+Based on the data provided in the clinical concordance study
+which compared the agreement between results of the ODxET with
+those of the CTAs and the efficacy analysis,
+the ODxET has clinically acceptable performance in the
+selection of patients for treatment and the efficacy observed
+in the clinical trial is maintained in the efficacy analysis for ODxET.
+Therefore,
+there is probable benefit for the use of the ODxET to select
+non-squamous NSCLC patients with _ERBB2/HER2_ activating
+mutations (SNVs in exons 18-21 within the tyrosine kinase
+domain and exon 20 insertions) for administration of HYRNUO^®^
+(sevabertinib) .
+
+The probable risks of the device are also based on data
+collected from the described studies,
+as conducted to support PMA approval.
+The risks associated with the use of this device are mainly due
+to 1) false negatives,
+false positives,
+and failure to provide a result and 2) incorrect interpretation
+of test results.
+Erroneous device results could adversely influence clinical
+interpretation and consultation for/management of patients.
+Failure of the device to perform as expected or failure to
+correctly interpret test results may lead to incorrect test results,
+and subsequently,
+inappropriate patient management decisions in treatment of
+patients with non-squamous NSCLC.
+Patients with false positive results may be treated with
+HYRNUO^®^ (sevabertinib) without clinical benefit and may
+experience adverse reactions associated with the therapy.
+A false negative result may prevent a patient from accessing
+appropriate treatment.
+There is also a risk of delayed results/failure to provide a result,
+which may lead to delay of treatment with appropriate and
+indicated therapy.
+These risks are partially mitigated by the analytical and
+clinical performance of the device and device labeling;
+therefore,
+the risk of this device is considered to be clinically
+acceptable for the indication listed.
+
+*Patient Perspective*
+
+This submission either did not include specific information on
+patient perspectives,
+or the information did not serve as part of the basis of the
+decision to approve or deny the PMA for this device.
+
+In conclusion,
+given the available information above,
+the data support that for the indications of the ODxET device
+the probable benefits outweigh the probable risks.
+
+=== D. [.underline]##Overall Conclusions##
+
+The data in this application support the reasonable assurance
+of safety and effectiveness of this device when used in
+accordance with the indications for use.
+Data from the nonclinical and clinical validation studies
+support the performance of ODxET as an aid for the
+identification of _ERBB2/HER2_ TKD activating mutations in
+patients with non-squamous NSCLC for whom HYRNUO^®^
+(sevabertinib) may be indicated.
+
+== XV. [.underline]##CDRH DECISION##
+
+CDRH issued an approval order for the PMA (P240040/S005) on September 9,
+2026.
+
+The applicant’s manufacturing facility was inspected and found
+to be in compliance with the device Quality System (QS)
+regulation (21 CFR 820),
+which was in effect at the time of the inspection.
+As of February 2,
+2026, the revised part 820,
+referred to as the Quality Management System Regulation (QMSR),
+is effective.
+
+== XVI. [.underline]##APPROVAL SPECIFICATIONS##
+
+Directions for use:
+See device labeling.
+
+Hazards to Health from Use of the Device:
+See Indications,
+Contraindications,
+Warnings, Precautions,
+and Adverse Events in the device labeling.
+
+Post-approval Requirements and Restrictions:
+See approval order.
+
+== XVII. [.underline]##REFERENCES##
+
+None.

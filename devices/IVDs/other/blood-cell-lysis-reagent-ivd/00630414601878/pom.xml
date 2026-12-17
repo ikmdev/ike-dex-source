@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00630414601878</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00630414601878: ADVIA 560 Lyse</name>
+    <description>Source documents for Siemens ADVIA 560 Lyse (GUDID record, 510(k) K111534 decision summary and 510(k) summary with clearance letter), rebuilt from the topic library. The GUDID record and K111534 name different devices (ADVIA 560 Lyse versus the Diatron Abacus 3CP analyzer); ingested at the user's instruction. The IFU (ADVIA 560 Hematology System Operator's Guide) is deferred and not ingested.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00630414601878</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>

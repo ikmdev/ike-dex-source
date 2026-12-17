@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00380740136611</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00380740136611: Alinity i HAVAb IgM Reagent Kit 200 Tests</name>
+    <description>Source documents for Abbott Alinity i HAVAb IgM Reagent Kit 200 Tests (GUDID record, 510(k) K063329 decision summary and 510(k) summary with clearance letter), rebuilt from the topic library. The GUDID record prints K063329 as its premarket submission but names the device Alinity i HAVAb IgM, while K063329 covers ARCHITECT HAVAB-M on the ARCHITECT i System; validation flagged the mismatch and the user chose to ingest. No IFU was supplied.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00380740136611</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>

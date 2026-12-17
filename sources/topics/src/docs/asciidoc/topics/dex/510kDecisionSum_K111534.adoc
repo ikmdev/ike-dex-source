@@ -1,0 +1,1113 @@
+// dex-k111534
+// Topic: 510kDecisionSum_K111534
+// Type: reference
+// Status: review
+:topic-id: dex-k111534
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K111534, Abacus 3CP, Diatron US Inc., hematology analyzer, automated differential cell counter, impedance method, cap piercing, K3EDTA whole blood, product code GKZ, predicate CELL-DYN 1800, K030513, substantial equivalence
+:topic-summary: Whole-document DeX record of K111534: Diatron US Inc.'s Abacus 3CP, a bench-top three-part-differential hematology analyzer for K3EDTA whole blood (impedance counting, photometric hemoglobin, open and closed vial modes), compared with predicate Abbott CELL-DYN 1800 (K030513), with analytical performance data and the conclusion.
+:topic-related: gudid-00630414601878, ext-fda-k111534-510k-summary
+:topic-notes: DeX record: whole document, verbatim as converted, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the 510(k) gate text (510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION, DECISION SUMMARY and the field 'A. 510(k) Number: k111534'; the number is printed in lower case). Lettered sections A to L are level-2 headings, as printed; no template name is printed under the title; the file is named 510kDecisionSum_K111534 as for the other records in this repository. NAME MISMATCH WITH THE LINKED GUDID RECORD, ACCEPTED BY THE USER: this summary describes Diatron US Inc.'s Abacus 3CP hematology analyzer (section C 'Diatron US Inc., Abacus 3CP'; reagents named in section H are Diatron Dil-DIFF, Lyse-DIFF and Cleaner), while the GUDID record that lists K111534 (supplement 000) is Siemens' ADVIA 560 Lyse (DI 00630414601878). Nothing in this document mentions ADVIA, Siemens or an OEM relationship. The product code GKZ matches. The user chose to ingest anyway. The PDF asserts no copyright, trademark-ownership or license terms itself; :topic-license: carries the public-domain wording that IKE-DEX-INGEST fixes for FDA decision summaries, by the user's decision. It prints no date; its metadata gives the producer 'iTextSharp 4.0.3' and a creation date of September 21, 2012, and the FDA clearance letter for K111534 is dated August 2, 2012 (see ext-fda-k111534-510k-summary). The source URL is the reviews location built from FDA's pattern for decision summaries; it is not printed in the PDF, and the FDA 510(k) database page for K111534 was not among the collected files, so the link was not confirmed. Converted with the tagged engine; the converter's title line was replaced by the topic title and the two-line title block, and its AI-assistant banner comment was removed after the user decided. Word recall of the PDF text layer against the AsciiDoc is 98.9% by a separate count (the gap is superscripts and subscripts such as 10^3 and K3). The fidelity checker's Pandoc step ran out of memory on this machine (about 3.6 GB, stopped), so there are no checker gate results for this file. Hand corrections by user decision: the two page-6 picture tables (binned and unbinned CLSI H20-A2 results) had been read by OCR with noise in their titles and header cells; they were retyped from the page image (title row, % Positive Agreement, % Negative Agreement, Sensitivity, Specificity, row labels) and every figure was compared with the page image and left unchanged. Their pictures are not carried. Three Symbol-font characters on page 12 that the converter decoded to the micro sign were confirmed against the page image (cells/µL). Left as converted: the converter's stray centring markers and mid-sentence line breaks from the PDF layout, the 'Performance Characteristics__:__' heading markup, and the product-code line numbered '3' without a period. Converter comments kept: 1 DATA-CHECK item (the symbol decode). 12 index terms, within the 5-15 range for DeX.
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary: K111534, Diatron Abacus 3CP. Applicant: Diatron US Inc. Document K111534, 14 pages, no date printed (PDF created September 21, 2012). Retrieved December 1, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K111534.pdf
+:topic-license: Public domain — US federal government work.
+
+[[dex-k111534]]
+= 510kDecisionSum_K111534
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY*
+
+== A. 510(k) Number:
+
+indexterm:[510(k) number, K111534]
+
+k111534
+
+== B. Purpose for Submission:
+
+New device
+
+== C. Manufacturer and Instrument Name:
+
+Diatron US Inc.,
+indexterm:[applicant, Diatron US Inc.]
+Abacus 3CP
+indexterm:[Abacus 3CP]
+
+== D. Type of Test or Tests Performed:
+
+[.text-center]
+Quantitative test for WBC,
+LYM%, LYM++#++,
+MID%, MID++#++,
+GRA%, GRA++#++,
+RBC,
+
+HGB, HCT,
+MCV, MCH,
+MCHC, RDW,
+PLT, and MPV parameters.
+
+== E. System Descriptions:
+
+. [.underline]##Device Description:##
+
+[.text-center]
+The Abacus 3 Cap Piercer (Abacus 3CP)
+indexterm:[cap piercing, Abacus 3 Cap Piercer]
+is a fully automated,
+bench top
+
+hematology cell counter.
+It uses the impedance-method
+indexterm:[impedance method, cell counting]
+for counting cells passing
+
+through a small aperture,
+and measures the hemoglobin content of red blood cells
+
+using a photometric method.
+
+The analyzer features a color graphical LCD display module and
+a foil keypad of
+
+29 keys including 6 software buttons (with icons),
+6 function keys (above LCD)
+
+[.text-center]
+and has a START button.
+The Abacus 3CP instrument requires 100 uL of
+
+K3EDTA anti-coagulated venous whole blood sample and can
+process 60 samples
+
+per hour. The Abacus 3CP hematology analyzer is composed of a Fluidic System,
+
+Data Processing System and a Control Panel.
+
+[start=2]
+. [.underline]##Principles of Operation:##
++
+It uses the impedance-method for counting cells passing through
+a small aperture,
+
+[.text-center]
+and measures the hemoglobin content of red blood cells using a photometric +
+method. The Diatron Abacus 3CP System uses electronic sizing to determine +
+three distinct white cell subpopulations.
+Cells correlating to lymphocytes are +
+included in the small cell subpopulation.
+Cells correlating to granulocytes are
+
+included in the large cell population.
+The remaining cells correlating to
+
+[.text-center]
+monocytes,
+basophils,
+eosinophils,
+blasts, and other precursor white cells are
+
+included in the mid-size cell population.
+The MCV and RDW values are derived
+
+[.text-center]
+from statistical analysis of the RBC histogram.
+The HCT, MCH,
+and MCHC are +
+calculated values.
+The MPV value is derived from statistical analysis of the PLT
+
+histogram.
+
+[start=3]
+. [.underline]##Modes of Operation:##
++
+The Abacus 3CP operates in both open and closed sample tube mode.
+
+. [.underline]##Specimen Identification:##
+
+[.text-center]
+The sample ID can be entered by the operator from a keyboard or hand held
+
+barcode reader for a manually processed specimen.
+For automatically processed
+
+specimens,
+the sample ID can be read from a sample tube barcode or entered into
+
+a list for one of the automatic processing list modes.
+
+[start=5]
+. [.underline]##Specimen Sampling and Handling:##
++
+Manually presented whole blood K3EDTA sample tubes must be mixed properly
++
+prior to specimen analysis.
+Sample tubes are placed into a tube adapter inserted on
++
+the sample rotor for closed vial or open vial single tube manual sample
++
+processing.
+
+. [.underline]##Calibration:##
++
+The Abacus 3CP analyzer calibration is calibrated using a
+commercial calibrator.
+indexterm:[calibration, commercial calibrator]
++
+The known calibrator parameter values and measured values are
+used to calculate
++
+calibration factors.
+Diatron recommends performing calibration at installation,
+
+[.text-center]
+when indicated by quality control,
+after major maintenance or service,
+and at
+
+periodic time intervals as directed by laboratory regulatory agencies.
+
+[start=7]
+. [.underline]##Quality Control:##
++
+Diatron recommends the use of CBC-3D controls
+indexterm:[quality control, CBC-3D controls]
+from R&D Systems to verify
+
+[.text-center]
+performance of the Abacus 3CP.
+Quality control is performed at intervals
+
+established by the laboratory or as required by laboratory accreditation,
+licensing,
+
+or regulatory agencies.
+
+[start=8]
+. [.underline]##Software:##
+
+[.text-center]
+FDA has reviewed applicant’s Hazard Analysis and Software Development
+
+processes for this line of product types:
+
+++Yes_++[.underline]##++__X____++## or ++No________++
+
+== F. Regulatory Information:
+
+. [.underline]##Regulation section:##
++
+21 CFR § 864.5220,
+indexterm:[regulation, 21 CFR 864.5220]
+Automated differential cell counter
+
+. [.underline]##Classification:##
++
+Class II
+
+3 [.underline]##Product code:##
+
+GKZ
+indexterm:[product code, GKZ]
+, Counter,
+differential cell
+
+[start=4]
+. [.underline]##Panel:##
++
+Hematology (81)
+
+== G. Intended Use:
+
+. [.underline]##Indication(s) for Use:##
+
+[.text-center]
+The Diatron Abacus 3CP System is a quantitative multi-parameter automated
+
+hematology analyzer designed for in-vitro-diagnostic use in
+clinical laboratories
+
+[.text-center]
+for enumeration of the following parameters:
+WBC, LYM%,
+LYM++#++, MID%, +
+MID++#++, GRA%,GRA++#++,
+RBC, HGB,
+HCT, MCV,
+MCH, MCHC,
+RDW, PLT, +
+MPV in K3EDTA anti-coagulated venous whole blood samples.
+The Diatron
+
+Abacus 3CP is indicated for use to identify patients with
+hematologic parameters
+
+within and outside of established reference ranges.
+
+[start=2]
+. [.underline]##Special Conditions for Use Statement(s):##
++
+For Prescription Use Only
+
+== H. Substantial Equivalence Information:
+
+. [.underline]##Predicate Device Name(s) and 510(k) numbers:##
++
+Abbott CELL-DYN 1800 (k030513)
+indexterm:[predicate device, CELL-DYN 1800 (K030513)]
+
+. [.underline]##Comparison with Predicate Device:##
++
+[cols="<21,<44,^35",width=92%,options=header]
+|===
+3+|Similarities
+
+^h|Item ^h|Device Abacus 3CP h|Predicate CELL-DYN 1800
+
+|Intended Use |The Diatron Abacus 3CP System is a quantitative multi-parameter automated hematology analyzer designed for in vitro diagnostic use in clinical laboratories for enumeration of the following parameters WBC, LYM%, LYM++#++, MID%, MID++#++, GRA%, GRA++#++, RBC, HGB, HCT, MCV, MCH, MCHC, RDW, PLT, MPV in K3EDTA anticoagulated venous whole blood samples. Diatron Abacus 3CP is indicated for use to identify patients with hematologic parameters within and outside of established reference ranges. <|The CELL-DYN 1800 System is an automated, multiparameter hematology analyzer designed to report sixteen parameters relating to the cells of EDTA-anticoagulated blood.
+
+|IVD Parameters |WBC, RBC, HGB, HCT, MCV, MCH, MCHC, PLT, LYMPH%/++#++, MID%/++#++, GRA%/++#++, RDW, MPV |Same
+
+^h|Item ^h|Device Abacus 3CP h|Predicate CELL-DYN 1800
+
+h|Principle of Measurement h|Uses the impedance method for counting White Blood Cell (WBC) including Lymphocytes, Monocytes and Neutrophil granulocytes, Red Blood Cell (RBC), and platelet (PLT) passing through a small aperture and uses the photometric method to measure the hemoglobin content of red blood cells. The instrument analyzes whole blood samples from open vials and can be upgraded with a vial piercing option to be used with closed vials. h|Same
+
+h|Sample types ^h|Whole Blood (K3EDTA) h|Same
+
+|Sample Container ^|Open and Closed |Same
+
+|Sample System ^|Manual |Same
+
+|Samples/hour ^|60 |Same
+
+|Sampling Mechanisms |Manual sampling (open tube mode) Closed vial mode Autosampler cap piercing <|Same
+
+|Sample ID |Manual and barcode <|Same
+
+|Methodology |WBC Differential-Optical RBC, PLT- Impedance HGB – Photometric MCV- Derived <|Same
+
+|Aperture Diameter (μm) |WBC 100um RBC/PLT 80um |Same
+
+|QC data |Maintains QC files; generated Levy-Jennings charts <|Same
+|===
++
+*Differences*
++
+[cols="<21,<44,<35",width=92%,options=header]
+|===
+|Item ^|Device Abacus 3CP ^|Predicate CELL-DYN 1800
+
+h|Sample Volume (μL) h|Open Vial Mode – 100 μL Closed Vial Mode - 100 μL h|Open Vial Mode – 30 μL Closed Vial Mode - 450 μL
+
+h|Calibrator h|CBC-Cal Plus Calibrator (k003991) h|CELL-DYN 18 Plus Calibrator
+
+|Quality Control |R&D CBC 3D Cell Control (k843962) |CELL-DYN 18 Plus Controls
+
+|Reagents |Diatro•Dil-DIFF (diluent) Diatro•Lyse-DIFF( lysing reagent) Diatro•Cleaner (cleaner) |CN-Free Diff Lyse, detergent and lysing reagents
+|===
+
+== I. Special Control/Guidance Document Referenced (if applicable):
+
+[.text-center]
+CLSI EP05-A2 Evaluation of Precision Performance of
+Quantitative Measurement
+
+Methods; Approved Guideline-Second Edition
+
+[.text-center]
+CLSI EP06-A,
+Evaluation of the Linearity of Quantitative Measurement Procedures:
+
+A Statistical Approach;
+Approved Guideline
+
+[.text-center]
+CLSI EP09-A2,
+Method Comparison and Bias Estimation Using Patient Samples;
+
+Approved Guideline-Second Edition
+
+[.text-center]
+CLSI EP17-A Protocols for the Determination of Limits of
+Detection and Limits of
+
+Quantitation;
+1st Edition
+
+CLSI H26-A2 Validation,
+Verification,
+and Quality Assurance of Automated
+
+Hematology Analyzers;
+2nd Edition
+
+CLSI C28-A3 Defining,
+Establishing,
+and Verifying Reference Intervals in the
+
+Clinical Laboratory;
+3rd Edition
+
+CLSI EP07-A2 Interference Testing in Clinical Chemistry;
+Second Edition
+
+== J. Performance Characteristics__:__
+
+. [.underline]##Analytical Performance:##
+
+[loweralpha]
+.. _Accuracy_: +
+Each parameter of the Abacus 3CP was compared to the predicate analyzer, Cell-
+
+[.text-center]
+Dyn 1800. A total of 656 samples were analyzed at three (3)
+sites in the U.S.
+
+Patient demographics include age range from ++>++2 to ++>++80 years of age.
+Fifty-seven
+
+[.text-center]
+percent (n = 367) samples were normal and 36% (n = 277) had one or more
+
+abnormal conditions.
+In addition,
+37.4% were male and 62.6% were female.
+The
+
+[.text-center]
+correlation analysis was performed using the first replicate of the Abacus 3CP
+
+against the first replicate of the Cell-Dyn 1800. Accuracy
+summary data analysis
+
+is provided in the tables below:
+
+*Regression Results*
+
+[cols="<10,^11,^10,<9,>10,>10,<9,^11,<8,^14",width=86%,options=noheader]
+|===
+4+h|(n = 656) 3+^h|I[.underline]##ntercept 95%## CI 2+h|Slope 95% CI .2+<h|Acceptance Criteria
+
+h|[.underline]##Parameter## h|Range h|(r) h|[.underline]##Intercept## h|Lower h|Upper h|Slope <h|Lower h|Upper
+
+|WBC |0.4 - 77.1 |0.9987 |-0.0285 |-0.1300 |0.0731 |0.9866 |0.9731 |1.0000 |0.30 or 6%
+
+|GRA% |[.underline]##7.9 – 96.7## |0.9137 |1.5956 |-0.7747 |3.9658 |0.9749 |0.9388 |1.0109 |3.00 or 10%
+
+|LYM% |[.underline]##1.4 – 77.7## |0.9352 |-1.3378 |-2.5059 |-0.1696 |1.0523 |1.0069 |1.0977 |3.00 or 10%
+
+|MID% |[.underline]##2.2 – 37.8## |0.8515 |-1.0994 |-1.7549 |-0.4439 |1.0849 |1.0181 |1.1518 |3.00 or 10%
+
+|RBC |0.5 – 7.8 |0.9965 |-0.1007 |-0.1246 |-0.0769 |1.0304 |1.0240 |1.0367 |0.15 or 6%
+
+|HGB |[.underline]##1.3 – 23.4## |0.9982 |0.1915 |0.1414 |0.2415 |0.9869 |0.9826 |0.9911 |0.30 or 6%
+
+|MCV |[.underline]##65.6 - 114## |0.9866 |1.6424 |0.5211 |2.7637 |0.9845 |0.9721 |0.9969 |1.00 or 6%
+
+|RDW |[.underline]##11.8–25.3## |0.9126 |0.3061 |-0.4101 |1.0223 |0.9737 |0.9242 |1.0233 |0.50 or 6%
+
+^|PLT |15 - 1168 |0.9920 |-1.4551 |-5.1098 |2.1996 |1.0348 |1.0185 |1.0511 |15 or 8%
+
+|MPV |[.underline]##7.3 – 18.2## |0.8805 |-0.0438 |-0.5992 |0.5117 |1.0085 |0.9543 |1.0628 |0.50 or 10%
+|===
+
+Conclusion:
+The absolute value of the calculated predictive bias of all
+clinical decision
+
+points and range points were below the predictive bias goals
+for the points determined
+
+from the acceptance criteria for all parameters.
+Therefore,
+the method comparison
+
+evaluation is considered to meet its acceptance criteria and
+all the requirements of the
+
+data collection and its evaluation.
+
+Predictive Value of Abacus 3CP vs. Microscopy (Reference Method)
+
+The ability of the Abacus 3CP to flag abnormal samples was
+evaluated per CLSI
+
+H20-A2 in comparison with the reference method (Manual Microscopy).
+A total
+
+of 212 samples were analyzed on the Abacus 3CP in combination with manual
+
+[.text-center]
+differential reviews.
+The WBC distributional flagging statistical analysis was
+
+performed 2 ways and the data are summarized in the tables below:
+
+[.underline]##*Binned manual differential analysis per CLSI H20-A2:*##
+
+[.text-center]
+This approach counted the total number of monocytes,
+eosinophils,
+basophils, +
+immature granulocytes and blast cells represented in a
+reference sample and
+
+determined whether this total value was outside of the expected
+reference range
+
+for “MID” cells.
+If that sample was outside the reference range for “MID” cells
+
+[.text-center]
+then it was considered in this analysis to be distributionally
+positive for the
+
+reference sample.
+
+// Hand-corrected from the page image (user decision, page 6): the converter's OCR table had noise in the title and header cells;
+// the figures were compared with the page image and are unchanged.
+[cols="<2,^1,^1",width=43%,options=header]
+|===
+3+|*3-Part Diff Performance vs Manual Diff (binned manual diff data) per CLSI H20-A2*
+
+| |*% Positive Agreement* |*% Negative Agreement*
+
+|*Overall* |81.4% |96.6%
+
+|*Lymph* |86.1% |98.3%
+
+|*Mid Cells* |33.3% |97.3%
+
+|*Grans* |81.4% |97.6%
+|===
+
+[.underline]##*Unbinned manual differential analysis:*##
+
+[.text-center]
+This approach counted each cell type,
+monos, eos,
+basos, immature grans and
+
+blasts, represented in a reference sample and determined whether the individual
+
+[.text-center]
+population was outside of the expected reference range for that particular +
+population.
+If any individual cell type,
+monos, eos,
+basos, immature grans or +
+blasts, was outside of its individual expected reference range,
+then it would be
+
+considered in this analysis to be distributionally positive for
+“MID” cells for the
+
+reference sample.
+
+// Hand-corrected from the page image (user decision, page 6): the converter's OCR table had noise in the title and header cells;
+// the figures were compared with the page image and are unchanged.
+[cols="<2,^1,^1",width=43%,options=header]
+|===
+3+|*3-Part Diff Performance vs Manual Diff (unbinned manual diff data)*
+
+| |*Sensitivity* |*Specificity*
+
+|*Overall* |58.0% |97.4%
+
+|*Lymph* |86.1% |98.3%
+
+|*Mid Cells* |16.7% |99.1%
+
+|*Grans* |81.4% |97.6%
+|===
+
+Conclusions:
+The results of the comparison of the predictive value of the Abacus
+
+[.text-center]
+3CP versus the manual differential demonstrated performance expected for
+
+[.text-center]
+instruments of this class (3-part differential).
+The overall sensitivity result is +
+attributed to the effect of binning to a 3-part differential
+and was found to be
+
+comparable to other devices reporting a 3-part differential.
+
+[loweralpha]
+[start=2]
+. _Precision/Reproducibility_: +
+Repeatability
++
+The Abacus 3CP repeatability evaluation was conducted using 23 human blood
++
+samples and three levels of control.
+The samples were selectively chosen to span
++
+the analytical measuring range and to be close to clinical
+decision points on two
++
+Abacus 3CP instruments.
+A minimum of 15 and a maximum of 21 replicates were
++
+run for each sample.
+All repeatability runs passed either their SD or CV criteria
+
+[.text-center]
+for all parameters for both instruments according to the
+acceptance criteria.
+
+The following tables represent reproducibility and precision.
+Two replicates of a
+
+single lot of commercial low,
+normal, and high control samples were run twice
+
+per day at three different sites for 20 working days.
+The data from three
+
+[.text-center]
+instruments was analyzed to determine the overall mean and precision for
+
+between-site,
+between-day,
+within-day,
+and within-device.
+Within-day variation
+
+represents the variability between AM and PM runs pooled across the 20 days.
+
+[cols="<22,<7,^9,^9,^8,<7,<7,<7,^8,^9,<7",width=88%,options=header]
+|===
+^|Low Control |WBC |LYM% |MID% |GRA% |RBC |HGB |MCV |RDW |PLT |MPV
+
+h|Repeatability SD h|[.underline]##0.058## h|2.194 h|1.658 h|2.387 h|0.05 h|0.087 h|0.299 h|0.024 h|3.283 h|0.285
+
+h|Repeatability CV h|[.underline]##1.54%## h|3.88% h|15.9% h|7.23% h|[.underline]##1.97%## h|[.underline]##1.34%## h|[.underline]##0.39%## h|[.underline]##1.52%## h|4.94% h|[.underline]##3.84%##
+
+h|Repeatability SD acceptance criteria h|0.18 h|3.1 h|2.00 h|3.50 h|0.11 h|0.20 h|1.00 h|0.4 h|23 h|0.45
+
+h|Repeatability CV Criteria h|[.underline]##2.70%## h|8.0 h|17.0 h|8.0 h|[.underline]##1.70%## h|[.underline]##2.00%## h|[.underline]##1.70%## h|[.underline]##2.50%## h|6.00% h|[.underline]##8.70%##
+
+h|Repeatability Pass/Fail h|Pass h|Pass h|Pass h|Pass h|Pass h|Pass h|Pass h|Pass h|Pass h|Pass
+|===
+
+[cols="<22,<7,^9,^9,^8,<7,<7,<7,<8,^9,<7",width=88%,options=header]
+|===
+^|Normal Control |WBC |LYM% |MID% |GRA% |RBC |HGB |MCV |RDW |PLT |MPV
+
+h|Repeatability SD h|[.underline]##0.127## h|0.74 h|0.438 h|0.805 h|0.09 h|0.159 h|0.373 h|0.25 h|6.344 h|0.19
+
+h|Repeatability CV h|[.underline]##1.64%## h|2.37% h|5.08% h|1.33% h|[.underline]##1.85%## h|[.underline]##1.12 %## h|[.underline]##0.42%## h|[.underline]##1.69%## h|2.65% h|[.underline]##2.58%##
+
+h|Repeatability SD acceptance criteria h|0.18 h|3.1 h|2 h|3.5 h|0.11 h|0.20 h|1.00 h|0.40 h|23 h|0.45
+
+h|Repeatability CV acceptance criteria h|[.underline]##2.70%## h|8.0 h|17.0 h|8.0 h|[.underline]##1.70%## h|[.underline]##2.00%## h|[.underline]##1.70%## h|[.underline]##2.50%## h|6.00% h|[.underline]##8.70%##
+
+h|Repeatability Pass/Fail h|Pass h|Pass h|Pass h|Pass h|Pass h|Pass h|Pass h|Pass h|Pass h|Pass
+
+^h|High Control h|WBC h|LYM% h|MID% h|GRA% h|RBC h|HGB h|MCV h|RDW h|PLT h|MPV
+
+h|Repeatability SD h|3.48 h|0.672 h|0.347 h|0.656 h|0.107 h|0.259 h|0.345 h|0.189 h|11.028 h|0.134
+
+h|Repeatability CV h|[.underline]##1.74%## h|4.14% h|4.87% h|0.85% h|[.underline]##1.85%## h|[.underline]##1.37%## h|[.underline]##0.35%## h|[.underline]##1.36%## h|2.31% h|[.underline]##1.74%##
+
+h|Repeatability SD acceptance criteria h|0.18 h|3.1 h|2.0 h|3.50 h|0.11 h|0.20 h|1.00 h|0.40 h|23.00 h|0.45
+
+h|Repeatability CV acceptance criteria h|[.underline]##2.70%## h|8.0% h|17.0% h|8.0% h|[.underline]##1.70%## h|[.underline]##2.00%## h|[.underline]##1.70%## h|[.underline]##2.50%## h|6.00% h|[.underline]##8.70%##
+
+h|Repeatability Pass/Fail h|Pass h|Pass h|Pass h|Pass h|Pass h|Pass h|Pass h|Pass h|Pass h|Pass
+|===
+
+Reproducibility
+
+The following tables represent reproducibility.
+Two replicates of a single lot of
+
+commercial low,
+normal, and high control samples were run twice per day at three
+
+different sites for 20 working days.
+The data from three instruments was analyzed
+
+[.text-center]
+to determine the overall mean and precision for between-site,
+between-day, +
+within-day,
+and within-device.
+Within-day variation represents the variability
+
+between AM and PM runs pooled across the 20 days.
+Acceptance criteria for each
+
+reproducibility study are represented under within-device CV or SD.
+Acceptance
+
+criteria were met for each parameter.
+
+[cols="^22,<7,^9,^9,^8,<7,<7,^7,^8,^9,^7",width=88%,options=noheader]
+|===
+h|Low Control h|WBC h|LYM% h|MID% h|GRA% h|RBC h|HGB h|MCV h|RDW h|PLT h|MPV
+
+<h|Mean (n = 240) h|[.underline]##2.019## h|56.601 h|10.375 h|[.underline]##32.991## h|2.533 h|6.453 h|77.15 h|15.78 h|66.438 h|7.418
+
+<h|Between-Site SD h|[.underline]##0.103## h|0.703 h|0.293 h|1.058 h|0.034 h|0.018 h|0.637 h|0.046 h|1.535 h|0.309
+
+<h|Between-Site CV h|[.underline]##5.10%## h|1.24% h|2.82% h|3.21% h|[.underline]##1.34%## h|[.underline]##0.28%## h|[.underline]##0.83%## h|[.underline]##0.29%## h|2.31% h|[.underline]##4.17%##
+
+<h|Between-Day SD h|[.underline]##0.064## h|0 h|0.303 h|0.417 h|0.005 h|0.07 h|0.548 h|0.031 h|2.586 h|0.152
+
+<h|Between-Day CV h|[.underline]##3.17%## h|0.00% h|2.92% h|1.26% h|[.underline]##0.20%## h|[.underline]##1.08%## h|[.underline]##0.71%## h|[.underline]##0.20%## h|3.89% h|[.underline]##2.05%##
+
+<h|Within-Day SD h|[.underline]##0.031## h|0 h|0 h|0 h|0.023 h|0.047 h|0.211 h|0.044 h|2.659 h|0.07
+
+<h|Within-Day CV h|[.underline]##1.54%## h|0.00% h|0.00% h|0.00% h|[.underline]##0.91%## h|[.underline]##0.73%## h|[.underline]##0.27%## h|[.underline]##0.28%## h|0.28% h|[.underline]##0.94%##
+
+<h|Within-Device SD++*++ h|[.underline]##0.092## h|2.194 h|1.686 h|2.423 h|0.055 h|0.121 h|0.659 h|0.246 h|4.953 h|0.33
+
+<h|Within-Device CV h|[.underline]##4.53%## h|3.88% h|16.2% h|7.34% h|[.underline]##2.18%## h|[.underline]##1.88%## h|[.underline]##0.85%## h|[.underline]##1.56%## h|7.46% h|[.underline]##4.45%##
+
+h|[.underline]##SD acceptance criteria## h|0.40 h|3.10 h|2.0 h|3.5 h|0.15 h|0.22 h|1.2 h|0.45 h|27 h|0.5
+
+<|CV acceptance criteria |[.underline]##4.00%## |8.00% |17.0% |8.0 |[.underline]##2.50%## |[.underline]##2.40%## |[.underline]##2.00%## |[.underline]##3.00%## |7.00% |[.underline]##10.0%##
+
+<|Pass/Fail |Pass |Pass |Pass |Pass |Pass |Pass |Pass |Pass |Pass |Pass
+
+h|Normal Control h|WBC h|LYM% h|MID% h|GRA% h|RBC h|HGB h|MCV h|RDW h|PLT h|MPV
+
+h|Mean (n = 240) h|[.underline]##7.745## h|31.247 h|8.614 h|[.underline]##60.139## h|4.859 h|[.underline]##14.169## h|[.underline]##87.829## h|[.underline]##14.811## h|[.underline]##239.168## h|7.363
+
+h|Between-Site SD h|[.underline]##0.148## h|0.321 h|0.256 h|0.55 h|0.058 h|0.149 h|0.34 h|0.11 h|3.714 h|0.231
+
+h|Between-Site CV h|[.underline]##1.91%## h|1.03% h|2.97% h|0.91% h|[.underline]##1.19%## h|[.underline]##1.05%## h|[.underline]##0.39%## h|[.underline]##0.74%## h|1.55% h|[.underline]##3.14%##
+
+h|Between-Day SD h|[.underline]##0.085## h|0.361 h|0 h|0.492 h|0.051 h|0.127 h|0.385 h|0.083 h|4.601 h|0.086
+
+h|Between-Day CV h|[.underline]##1.10%## h|1.16% h|0.00% h|0.82% h|[.underline]##1.05%## h|[.underline]##0.90%## h|[.underline]##0.44%## h|[.underline]##0.56%## h|1.92% h|[.underline]##1.17%##
+
+h|Within-Day SD h|[.underline]##0.104## h|0.046 h|0.071 h|0.188 h|0.016 h|0.108 h|0.186 h|0 h|3.731 h|0
+
+h|Within-Day CV h|[.underline]##1.34%## h|0.15% h|0.82% h|0.31% h|[.underline]##0.33%## h|[.underline]##0.76%## h|[.underline]##0.21%## h|[.underline]##0.00%## h|1.56% h|[.underline]##0.00%##
+
+h|Within-Device SD++*++ h|[.underline]##0.185## h|0.824 h|0.443 h|0.962 h|0.105 h|0.23 h|0.567 h|0.263 h|8.68 h|0.209
+
+h|Within-Device CV h|[.underline]##2.39%## h|2.64% h|5.14% h|1.60% h|[.underline]##2.15%## h|[.underline]##1.62%## h|[.underline]##0.65%## h|[.underline]##1.78%## h|3.63% h|[.underline]##2.84%##
+
+h|[.underline]##SD acceptance criteria## h|0.4 h|3.1 h|2 h|3.5 h|0.15 h|0.22 h|1.2 h|0.45 h|27 h|0.5
+
+h|CV acceptance criteria h|[.underline]##4.00%## h|8.0% h|17.0% h|8.0 h|[.underline]##2.50%## h|[.underline]##2.40%## h|[.underline]##2.00%## h|[.underline]##3.00%## h|7.00% h|[.underline]##10.0%##
+
+|Pass/Fail |Pass |Pass |Pass |Pass |Pass |Pass |Pass |Pass |Pass |Pass
+|===
+
+[cols="^22,<7,^9,^9,^8,<7,<7,^7,<8,^9,^7",width=88%,options=header]
+|===
+|High Control |WBC |LYM% |MID% |GRA% |RBC |HGB |MCV |RDW |PLT |MPV
+
+h|Mean (n = 240) h|[.underline]##20.02## h|16.24 h|7.12 h|76.64 h|5.771 h|[.underline]##18.916## h|[.underline]##98.026## h|[.underline]##13.873## h|[.underline]##477.739## h|7.703
+
+h|Between-Site SD h|[.underline]##0.679## h|0.160 h|0.313 h|0.279 h|0.131 h|0.190 h|0.175 h|0.074 h|14.952 h|0.234
+
+h|Between-Site CV h|[.underline]##3.39%## h|0.99% h|4.40% h|0.36% h|[.underline]##2.27%## h|[.underline]##1.00%## h|[.underline]##0.18%## h|[.underline]##0.53%## h|3.13% h|[.underline]##3.04%##
+
+h|Between-Day SD h|[.underline]##0.436## h|0.00 h|0.141 h|0.127 h|0.027 h|0.201 h|0.368 h|0.034 h|6.270 h|0.080
+
+h|Between-Day CV h|[.underline]##2.18%## h|0.00% h|1.98% h|0.17% h|[.underline]##0.47%## h|[.underline]##1.06%## h|[.underline]##0.38%## h|[.underline]##0.25%## h|1.31% h|[.underline]##1.04%##
+
+h|Within-Day SD h|[.underline]##0.164## h|0.000 h|0.177 h|0.181 h|0.025 h|0.121 h|0.000 h|0082 h|3.257 h|0.086
+
+h|Within-Day CV h|[.underline]##0.82%## h|0.00% h|2.49% h|0.24% h|[.underline]##0.43%## h|[.underline]##0.64%## h|[.underline]##0.00%## h|[.underline]##0.59%## h|0.68% h|[.underline]##1.12%##
+
+h|Within-Device SD++*++ h|[.underline]##0.582## h|0.672 h|0.414 h|0.692 h|0.113 h|0.35 h|0.504 h|0.209 h|13.098 h|0.178
+
+h|Within-Device CV h|[.underline]##2.91%## h|4.14% h|5.81% h|0.90% h|[.underline]##1.96%## h|[.underline]##1.85%## h|[.underline]##0.51%## h|[.underline]##1.50%## h|2.74% h|[.underline]##2.31%##
+
+h|[.underline]##SD acceptance criteria## h|0.4 h|3.1 h|2.00 h|3.5 h|0.15 h|0.22 h|1.2 h|0.45 h|27 h|0.5
+
+|CV acceptance criteria |[.underline]##4.00%## |8.0% |17.0% |8.0% |[.underline]##2.50%## |[.underline]##2.40%## |[.underline]##2.00%## |[.underline]##3.00%## |7.00% |[.underline]##10.0%##
+
+|Pass/Fail |Pass |Pass |Pass |Pass |Pass |Pass |Pass |Pass |Pass |Pass
+|===
+
+++*++ As there is only one instrument per site,
+within-device precision is the same as within-site
+
+[loweralpha]
+[start=3]
+. _Linearity_:indexterm:[linearity, analytical measuring range]
+
+[.text-center]
+The analytical measuring range (AMR) was established according to the
+
+protocol in CLSI EP6-A by analyzing dilutions made from
+manipulated whole
+
+human blood or from commercial linearity kit material.
+In order to demonstrate
+
+[.text-center]
+that each parameter is within the claimed performance,
+a minimum of 9
+
+proportional dilutions spanning the reportable range were run
+in triplicate on
+
+two Abacus 3CP analyzers.
+All of the eight linearity runs produced coefficients
+
+of determination (r^2^) ++>++0.99 for each measurand.
+All linearity runs met their
+
+respective specifications.
+
+[cols="^34,^33,^33",width=50%,options=header]
+|===
+|Measurand |Units |AMR
+
+h|WBC h|10^3^/μL h|0.95 - 83.45
+
+h|LYM% h|% h|0 - 100
+
+|MID% |% |0 - 40
+
+|GRA% |% |0 - 100
+
+|LYM |10^3^/μL |0 - 85
+
+|MID |10^3^/μL |0 - 34
+
+|GRA |10^3^/μL |0 - 85
+
+|RBC |10^6^/μL |0.44 - 7.74
+
+|HGB |g/dL |1.4 - 23.7
+
+|MCV |fl |50 - 120
+
+|PLT |10^3^/μL |11 - 975
+
+|MPV |fl |5 - 30
+|===
+
+[loweralpha]
+[start=4]
+. _Carryover_:indexterm:[carryover, analytical performance] +
+Carryover was determined using three Abacus 3CP analyzers by running whole
++
+blood specimens with high target values (HTV) of WBC,
+RBC, HGB,
+and PLT.
++
+Each specimen was run in triplicate followed by three
+aspirations of whole blood
++
+specimens with low target values (LTV).
+Carryover % was calculated by using
++
+the following equation:
+% Carryover = (HTV1 − LTV3) ∕ (HTV3 − LTV3) x 100.
+
+[.text-center]
+The maximum carryover for WBC,
+RBC, HGB,
+and PLT are 1.00%,
+0.50%,
+
+0.80%, and 1.00% respectively.
+
+[cols="^26,^18,^18,^18,^18",width=63%,options=noheader]
+|===
+.2+h|Abacus 3CP 4+h|Carryover
+
+h|WBC h|RBC h|HGB h|PLT
+
+h|Analyzer ++#++1 h|0.09% h|-0.03% h|-0.31% h|0.03%
+
+h|Analyzer ++#++2 h|0.08% h|-0.13% h|0.34% h|0.00%
+
+h|Analyzer ++#++3 h|0.12% h|0.00% h|0.11% |-0.01%
+|===
+
+The carryover measurements for WBC,
+RBC, HGB and PLT were less than their
+
+[.text-center]
+respective criteria.
+The overall carryover evaluation is therefore considered
+
+passing.
+
+[loweralpha]
+[start=5]
+. _Interfering Substances_: +
+Test samples are created by adding interfering substances to normal samples such
++
+as bilirubin and lipids based on CLSI EP07-A2. Other
+evaluations were made by
+
+[.text-center]
+finding naturally occurring human blood samples with potential interferences
+
+such as high WBC,
+platelet abnormalities and NRBCs.
+A bias of 5% or more was
+
+considered clinically significant in the directly measured parameters.
+Measurands
+
+were not impacted by bilirubin up to 30 mg/dL.
+The following parameters were
+
+affected by interference from NRBC,
+PLT clumps/large PLT,
+increased WBC,
+
+and lipids (see table below):
+
+[cols="<31,^69",width=81%,options=header]
+|===
+|Parameter |Interference
+
+h|WBC h|++>++ 5 NRBCs/100 WBCs , PLT clumps/large PLTs
+
+|RBC |WBC Count ++>++ 50.0 x10^3^/μL
+
+|MCV |WBC Count ++>++ 75.0 x10^3^/μL
+
+|PLT |PLT clumps/large PLTs
+
+|Hemoglobin |WBC count ++>++ 50.0 x10^3^/μL , Lipids ++>++ 270 mg/dL
+
+|Differential |++>++ 5 NRBCs/100 WBCs , PLT clumps/large PLTs
+|===
+
+[loweralpha]
+[start=6]
+. _Background Counts:_
++
+Daily start-up background counts were performed on the Abacus 3CP and were
++
+verified by each site against the specifications.
+Start-up background specifications
++
+were achieved before data collection.
+The Abacus 3CP background specifications
++
+are as follows:
++
+// DATA-CHECK [fixed] SYMBOL-GLYPH-DECODED p12 WSYCQG+SymbolMT: its text map says 'm' but that is the Symbol-font code for 'µ' (U+00B5); written as 'µ'. Confirm against the page image (for example a volume in µL, not mL) (near: 'ls/µL') (x3)
+[cols="<40,^60",width=38%,options=header]
+|===
+|Measurand |Background Concentration Limits
+
+h|WBC h|≤ 0.1 x 10^3^ cells/µL
+
+|RBC |≤ 0.01 x 10^6^ cells/µL
+
+|HGB |≤ 0.3 g/dL
+
+|PLT |≤10 x 10^3^ cells/µL
+|===
+
+[start=2]
+.. [.underline]##Other Supportive Instrument Performance Data Not Covered Above:##
++
+Studies were conducted to support claims and attributes for
+whole blood sampling
++
+and were designed to evaluate the following:
+
+. _Sample stability:_
++
+The parameters selected for this evaluation are the directly
+measured parameters
++
+(WBC, RBC,
+HGB, PLT),
+the optically measured parameters (GRA%,
+LYM%,
++
+MID%) and the derived parameters (MCV,
+RDW, MPV).
+A total of 10 normal
+
+[.text-center]
+and six abnormal K3 EDTA anticoagulated human whole blood samples were
+
+analyzed at 0.5 hours after venipuncture and at various time
+intervals thereafter.
+
+The averages of the parameters at each time point were compared
+to the baseline
+
+averages. The results support sample stability at room temperature (20 - 23°C) of
+
+7 hours.
+
+The acceptance criteria are found in the following table:
+
+[cols="<12,<8,<10,<10,<10,<8,<8,<8,<9,<8,<8",width=98%,options=noheader]
+|===
+| h|WBC h|LYM% h|MID% h|GRA% h|RBC h|HGB h|MCV h|RDW h|PLT h|MPV
+
+h|Absolute h|0.3 h|3.0 h|3.0 h|3.0 h|0.2 h|0.3 h|1.0 h|0.5 h|15.0 h|0.5
+
+h|Percent h|6% h|10% h|10% h|10% h|6% h|6% h|6% h|6% h|8% h|10%
+|===
+
+[loweralpha]
+[start=2]
+. _Comparison of open and closed vial sampling:_
+
+[.text-center]
+A total of 50 K3EDTA anticoagulated human blood samples spanning the
+
+reportable range were used in the study.
+The specimens were run in closed vial
+
+cap pierce mode (selected as the reference as per CLSI H26-A2)
+and compared to
+
+the open vial mode and to the Autosampler automatic processing mode,
+on two
+
+instruments.
+The absolute value of the calculated predictive bias at all range and
+
+clinical decision points for all parameters were less than the
+bias goals calculated
+
+[.text-center]
+from the absolute and percent criteria for the parameter.
+Therefore,
+the overall
+
+mode-to-mode evaluation is considered to meet its
+specifications.
+
+The predictive bias acceptance criteria are found in the
+following table:
+
+[cols="<12,<8,<10,<10,<10,<8,<8,<8,<9,<8,<8",width=98%,options=noheader]
+|===
+| h|WBC h|LYM% h|MID% h|GRA% h|RBC h|HGB h|MCV h|RDW h|PLT h|MPV
+
+h|Absolute h|0.3 h|3.0 h|3.0 h|3.0 h|0.15 h|0.3 h|1.0 h|0.5 h|15.0 h|0.5
+
+h|Percent h|6% h|10% h|10% h|10% h|6% h|6% h|6% h|6% h|8% h|10%
+|===
+
+[loweralpha]
+[start=3]
+. _Reference ranges:_
+
+[.text-center]
+Evaluation of reference ranges for the Abacus 3CP instrument was conducted
+
+using a data set of 120 normal human whole blood samples
+collected at the US
+
+site. Of these 120 samples,
+60 were from female patients and 60 were from male
+
+[.text-center]
+patients. The established reference ranges are represented in the table below.
+
+[cols="<25,<21,<28,<25",width=54%,options=header]
+|===
+^|Parameter |Units |Lower limit |Upper limit
+
+h|WBC ^h|10^3^/µL h|4.0 h|11.7
+
+h|LYM h|% h|10.8 h|45.40
+
+h|MID h|% h|1.8 h|17.0
+
+|GRA |% |44.0 |80.9
+
+|LYM ^|10^3^/µL |0.8 |3.3
+
+|MID ^|10^3^/µL |0.3 |1.7
+
+|GRA ^|10^3^/µL |2.3 |8.8
+
+|RBC ^|10^6^/µL |F-2.76 M-3.27 |F-5.59 M-5.74
+
+|HGB |g/dL |F-8.8 M-10.1 |F-15.5 M-16.5
+
+|HCT |% |F-26.1 M-30.6 |F-47.4 M-49.6
+
+|MCV |fl |76.4 |102.0
+
+|MCH |pg |23.3 |36.1
+
+|MCHC |g/dL |29.7 |36.8
+
+|RDWcv |% |111.3 |16.7
+
+|PLT ^|10^3^/µL |97 |390
+
+|MPV |fL |7.5 |13.1
+|===
+
+[loweralpha]
+[start=4]
+. _Determination of lower limits of detection and quantitation:_
++
+The lower limit of detection (LLoD) and the lower limit of
+quantitation (LLoQ) of
++
+WBC, PLT,
+RBC and HGB were quantified as per CLSI H26-A2 section 5.8. To
++
+determine LLoD,
+12 blank runs were collected daily over five days (total 60 blank
++
+runs) on two instruments using alternating operators.
+The values of WBC,
+PLT,
++
+RBC and HGB for these blank runs are analyzed to determine the LLoD.
+Once
++
+the LLoD is calculated,
+five low level specimens were run over a period of five
+
+[.text-center]
+days. One specimen was run each day using alternating operators.
+Twelve +
+replicates per specimen were collected for a total of 60 replicates.
+The CVs of
+
+each dilution of WBC and PLT were analyzed to determine the LLoQ of each.
+
+Results were as follows:
+
+[cols="<22,<20,<20,<19,<20",width=64%,options=header]
+|===
+|Item |WBC |PLT |RBC |HGB
+
+h|LLoD h|0.0748 h|5.6138 h|0.000 h|0.3192
+
+h|LLoQ h|0.1645 h|7.3450 h|0.4016 h|0.3192
+|===
+
+== K. Proposed Labeling:
+
+[.text-center]
+The labeling is sufficient and it satisfies the requirements of
+21 CFR Part 809.10.
+
+== L. Conclusion:
+
+[.text-center]
+The submitted information in this premarket notification is
+complete and supports a
+
+substantial equivalence decision.

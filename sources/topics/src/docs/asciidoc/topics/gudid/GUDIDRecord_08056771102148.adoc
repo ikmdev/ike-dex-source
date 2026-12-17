@@ -1,0 +1,196 @@
+// gudid-08056771102148
+// Topic: GUDIDRecord_08056771102148
+// Type: reference
+// Status: review
+:topic-id: gudid-08056771102148
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, JJF, DiaSorin, LIAISON XL, chemiluminescent immunoassay analyser IVD, K103529, prescription
+:topic-summary: Describes the AccessGUDID device record for DI 08056771102148: the LIAISON XL analyzer (version or model I0050) from DIASORIN SPA, a kit-type chemiluminescent immunoassay analyser IVD under GMDN term 56701, FDA product code JJF and premarket submission K103529.
+:topic-notes: GUDID record: whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (no text layer). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record names K103529 as its FDA premarket submission (supplement 000) and JJF as its FDA product code. The PDF carries no URL (its metadata gives only the page title); the URL is the address the download tracker lists for this file and was not opened. Source PDF SHA-256 d5791f91250ca40d3c9dd0d0f5edd145e1ff4e35671a0cc501691e4c26863aa4; the file date is December 15, 2026 (PDF created by headless Chrome), used as the retrieval date. By decision nothing was changed by hand after conversion, so re-running the converter reproduces this topic: the Device Identifier fields stay in the converter's mixed order (Brand Name, Primary DI Number, Version or Model, Issuing Agency and so on) instead of the page's left column then right column, and the GMDN trademark notice stays inside the first table instead of following the Device Characteristics table as it does on the page. The automated fidelity check reports content recall 100% and in-order recall 91.8% (page 1 only, from that column order), 3 PDF pictures against 2 in the AsciiDoc, one bold Notice label that is not an admonition and 13 level-1 headings, all left as converted. The converter's one data-check comment (the version or model I0050 mixes digits and letters; the page image reads I0050) and its summary comment block were removed. Six index terms.
+:topic-related: ext-fda-k103529-510k-summary, dex-k103529
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 08056771102148: LIAISON® XL, DIASORIN SPA. Public Version Number 4, Public Version Date January 19, 2026, DI Record Publish Date September 24, 2016. Accessed December 15, 2026. https://accessgudid.nlm.nih.gov/devices/08056771102148
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-08056771102148]]
+= GUDIDRecord_08056771102148
+
+indexterm:[primary DI, 08056771102148]
+indexterm:[GMDN term, chemiluminescent immunoassay analyser IVD]
+indexterm:[labeler, DiaSorin]
+indexterm:[LIAISON XL analyzer]
+indexterm:[FDA product code JJF]
+indexterm:[premarket submission K103529]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/08056771102148/08056771102148-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: LIAISON® XL (08056771102148) *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/08056771102148/08056771102148-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## LIAISON® XL [.underline]##Primary DI Number:## 08056771102148 [.underline]##Version or Model:## I0050 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: [.underline]##Device Count:## 1 Company Name: DIASORIN SPA [.underline]##Labeler D-U-N-S® Number++*++:## 630822989 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: No description.
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |No
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|56701 |Chemiluminescent immunoassay analyser IVD |An electrically-powered automated or semi-automated laboratory instrument intended to be used for the qualitative and/or quantitative in vitro determination of chemical and/or biological markers (e.g., protein, drug, hormone, microbial toxin) in a clinical specimen, using an immunological method that utilizes a chemiluminescent detection system together with sample processing, data processing and/or data display software. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<25,<75",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|JJF |Analyzer, Chemistry, Micro, For Clinical Use
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K103529 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|No storage/handling found
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+671fdb00-8da4-4ed6-9eda-d0df05b744a6
+
+[.underline]##Public Version Date:## January 19,
+2026
+
+[.underline]##Public Version Number:## 4
+
+[.underline]##DI Record Publish Date:## September 24,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+Yes
+
+Expiration Date:
+No
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: 651-439-9710
+
+Email: info@diasorin.com

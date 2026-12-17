@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>10816101025029</artifactId>
+    <packaging>pom</packaging>
+
+    <name>10816101025029: Integrated Cycler (220V)</name>
+    <description>Source documents for Integrated Cycler (220V), the 3M Integrated Cycler thermal cycler (GUDID, 510(k) K102314 decision summary and 510(k) summary with clearance letter), rebuilt from the topic library.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_10816101025029</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>

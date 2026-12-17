@@ -1,0 +1,80 @@
+// ext-fda-k103502-510k-decision-summary
+// Topic: CellSearch Circulating Tumor Cell Kit 510(k) Decision Summary K103502
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k103502-510k-decision-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: Special 510(k), K103502, K073338, CellSearch Circulating Tumor Cell Kit, Veridex, circulating tumor cells, ODE review memorandum, device modification, reagent tray labeling, design controls, substantial equivalence
+:topic-summary: Reproduces the one-page FDA Office of Device Evaluation review memorandum for the Special 510(k) K103502, in which Veridex, LLC modified the labeling of the CellSearch Circulating Tumor Cell Kit (predicate K073338) with color-coded reagent tray labels, a reagent tray picture and new reagent storage and handling instructions, and the reviewer's recommendation of substantial equivalence.
+:topic-notes: Whole-document topic, size bounds exempt: the one-page PDF is reproduced as converted. Not a DeX record: page 1 is the SPECIAL 510(k) Device Modification ODE Review Memorandum, not the 510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION / DECISION SUMMARY template with an 'A. 510(k) Number' field, so the 510(k) gate was not met and the document is placed as a regulatory ext/ topic by decision; the file is still named 510kDecisionSum_K103502 in the device folder as for the other records in this repository. The memo names no applicant itself (the applicant, Veridex, LLC, is named in the 510(k) summary, ext-fda-k103502-510k-summary), but it mentions the correction 'z-819-2010' initiated by Veridex. The source URL follows the FDA reviews pattern used for the other decision summaries and was not fetched, because accessdata.fda.gov is blocked in the conversion session. The PDF asserts no copyright, trademark-ownership or license terms, and no reuse terms are stated; its metadata gives Company 'FDA/CDRH', a creation date of December 21, 2010 and the title 'Helps you design a customized memo', which is the template's title and not the document's; it prints no date. Automated fidelity gates could not be run because Pandoc is not installed on the conversion machine. Hand fixes by decision: the converter's document heading (the metadata title) was replaced by this topic's heading, and the list items i) and ii) of item 5c, which the converter had split into a separate 'start=2' list with i) run into the item 5c paragraph, were put into one nested lower-roman list. Three index terms. The converter's :table-caption!: attribute is set by the assemblies, not by this topic.
+:topic-related: gudid-10888385000016, ext-fda-k103502-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. SPECIAL 510(k): Device Modification, ODE Review Memorandum: K103502, CellSearch Circulating Tumor Cell Kit (predicate K073338). Applicant: Veridex, LLC. Document K103502, 1 page, PDF created December 21, 2010. Retrieved December 1, 2026. http://www.accessdata.fda.gov/cdrh_docs/reviews/K103502.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k103502-510k-decision-summary]]
+= CellSearch Circulating Tumor Cell Kit 510(k) Decision Summary K103502
+
+*SPECIAL 510(k):
+Device Modification*
+
+*ODE Review Memorandum (Decision Making Document is Attached)*
+
+*To:* THE FILE *RE:* DOCUMENT NUMBER K103502
+
+This 510(k) submission contains information/data on
+modifications made to the SUBMITTER’S own Class II,
+Class III or Class I devices requiring 510(k).
+The following items are present and acceptable (delete/add
+items as necessary):
+
+indexterm:[Special 510(k), device modification]
+
+. The name and 510(k) number of the SUBMITTER’S previously cleared device: CellSearch™ Circulating Tumor Cell Kit ( k073338)
+. Submitter’s statement that the *INDICATION/INTENDED USE* of the modified device as described in its labeling *HAS NOT CHANGED* along with the proposed labeling which includes instructions for use, package labeling, and, if available, advertisements or promotional materials (labeling changes are permitted as long as they do not affect the intended use).
+. A description of the device *MODIFICATION(S),* including clearly labeled diagrams, engineering drawings, photographs, user’s and/or service manuals in sufficient detail to demonstrate that the *FUNDAMENTAL SCIENTIFIC TECHNOLOGY* of the modified device *has not changed*_._
++
+*This change was for* changes being made to the CellSearch
+Circulating Tumor Cell Kit in response to a correction
+initiated by Veridex:
+z-819-2010. Color-coded labels are being added to the reagent
+tray to help customers identify the correct position of each
+reagent bottle in the reagent tray.
+The instructions for use of the CellSearch Circulating Tumor
+Cell Kit are being updated to include a picture of the reagent tray.
+The customers are instructed to verify the presence and
+position of reagents before starting the test procedure.
+The labeling change will also include new instructions for
+reagent storage and handling.
+Opened reagents can be recapped with their unique colored caps
+using the colors indicated on the reagent tray labels as a guide.
+
+indexterm:[reagent tray, color-coded labels]
+
+. *Comparison Information* (similarities and differences) to applicant’s legally marketed predicate device including, labeling, intended use, physical characteristics, and the results provided indicate no substantial change in device performance.
+. A *Design Control Activities Summary* which includes:
+
+indexterm:[design controls, declaration of conformity]
+
+[loweralpha]
+.. Identification of Risk Analysis method(s) used to assess the impact of the modification on the device and its components, and the results of the analysis demonstrated that the predetermined acceptance criteria were met (Section *5* of the submission).
+.. Based on the Risk Analysis, an identification of the verification and/or validation activities required, including methods or tests used and acceptance criteria to be applied (documentation was provided by the Sponsor indicating that the verification and validation activities were performed by designated qualified individuals and the results demonstrated that the predetermined acceptance criteria were met (Section *5* of the submission).
+.. A declaration of conformity with design controls. The declaration of conformity should include:
+[lowerroman]
+... A statement signed by the individual responsible, that, as required by the risk analysis, all verification and validation activities were performed by the designated individual(s) and the results demonstrated that the predetermined acceptance criteria were met, and (this document is located in Section *7* of the submission).
+... A statement signed by the individual responsible, that the manufacturing facility is in conformance with design control procedure requirements as specified in 21 CFR 820.30 and the records are available for review (this document is located in Section *7* of the submission).
+. A *Truthful and Accurate Statement*, a *510(k) Summary* and the *Indications for Use Enclosure.*
+
+The labeling for this modified subject device has been reviewed
+to verify that the indication/intended use for the device is
+unaffected by the modification.
+In addition,
+the submitter’s description of the particular modification(s)
+and the comparative information between the modified and
+unmodified devices demonstrate that the fundamental scientific
+technology has not changed.
+The submitter has provided the design control information as
+specified in The New 510(k) Paradigm and on this basis,
+I recommend the device be determined substantially equivalent
+to the previously cleared (or their preamendment) device.

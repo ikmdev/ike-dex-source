@@ -1,0 +1,203 @@
+// gudid-10758750002504
+// Topic: GUDIDRecord_10758750002504
+// Type: reference
+// Status: review
+:topic-id: gudid-10758750002504
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, ORTHO CLINICAL DIAGNOSTICS, VITROS, troponin I, Troponin I ES, reagent pack, chemiluminescent immunoassay, prescription kit, product code MMI, case package DI
+:topic-summary: Describes the AccessGUDID device record for DI 10758750002504: VITROS (VITROS Immunodiagnostic Products Troponin I ES Reagent Pack) from ORTHO CLINICAL DIAGNOSTICS, catalog 6802301, a prescription kit under GMDN term 60780 (Troponin I IVD, kit, chemiluminescent immunoassay), product code MMI, stored at 2 to 8 degrees Celsius, with a case package DI of 30 and no premarket submission number listed.
+:topic-notes: GUDID record, whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. The page-1 banner picture (AccessGUDID logo) and the label-discrepancy notice are kept as converted, as is the NIH banner text. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a 'Terms of Use' for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record lists no FDA premarket submission number ('Premarket Submission Number Not Available/Not Released'); its link to 510(k) K062838 rests on the K number assigned to this DI in the collection tracker, the device description matching the K062838 trade/device name 'VITROS Immunodiagnostic Products Troponin I ES Reagent Pack', and product code MMI. The FDA database page for K062838 returned HTTP 400 and could not be read. Converted with the tagged engine; OCR was unavailable, so the two page-1 pictures stay pictures. The converter joined the package DI '2075875000250' and '1', which the PDF wraps across two lines, into 20758750002501 (checked against the page image). The checker's in-order text recall is 91.3% (gate 99%) because of the page-1 banner reading order; the user chose to leave it as converted. No hand corrections. The converter's own title line was replaced by the topic title. Converter comments: 0 REVIEW, 0 Check. Eight index terms.
+:topic-related: dex-k062838, ext-fda-k062838-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 10758750002504: VITROS, ORTHO CLINICAL DIAGNOSTICS. Public Version Number 5, Public Version Date September 8, 2025, DI Record Publish Date December 22, 2015. Accessed December 1, 2026. https://accessgudid.nlm.nih.gov/devices/10758750002504
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-10758750002504]]
+= GUDIDRecord_10758750002504
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/10758750002504/10758750002504-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: VITROS (10758750002504) *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/10758750002504/10758750002504-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## VITROS [.underline]##Primary DI Number:## 10758750002504 [.underline]##Version or Model:## 6802301 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: 6802301 [.underline]##Device Count:## 1 Company Name: ORTHO CLINICAL DIAGNOSTICS [.underline]##Labeler D-U-N-S® Number++*++:## 215865786 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: VITROS Immunodiagnostic Products Troponin I ES Reagent Pack
+
+indexterm:[GMDN term, Troponin I IVD kit chemiluminescent immunoassay]
+indexterm:[labeler, Ortho Clinical Diagnostics]
+indexterm:[primary DI, 10758750002504]
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|60780 |Troponin I IVD, kit, chemiluminescent immunoassay |A collection of reagents and other associated materials intended to be used for the qualitative and/or quantitative detection of troponin I in a clinical specimen, using a chemiluminescent immunoassay method. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+indexterm:[product code, MMI immunoassay method troponin subunit]
+
+[cols="<22,<78",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|MMI |IMMUNOASSAY METHOD, TROPONIN SUBUNIT
+|===
+
+== FDA PREMARKET SUBMISSION
+
+indexterm:[premarket submission, not available or not released]
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+2+|Premarket Submission Number Not Available/Not Released
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+indexterm:[storage temperature, 2 to 8 degrees Celsius]
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 8 Degrees Celsius
+
+|Special Storage Condition, Specify: Do not freeze
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+indexterm:[public version, GUDID record version 5]
+
+[.underline]##Public Device Record Key:##
+ca9f36e2-950e-4e01-853b-3e8b12d19b07
+
+[.underline]##Public Version Date:## September 08,
+2025
+
+[.underline]##Public Version Number:## 5
+
+[.underline]##DI Record Publish Date:## December 22,
+2015
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+indexterm:[package DI, case of 30 (20758750002501)]
+
+[cols="<16,<17,<16,<19,<21,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+|20758750002501 |30 |10758750002504 | |In Commercial Distribution |Case
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently deﬁned

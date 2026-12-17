@@ -1,0 +1,351 @@
+// ext-fda-k031739-510k-summary
+// Topic: i-STAT cTnI 510(k) Summary K031739
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k031739-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K031739, i-STAT Corporation, i-STAT cTnI Test, cardiac troponin I, clearance letter, Indications for Use, predicate Stratus CS, Deming regression, i-STAT 1 Analyzer
+:topic-summary: Reproduces i-STAT Corporation's 510(k) Summary for K031739, the i-STAT cTnI Test cartridge compared with the Dade Behring Stratus CS Cardiac Troponin I TestPak, with the FDA substantial equivalence letter of September 2, 2003 and the Indications for Use page, including the method comparison statistics and conclusions.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 6-page scanned PDF (i-STAT Corporation's 510(k) Summary prepared June 3, 2003, pages 1 to 3; the FDA clearance letter stamped SEP - 2 2003, pages 4 and 5; the Indications for Use page, page 6) is reproduced, hand-corrected from the page images by decision. Whole-document handling is a project decision; the standard default for external sources is decomposition. Not a DeX record: page 1 is the applicant's summary, not the DECISION SUMMARY template. The file was named K031739_510k_summary.pdf. The summary is the applicant's text; the document states no copyright or license terms. The PDF is a scan with an invisible OCR text layer (Acrobat Capture 3.0, created September 30, 2003); its metadata carries no title or author. The URL follows the FDA pattern for 2003 summaries and was not opened. Conversion and corrections: the layout engine was used (the Docling engine scored lower, content recall 91.9%); the layout output failed the text gate (content recall 93.6% against 99.5%, in-order 89.0% against 99%, weakest on page 3 at 60%), scrambled the page-3 statistics table, titled the file from a stamp ('CiO-RPSORAW TION') and misread characters throughout ('cTnl' for cTnI, 'k03 1739', 'Trademevice', '51 O(k)', '104 W indsor', phone digits '31 0'). All text was re-keyed from the page images and the two tables (page 2 technological features, page 3 clinical statistics) rebuilt, so this topic does not reproduce by re-running the converter; the converter's output is kept in the gitignored sources/work folder. Two values were absent from the OCR text and were read from the image: Syy 0.065 and Slope 1.002 in the plasma-versus-whole-blood columns. The page-3 table has a two-level header in print, set here as one header row naming each column. The six full-page scan pictures the converter kept are not included, since the text carries their content; the i-STAT logo, the FDA seal and the signatures are not kept. Handwriting, stamps, the signatures, the check mark above 'prescription' on page 6 and the page-1 footer are noted in italic square brackets, which are editorial. Headings: '510(k) Summary' and '3 Indications for use' are printed; 'FDA Substantial Equivalence Letter' is editorial navigation, as the letter has no printed heading. Wording and spelling are kept as printed, including 'SMDA 1900', 'Summary of Clinical Test Performance is Support of Substantial Equivalence Claims', 'dephosphorated', 'phosphorated' and the 'Page 2 –' marker. Seven index terms.
+:topic-related: dex-k031739, gudid-10054749000187
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and i-STAT Corporation. 510(k) Summary (prepared June 3, 2003), FDA clearance letter (stamped SEP - 2 2003) and Indications for Use page: i-STAT cTnI Test, 510(k) K031739. Applicant: i-STAT Corporation. 6 pages, scanned PDF created September 30, 2003. Retrieved December 1, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf3/K031739.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k031739-510k-summary]]
+= i-STAT cTnI 510(k) Summary K031739
+
+_[Stamp at top left of page 1: SEP - 2 2003]_
+
+_[Handwritten at top right of page 1: K031739]_
+
+i-STAT Corporation
+
+== 510(k) Summary
+
+This summary of the 510(k) safety and effectiveness information
+is being submitted in accordance with the requirements of SMDA
+1900 and CFR 807.92.
+
+The assigned 510(k) number is:
+
+*Summary prepared on:* June 3,
+2003
+
+indexterm:[applicant, i-STAT Corporation]
+*Submitted by:* +
+i-STAT Corporation +
+104 Windsor Center Drive +
+E. Windsor,
+NJ 08520 +
+Phone: 609-443-9300 +
+FAX: 609-443-9310
+
+*Contact:* +
+Gregory W. Shipp,
+MD +
+Vice-President,
+Medical Affairs +
+i-STAT Corporation +
+104 Windsor Center Drive +
+East Windsor,
+NJ 08520 +
+Phone: 609-443-9300 +
+Fax: 609-443-9310
+
+*Establishment Registration Number:* 2245578
+
+*Identification of Device:* +
+Device Name:
+Cardiac Troponin I (cTnI) Test +
+Proprietary/Trade Name:
+i-STAT® cTnI Test +
+Common Name:
+cardiac troponin I,
+cTnI +
+Device Classification:
+II +
+Regulation Number:
+CFR§ 862.1215 +
+Panel: Immunoassay Method,
+Troponin Subunit +
+Product Code:
+MMI
+
+indexterm:[predicate device, Stratus CS Cardiac Troponin I TestPak]
+*Identification of the Predicate Device:* +
+Device Name:
+Dade Behring Stratus® CS Cardiac Troponin I TestPak
+
+*Intended Use of the Device:* +
+indexterm:[measurand, cardiac troponin I]
+indexterm:[immunoassay, quantitative]
+The i-STAT cTnI test is an _in vitro_ diagnostic test for the
+quantitative measurement of cardiac troponin I in heparinized
+whole blood or plasma samples.
+Cardiac troponin I measurements can be used as an aid in the
+diagnosis and treatment of myocardial infarction and in the
+risk stratification of patients with acute coronary syndromes
+with respect to their relative risk of mortality.
+The cartridge is to be used with the i-STAT 1 Analyzer,
+but not with the i-STAT Portable Clinical Analyzer or the
+Philips Medical Systems (formerly Agilent Technologies) Blood
+Analysis Module (BAM).
+As part of the i-STAT System,
+the cTnI test is to be used by trained health care
+professionals in accordance with a facility's policies and procedures.
+
+indexterm:[analyzer, i-STAT 1 Analyzer]
+*Description of the Device:* +
+The i-STAT cTnI test is contained in a single test cartridge.
+In use, the user scans a barcode and then places approximately 16
+microliters of fresh whole blood in the cartridge.
+The cartridge is inserted into the thermally controlled i-STAT 1 Analyzer,
+and all analytical steps are performed automatically.
+Patient and user information may be entered into the analyzer
+via a keypad during the automated analysis cycle.
+
+_[Page 1 footer: 104 Windsor Center Drive, East Windsor, NJ
+08520 Tel: 609-443-9300 Fax: 609-443-9310 Web:
+http://www.i-STAT.com]_
+
+As the analyzer performs several quality checks and controls
+the temperature of the sensors via resistive heating to the
+underside of the sensor chips,
+the substrate/wash fluid is released into a conduit within the
+cartridge and a metered volume of the sample over the sensor chips.
+The enzyme-linked antibody conjugate dissolves into the sample
+and the sample incubates for a controlled time.
+The sample is then pushed into a waste chamber and the
+substrate/wash solution is brought over the sensors.
+The alkaline phosphatase captured on the cTnI sensor cleaves
+the substrate present in the substrate/wash fluid,
+giving rise to an amperometric signal which is measured.
+
+The cTnI test cartridge is assembled from plastic components
+that provide the conduits for fluid handling and house the sensor chips.
+The test is identified to the user through the name and color
+code on the cartridge label and by the analyzer through
+features integral to the cartridge.
+
+*Comparison to Technological Features of the Predicate Device:* +
+The following is a comparison of technological features of the
+i-STAT and Stratus CS Cardiac Troponin I methods:
+
+[cols="2,2,2",options="header"]
+|===
+^| Characteristic ^| Stratus CS ^| i-STAT System
+
+| *Assay methodology* ^| Two site ELISA ^| Two site ELISA
+| *Capture site* ^| Heterogeneous ^| Heterogeneous
+| *Capture antibodies* ^| Monoclonal ^| Monoclonal
+| *Enzyme label antibody* ^| Monoclonal ^| Polyclonal
+| *Enzyme label* ^| Alkaline phosphatase ^| Alkaline phosphatase
+| *Analysis sequence* ^| Sequential capture/label ^| Simultaneous capture/label
+| *Analysis time* ^| 14 minutes ^| 10 minutes
+| *Sample type* ^| Plasma ^| Whole blood or plasma
+| *Enzyme detection* ^| Fluorescent ^| Electrochemical
+|===
+
+*Summary of Non-Clinical Performance in Support of Substantial Equivalence:*
+
+* Studies established that the i-STAT cTnI test is insensitive to hematocrit levels from 0 to 65 %PCV.
+* Studies established that isoforms of cTnI were detected to similar extents by the i-STAT and Stratus CS methods.
+When free cTnI, IC complex, ITC complex, dephosphorated, and phosphorated isoforms were tested, the relative responses for the two methods ranged from 83% to 122%.
+* Studies established that the interference effects from common medications, particularly those commonly prescribed to patients with cardiovascular conditions, were similar to the effects for those drugs on the Stratus CS cardiac troponin I test.
+* Studies established that the lower limit of detection (LLD) for the i-STAT method is a comparable 0.02 ng/mL versus 0.03ng/mL for the Stratus CS method.
+* The imprecision of the i-STAT cTnI test using plasma controls was established using in-house and user studies.
+The Level 1 Control %CV was 7.8% at 0.53 ng/mL, the Level 2 Control %CV was 8.5% at 2.17 ng/mL, and the Level 3 Control %CV was 7.6% at 31.82 ng/mL.
+This includes within-lot, lot-to-lot, vial-to-vial, analyzer-to-analyzer, and operator-to-operator components of the imprecision.
+
+*Summary of Clinical Test Performance is Support of Substantial
+Equivalence Claims:* +
+Studies conducted at three external clinical sites compared the
+results of the i-STAT cTnI test to those of the Dade Behring
+Stratus CS STAT Fluorometric Analyzer using the Stratus CS
+Cardiac Troponin I TestPak for samples from patients who
+presented to the hospital with acute,
+severe, and prolonged chest pain.
+Heparinized whole blood and plasma samples were analyzed on the
+i-STAT System while plasma samples were analyzed on the Stratus CS.
+The methods were compared using Deming regression analysis.
+The results are summarized in the table below:
+
+[cols="2,5,2,2,2,2",options="header"]
+|===
+| Statistic | Definition | i-STAT whole blood vs Stratus CS plasma: all samples | i-STAT whole blood vs Stratus CS plasma: samples where [cTnI] < 3.0 ng/mL | i-STAT plasma vs i-STAT whole blood: all samples | i-STAT plasma vs i-STAT whole blood: samples where [cTnI] < 3.0 ng/mL
+
+| N | The number of patient samples included in the data set | 189 | 112 | 188 | 118
+| Mean | The average of the comparative method result over the sample population | 4.79 | 0.738 | 4.27 | 0.712
+| Range | The range of comparative method results obtained over the sample population | 0 - 46.27 | 0 to 2.90 | 0 to 37.9 | 0 to 2.95
+| Sxx | The pooled estimate of the within-sample standard deviation of the comparative method over the sample population | 0.28 | 0.029 | 0.31 | 0.048
+| Syy | The pooled estimate of the within-sample standard deviation of the test method over the sample population | 0.31 | 0.046 | 0.36 | 0.065
+| Slope | The Deming slope of the correlation | 0.883 | 0.880 | 0.948 | 1.002
+| Intercept | The Deming intercept of the correlation | 0.029 | -0.036 | 0.052 | -0.010
+| Correlation | The correlation coefficient determined from regression | 0.975 | 0.975 | 0.997 | 0.991
+| Sy.x | The standard error of the estimate of the regression of y (test method) on x (comparative method) calculated using the regular regression slope | 1.40 | 0.15 | 0.55 | 0.097
+|===
+
+*Conclusions:* +
+Based on clinical and non-clinical data the i-STAT cardiac
+troponin I test is insensitive to hematocrit level from 0 – 65 %PCV,
+detects isoforms of cTnI in a similar manner as the Stratus CS
+cardiac troponin I test,
+shows similar interference effects to common drugs as the
+Stratus CS cardiac troponin I test,
+and has a lower limit of detection (LLD) of 0.02 ng/mL.
+Studies using plasma controls indicate adequate imprecision for low,
+mid-range,
+and high results.
+Clinical data indicates acceptable correlation to the predicate device.
+
+== FDA Substantial Equivalence Letter
+
+DEPARTMENT OF HEALTH & HUMAN SERVICES
+
+Food and Drug Administration +
+2098 Gaither Road +
+Rockville MD 20850
+
+_[Stamp: SEP - 2 2003]_
+
+Gregory Shipp,
+M.D. +
+Vice President,
+Medical Affairs +
+i-STAT Corporation +
+104 Windsor Center Drive +
+East Windsor,
+New Jersey 08520
+
+Re: k031739 +
+Trade/Device Name:
+i-STAT® cTnI Test +
+Regulation Number:
+21 CFR § 862.1215 +
+Regulation Name:
+Immunoassay Method,
+Troponin Subunit +
+Regulatory Class:
+II +
+Product Code:
+MMI +
+Dated: June 3,
+2003 +
+Received: June 4,
+2003
+
+Dear Dr. Shipp:
+
+indexterm:[regulatory decision, substantial equivalence]
+We have reviewed your Section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (Act) that do not require approval of a
+premarket approval application (PMA).
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to such additional controls.
+Existing major regulations affecting your device can be found in Title 21,
+Code of Federal Regulations (CFR),
+Parts 800 to 895. In addition,
+FDA may publish further announcements concerning your device in
+the Federal Register.
+
+Please be advised that FDA's issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies.
+You must comply with all the Act's requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Parts 801 and 809);
+and good manufacturing practice requirements as set forth in
+the quality systems (QS) regulation (21 CFR Part 820).
+This letter will allow you to begin marketing your device as
+described in your Section 510(k) premarket notification.
+The FDA finding of substantial equivalence of your device to a
+legally marketed predicate device results in a classification
+for your device and thus,
+permits your device to proceed to the market.
+
+Page 2 –
+
+If you desire specific information about the application of
+labeling requirements to your device,
+or questions on the promotion and advertising of your device,
+please contact the Office of In Vitro Diagnostic Device
+Evaluation and Safety at (301) 594-3084. Also,
+please note the regulation entitled,
+"Misbranding by reference to premarket notification" (21CFR Part 807.97).
+You may obtain other general information on your
+responsibilities under the Act from the Division of Small Manufacturers,
+International and Consumer Assistance at its toll-free number
+(800) 638-2041 or (301) 443-6597 or at its Internet address
+http://www.fda.gov/cdrh/dsma/dsmamain.html.
+
+Sincerely yours,
+
+_[Handwritten signature]_
+
+Steven I. Gutman,
+M.D., M.B.A. +
+Director +
+Office of In Vitro Diagnostic Device Evaluation and Safety +
+Center for Devices and Radiological Health
+
+Enclosure
+
+== 3 Indications for use
+
+510(k) Number (if known):
+_[handwritten: K031739]_
+
+Device Name:
+i-STAT Cardiac Troponin I test
+
+indexterm:[indications for use, myocardial infarction]
+The i-STAT Cardiac Troponin I (cTnI) test is an _in vitro_
+diagnostic test for the quantitative measurement of cardiac
+troponin I in heparinized whole blood or plasma.
+Measurements of cardiac troponin I are used in the diagnosis
+and treatment of myocardial infarction and as an aid in the
+risk stratification of patients with acute coronary syndromes
+with respect to their relative risk of mortality.
+
+(PLEASE DO NOT WRITE BELOW THIS LINE-CONTINUE ON ANOTHER PAGE IF NEEDED)
+
+Concurrence of CDRH,
+Office of Device Evaluation (ODE) (Per 21 CFR 801.109)
+
+_[Handwritten signature]_ +
+Division Sign-Off
+
+Office of In Vitro Diagnostic Device Evaluation and Safety
+
+510(k) _[handwritten: K031739]_
+
+_[Handwritten: a check mark above "prescription";
+"over-the-counter" is not marked]_
+
+Page 1 of 1
+
+7

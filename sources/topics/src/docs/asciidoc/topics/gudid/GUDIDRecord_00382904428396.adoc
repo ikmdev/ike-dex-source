@@ -1,0 +1,222 @@
+// gudid-00382904428396
+// Topic: GUDIDRecord_00382904428396
+// Type: reference
+// Status: review
+:topic-id: gudid-00382904428396
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 48031, Becton Dickinson, BD Viper LT System, thermal cycler, nucleic acid amplification, OOI, K140447, catalog 442839, prescription use, strand displacement amplification
+:topic-summary: Describes the AccessGUDID device record for DI 00382904428396: BD Viper LT System, a thermal cycler instrument for nucleic acid amplification (catalog number 442839) from Becton, Dickinson and Company, GMDN term 48031, FDA product code OOI, premarket submission K140447, prescription use, storage 18 to 33 degrees Celsius.
+:topic-notes: GUDID record: whole document, as converted from the PDF except the one hand change listed below, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 23fef131b3882bfff69bfb540279f9a10c4b1b71b777b6c90189a0a99a3db584 (file date December 15, 2026; 3 pages; not a scan, the text layer is real text; the PDF was printed from a web browser on December 15, 2026). The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (the AccessGUDID logo and an information icon; no text layer). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record names K140447 (supplement 000) as its FDA premarket submission, product code OOI and GMDN term 48031; Version or Model and Catalog Number are both 442839, Company Name is BECTON, DICKINSON AND COMPANY, and the customer contact line gives a telephone number and an e-mail address. The PDF carries no URL; the URL is the source tracker's download address and was not opened. By decision (Fix it, after the page picture on the review board, item vlt-gudid-02) one hand change was made after conversion and is not reproducible by re-running the converter: the GMDN table row on PDF page 2 (converted line 71) was cut short by the converter (the term name ended after 'Thermal cycler nucleic acid ampliﬁcation' and the definition ended at 'quantiﬁed using', about 55 words lost); the missing words were restored from the PDF page: 'analyser IVD, laboratory' and 'oligonucleotide markers as it is produced (i.e., in real-time) or at the end-point. The analyser may also isolate, extract and/or prepare nucleic acid from the clinical specimen and/or culture isolate prior to ampliﬁcation.' (with the ligature characters the converter writes elsewhere in this file). The automated fidelity check did not see this loss: it reported 100% content recall. Left as converted by decision (item vlt-gudid-01): PDF page 1, converted lines 3-44: the banner, logo, title with Notice and the Device Identifier fields are still wrapped in ONE single-cell table, and Device Description comes after the right-hand column fields (Primary DI Number, Issuing Agency, Commercial Distribution End Date, Device Count, D-U-N-S number) instead of after Company Name; no field is missing or duplicated. Hard breaks and centring in the converted file: 0 lines ending in ' +' and 0 [.text-center] blocks (0 checked, 0 wrong); no numbered list. The automated fidelity check reported 100% content recall and 94.6% in-order recall (page 1 out of order for the reasons above). Six index terms.
+:topic-related: dex-k140447, ext-fda-k140447-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00382904428396: BD Viper™ LT System (version or model 442839; catalog number 442839), BECTON, DICKINSON AND COMPANY. Public Version Number 6, Public Version Date July 14, 2025, DI Record Publish Date May 19, 2016. Accessed December 15, 2026. https://accessgudid.nlm.nih.gov/devices/00382904428396
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-00382904428396]]
+= GUDIDRecord_00382904428396
+
+indexterm:[primary DI, 00382904428396]
+indexterm:[GMDN term, Thermal cycler nucleic acid amplification analyser IVD, laboratory]
+indexterm:[labeler, Becton, Dickinson and Company]
+indexterm:[BD Viper LT System]
+indexterm:[FDA product code OOI]
+indexterm:[premarket submission K140447]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/00382904428396/00382904428396-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: BD Viper™ LT System (00382904428396)
+
+*Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/00382904428396/00382904428396-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## BD Viper™ LT System
+
+[.underline]##Version or Model:## 442839
+
+[.underline]##Commercial Distribution Status:## In Commercial Distribution
+
+Catalog Number: 442839
+
+Company Name: BECTON, DICKINSON AND COMPANY
+
+[.underline]##Primary DI Number:## 00382904428396
+
+[.underline]##Issuing Agency:## GS1
+
+Commercial Distribution End Date:
+
+[.underline]##Device Count:## 1
+
+[.underline]##Labeler D-U-N-S® Number++*++:## 122561087 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use]
+
+Device Description: Instrument Bd Viper LT System
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|48031 |Thermal cycler nucleic acid ampliﬁcation analyser IVD, laboratory |An electrically-powered automated or semi-automated laboratory instrument intended to amplify target deoxyribonucleic acid (DNA) or ribonucleic acid (RNA) in a clinical specimen using heat-stable polymerase enzymes and cycles of repeated heating and cooling (i.e., thermal cycling) to replicate a product ++[++i.e., a polymerase chain reaction (PCR)++]++. Ampliﬁed product is detected and/or quantiﬁed using oligonucleotide markers as it is produced (i.e., in real-time) or at the end-point. The analyser may also isolate, extract and/or prepare nucleic acid from the clinical specimen and/or culture isolate prior to ampliﬁcation. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<25,<75",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|OOI |real time Nucleic acid ampliﬁcation system
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K140447 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 18 and 33 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|Width: 51 Inch
+
+|Height: 46 Inch
+
+|Depth: 36 Inch
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+345e35f5-0a60-479e-8212-2985e7cfc970
+
+[.underline]##Public Version Date:## July 14,
+2025
+
+[.underline]##Public Version Number:## 6
+
+[.underline]##DI Record Publish Date:## May 19,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+No
+
+Serial Number:
+Yes
+
+Expiration Date:
+No
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: +1(800)638-8663
+
+Email: ++Technical_services@bd.com++

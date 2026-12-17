@@ -1,0 +1,203 @@
+// gudid-10054749000187
+// Topic: GUDIDRecord_10054749000187
+// Type: reference
+// Status: review
+:topic-id: gudid-10054749000187
+:topic-type: reference
+:topic-status: review
+:topic-keywords: GUDID, 10054749000187, i-STAT, TROPONIN CARTRIDGE, Abbott Point of Care, 03P90-25, GMDN 54013, product code MMI, K031739
+:topic-summary: Whole-document AccessGUDID record for DI 10054749000187, the i-STAT troponin cartridge (catalog 03P90-25, 25 per case) from Abbott Point of Care Inc.: device identifiers, GMDN term 54013 (Troponin I IVD, reagent), FDA product code MMI, premarket submission K031739, single-use and latex flags, 2 to 8 degrees Celsius storage and customer contact.
+:topic-notes: GUDID record: whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a 'Terms of Use' for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The page-1 banner text about 'Super Intelligence' is part of the printed web page. The PDF was printed from the web page on December 1, 2026 (metadata creation date, HeadlessChrome). The record names the device only as 'i-STAT' (brand and header) with the description 'TROPONIN CARTRIDGE'; the K031739 documents name the test 'i-STAT cTnI Test'. The Primary DI, FDA product code MMI and premarket number K031739 agree across the documents, and the record's labeler (Abbott Point of Care Inc.) differs from the 510(k) applicant (i-STAT Corporation). The FDA 510(k) database page could not be opened in this session (site blocked), so the names were matched on the three PDFs only. Automated fidelity gates were run on the converter output: tables (9 tagged in the PDF, 10 in the topic), links, columns, rendering and data-integrity gates pass; the text gate passes on content recall (99.6%) but fails on in-order recall (91.1% against a 99% gate, weakest on the page-1 banner block); the converter's warnings are that all 13 headings are level 1, one picture is not kept (3 in the PDF, 2 in the topic) and the label-discrepancy Notice is not an admonition. The converter corrected one value automatically: the package DI printed as '0005474900018' with a final '0' wrapped onto the next line was joined to 00054749000180; the user asked for this to be checked and it matches the page 3 image, and it is a valid GTIN-14 check digit. Everything else was left as converted by decision, with no hand edits. Six index terms.
+:topic-related: dex-k031739, ext-fda-k031739-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 10054749000187: i-STAT (Version or Model 03P90-25, catalog 03P90-25), Abbott Point of Care Inc. Public Version Number 4, Public Version Date May 23, 2024, DI Record Publish Date September 09, 2016. Accessed December 1, 2026. https://accessgudid.nlm.nih.gov/devices/10054749000187
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-10054749000187]]
+= GUDIDRecord_10054749000187
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/10054749000187/10054749000187-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: i-STAT (10054749000187) *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/10054749000187/10054749000187-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## i-STAT [.underline]##Primary DI Number:## 10054749000187 [.underline]##Version or Model:## 03P90-25 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: 03P90-25 [.underline]##Device Count:## 1 Company Name: ABBOTT POINT OF CARE INC. [.underline]##Labeler D-U-N-S® Number++*++:## 079226216 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: TROPONIN CARTRIDGE
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |Yes
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |Yes
+
+|Prescription Use (Rx): |No
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|54013 |Troponin I IVD, reagent |A substance or reactant intended to be used together with a parent IVD to perform a speciﬁc function in an |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+indexterm:[product code, MMI]
+
+[cols="<22,<78",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|MMI |IMMUNOASSAY METHOD, TROPONIN SUBUNIT
+|===
+
+== FDA PREMARKET SUBMISSION
+
+indexterm:[premarket submission, K031739]
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K031739 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+indexterm:[storage, refrigerated 2 to 8 degrees Celsius]
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Handling Environment Temperature: between 2 and 8 Degrees Celsius
+
+|Storage Environment Temperature: between 2 and 8 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+indexterm:[record version, public version 4]
+
+[.underline]##Public Device Record Key:##
+26096d4f-7a43-4338-90ee-5fe7b9d3a3d8
+
+[.underline]##Public Version Date:## May 23,
+2024
+
+[.underline]##Public Version Number:## 4
+
+[.underline]##DI Record Publish Date:## September 09,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+indexterm:[package DI, case of 25 cartridges]
+
+[cols="<16,<17,<16,<19,<21,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+|00054749000180 |25 |10054749000187 | |In Commercial Distribution |Case
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+indexterm:[labeler, Abbott Point of Care customer contact]
+
+Phone: +1(800)366-8020
+
+Email: techsvc@apoc.abbott.com

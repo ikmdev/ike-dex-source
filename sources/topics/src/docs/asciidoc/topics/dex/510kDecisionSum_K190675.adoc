@@ -1,0 +1,864 @@
+// dex-k190675
+// Topic: 510kDecisionSum_K190675
+// Type: reference
+// Status: review
+:topic-id: dex-k190675
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K190675, Dimension EXL High-Sensitivity Troponin I (TNIH) Assay, TNIH, cardiac troponin I, LOCI, Siemens Healthcare Diagnostics, acute myocardial infarction, product code MMI, predicate K162895, substantial equivalence
+:topic-summary: Whole-document DeX record of K190675: Siemens Healthcare Diagnostics' Dimension EXL High-Sensitivity Troponin I (TNIH) Assay, a quantitative LOCI immunoassay for cardiac troponin I in human plasma on the Dimension EXL system to aid in diagnosing acute myocardial infarction, compared with predicate K162895, with performance data and the conclusion.
+:topic-notes: DeX record: whole document, verbatim as converted, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the 510(k) gate text (510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION, DECISION SUMMARY, ASSAY ONLY and the field 510(k) Number K190675, printed as 'A 510(k) Number' without a full stop). This PDF uses the newer FDA template: Roman-numeral sections I to IX with lettered subsections, kept as printed (level-2 and level-3 headings) instead of the lettered sections A to P described in IKE-DEX-INGEST. The page-1 FDA letterhead lines (agency, address, www.fda.gov) are left as converted, and the file is named 510kDecisionSum_K190675 as for the other records in this repository. The PDF asserts no copyright, trademark-ownership or license terms, and no reuse terms are stated. It carries no printed date; its metadata gives title 'K190675', subject 'Dimension EXL High-Sensitivity Troponin I (TNIH) Assay' and creation date May 22, 2019 (the named author is an individual and is not copied here). The URL is the standard FDA location for the decision summary of K190675; it was not opened from this session. The PDF names one assay, product code MMI. The GUDID record names the device 'Dimension EXL LOCI Troponin I High Sensitive'. Automated fidelity gates were run on the converter output. First hand edit, by decision: in the two page-11 interval tables (female-specific and male-specific 99th percentile) the header cells were re-spanned so that Sensitivity, Specificity, Positive Predictive Value and Negative Predictive Value each cover their '%' and '95% CI' columns, as printed and as the overall page-10 table already had them. A second hand edit, by decision: the page-9 biotin interference table was rebuilt as the three columns the page draws (Biotin Concentration, cTnI (pg/mL), Bias), each concentration spanning two rows that carry its two cTnI and Bias pairs, without the converter's empty leading column, and its converter comment line was removed. Left as converted by decision: five tables (pages 1, 7, 8 and the two on 11) carry an extra empty leading column; four converter comment lines ('Cell spans could not be recovered from the page borders; row layout may differ.') remain as comments; 8 of 36 italic words lose their italics; the rendering gate counts the comment lines and table markup as unrendered words. Gate results: text content recall 99.8% and in-order 99.8%; tables, banner rows, links, pictures, captions and data integrity pass; the columns gate fails for the tables above. Twelve index terms.
+:topic-related: gudid-00842768037726, ext-fda-k190675-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary: K190675, Dimension EXL High-Sensitivity Troponin I (TNIH) Assay. Applicant: Siemens Healthcare Diagnostics, Inc. Document K190675, 13 pages (ASSAY ONLY), PDF created May 22, 2019. Retrieved December 10, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K190675.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k190675]]
+= 510kDecisionSum_K190675
+
+Food and Drug Administration
+
+10903 New Hampshire Avenue
+
+Silver Spring,
+MD 20993-0002
+
+www.fda.gov
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY* +
+ASSAY ONLY
+
+== I Background Information:
+
+=== A 510(k) Number
+
+K190675
+
+=== B Applicant
+
+indexterm:[applicant, Siemens Healthcare Diagnostics]
+
+Siemens Healthcare Diagnostics,
+Inc.
+
+=== C Proprietary and Established Names
+
+Dimension EXL High-Sensitivity Troponin I (TNIH) Assay
+
+=== D Regulatory Information
+
+indexterm:[regulatory classification, Class II product code MMI]
+
+// Cell spans could not be recovered from the page borders; row layout may differ.
+[cols="^,<,<,<,<",options=noheader]
+|===
+<| ^|*Product Code(s)* ^|*Classification* ^|*Regulation Section* ^|*Panel*
+
+<| ^|MMI ^|Class II ^|21 CFR 862.1215 - Creatine Phosphokinase/Creati ne Kinase Or Isoenzymes Test System ^|CH - Clinical Chemistry
+|===
+
+== II Submission/Device Overview:
+
+=== A Purpose for Submission:
+
+New Device
+
+=== B Measurand:
+
+indexterm:[measurand, cardiac troponin I]
+
+Cardiac troponin I (cTnI)
+
+=== C Type of Test:
+
+indexterm:[immunoassay, quantitative]
+
+Quantitative Immunoassay
+
+== III Intended Use/Indications for Use:
+
+=== A Intended Use(s):
+
+See Indications for Use below.
+
+=== B Indication(s) for Use:
+
+indexterm:[indications for use, aid in diagnosis of acute myocardial infarction]
+
+The Dimension EXL High-Sensitivity Troponin I (TNIH) assay is
+for in vitro diagnostic use in the quantitative measurement of
+cardiac troponin I in human plasma using the Dimension EXL
+integrated chemistry system with LOCI module.
+The assay can be used to aid in the diagnosis of acute
+myocardial infarction (AMI).
+
+=== C Special Conditions for Use Statement(s):
+
+Rx - for prescription use only
+
+For in vitro diagnostic use
+
+=== D Special Instrument Requirements:
+
+Dimension^®^ EXL^TM^ with LM Integrated Chemistry System
+
+== IV Device/System Characteristics:
+
+=== A Device Description:
+
+indexterm:[test principle, homogeneous sandwich chemiluminescent immunoassay (LOCI)]
+
+The Dimension EXL TNIH assay is a homogeneous,
+sandwich chemiluminescent immunoassay based on LOCI® technology.
+The LOCI reagents include two synthetic bead reagents and two
+biotinylated anti-cardiac troponin I monoclonal antibody fragments.
+The first bead reagent (Sensibeads) is coated with streptavidin
+and contains photosensitizer dye.
+The second bead reagent (Chemibeads) is coated with a third
+anti- cardiac troponin I monoclonal antibody and contains
+chemiluminescent dye.
+The sample is incubated with Chemibeads and biotinylated
+antibodies to form bead-cardiac troponin I- biotinylated
+antibody sandwiches.
+Sensibeads are added and bind to the biotin to form bead-pair
+immunocomplexes.
+Illumination of the complex at 680 nm generates singlet oxygen
+from Sensibeads which diffuses into the Chemibeads,
+triggering a chemiluminescent reaction.
+The resulting signal is measured at 612 nm and is a direct
+function of the cardiac troponin I concentration in the sample.
+
+== V Substantial Equivalence Information:
+
+=== A Predicate Device Name(s):
+
+indexterm:[predicate device, Elecsys Troponin T Gen 5 STAT (K162895)]
+
+Elecsys Troponin T Gen 5 STAT Assay
+
+=== B Predicate 510(k) Number(s):
+
+K162895
+
+=== C Comparison with Predicate(s):
+
+[cols="^34,^33,^33",width=94%,options=noheader]
+|===
+|*Device & Predicate Device(s):* |K190675 |K162895
+
+|Device Trade Name |*Dimension EXL High-Sensitivity Troponin I (TNIH) Assay* |*Elecsys Troponin T Gen 5 STAT*
+
+<|*General Device Characteristic Similarities* <| <|
+
+|Indications for Use |The immunoassay is intended to aid in the diagnosis of acute myocardial infarction. |Same
+
+|*General Device Characteristic Differences* <| <|
+
+|Device Technology: |Homogeneous chemiluminescent immunoassay |Electrochemiluminescence immunoassay
+|===
+
+== VI Standards/Guidance Documents Referenced:
+
+Clinical and Laboratory Standards Institute (CLSI) EP05-A3:
+Evaluation of Precision Performance of Quantitative Measurement Methods;
+Approved Guideline—Third Edition
+
+CLSI EP06-A:
+Evaluation of the Linearity of Quantitative Measurement Procedures:
+A Statistical Approach;
+Approved Guideline
+
+CLSI EP07-A2: Interference Testing in Clinical Chemistry;
+Approved Guideline—Second Edition
+
+CLSI EP17-A2: Evaluation of Detection Capability for Clinical
+Laboratory Measurement Procedures;
+Approved Guideline
+
+== VII Performance Characteristics (if/when applicable):
+
+=== 1. Analytical Performance:
+
+[loweralpha]
+. _Precision/Reproducibility:_ indexterm:[analytical performance, precision and reproducibility]
++
+The sponsor provided results from precision studies across
+multiple reagent lots.
+Native pooled plasma samples and one quality control sample
+(QC) were tested on one instrument two times a day,
+each with two replicates,
+for 20 days,
+for a total of 80 measurements per sample.
+Analysis of variance (ANOVA) was used to evaluate the data
+following recommendations in the Clinical and Laboratory
+Standards Institute (CLSI) EP05-A3 guideline,
+Evaluation of Precision of Quantitative Measurement Procedures;
+Approved Guideline – Third Edition.
+Testing was repeated for 3 reagent lots.
+Results from one representative lot of the three lots tested,
+are described in the table below.
+The within-lab precision estimate described in the table is a
+total of within-run variability,
+within-day,
+between-run variability,
+and day-to-day variability.
++
+[cols="^14,^17,^24,^11,^22,^11",width=75%,options=noheader]
+|===
+.2+h|Sample .2+h|Mean pg/mL 2+h|Repeatability 2+h|Within-Lab
+
+|*SD pg/mL* |*%CV* |*SD pg/mL* |*%CV*
+
+h|Plasma |48.0 |1.11 |2.3 |2.87 |6.0
+
+h|Plasma |155.7 |2.75 |1.8 |4.62 |3.0
+
+h|QC |7,411.7 |145.59 |2.0 |246.56 |3.3
+|===
++
+The sponsor tested additional native plasma samples as
+described above and the results of a representative lot are
+summarized below:
++
+[cols="<13,^18,^25,^10,^23,^10",width=82%,options=noheader]
+|===
+.2+h|Sample .2+h|Mean pg/mL 2+h|Repeatability 2+h|Within-Lab
+
+^|*SD pg/mL* |*%CV* |*SD pg/mL* |*%CV*
+
+h|Plasma |46.1 |1.28 |2.8 |1.46 |3.2
+
+h|Plasma |71.8 |1.45 |2.0 |2.09 |2.9
+|===
++
+The sponsor evaluated lot-to-lot imprecision in this study and
+the results reported were similar to the repeatability
+estimates described above.
++
+The sponsor also evaluated site-to-site reproducibility
+following the recommendations in CLSI EP05-A3. Imprecision was
+evaluated using seven samples spanning the measurement range of
+the assay and comprising of native pooled lithium heparin
+patient samples across three sites using one lot of reagents.
+Testing was performed over five days,
+with two runs a day and three replicates per sample per run for
+a total n of 30 per site for each sample.
+The reproducibility estimate is a total of within-run variability,
+within-day variability,
+between-run variability,
+day-to-day variability,
+and site-to-site variability.
+The sample at the upper end of the assay measuring range was
+prepared by spiking normal human plasma with human troponin
+complex to desired test levels.
++
+[cols="<11,^12,^8,^13,^16,^8,^9,^14,^9",width=96%,options=noheader]
+|===
+.2+h|Sample .2+h|Conc (pg/mL) .2+h|N 2+h|Repeatability 2+h|Within-Lab 2+h|Reproducibility
+
+^|*SD* |*%CV* |*SD* |*%CV* |*SD* |*%CV*
+
+h|Plasma |12.7 |90 |0.5 |4.1 |0.7 |5.1 |0.8 |6.0
+
+h|Plasma |49.1 |90 |0.9 |1.8 |1.4 |2.8 |1.8 |3.8
+
+h|Plasma |65.9 |90 |1.5 |2.3 |1.8 |2.8 |2.3 |3.5
+
+h|Plasma |220.4 |90 |4.7 |2.1 |7.6 |3.5 |10.6 |4.8
+
+h|Plasma |1,719.9 |90 |25.6 |1.5 |45.3 |2.6 |66.0 |3.8
+
+h|Plasma |8,905.9 |90 |213.8 |2.4 |347.1 |3.9 |513.2 |5.8
+
+h|Plasma |18,019.6 |90 |747.2 |4.1 |910.6 |5.1 |1,301.3 |7.2
+|===
+
+. _Linearity:_ indexterm:[analytical performance, linearity]
++
+Linearity was evaluated following the recommendations in the
+CLSI EP06- A guideline,
+Evaluation of the Linearity of Quantitative Measurement Procedures:
+A Statistical Approach;
+Approved Guideline,
+with 16 lithium heparin plasma samples ranging in
+concentrations from ++<++ 2.7 pg/mL to ++>++25,000 pg/mL.
+The high samples and the low samples were native and the
+intermediate samples were prepared by mixing high and low
+concentration samples.
+At least five replicates were measured for each sample,
+and the mean of these replicates was used to calculate the
+reported results.
+Deviations from linearity within the claimed range were never
+observed to be greater than 10%.
++
+The measuring range is 4.0 – 25,000 pg/mL with the upper end of
+the measuring range being defined by the upper linear range of the assay.
+See detection limits in Section VII.1.d. below for information
+supporting the lower end of the measuring range.
++
+[.underline]##Hook Effect##
++
+The sponsor demonstrated that there is no hook effect with the
+assay up to 1,296,080 pg/mL.
++
+[.underline]##Dilution Recovery##
++
+The sponsor provided dilution studies which supported the
+measurement of samples
++
+above the measurement range diluted by a factor of 2 and a factor of 5.
+
+. _Traceability, Stability, Expected values (controls, calibrators, or methods):_
++
+The sponsor’s traceability scheme was reviewed and found acceptable.
+The assay is traceable to a commercially available troponin assay.
+
+. _Detection Limit:_ indexterm:[analytical performance, detection limit]
++
+[.underline]##Limit of Blank (LoB) Test Protocol##
++
+The LoB was determined as described in the CLSI EP17-A2 guideline,
+Evaluation of Detection Capability for Clinical Laboratory
+Measurement Procedures;
+Approved Guideline – Second Edition.
+Testing was performed using three lots of reagents,
+each on one instrument. 60 determinations were obtained by
+testing five samples with no analyte (the zero level calibrator
+material) four times a day for three days across three reagent lots.
+LoB was calculated non-parametrically.
+The largest estimate across all reagent lot-instrument
+combinations tested was 1.0 pg/mL.
++
+[.underline]##Limit of Detection (LoD) Test Protocol##
++
+The LoD was determined following the recommendations in the
+CLSI EP17-A2 guideline.
+Testing was performed using three reagent lots and one instrument.
+For the three lots tested,
+seven to ten native low analyte lithium heparin plasma samples
+were tested every day,
+respectively,
+with four replicates for each test,
+for three days.
++
+The nonparametric approach described in EP17-A2 was followed to
+determine the LoD.
+The largest estimate across all reagent lot-instrument
+combinations tested was
++
+1.8 pg/mL.
++
+[.underline]##Limit of Quantitation (LoQ) Protocol##
++
+The Limit of Quantitation (LoQ) was determined as the analyte
+level with a within- lab CV of less than or equal to 20%
+following the recommendations in the CLSI EP17-A2 guideline.
+Testing was completed two times a day (n=2) for at least 20
+days for a total of 80 replicates with eight to 10 native
+lithium heparin plasma pools measured on one instrument using
+three reagent lots.
+For each reagent lot-instrument combination,
+the within-laboratory precision for each sample,
+expressed as %CV,
+was plotted against the mean concentration obtained for each sample.
+LoQ was determined by this precision profile as the
+concentration where the %CV was less than 20%.
+The largest estimate across all reagent lot-instrument
+combinations tested was 2.4 pg/mL.
++
+The sponsor claims a LoB of 1.1 pg/mL,
+and LoD of 2.7 pg/mL,
+and an LoQ of 4.0 pg/mL.
+
+. _Analytical Specificity:_ indexterm:[analytical specificity, interference and cross-reactivity]
++
+Endogenous interference studies were performed following the
+recommendations in the CLSI EP07-A2 guideline,
+Interference Testing in Clinical Chemistry – Second Edition.
+Two sample pools were tested.
+One sample pool had 20-60 pg/mL cTnI and the second sample pool
+had 700-2000 pg/mL cTnI.
+These sample pools were spiked with potential interferents.
+Test results from samples spiked with the potential interferent
+were compared to test results from the control samples lacking
+the potential interferent.
+At the tested concentrations,
+these compounds caused ++<++10% interference.
++
+[cols="^42,^58",width=88%,options=header]
+|===
+|Endogenous Substance |Highest Concentration Tested Without Significant Interference
+
+h|Bilirubin (Conjugated) |30 mg/dL
+
+h|Bilirubin (Unconjugated) |40 mg/dL
+
+h|Biotin |300 ng/mL
+
+h|Intralipid |3000 mg/dL
+
+h|Cholesterol |300 mg/dL
+
+h|Hemoglobin |400 mg/dL
+
+h|Protein (Albumin) |6 g/dL
+
+h|Protein (Gamma Globulin) |2.5 g/dL
+
+h|Protein (Total) |12 g/dL
+
+h|Triglycerides |1000 mg/dL
+
+h|Rheumatoid factor (RF) |1500 IU/mL
+|===
++
+The same protocol described above was used to evaluate
+potential interference from therapeutic drugs.
+The results are summarized below.
+At the tested concentrations,
+all drugs caused ++<++10% interference.
+// Cell spans could not be recovered from the page borders; row layout may differ.
++
+[cols="^,<,<",options=noheader]
+|===
+<| ^h|Drug ^h|Highest Concentration Tested Without Significant Interference
+
+<| ^h|Abciximab ^|4.0 mg/dL
+
+<| ^h|Acetaminophen ^|1324 µmol/L
+
+<| ^h|Acetylsalicylic Acid ^|3.62 mmol/L
+
+<| ^h|Allopurinol ^|294 µmol/L
+
+<| ^h|Amiodarone ^|8.92 µmol/L
+
+<| ^h|Ampicillin ^|152 µmol/L
+
+<| ^h|Ascorbic Acid ^|342 µmol/L
+
+<| ^h|Atenolol ^|37.6 µmol/L
+
+<| ^h|Caffeine ^|308 µmol/L
+
+<| ^h|Captopril ^|23 µmol/L
+
+<| ^h|Cefoxitin ^|1546 µmol/L
+
+<| ^h|Cinnarizine ^|67.8 µmol/L
+
+<| ^h|Clopidogrel ^|233 µmol/L
+
+<| ^h|Cocaine ^|33 µmol/L
+
+<| ^h|Digoxin ^|7.8 nmol/L
+
+<| ^h|Digitoxin ^|78.4 nmol/L
+
+<| ^h|Diltiazem ^|15 µmol/L
+
+<| ^h|Disopyramide ^|29.5 µmol/L
+
+<| ^h|Dopamine ^|5.87 µmol/L
+
+<| ^h|Doxycycline ^|67.5 µmol/L
+
+<| ^h|Erythromycin ^|81.6 µmol/L
+
+<| ^h|Furosemide ^|181 µmol/L
+
+<| ^h|Ibuprofen ^|2425 µmol/L
+
+<| ^h|Isosorbide Dinitrate ^|636 nmol/L
+
+<| ^h|Lisinopril ^|0.74 µmol/L
+
+<| ^h|Lovastatin ^|197.8 nmol/L
+
+<| ^h|Low MW Heparin ^|2.0 U/mL
+
+<| ^h|Methotrexate ^|2 mmol/L
+
+<| ^h|Methyldopa ^|71 µmol/L
+
+<| ^h|Methylprednisolone ^|106.8 µmol/L
+
+<| ^h|Mexiletine ^|22.3 µmol/L
+
+<| ^h|Nicotine ^|6.2 µmol/L
+
+<| ^h|Nifedipine ^|1156 nmol/mL
+
+<| ^h|Nitroglycerine ^|704.5 nmol/L
+
+<| ^h|Nitrofurantoin ^|16.8 µmol/L
+
+<| ^h|Phenobarbital ^|431 µmol/L
+
+<| ^h|Phenytoin ^|198 µmol/L
+
+<| ^h|Primidone ^|183 µmol/L
+
+<| ^h|Drug ^h|Highest Concentration Tested Without Significant Interference
+
+<| ^h|Propranolol ^|7.71 µmol/L
+
+<| ^h|Quinidine ^|37 µmol/L
+
+<| ^h|Simvastatin ^|76.5 µmol/L
+
+<| ^h|Theophylline ^|222 µmol/L
+
+<| ^h|Thyroxine ^|6 µg/mL
+
+<| ^h|Tissue Plasminogen Activator ^|2.3 µg/mL
+
+<| ^h|Trimethoprim ^|138.3 µmol/L
+
+<| ^h|Verapamil ^|4.4 µmol/L
+
+<| ^h|Warfarin ^|32.5 µmol/L
+|===
++
+[.underline]##Cross-Reactivity##
++
+Potential cross-reactivity was evaluated following the
+recommendations in the CLSI guideline EP07-A2.
++
+To evaluate cross reactivity,
+the substances shown in the following table were added to
+lithium heparin plasma patient samples at two cTnI
+concentrations (++~++ 0 and ++~++ 40 pg/mL).
+Test results from samples spiked with the cross-reactant were
+compared to test results from samples without cross-reactant added.
+Samples were measured using three lots.
+The sponsor claims that at the tested concentrations,
+these compounds caused ++<++0.003% cross-reactivity.
++
+[cols="^48,^52",width=88%,options=header]
+|===
+|Potential Cross-Reacting Substance |Highest concentration tested (ng/mL)
+
+h|Cardiac Troponin T |1000
+
+h|Skeletal Troponin I |1000
+
+h|Tropomyosin |1000
+
+h|Actin |1000
+
+h|Troponin C |1000
+
+h|Myosin Light Chain |1000
+
+h|Myoglobin |1000
+
+h|CK-MB |1000
+|===
++
+[.underline]##Biotin Interference##
++
+Biotin interference was tested up to 1200 ng/mL in plasma
+samples at troponin concentrations of approximately 40 pg/mL
+and approximately 1,350 pg/mL.
+Test results from samples spiked with biotin were compared to
+test results from the control samples lacking biotin.
+Interference was defined as a difference ++>++±10% of the
+control sample values.
+The results are summarized in the tables below:
++
+[cols="^,^,^",options=header]
+|===
+^h|Biotin Concentration ^h|cTnI (pg/mL) ^h|Bias
+
+.2+^h|300 ng/mL ^|30.6 ^|-3%
+^|992.2 ^|-5%
+
+.2+^h|360 ng/mL ^|36.7 ^|-10%
+^|1175.5 ^|-10%
+
+.2+^h|480 ng/mL ^|36.7 ^|-15%
+^|1175.5 ^|-11%
+
+.2+^h|840 ng/mL ^|36.7 ^|-67%
+^|1175.5 ^|-35%
+
+.2+^h|1200 ng/mL ^|36.7 ^|-79%
+^|1175.5 ^|-84%
+|===
++
+The labeling states:
++
+See limitations section for information regarding patients with
+either renal impairment or multiple sclerosis.
+Some studies have shown that serum concentrations of biotin can
+reach 355 ng/mL within the first hour after biotin ingestion
+for apparently healthy subjects consuming supplements of 20 mg
+biotin per day and plasma concentrations of biotin can reach up
+to 1,160 ng/mL for apparently healthy subjects after a single
+dose of 300 mg biotin.
++
+[.underline]##Limitations##
++
+The following limitations are included in the labeling:
++
+Testing specimens from renal dysfunction patients taking biotin
+may lead to false negative results.
+Therefore,
+do not use this device in patients with renal impairment (eGFR++<++60),
+unless it is confirmed that the patient is not taking biotin.
++
+Patients taking more than 20 mg/day of biotin may have falsely
+negative results and should not use this test.
+There have been reports of multiple sclerosis patients taking
+biotin doses exceeding 20 mg/day.
+Therefore,
+do not use this device in patients with Multiple Sclerosis,
+unless it is confirmed that the patient is not taking more than
+20 mg/day of biotin.
++
+Patient samples may contain cardiac troponin-specific
+autoantibodies that could react in immunoassays to give
+depressed results.
+A test result that is inconsistent with the clinical picture
+and patient history should be interpreted with caution.
++
+Samples from patients receiving preparations of mouse
+monoclonal antibodies for therapy or diagnosis may contain
+human anti-mouse antibodies (HAMA).
+Such samples may show either falsely elevated or falsely
+depressed values.
+This assay has been designed to minimize interference from
+heterophilic antibodies.
+Nevertheless,
+complete elimination of this interference from all patient
+specimens cannot be guaranteed.
+A test result that is inconsistent with the clinical picture
+and patient history should be interpreted with caution.
++
+Specimens that contain biotin at a concentration of 300 ng/mL
+demonstrate a less than 10% change in results.
+Biotin concentrations greater than this may lead to falsely
+depressed results for patient samples.
++
+Dextran 40 at 60 g/L increases the troponin result in plasma at
+33.0 pg/mL ++[++ng/L++]++ and 1089.3 pg/mL ++[++ng/L++]++ by
+16% and 4% respectively.
+Dextran 40 at 15 g/L and 45 g/L demonstrates less than 10%
+change in results when testing plasma samples at the
+concentrations stated above.
++
+Protein Gamma Globulin at 6 g/dL causes anomalous results in
+plasma at approximately 40 pg/mL ++[++ng/L++]++ and 1000 pg/mL
+++[++ng/L++]++ of troponin.
+Protein gamma globulin at 2.5 g/dL demonstrates less than 10%
+change in results when testing plasma samples at the
+concentrations stated above.
+
+. _Assay Cut-Off:_
++
+See Clinical Sensitivity Section below.
+
+[start=2]
+. [.underline]##Comparison Studies:##
+
+[loweralpha]
+.. _Method Comparison with Predicate Device:_
++
+Not applicable.
+
+.. _Matrix Comparison:_
++
+Not applicable.
+
+. [.underline]##Clinical Studies:## indexterm:[clinical performance, emergency department study]
+
+[loweralpha]
+.. _Clinical Sensitivity:_
++
+A clinical study was performed to evaluate the clinical
+performance of the device at the different clinical cut-offs
+(see section 5,
+Expected values/Reference range,
+below). A multicenter prospective study evaluated 2495 patients from
+emergency departments presenting with chest pain or equivalent
+symptoms suggestive of acute coronary syndromes.
+Final diagnoses were adjudicated by an independent panel of
+expert physicians using criteria consistent with the 2007
+Universal Definition of Myocardial Infarction (MI).
+Serial samples were collected from patients presenting to the
+emergency department.
+The number of patients adjudicated with an MI was 13% (325/2498).
+The sample collection times were at 0 – 1.5 hours (from time
+since presentation) and at the following timepoint relative to
+the time from presentation:
+1.5 to 2.5 hours,
+2.5 to 3.5 hours,
+3.5 to 4.5 hours,
+4.5 to 6 hours,
+6 to 9 hours,
+9 to 24 hours,
+and greater than 24 hours after presentation to the emergency department.
+Investigators and adjudicators were blinded to the proposed
+device’s results.
+Adjudicators were also blinded to site diagnoses.
+All results presented below were based on the adjudicated diagnoses.
+Clinical performance was estimated at an overall cut-off (male
+and female combined 99th percentile upper reference limit (URL)
+cut-off) and male- and female-specific URL cut-offs,
+calculated as described in Section 5,
+Expected values/Reference range,
+below. The results are summarized below.
++
+Using the overall 99th percentile (60.4 pg/mL),
+the following results were obtained for males [.underline]##and
+females combined:##
++
+[cols="^16,^9,^13,^8,^13,^9,^13,^9,^13",width=96%,options=noheader]
+|===
+.2+h|Interval (hr) 2+h|Sensitivity 2+h|Specificity 2+h|Positive Predictive Value 2+h|Negative Predictive Value
+
+|*%* |*95% CI* |*%* |*95% CI* |*%* |*95% CI* |*%* |*95% CI*
+
+h|0 - ++<++ 1.5 |78.3 |70.7-84.3 |92.9 |91.2-94.4 |61.0 |53.7-67.9 |96.8 |95.5-97.8
+
+h|≥ 1.5 - ++<++ 2.5 |88.8 |84.1-92.2 |91.6 |90.1-92.8 |60.3 |55.2-65.3 |98.3 |97.5-98.8
+
+h|≥ 2.5 - ++<++ 3.5 |89.9 |85.0-93.4 |90.6 |89.0-92.1 |58.1 |52.5-63.5 |98.4 |97.6-99.0
+
+h|≥ 3.5 - ++<++ 4.5 |92.4 |86.8-95.7 |91.2 |89.4-92.8 |58.1 |51.6-64.3 |98.9 |98.1-99.4
+
+h|≥ 4.5 - ++<++ 6 |95.5 |87.6-98.5 |89.2 |86.0-91.7 |56.1 |47.0-64.9 |99.3 |97.9-99.8
+
+h|≥ 6 - ++<++ 9 |92.7 |88.1-95.6 |88.0 |85.7-90.0 |61.7 |55.9-67.1 |98.3 |97.2-99.0
+
+h|≥ 9 - ++<++ 24 |93.0 |88.8-95.7 |86.2 |83.7-88.4 |63.1 |57.7-68.2 |98.0 |96.7-98.8
+
+h|≥ 24 |95.2 |86.9-98.4 |86.3 |81.6-90.0 |63.2 |53.1-72.2 |98.7 |96.1-99.5
+|===
++
+Using female-specific 99th percentile (51.4 pg/mL),
+the following results were obtained in females:
+// Cell spans could not be recovered from the page borders; row layout may differ.
++
+[cols="^,<,<,<,<,<,<,<,<,<",options=noheader]
+|===
+.2+<| .2+^h|Interval (hr) 2+^h|Sensitivity 2+^h|Specificity 2+^h|Positive Predictive Value 2+^h|Negative Predictive Value
+
+^|*%* ^|*95% CI* ^|*%* ^|*95% CI* ^|*%* ^|*95% CI* ^|*%* ^|*95% CI*
+
+<| ^h|0 - ++<++ 1.5 ^|83.3 ^|69.4-91.7 ^|94.6 ^|92.0-96.4 ^|61.4 ^|48.4-72.9 ^|98.2 ^|96.4-99.1
+
+<| ^h|≥ 1.5 - ++<++ 2.5 ^|91.0 ^|82.6-95.6 ^|91.9 ^|89.7-93.7 ^|54.6 ^|46.0-62.9 ^|99.0 ^|97.9-99.5
+
+<| ^h|≥ 2.5 - ++<++ 3.5 ^|94.5 ^|86.7-97.8 ^|92.0 ^|89.6-93.9 ^|58.0 ^|49.0-66.5 ^|99.3 ^|98.2-99.7
+
+<| ^h|≥ 3.5 - ++<++ 4.5 ^|94.1 ^|84.1-98.0 ^|90.9 ^|88.0-93.1 ^|51.6 ^|41.6-61.5 ^|99.3 ^|98.1-99.8
+
+<| ^h|≥ 4.5 - ++<++ 6 ^|96.0 ^|80.5-99.3 ^|85.5 ^|80.6-89.4 ^|40.7 ^|29.1-53.4 ^|99.5 ^|97.3-99.9
+
+<| ^h|≥ 6 - ++<++ 9 ^|94.1 ^|85.8-97.7 ^|87.9 ^|84.2-90.8 ^|58.2 ^|48.8-67.0 ^|98.8 ^|97.0-99.5
+
+<| ^h|≥ 9 - ++<++ 24 ^|93.1 ^|84.8-97.0 ^|88.5 ^|84.7-91.4 ^|62.6 ^|53.2-71.2 ^|98.4 ^|96.3-99.3
+
+<| ^h|≥ 24 ^|100.0 ^|87.1-100.0 ^|82.0 ^|73.8-88.0 ^|56.5 ^|42.2-69.8 ^|100.0 ^|95.9-100.0
+|===
++
+Using the male-specific 99th percentile (76.2 pg/mL),
+the following results were obtained in males:
+// Cell spans could not be recovered from the page borders; row layout may differ.
++
+[cols="^,<,<,<,<,<,<,<,<,<",options=noheader]
+|===
+.2+<| .2+^h|Interval (hr) 2+^h|Sensitivity 2+^h|Specificity 2+^h|Positive Predictive Value 2+^h|Negative Predictive Value
+
+^|*%* ^|*95% CI* ^|*%* ^|*95% CI* ^|*%* ^|*95% CI* ^|*%* ^|*95% CI*
+
+<| ^h|0 - ++<++ 1.5 ^|74.0 ^|64.4-81.7 ^|92.3 ^|89.8-94.2 |61.7 ^|52.6-70.1 |95.5 ^|93.4-96.9
+
+<| ^h|≥ 1.5 - ++<++ 2.5 ^|85.2 ^|78.9-89.8 ^|92.5 ^|90.6-94.0 |66.3 ^|59.7-72.4 |97.3 ^|96.0-98.2
+
+<| ^h|≥ 2.5 - ++<++ 3.5 ^|84.9 ^|77.6-90.1 ^|91.0 ^|88.7-92.8 |61.1 ^|53.8-68.1 |97.3 ^|95.8-98.3
+
+<| ^h|≥ 3.5 - ++<++ 4.5 ^|86.0 ^|77.5-91.6 ^|92.7 ^|90.3-94.5 |64.5 ^|55.8-72.4 |97.7 ^|96.1-98.7
+
+<| ^h|≥ 4.5 - ++<++ 6 ^|88.1 ^|75.0-94.8 ^|91.4 ^|87.0-94.4 |66.1 ^|53.0-77.1 |97.6 ^|94.5-99.0
+
+<| ^h|≥ 6 - ++<++ 9 ^|88.6 ^|81.8-93.1 ^|90.9 ^|88.1-93.0 |69.0 ^|61.4-75.7 |97.2 ^|95.4-98.3
+
+<| ^h|≥ 9 - ++<++ 24 ^|90.9 ^|85.1-94.6 ^|87.2 ^|84.0-89.9 |67.0 ^|60.1-73.2 |97.1 ^|95.1-98.3
+
+<| ^h|≥ 24 ^|89.2 ^|75.3-95.7 ^|91.0 ^|85.3-94.7 |71.7 ^|57.5-82.7 |97.1 ^|92.7-98.9
+|===
++
+The following statements about cut-offs are included in the labeling:
++
+Using the lower female-specific 99th percentile instead of the
+overall 99th percentile of 60.4 pg/mL (ng/L) may result in a
+higher proportion of positive test results for females that are non-MI.
+Taking into consideration the lower bound of the 95% confidence interval,
+in the worst-case scenario ( drawn at ≥4.5++--++++<++6 hours
+after presentation),
+up to 71% of positive test results for females may be non-MI.
++
+Using the higher male-specific 99th percentile instead of the
+overall 99th percentile of 60.4 pg/mL (ng/L) may result in a
+higher proportion of negative test results for males that are MI.
+For males that are MI,
+data analyzed using the male-specific cutoff versus the overall
+cutoff increased the false- negative rate by up to 3.3%.
+
+.. [.underline]##Clinical Specificity:##
++
+See Clinical Sensitivity Section above.
+
+. [.underline]##Clinical Cut-Off:##
++
+The cut-offs for this assay were determined based on the 99th
+percentile upper reference limit in apparently healthy adults.
+Please see section 5,
+Expected Values/Reference Range,
+below for the determination of the clinical cut-offs.
+
+. [.underline]##Expected Values/Reference Range:##
++
+The sponsor conducted a multicenter prospective study to
+establish the 99th percentile in a population of apparently
+healthy adults.
++
+Lithium-heparin plasma specimens were collected from apparently
+healthy adults with no known diseases of the cardiovascular
+system or other serious acute or chronic diseases or infections
+from the United States who ranged in age from 22–91 years of age.
++
+Plasma samples from 2020 subjects were tested in singlicate.
+The 99th percentile value for results in apparently healthy
+subjects was calculated.
+The 99th percentile values were determined using the
+non-parametric empirical univariate distribution function.
+The results are summarized below:
++
+[cols="^22,^11,^34,^34",width=71%,options=header]
+|===
+|Population |N |99th Percentile URL pg/mL ++[++ng/L++]++ |90% CI pg/mL ++[++ng/L++]++
+
+h|Overall |2020 |60.4 |43.2 to 81.3
+
+h|Females |1017 |51.4 |35.6 to 109.2
+
+h|Males |1003 |76.2 |42.3 to 117.0
+|===
+
+== VIII Proposed Labeling:
+
+The labeling is sufficient and it satisfies the requirements of
+21 CFR Part 809.10.
+
+== IX Conclusion:
+
+indexterm:[regulatory decision, substantial equivalence]
+
+The submitted information in this premarket notification is
+complete and supports a substantial equivalence decision.

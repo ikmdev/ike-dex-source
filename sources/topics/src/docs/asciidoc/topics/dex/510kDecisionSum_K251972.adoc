@@ -1,0 +1,640 @@
+// dex-k251972
+// Topic: 510kDecisionSum_K251972
+// Type: reference
+// Status: review
+:topic-id: dex-k251972
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K251972, DJG, KHO, Healgen, AccuFluor Fentanyl, fentanyl, urine, fluorescence immunoassay, Immunofluorescence Analyzer OG-H180, BioSieve, K240124, substantial equivalence
+:topic-summary: Whole-document DeX record of K251972: the Healgen AccuFluor Fentanyl FIA Test Kit and Immunofluorescence Analyzer OG-H180, a qualitative fluorescence immunoassay for fentanyl in urine at a 1.0 ng/mL cutoff, compared with the BioSieve Fentanyl FIA Test Kit and ToxiSmart FIA Reader (K240124), with precision, cross-reactivity and method comparison.
+:topic-notes: DeX record: whole document, verbatim as converted except the hand changes listed below, exempt from size bounds per IKE-DEX-INGEST. Classified by its first page: 510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION, DECISION SUMMARY, ASSAY AND INSTRUMENT, and section I.A 510(k) Number K251972, so this is a DeX record under topics/dex and not a regulatory memo. Source PDF SHA-256 6b216369cb17325fef9b156545142a30080783290bda2eb696d304535a48911e (file date December 15, 2026; 10 pages; not a scan, the text layer is real text; PDF created September 30, 2025 with Acrobat PDFMaker 25 for Word, document-properties title K251972). Applicant: Healgen Scientific LLC. The assay (AccuFluor Fentanyl FIA Test Kit - Qualitative) and the Healgen Immunofluorescence Analyzer OG-H180 are covered together, while GUDID DI 00850076346010 is the analyzer alone. The PDF asserts no copyright, trademark-ownership or license terms (the Healgen and BioSieve names carry the registered and trademark signs only as printed product names, with no owner statement) and no reuse terms are stated. The PDF carries no URL; the URL is the source tracker's download address and was not opened; the retrieval date December 15, 2026 is the file date. No date, revision or template number is printed; the page furniture 'K251972 - Page N of 10' and the FDA address footer of page 1 are not in the converted file. By decision (Fix it, after review-board items hlg-dec-01 to hlg-dec-04; for hlg-dec-03 the user asked whether OCR voting would help, and it does not apply because the page is not a scan and the words are right) four hand changes were made after conversion; they are not reproducible by re-running the converter. (1) Section IV.B Principle of Operation, PDF page 2, converted lines 81-83: the first paragraph was cut after 'based on' and continued as a new paragraph 'the principle of competitive binding, ...'; the two were joined into one paragraph. (2) Section IV.C item 6 Operation Instructions, PDF page 3, converted lines 109-112: the heading carried a hard break (' +') and the two bullets followed the paragraph with no separation; the item is now written as the other items of the list, heading, then a continued paragraph, then a continued bullet list. (3) False underline markup ([.underline]##...##) was removed from table cells that the page does not underline: the Test Results Summary table on PDF page 5 (converted lines 170-174, the Lot 1, Lot 2 and Lot 3 rows), 'Valproic acid (250 µg/mL)' (line 342) and 'Site 1' and 'Site 2' (lines 408 and 412); the underlined list labels and the underlined K251972 and K240124 header cells, which the pages do underline, were not touched. (4) Lists on PDF pages 7 to 10: the numbered and lettered lists that the converter broke into one-item lists restarting with [start=N] (9 [start=N] lines, converted lines 354-441) were rewritten without [start=N]: the two items under Interference (1. Interfering Substances, 2. Effect of Specific Gravity and pH) are one nested list written [arabic], the items a to f (Assay Reportable Range to Carry-Over) are one [loweralpha] list, and the lists under 3. Comparison Studies (a, b) and 4. Clinical Studies (a to c) are each one [loweralpha] list, with each item's paragraphs and tables attached by list continuation; the words are unchanged. Also removed, as the standards require and not as content edits: the document title line and the converter's comment lines. Left as converted by decision: the page-1 FDA letterhead picture (no text layer); the two symbol-font bullets on page 3 (the converter's FONT-EXPOSURE note: they are the real bullets of the two list items, checked against the page image); the other tables as converted (their words compared with the PDF text layer); the words of the table header 'Near Cutoff Negative Between -50% and cutoff)', which the PDF prints without an opening parenthesis. Experimental converter fixes, checked on this file (converted line numbers before the hand changes): 3 lines ending in ' +' (lines 8 and 9, the title block, correct; line 109, wrong, fixed by hand) and 2 [.text-center] blocks (line 7, the title block, and line 283, the heading 'Non-Interfering Compounds', both centred on the page, correct): 5 checked, 1 wrong. 9 [start=N] lines, all removed by hand as above. After the hand changes the PDF text layer was compared with this file word by word: every word is present except the page furniture ('K251972 - Page N of 10' and the FDA address footer of page 1) and the letters and numbers of the lists, which the list markup writes. Wrongly split or merged text: one paragraph split at lines 81-83 (fixed); no other. As converted, the automated fidelity check reported 99.7% content recall and 99.7% in-order recall. Eleven index terms, within the 5-15 range for DeX.
+:topic-related: gudid-00850076346010, ext-fda-k251972-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary, Assay and Instrument: K251972, Healgen AccuFluor Fentanyl Fluorescence Immunoassay (FIA) Test Kit - Qualitative and Healgen Immunofluorescence Analyzer (OG-H180). Applicant: Healgen Scientific LLC. Document K251972, 10 PDF pages. Accessed December 15, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K251972.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k251972]]
+= 510kDecisionSum_K251972
+
+indexterm:[510(k) number, K251972]
+indexterm:[Healgen AccuFluor Fentanyl FIA Test Kit]
+indexterm:[Healgen Immunofluorescence Analyzer OG-H180]
+indexterm:[FDA product codes DJG and KHO]
+indexterm:[Class II device]
+indexterm:[predicate device, BioSieve Fentanyl FIA Test Kit and ToxiSmart FIA Reader]
+indexterm:[predicate 510(k) number, K240124]
+indexterm:[fentanyl in urine, qualitative cutoff 1.0 ng/mL]
+indexterm:[fluorescence immunoassay]
+indexterm:[cross-reactivity of fentanyl analogues]
+indexterm:[method comparison with LC-MS/MS]
+
+image::dex/k251972/k251972-510k-decision-summary-image-01.jpg["Picture on page 1",width=255]
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY* +
+ASSAY AND INSTRUMENT
+
+== I Background Information:
+
+=== A 510(k) Number
+
+K251972
+
+=== B Applicant
+
+Healgen Scientific LLC
+
+=== C Proprietary and Established Names
+
+Healgen® AccuFluor Fentanyl Fluorescence Immunoassay (FIA)Test
+Kit - Qualitative;
+Healgen® Immunofluorescence Analyzer (OG-H180)
+
+=== D Regulatory Information
+
+[cols="^25,^25,^25,^25",width=100%,options=noheader]
+|===
+|*Product Code(s)* |*Classification* |*Regulation Section* |*Panel*
+
+|DJG |Class II |21 CFR 862.3650 - Opiate Test System |TX - Clinical Toxicology
+
+|KHO |Class I |21 CFR 862.2560 - Fluorometer for clinical use |CH - Clinical Chemistry
+|===
+
+== II Submission/Device Overview:
+
+=== A Purpose for Submission:
+
+New device
+
+=== B Measurand:
+
+Fentanyl
+
+=== C Type of Test:
+
+Qualitative,
+fluorescence immunoassay (FIA)
+
+== III Intended Use/Indications for Use:
+
+=== A Intended Use(s):
+
+See Indications for Use below.
+
+=== B Indication(s) for Use:
+
+The Healgen® AccuFluor Fentanyl Fluorescence Immunoassay (FIA)
+Test Kit-Qualitative is a fluorescence immunoassay intended for
+the qualitative detection of fentanyl in human urine at a
+cutoff concentration of 1.0 ng/mL.
+The assay is intended for use with Healgen® Immunofluorescence
+analyzer OG-H180. This in vitro diagnostic device is for
+prescription use only.
+
+This assay provides only a preliminary analytical test result.
+A more specific alternate chemical method must be used to
+obtain a confirmed analytical result.
+Gas Chromatography-Mass Spectrometry (GC-MS) and Liquid
+Chromatography-Mass Spectrometry (LC-MS) are the preferred
+confirmatory methods.
+Clinical consideration and professional judgment should be
+applied to a Fentanyl test result,
+particularly when a preliminary positive result is obtained.
+
+The Healgen® Immunofluorescence analyzer OG-H180 is a portable
+fluorescence instrument for in vitro diagnostic use only.
+The analyzer is designed to detect test results from in vitro
+diagnostic tests on clinical specimens.
+This analyzer can be used in a laboratory or point-of-care setting.
+
+=== C Special Conditions for Use Statement(s):
+
+Rx - For Prescription Use Only
+
+=== D Special Instrument Requirements:
+
+Healgen Immunofluorescence Analyzer OG-H180
+
+== IV Device/System Characteristics:
+
+=== A Device Description:
+
+The AccuFluor Fentanyl FIA Test Kit-Qualitative consists of test cassette,
+Immunofluorescence analyzer,
+quantitative dropper,
+timer, and user manual.
+
+=== B Principle of Operation:
+
+The AccuFluor Fentanyl FIA Test Kit-Qualitative is a rapid
+fluorescence immunoassay based on the principle of competitive binding,
+which uses fluorescent microspheres-labeled antibody as the
+indicator marker to qualitatively detect fentanyl in human urine.
+Analyte present in the urine specimen compete against the drug
+conjugate for binding sites on the antibody.
+
+During testing,
+a urine specimen migrates upward by capillary action.
+When the concentration of fentanyl in the sample is higher than
+or equal to the cut-off of the product,
+it will compete with the corresponding conjugate coated on the
+test area (T) to bind to the fluorescently labeled monoclonal antibody.
+Thus, fluorescence signal rendering of the test line is inhibited,
+and the result is positive.
+If the sample does not contain fentanyl or its concentration is
+lower than the cut-off of the product,
+the corresponding conjugate on the test line reacts with
+sufficient fluorescently labeled monoclonal antibodies.
+Thus, the test line will develop a fluorescence signal and the result is negative.
+To serve as a procedural control,
+a signal will be detected at the control line ++(C)++ region
+indicating the proper volume of specimen has been added and
+membrane wicking has occurred.
+The test is interpreted by the Healgen Immunofluorescence
+analyzer OG-H180,
+and the result will be interpreted by the analyzer.
+
+=== C Instrument Description Information:
+
+. [.underline]##Instrument Name:##
++
+Healgen immunofluorescence Analyzer (OG-H180)
+
+. [.underline]##Specimen Identification:##
++
+Sample identification numbers must be entered manually by the user.
+
+. [.underline]##Specimen Sampling and Handling:##
++
+Specimen collection,
+preparation,
+and handling conditions are described in the package insert of the assay.
+
+. [.underline]##Calibration:##
++
+Self-calibration is built in each analyzer.
+
+. [.underline]##Quality Control:##
++
+Quality control Chip Cassette is provided for each test kit.
+
+. Operation Instructions:
++
+AccuFluor Fentanyl FIA Test Kit provides two test modes:
+Standard and non-standard test (quick test) modes.
+Before the start of each mode,
+the reagent ID chip is inserted,
+and the operator selects the sample type and test item.
++
+* Under the standard test mode, the sample is dropped into a sample well using the provided dropper. The test card with the sample is then placed into the instrument and the operator starts the test by pressing the “Start test” button on the instrument which automatically starts a timer. At the end of the incubation period, the instrument will record the test results and the result will be available for reading and printing to the operator.
+* Under the quick test mode, the sample is dropped into a sample well using the provided dropper. The test card with the sample is kept on a flat surface outside of the instrument and manually incubated using a timer. At the end of the incubation period, the test card with the patient sample is inserted into the instrument and the operator starts the test by pressing the “Start test” button on the instrument. The instrument will record the test results and the result will be available for reading and printing to the operator.
+
+== V Substantial Equivalence Information:
+
+=== A Predicate Device Name(s):
+
+BioSieve™ Fentanyl FIA Test Kit;
+BioSieve™ ToxiSmart FIA Reader
+
+=== B Predicate 510(k) Number(s):
+
+K240124
+
+=== C Comparison with Predicate(s):
+
+[cols="<37,<32,<32",width=88%,options=noheader]
+|===
+|*Device & Predicate Device(s):* ^|[.underline]##K251972## ^|[.underline]##K240124##
+
+|Device Trade Name |Healgen® AccuFluor Fentanyl Fluorescence Immunoassay (FIA)Test Kit - Qualitative; Healgen® Immunofluorescence Analyzer (OG-H180) |BioSieve™ Fentanyl FIA Test Kit, BioSieve™ ToxiSmart FIA Reader
+
+|*General Device Characteristic Similarities* | |
+
+|Intended Use/Indications For Use |Qualitative determination of fentanyl in human urine. |Same
+
+|Specimen Type |Human Urine |Same
+
+|*General Device Characteristic Differences* | |
+
+|Calibration Check |A self-test card is supplied with the analyzer and used to check instrument functions including QR code recognition and test cassette scanning. |A Quality control test device is supplied with the Reader and used to check the Reader optics and calculation systems.
+
+|User Interface |2.8-inch LCD Screen display |1.54-inch LCD Screen display
+
+|Weight |++~++0.54 lbs |++~++0.36 lbs
+|===
+
+== VI Standards/Guidance Documents Referenced:
+
+None referenced.
+
+== VII Performance Characteristics (if/when applicable):
+
+=== A Analytical Performance:
+
+. [.underline]##Precision/Reproducibility:##
++
+Precision studies were carried out for samples with
+concentrations of -100% cutoff,
+-75% cutoff,
+-50% cutoff,
+-25% cutoff,
+cutoff, {plus}25% cutoff,
+{plus}50% cutoff,
+{plus}75% cutoff and {plus}100% cutoff for fentanyl cut off
+concentration of 1 ng/mL.
+Samples with concentration of -100% cutoff were drug-free
+urines samples.
+Other samples were prepared by spiking target drug fentanyl in
+drug-free urine samples.
+Each drug concentration was confirmed by LC-MS/MS.
+All sample aliquots were blindly labeled by the person who
+prepared the samples but didn’t take part in the sample testing.
++
+The precision data was collected using three lots of reagent,
+three analyzers,
+and three sites,
+with one replicate per run per lot per instrument,
+with two runs per day collected over 10 days.
++
+Each study site has at least one test operator to perform the test.
+There are six tests per day per concentration at each site (2
+runs per day × 3 lots × 9 concentrations) for a total 54 tests
+per day per site.
++
+Test Results Summary
++
+[cols="^7,<10,<10,<11,<10,<11,<10,<11,<10,<11",width=100%,options=noheader]
+|===
+|*Result drug* ^|*-100%cut off* ^|*-75% cut off* ^|*-50% cut off* ^|*-25% cut off* ^|*cut off* ^|*+25% cut off* ^|*+50% cut off* ^|*+75% cut off* ^|*+100%cut off*
+
+|*Lot 1* ^|60(-)/0(+) ^|60(-)/0(+) ^|60(-)/0(+) ^|57(-)/3(+) ^|22(-)/38(+) ^|60(+)/0(-) ^|60(+)/ 0(-) ^|60(+)/0(-) ^|60(+)/0(-)
+
+|*Lot 2* ^|60(-)/0(+) ^|60(-)/0(+) ^|60(-)/0(+) ^|57(-)/3(+) ^|24(-)/36(+) ^|60(+)/0(-) ^|60(+)/ 0(-) ^|60(+)/0(-) ^|60(+)/0(-)
+
+|*Lot 3* ^|60(-)/0(+) ^|60(-)/0(+) ^|60(-)/0(+) ^|56(-)/4(+) ^|23(-)/37(+) ^|60(+)/0(-) ^|60(+)/ 0(-) ^|60(+)/0(-) ^|60(+)/0(-)
+|===
+
+. [.underline]##Linearity:##
++
+Not applicable,
+this device is intended for qualitative use only.
+
+. [.underline]##Analytical Specificity/Interference:##
++
+[.underline]##Specificity Using Drug Free Samples:##
++
+Cross Reactivity:
++
+The sponsor performed a study to verify potential
+cross-reactants using the target drug,
+drug metabolites and other related compounds.
++
+Target drugs,
+drug metabolites within the same class of drugs,
+substances with similar molecular structures that potentially
+cross-react were added to drug-free specimens at different
+concentrations.
+These samples were tested on three instruments using three lots
+of AccuFluor Fentanyl Fluorescence Immunoassay (FIA)Test Kit -
+Qualitative by three different operators.
+The lowest concentration that caused a positive result for each
+compound was reported and the percent cross reactivity of a
+compound is calculated by dividing the cutoff concentration by
+the minimum concentration required to obtain a positive result
+and then multiplying by 100%.
+The results are listed in the table below:
++
+[cols="^43,<29,<29",width=85%,options=header]
+|===
+|Components |Concentration (ng/mL) ^|Cross- Reactivity (%)
+
+|Norfentanyl ^|30,000 ^|0.003%
+
+|Carfentanil ^|8,000 ^|0.013%
+
+|Sufentanil ^|50,000 ^|0.002%
+
+|Cyclopropyl fentanyl ^|1 ^|100%
+
+|Furanyl Fentanyl ^|10 ^|10%
+
+|Para-fluorobutyryl fentanyl ^|10 ^|10%
+
+|4-Fluoro-isobutyrylfentanyl ^|5 ^|20%
+
+|O-Fluorofentanyl ^|10 ^|10%
+
+|2'-Fluoro ortho-Fluorofenyanyl ^|10 ^|10%
+
+|Valeryl Fentanyl ^|5 ^|20%
+
+|(±) β-hydroxythiofentanyl ^|3 ^|33.33%
+
+|Tetrahydrofuranyl fentanyl ^|1.56 ^|64.10%
+
+|2-Thiofuranyl fentanyl ^|5 ^|20%
+
+|Methoxyacetyl fentanyl ^|1.56 ^|64.10%
+
+|4-methoxybutyryl fentanyl (para) ^|20 ^|5%
+
+|N-methyl norfentanyl ^|20,000 ^|0.005%
+
+|3',4'-dimethoxy Fentanyl ^|125 ^|0.8%
+
+|Acetyl-α-methyl fentanyl ^|62.5 ^|1.6%
+
+|4'-methyl acetyl fentanyl ^|125 ^|0.8%
+
+|Benzyl fentanyl ^|125 ^|0.8%
+
+|Meta-methoxy Furanyl fentanyl ^|100 ^|1%
+
+|α-methyl fentanyl ^|62.5 ^|1.6%
+
+|Para-fluoro fentanyl ^|1 ^|100%
+
+|Ocfentanil ^|5 ^|20%
+
+|Isobutyryl fentanyl ^|2.5 ^|40%
+
+|Butyryl fentanyl ^|3 ^|33.33%
+
+|Acetyl fentanyl ^|1 ^|100%
+
+|Acrylfentanyl ^|0.9 ^|111.11%
+
+|Risperidone ^|50,000 ^|0.002%
+
+|9-Hydroxyrisperidone ^|10,000 ^|0.01%
+
+|(±)-3-cis-methyl fentanyl ^|50 ^|2%
+
+|Despropionyl fentanyl (4-ANPP) ^|7000 ^|0.014%
+
+|ω-1-Hydroxyfentanyl ^|50,000 ^|0.002%
+
+|Acetyl norfentanyl ^|++>++ 100 μg/mL ^|++<++0.001%
+
+|Norcarfentanil ^|++>++ 100 μg/mL ^|++<++0.001%
+
+|Remifentanil ^|++>++ 100 μg/mL ^|++<++0.001%
+
+|Alfentanil ^|++>++ 100 μg/mL ^|++<++0.001%
+|===
++
+The following opioid compounds were tested and produced a
+negative result at a concentration of 100 μg/mL:
++
+6-Acetyl morphine,
+Amphetamine,
+Buprenorphine.
+Buprenorphine glucuronide,
+Codeine, Dextromethorphan,
+Dihydrocodeine,
+EDDP, EMDP,
+Fluoxetine,
+Heroin, Hydrocodone,
+Hydromorphone.
+Ketamine, Levorphanol,
+Meperidine,
+Methadone,
+Morphine, Morphine-3-glucuronide,
+Naloxone, Naltrexone,
+Norbuprenorphine,
+Norcodeine,
+Norketamine,
+Normeperidine.
+Normorphine,
+Noroxycodone,
+Oxycodone,
+Oxymorphone,
+Pentazocine (Talwin),
+Pipamperone,
+Trazodone,
+Buspirone,
+Tapentadol,
+Thioridazine,
+Tilidine, Tramadol,
+Tramadol-O- Desmethyl,
+Tramadol-N- Desmethyl.
++
+[.underline]##Interference:##
++
+[arabic]
+.. Interfering Substances:
++
+The potential interferents substances found in human urine of
+physiological or pathological conditions were added to
+drug-free urine or urine spiked with fentanyl to concentrations
+at 50% below and 50% above cutoff levels.
+The interfering substances were tested at a concentration of
+100 μg/mL or as specified in the table below.
++
+These urine samples were tested using three (3) lots of the
+device and three (3) instruments by three (3) operators.
+The following 128 compounds all produced the expected negative
+or positive result with the Healgen AccuFluor Fentanyl
+Fluorescence Immunoassay (FIA)Test Kit.
+The listed compounds have no interference with AccuFluor
+Fentanyl Fluorescence Immunoassay (FIA) Test Kit - Qualitative
+at a concentration of 100 μg/mL,
+or at specified concentrations.
++
+[.text-center]
+*Non-Interfering Compounds*
++
+[cols="^26,^25,^22,^27",width=100%,options=noheader]
+|===
+|Acetaminophen |Creatinine |Ketamine |Perphenazine
+
+|Acetone (1000 mg/dL) |Cyclobenzaprine |Ketoprofen |Phencyclidine
+
+|Acetophenetidin |Deoxycorticosterone |Labetalol |Phenelzine
+
+|Acetylsalicylic acid |Desipramine |Lidocaine |Phenobarbital
+
+|Albumin(100mg/dL) |Dextromethorphan |Loperamide |Prednisone
+
+|Albuterol |Diclofenac |Maprotiline |Propoxyphene
+
+|Aminopyrine |Diflunisal |Meperidine |Propranolol
+
+|Amitriptyline |Digoxin |Meprobamate |Pseudoephedrine
+
+|Amobarbital |Diphenhydramine |Methapyrilene |Quinine
+
+|Amoxicillin |DL-Tryptophan |Methaqualone |Ranitidine
+
+|Ampicillin |DL-Tyrosine |Methoxyphenamine |Riboflavin (10 mg/dL)
+
+|Apomorphine |Doxepin |Metronidazole (300μg/mL) |Salicylic acid
+
+|Ascorbic acid |Ecgonine methyl ester |N-Acetylprocainamide |Secobarbital
+
+|Aspartame |Ephedrine |NaCl (4000mg/dL) |Serotonin (5-Hydroxytyramine)
+
+|Atropine |Erythromycin |Nalidixic acid |Sulfamethazine
+
+|Benzilic acid |Ethanol (1%) |Naloxone |Sulindac
+
+|Benzoic acid |Fenoprofen |Naltrexone |Tetrahydrocortisone 3- (ahDglucuronide)
+
+|Benzoylecgonine |Fluphenazine |Naproxen |Tetrahydrocortisone 3-acetate
+
+|Bilirubin |Furosemide |Niacinamide |Tetrahydrozoline
+
+|Boric Acid (1%) |Galactose (10mg/dL) |Nicotine |Thiamine
+
+|Bupropion |Gamma Globulin (500 mg/dL) |Nifedipine |Thioridazine
+
+|Caffeine |Gentisic acid |Norethindrone |Triamterene
+
+|Carbamazepine |Glucose (3000 mg/dL) |Nortriptyline |Trifluoperazine
+
+|Chloral hydrate |Hemoglobin |Noscapine |Trimethoprim
+
+|Chloramphenicol |Hydralazine |O-Hydroxyhippuric acid |Tyramine
+
+|Chlorothiazide |Hydrochlorothiazide |Octopamine |Urea (2000 mg/dL)
+
+|Chlorpromazine |Hydrocortisone |Oxalic acid (100 mg/dL) |Uric acid
+
+|Cholesterol |Hydroxytyramine |Oxazepam |Valproic acid (250 μg/mL)
+
+|Clomipramine |Ibuprofen |Oxolinic acid |Venlafaxine
+
+|Clonidine |Imipramine |Oxymetazoline |Verapamil
+
+|Cortisone |Isoproterenol |Papaverine |Zomepirac
+
+|Cotinine |Isoxsuprine |Penicillin G |β-Estradiol
+|===
+
+.. Effect of Specific Gravity and pH on the Accuracy of Test measurement:
++
+To investigate the effect of urine specific gravity and urine pH,
+urine samples with specific gravity of 1.000 to 1.035 and urine
+samples with a pH of 4 to 9,
+in 1 pH unit increments,
+were spiked with target fentanyl at 50% below and 50% above cutoff levels.
+These samples were tested using three (3) lots of device,
+three (3) instruments and three (3) different operators.
+Results were all positive for samples at +50% cutoff and all
+negative for samples at and below -50% cutoff.
+The results demonstrate that varying ranges of specific gravity
+and pH do not interfere with the assay.
+
+[loweralpha]
+. [.underline]##Assay Reportable Range:##
++
+Not applicable,
+this device is intended for qualitative use only.
+
+. [.underline]##Traceability, Stability, Expected Values (Controls, Calibrators, or Methods):##
++
+The assay is traceable to a commercial standard from Cerilliant Corp.
+
+. [.underline]##Detection Limit:##
++
+Not applicable.
+
+. [.underline]##Assay Cut-Off:##
++
+Analytical performance of the device around the claimed cutoff
+is described in the precision section VII.A1. above.
+
+. [.underline]##Accuracy (Instrument):##
++
+See accuracy study in Section VII.B.1.
+
+. [.underline]##Carry-Over:##
++
+All sample contacting components are not reusable.
+Carryover is not applicable.
+
+==== 3. Comparison Studies:
+
+[loweralpha]
+. [.underline]##Method Comparison with Predicate Device:##
++
+A comparison study between AccuFluor Fentanyl Fluorescence
+Immunoassay (FIA) Test Kit - Qualitative and LC-MS method was
+conducted at three POC sites (physician’s offices).
+This study was a randomized and blinded accuracy study.
++
+Clinical samples included a total of 80 urine samples (40
+Negative and 40 positive).
+The clinical samples were labeled using randomized numbers by
+the person who prepares samples and did not perform the actual testing.
+Sample concentrations of fentanyl were confirmed by LC-MS/MS,
+range from drug-free,
+++<++ -50% Cut-off,
+-50% Cutoff ++~++ Cut-off,
+Cut-off ++~++ {plus}50% Cutoff,
+++>++ {plus}50% Cut-off of fentanyl cutoff 1 ng/mL prior to
+testing on the candidate device.
++
+The study was performed using three reagent lots and three analyzers,
+and by three operators.
+Results are summarized in the tables below:
++
+[cols="<7,^11,^10,^14,^19,^18,^21",width=96%,options=noheader]
+|===
+|Site |Result |Negative <|Low Negative (less than -50%) ++<++ 0.5 ng/mL <|Near Cutoff Negative Between -50% and cutoff) 0.5 - ++>++ 1 ng/mL <|Near Cutoff Positive (Between the cutoff and +50%) 1.0 – 1.5 ng/mL <|High Positive (greater than +50%) ++>++ 1.5 ng/mL
+
+|Site 1 |Positive |0 |0 |3 |21 |17
+
+| |Negative |7 |19 |11 |2 |0
+
+|Site 2 |Positive |0 |0 |2 |20 |17
+
+| |Negative |7 |19 |12 |3 |0
+
+|Site 3 |Positive |0 |0 |2 |20 |17
+
+| |Negative |7 |19 |12 |3 |0
+|===
+
+. [.underline]##Matrix Comparison:##
++
+Not applicable.
+The assay is intended to be used with urine samples only.
+
+==== 4. Clinical Studies:
+
+[loweralpha]
+. [.underline]##Clinical Sensitivity:##
++
+Not applicable.
+
+. [.underline]##Clinical Specificity:##
++
+Not applicable.
+
+. [.underline]##Other Clinical Supportive Data (When 1. and 2. Are Not Applicable):##
++
+Not applicable.
+
+==== 5. Clinical Cut-Off:
+
+Not applicable.
+
+==== 6. Expected Values/Reference Range:
+
+Not applicable.
+
+==== 7. Other Supportive Instrument Performance Characteristics Data:
+
+Not applicable.
+
+== VIII Proposed Labeling:
+
+The labeling supports finding of substantial equivalence for this device.
+
+== IX Conclusion:
+
+The submitted information in this premarket notification is
+complete and supports a substantial equivalence decision.

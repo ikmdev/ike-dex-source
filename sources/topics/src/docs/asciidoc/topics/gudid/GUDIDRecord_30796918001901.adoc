@@ -1,0 +1,232 @@
+// gudid-30796918001901
+// Topic: GUDIDRecord_30796918001901
+// Type: reference
+// Status: review
+:topic-id: gudid-30796918001901
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, KHE, ALFA SCIENTIFIC DESIGNS, INSTANT-VIEW, FOB Test, fecal occult blood, rapid ICT, K070660, kit
+:topic-summary: Describes the AccessGUDID device record for DI 30796918001901: INSTANT-VIEW FOB Test - complete kit, 50 test, model 05-7601-50, from ALFA SCIENTIFIC DESIGNS, INC., a single-use fecal occult blood rapid test kit (cassette with mailer, 50 tests), GMDN term 54532, FDA product code KHE and premarket submission K070660.
+:topic-notes: GUDID record: whole document, as converted from the PDF except the hand changes listed below, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 cf802a96c8ec0bcbeb459e0448f6cb679ee569212de654e6fb128d3a6a988644 (file date December 15, 2026; 3 pages; not a scan, the text layer is real text). The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept, with the two small page-1 pictures (the AccessGUDID logo and an information icon; no text layer). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record names K070660 (supplement 000) as its FDA premarket submission, product code KHE. The labeler is ALFA SCIENTIFIC DESIGNS, INC. The Catalog Number field is blank; the Version or Model field, 05-7601-50, is the model/catalog number used for this device. The Device Description reads 'Cassette with mailer 50 tests'; the Unit of Use DI is 00796918001900. The record marks both Prescription Use (Rx) and Over the Counter (OTC) as No, and the printed GMDN definition of term 54532 ends 'It is not intended to be used for self-testing', while the K070660 FDA documents describe an over-the-counter lay self-test cassette and name neither the 50-test mailer kit nor 05-7601-50. The PDF carries no URL; the URL is the source tracker's download address and was not opened. By decision two groups of changes were made by hand after conversion and are not reproducible by re-running the converter. (1) Page 1 (the experimental converter fix for plain paragraphs and no table did not take effect here): the converter's one-column table around the NIH banner, the logo and the title block was removed, so the banner, logo, title and Notice are plain paragraphs; the title 'DEVICE: INSTANT-VIEW FOB Test - complete kit, 50 test (30796918001901)', which the converter had interleaved with the Notice (the Notice sat inside the title), is one paragraph followed by the Notice, with the information icon before the Notice as the page shows it; Brand Name and Primary DI Number, which the converter ran into one paragraph, are two paragraphs; the GMDN trademark notice, which the converter had put as the last row of the first table, was moved after the characteristics table, where the page prints it. (2) Page 2, GMDN Term Definition of term 54532: the converter dropped the last two lines of the cell, 'used in the laboratory or in point-of-care analyses. It is not intended to be used for self-testing.' (17 words). The PDF text layer and three OCR engines (RapidOCR, Tesseract and EasyOCR, line by line) all read them. In the PDF these two lines carry no structure tag although the first lines of the cell do, so the converter treated them as untagged page furniture and dropped them; the automated fidelity check did not flag it. They were restored from the text layer (plain letters, while the converted text keeps the PDF's fi ligatures). To investigate in the converter once the ingests are committed: untagged text inside a tagged table cell is dropped. Left as converted: the page-1 section labels (DEVICE IDENTIFIER (DI) INFORMATION, DEVICE CHARACTERISTICS) as plain paragraphs, the field order (left column, then right column), the ligatures, and the converter's level-2 headings for the later sections. The converter's title line and the :table-caption! attribute were removed. As converted, before the hand changes, the automated fidelity check reported 100% content recall and 93.0% in-order recall, 3 PDF pictures against 2 in the AsciiDoc and 13 level-1 headings; an independent word comparison of the PDF text layer with the converted file found only the dropped definition missing. Six index terms.
+:topic-related: dex-k070660, ext-fda-k070660-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 30796918001901: INSTANT-VIEW FOB Test - complete kit, 50 test, ALFA SCIENTIFIC DESIGNS, INC. Public Version Number 4, Public Version Date April 24, 2026, DI Record Publish Date July 01, 2019. Accessed December 15, 2026. https://accessgudid.nlm.nih.gov/devices/30796918001901
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-30796918001901]]
+= GUDIDRecord_30796918001901
+
+indexterm:[primary DI, 30796918001901]
+indexterm:[GMDN term, Faecal occult blood IVD, kit, rapid ICT, clinical]
+indexterm:[labeler, Alfa Scientific Designs]
+indexterm:[INSTANT-VIEW FOB Test, complete kit]
+indexterm:[FDA product code KHE]
+indexterm:[premarket submission K070660]
+
+An official website of the United States government Here’s how you know
+
+*NIH Websites Are Changing*
+link:https://www.nih.gov/web-modernization[Get the Latest
+Updates and FAQs on the transition] Per
+link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434],
+federal agencies are now using "Super Intelligence" (SI) in
+place of "Artificial Intelligence" (AI).
+You may see both terms across NIH content during this transition.
+
+image::gudid/30796918001901/30796918001901-gudid-record-image-01.png["Picture on page 1",width=200]
+
+DEVICE: INSTANT-VIEW FOB Test - complete kit,
+50 test (30796918001901)
+
+image:gudid/30796918001901/30796918001901-gudid-record-image-02.png["Picture
+on page 1",width=18] *Notice:* Any discrepancies with this
+record compared to the label?
+If so, send a picture of the label to
+mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## INSTANT-VIEW FOB Test - complete kit,
+50 test
+
+[.underline]##Primary DI Number:## 30796918001901
+
+[.underline]##Version or Model:## 05-7601-50
+
+[.underline]##Commercial Distribution Status:## In Commercial Distribution
+
+Catalog Number:
+
+Company Name:
+ALFA SCIENTIFIC DESIGNS,
+INC.
+
+[.underline]##Issuing Agency:## GS1
+
+Commercial Distribution End Date:
+
+[.underline]##Device Count:## 50
+
+[.underline]##Labeler D-U-N-S® Number++*++:## 176391167 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use]
+
+Device Description:
+INSTANT-VIEW FOB Test Fecal Occult Blood – Cassette with mailer 50 tests
+
+DEVICE CHARACTERISTICS
+
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |Yes
+
+|Prescription Use (Rx): |No
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+GMDN *GMDN©* Term Code,
+Names and Deﬁnitions
+(++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]):
+*GMDN®* is a registered trademark of The GMDN Agency.
+All rights reserved.
+Used under licence from The GMDN Agency Ltd.
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|54532 |Faecal occult blood IVD, kit, rapid ICT, clinical |A collection of reagents and other associated materials intended to be used for the qualitative and/or (semi-)quantitative screening of stool (faeces) for occult blood (haemoglobin and/or transferrin) within a short period, relative to standard laboratory testing procedures, using an immunochromatographic test (ICT) method ++[++lateral ﬂow test++]++. This is a rapid test used in the laboratory or in point-of-care analyses. It is not intended to be used for self-testing. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<37,<63",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|KHE |Reagent, Occult Blood
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K070660 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|No storage/handling found
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+664023cc-d4fb-4cb6-9c83-a5a19d3a942f
+
+[.underline]##Public Version Date:## April 24,
+2026
+
+[.underline]##Public Version Number:## 4
+
+[.underline]##DI Record Publish Date:## July 01,
+2019
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+00796918001900
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+Yes
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently deﬁned

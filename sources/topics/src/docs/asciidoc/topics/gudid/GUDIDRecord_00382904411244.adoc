@@ -1,0 +1,196 @@
+// gudid-00382904411244
+// Topic: GUDIDRecord_00382904411244
+// Type: reference
+// Status: review
+:topic-id: gudid-00382904411244
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, LSL, BD ProbeTec, GC Qx Amplified DNA Assay, Neisseria gonorrhoeae nucleic acid IVD kit, nucleic acid technique, Becton Dickinson and Company, 441124, prescription use, not in commercial distribution, K140448
+:topic-summary: Describes the AccessGUDID device record for DI 00382904411244: the BD ProbeTec (GC) Qx Amplified DNA Assay (version or model 441124) from BECTON, DICKINSON AND COMPANY, a prescription Neisseria gonorrhoeae nucleic acid IVD kit under GMDN term 51235 and FDA product code LSL, not in commercial distribution since August 13, 2024.
+:topic-notes: GUDID record: whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 9d8f851d37bdf603b2f1fcd35131dc0359a7cb6080c184010ec629dd54a57aec (file date December 15, 2026). The record lists no premarket submission (its FDA PREMARKET SUBMISSION table reads 'Premarket Submission Number Not Available/Not Released'); K140448 is the 510(k) number assigned to this device by the source tracker, not stated in the record. The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (no text layer). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The Public Version Date is printed as August 24, 2026 and is kept as printed. The PDF carries no URL; the URL is the source tracker's download address and was not opened. By decision nothing was changed by hand after conversion, so re-running the converter reproduces this topic; as converted, the page-1 text is out of reading order (the 'DEVICE: BD ProbeTec Qx Amplified' title block is interleaved with the Notice, the Device Identifier fields run across the two columns, and the GMDN notice sits inside the first table) and the PDF's fi ligatures are kept (for example in 'Amplified' and 'Definitions'). The automated fidelity check reports 100% content recall and 91.6% in-order recall, 3 PDF pictures against 2 in the AsciiDoc, 13 level-1 headings and one bold Notice label that is not an admonition, all left as converted. Edits that the standards require, not changes to the text: the converter's title line was replaced by the topic title, the header, anchor and index terms were added, and the two pictures were moved to images/gudid/00382904411244/. Six index terms.
+:topic-related: dex-k140448, ext-fda-k140448-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00382904411244: BD ProbeTec™ (GC) Qx Amplified DNA Assay, BECTON, DICKINSON AND COMPANY. Public Version Number 5, Public Version Date August 24, 2026, DI Record Publish Date July 07, 2016. Accessed December 15, 2026. https://accessgudid.nlm.nih.gov/devices/00382904411244
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-00382904411244]]
+= GUDIDRecord_00382904411244
+
+indexterm:[primary DI, 00382904411244]
+indexterm:[GMDN term, Neisseria gonorrhoeae nucleic acid IVD kit]
+indexterm:[labeler, Becton, Dickinson and Company]
+indexterm:[BD ProbeTec GC Qx Amplified DNA Assay]
+indexterm:[FDA product code LSL]
+indexterm:[commercial distribution end date, August 13, 2024]
+
+[cols="<100",width=100%,options=noheader]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/00382904411244/00382904411244-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: BD ProbeTec™ (GC) Qx Ampliﬁed *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/00382904411244/00382904411244-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## BD ProbeTec™ (GC) Qx Ampliﬁed DNA Assay [.underline]##Primary DI Number:## 00382904411244 [.underline]##Version or Model:## 441124 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## Not in Commercial Distribution Commercial Distribution End Date: August 13, 2024 Catalog Number: 441124 [.underline]##Device Count:## 1 Company Name: BECTON, DICKINSON AND COMPANY [.underline]##Labeler D-U-N-S® Number++*++:## 122561087 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: Kit GC Qx Ampliﬁed Dna Assay
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |Yes
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|51235 |Neisseria gonorrhoeae nucleic acid IVD, kit, nucleic acid technique (NAT) |A collection of reagents and other associated materials intended to be used for the qualitative and/or quantitative detection of nucleic acid from Neisseria gonorrhoeae bacteria, the causative agent of gonorrhoea, in a clinical specimen using a nucleic acid technique (NAT). |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<32,<68",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|LSL |DNA-REAGENTS, NEISSERIA
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+2+|Premarket Submission Number Not Available/Not Released
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 33 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+ab92977d-55c3-47ef-9243-3cebb82715bb
+
+[.underline]##Public Version Date:## August 24,
+2026
+
+[.underline]##Public Version Number:## 5
+
+[.underline]##DI Record Publish Date:## July 07,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: +1(800)638-8663
+
+Email: ++Technical_services@bd.com++

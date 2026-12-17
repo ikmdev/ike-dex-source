@@ -1,0 +1,198 @@
+// gudid-00380740136611
+// Topic: GUDIDRecord_00380740136611
+// Type: reference
+// Status: review
+:topic-id: gudid-00380740136611
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, Abbott GmbH, Alinity, Alinity i HAVAb IgM Reagent Kit, hepatitis A virus IgM antibody IVD kit chemiluminescent immunoassay, IVD, product code LOL, K063329, catalog 08P2821, 200 tests
+:topic-summary: Describes the AccessGUDID device record for DI 00380740136611: Alinity i HAVAb IgM Reagent Kit 200 Tests from Abbott GmbH, version/model and catalog 08P2821, an in-commercial-distribution hepatitis A virus IgM antibody IVD kit (GMDN term 48283), product code LOL, premarket submission K063329, stored at 2 to 8 degrees Celsius.
+:topic-related: dex-k063329, ext-fda-k063329-510k-summary
+:topic-notes: GUDID record, whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. NAME MISMATCH WITH THE 510(k), flagged in validation and ingested by the user's decision: this record names the device 'Alinity i HAVAb IgM Reagent Kit 200 Tests' (brand name 'Alinity', labeler Abbott GmbH, version/model and catalog 08P2821), while K063329 (dex-k063329, ext-fda-k063329-510k-summary) covers 'ARCHITECT HAVAB-M', its Calibrator and Controls, run on the ARCHITECT i System, and the word 'Alinity' appears in neither 510(k) document. The record does print premarket submission K063329 (supplement 000; Device Exempt from Premarket Submission: No), product code LOL and a hepatitis A virus IgM antibody CMIA kit GMDN term (48283), which agree with the 510(k)'s product code LOL, analyte and technology. It is probably the Alinity i-platform successor to the ARCHITECT assay, but nothing in the supplied documents says so, so the link rests on the printed K063329 and needs human confirmation; the FDA 510(k) database page for K063329 was not among the collected files. The printout has no separate device-name field: its page header is 'DEVICE: Alinity (00380740136611)', the brand name is 'Alinity' and the device description gives the full name. The topic id is lowercase because the registry requires lowercase ids; the DI is 00380740136611 as issued (GS1). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:, and its 'Terms of Use' link (D-U-N-S number, GMDN terms) is not reproduced in the PDF. The NIH banner text above the record (including the Executive Order 14434 'Super Intelligence' notice), the page-1 banner picture (AccessGUDID logo), the label-discrepancy notice and the placeholder customer email xx@xx.xx are kept as converted. The PDF was created on December 1, 2026 (browser print of the AccessGUDID page; metadata title 'AccessGUDID - DEVICE: Alinity (00380740136611)'). Converted with the tagged engine; OCR was unavailable, so the two page-1 pictures stay pictures (the checker counts a third drawing, the banner's close icon, that the AsciiDoc does not carry). Fidelity gates on the placed topic (run through a wrapper that launches asciidoctor.bat, because the checker cannot start it on Windows): text content recall 100.0% passes, in-order recall 91.7% fails the 99% gate because of the page-1 banner reading order, tables pass (9 tagged, 10 in the AsciiDoc, 0 differ), links, columns, rendering and the data-integrity gate (22 data tokens, 0 to review) pass; warnings: all 13 headings read as level 1, the bold 'Notice:' label is not an admonition. The user chose to leave all of this as converted. No hand corrections. The converter's own title line was replaced by the topic title. Converter comments: 0 REVIEW, 0 Check. Five index terms.
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00380740136611: Alinity, Abbott GmbH. Public Version Number 3, Public Version Date January 11, 2021, DI Record Publish Date January 06, 2020, Public Device Record Key 0256acfd-c5de-41f7-9006-49f3295b619d. Accessed December 1, 2026. https://accessgudid.nlm.nih.gov/devices/00380740136611
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-00380740136611]]
+= GUDIDRecord_00380740136611
+
+indexterm:[primary DI, 00380740136611]
+indexterm:[labeler, Abbott GmbH]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/00380740136611/00380740136611-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: Alinity (00380740136611) *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/00380740136611/00380740136611-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## Alinity [.underline]##Primary DI Number:## 00380740136611 [.underline]##Version or Model:## 08P2821 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: 08P2821 [.underline]##Device Count:## 1 Company Name: Abbott GmbH [.underline]##Labeler D-U-N-S® Number++*++:## 315786293 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: Alinity i HAVAb IgM Reagent Kit 200 Tests
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|48283 |Hepatitis A virus immunoglobulin M (IgM) antibody IVD, kit, chemiluminescent immunoassay |A collection of reagents and other associated materials intended to be used for the qualitative and/or quantitative detection of immunoglobulin M (IgM) antibodies to the Hepatitis A virus in a clinical specimen, using a chemiluminescent immunoassay method. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+indexterm:[product code, LOL]
+
+[cols="<25,<75",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|LOL |Hepatitis a test (antibody and igm antibody)
+|===
+
+== FDA PREMARKET SUBMISSION
+
+indexterm:[premarket submission, K063329]
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K063329 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+indexterm:[storage, 2 to 8 degrees Celsius]
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 8 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+0256acfd-c5de-41f7-9006-49f3295b619d
+
+[.underline]##Public Version Date:## January 11,
+2021
+
+[.underline]##Public Version Number:## 3
+
+[.underline]##DI Record Publish Date:## January 06,
+2020
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: +1(877)422-2688
+
+Email: xx@xx.xx

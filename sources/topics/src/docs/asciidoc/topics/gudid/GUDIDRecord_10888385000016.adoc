@@ -1,0 +1,203 @@
+// gudid-10888385000016
+// Topic: GUDIDRecord_10888385000016
+// Type: reference
+// Status: review
+:topic-id: gudid-10888385000016
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, Menarini Silicon Biosystems, CellSearch, Circulating Tumor Cell Kit (Epithelial), circulating tumor cells, immunomagnetic, enumeration, prescription, kit, product code NQI, 7900001
+:topic-summary: Describes the AccessGUDID device record for DI 10888385000016: CellSearch (Circulating Tumor Cell Kit (Epithelial), catalog 7900001) from Menarini Silicon Biosystems, Inc., a prescription kit under GMDN term 56915 (Multiple CD cell marker IVD, kit, enzyme immunohistochemistry), product code NQI, stored at 2 to 8 degrees Celsius, with no premarket submission number listed.
+:topic-notes: GUDID record, whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. The page-1 banner picture (AccessGUDID logo) and the label-discrepancy notice are kept as converted, as is the NIH banner text. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a 'Terms of Use' for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record's FDA Premarket Submission section reads 'Premarket Submission Number Not Available/Not Released', so the record does not name K103502; that link rests on the DI-to-K-number assignment in the ingest tracker and on the matching product code NQI and device name in the 510(k) documents (see ext-fda-k103502-510k-summary). The labeler is Menarini Silicon Biosystems, Inc., while the 510(k) applicant is Veridex, LLC. Automated fidelity gates could not be run because Pandoc is not installed on the conversion machine. One hand fix by decision: the converter cut the GMDN Term Definition cell off at 'in a clinical specimen,' and the end of the definition (from 'including associated percentage' to '(e.g., colon cancer).') was added from the PDF text layer. Left as converted: the GMDN Term Name split 'immunohistochem istry', the ligatures in the definition, and the level-2 headings the converter produced. Seven index terms. The converter's :table-caption!: attribute is set by the assemblies, not by this topic.
+:topic-related: ext-fda-k103502-510k-decision-summary, ext-fda-k103502-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 10888385000016: CellSearch, MENARINI SILICON BIOSYSTEMS, INC. Public Version Number 3, Public Version Date February 07, 2019, DI Record Publish Date September 22, 2016. Accessed December 1, 2026. https://accessgudid.nlm.nih.gov/devices/10888385000016
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-10888385000016]]
+= GUDIDRecord_10888385000016
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/10888385000016/10888385000016-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: CellSearch (10888385000016) *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/10888385000016/10888385000016-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## CellSearch [.underline]##Primary DI Number:## 10888385000016 [.underline]##Version or Model:## 7900001 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: 7900001 [.underline]##Device Count:## 1 Company Name: MENARINI SILICON BIOSYSTEMS, INC. [.underline]##Labeler D-U-N-S® Number++*++:## 057722858 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: Circulating Tumor Cell Kit (Epithelial)
+
+indexterm:[primary DI, 10888385000016]
+indexterm:[labeler, Menarini Silicon Biosystems]
+indexterm:[circulating tumor cell kit, CellSearch]
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+indexterm:[GMDN term, multiple CD cell marker IVD kit enzyme immunohistochemistry]
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|56915 |Multiple CD cell marker IVD, kit, enzyme immunohistochem istry |A collection of reagents and other associated materials intended to be used for the qualitative and/or quantitative detection of multiple cluster of diﬀerentiation (CD) cell markers in a clinical specimen, including associated percentage, calculated scores, and/or enumeration of specific cell populations, using an enzyme immunohistochemistry method. It is used as an aid in the diagnosis/prognosis of conditions associated with different CD cell markers (e.g., colon cancer). |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+indexterm:[product code, NQI]
+
+[cols="<15,<85",width=84%,options=header]
+|===
+|Product Code |Product Code Name
+
+|NQI |SYSTEM, IMMUNOMAGNETIC, CIRCULATING CANCER CELL, ENUMERATION
+|===
+
+== FDA PREMARKET SUBMISSION
+
+indexterm:[premarket submission, not available]
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+2+|Premarket Submission Number Not Available/Not Released
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+indexterm:[storage, 2 to 8 degrees Celsius]
+
+[cols="<100",width=70%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 8 Degrees Celsius
+
+|Special Storage Condition, Specify: Protect reagents from exposure to sunlight.
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+2e1c426c-456a-4cd6-8087-1510e5179700
+
+[.underline]##Public Version Date:## February 07,
+2019
+
+[.underline]##Public Version Number:## 3
+
+[.underline]##DI Record Publish Date:## September 22,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+Yes
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: +1(877)837-4339
+
+Email: xx@xx.xx

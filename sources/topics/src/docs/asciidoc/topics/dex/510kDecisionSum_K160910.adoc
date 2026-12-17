@@ -1,0 +1,1716 @@
+// dex-k160910
+// Topic: 510kDecisionSum_K160910
+// Type: reference
+// Status: review
+:topic-id: dex-k160910
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K160910, LIP, Elecsys Syphilis, PreciControl Syphilis, Roche, Treponema pallidum, double antigen sandwich, electrochemiluminescence, cobas e 411, predicate Immulite 2000 Syphilis Screen, substantial equivalence
+:topic-summary: Whole-document DeX record of K160910: Roche's Elecsys Syphilis, a qualitative electrochemiluminescence double-antigen-sandwich immunoassay for total antibodies to Treponema pallidum in human serum and plasma on the cobas e 411, compared with the Immulite 2000 Syphilis Screen (K091361), with performance data and the conclusion.
+:topic-notes: DeX record: whole document, verbatim as converted, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the 510(k) gate text. Page 1 carries the 510(k) gate text (510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION, DECISION SUMMARY, A. 510(k) Number K160910). Lettered sections are level-2 headings as converted. The PDF asserts no copyright, trademark-ownership or license terms, and no reuse terms are stated. The PDF carries no printed date. The URL follows the pattern recorded in the source tracker and was not opened. Automated fidelity gates were run on the converter output: content recall 99.4% (gate 99.5%) with in-order recall 99.4%; 2 of 21 ruled tables show a different column count (page 4 'Characteristics' and page 5 '>=1.00 Reactive': the page draws 3 columns and the AsciiDoc has 4); all headings but one are level 1 in the PDF tags. By decision the user asked for fixes. The two column-count differences were examined and the cause is column spans (the converter writes a 4-column grid with a '2+' span for the first column, which renders as the 3 columns the page draws); the content is intact, so no edit was made. One data-integrity item was noted by the converter. Ten index terms, within the 5-15 range for DeX.
+:topic-related: gudid-04015630934881, ext-fda-k160910-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary: K160910, Elecsys Syphilis. Applicant: Roche Diagnostics. Document K160910, 23 pages. Accessed December 1, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K160910.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k160910]]
+= 510kDecisionSum_K160910
+
+indexterm:[510(k) number, K160910]
+indexterm:[Elecsys Syphilis immunoassay]
+indexterm:[Treponema pallidum total antibody]
+indexterm:[FDA product code LIP]
+indexterm:[21 CFR 866.3830, regulation]
+indexterm:[Treponema pallidum antibody test]
+indexterm:[electrochemiluminescence immunoassay]
+indexterm:[cobas e 411 analyzer]
+indexterm:[PreciControl Syphilis]
+indexterm:[predicate device, Immulite 2000 Syphilis Screen]
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION*
+
+*DECISION SUMMARY*
+
+== A. 510(k) Number:
+
+K160910
+
+== B. Purpose for Submission:
+
+To establish substantial equivalence to a predicate device and
+to obtain market clearance for
+
+a new assay designed to detect antibodies to _T. pallidum_ in
+human serum and plasma.
+
+== C. Measurand:
+
+Antibodies to _T. pallidum_ (IgM and IgG)
+
+== D. Type of Test:
+
+A qualitative double antigen sandwich electrochemiluminescence
+immunoassay for use on
+
+the cobas e 411 analyzer.
+
+== E. Applicant:
+
+Roche Diagnostics
+
+== F. Proprietary and Established Names:
+
+Elecsys Syphilis
+
+== G. Regulatory Information:
+
+. [.underline]##Regulation section:##
++
+[.underline]##866.3830##
++
+_Treponema pallidum_ treponemal test reagents
+
+. [.underline]##Classification:##
++
+Class II
+
+. [.underline]##Product code:##
++
+LIP, enzyme linked immunoabsorption assay,
+_Treponema pallidum_
+
+. [.underline]##Panel:##
++
+Microbiology (83)
+
+== H. Intended Use:
+
+. [.underline]##Intended use(s):##
++
+[.underline]##Assay:##
++
+Immunoassay for the _in vitro_ qualitative detection of total
+antibodies (IgG and IgM) to
++
+_Treponema pallidum_ in human serum and plasma.
+The test is intended as an aid in the
+
+[.text-center]
+diagnosis of syphilis infection in conjunction with clinical
+signs and symptoms.
+
+The Elecsys Syphilis immunoassay is not intended for use in
+screening blood or tissue
+
+[.text-center]
+donors. The effectiveness of this assay in testing blood or tissue
+donors has not been
+
+established.
+
+[.text-center]
+The electrochemiluminescence immunoassay “ECLIA” is intended
+for use on cobas e
+
+411 analyzer.
+
+[.underline]##Control:##
+
+PreciControl Syphilis is intended for the quality control of
+the Elecsys Syphilis immunoassay
+
+on cobas e 411 analyzer.
+
+[start=2]
+. [.underline]##Indication(s) for use:##
++
+Same as Intended Use.
+
+. [.underline]##Special conditions for use statement(s):##
++
+For Prescription Use
+
+. [.underline]##Special instrument requirements:##
++
+cobas e 411 analyzer
+
+== I. Device Description:
+
+[.underline]##Assay##
+
+The Elecsys Syphilis immunoassay is a fully automated,
+qualitative assay that uses a double
+
+antigen sandwich format for the detection of IgM and IgG
+antibodies to _T. pallidum_.
+
+Recombinant _T. pallidum_ antigens labeled with either biotin
+or a ruthenium complex bind to
+
+[upperalpha]
+[start=20]
+. _pallidum_-specific IgG or IgM to form a double antigen sandwich complex. The sandwich
+
+complex binds to streptavidin-coated microparticles which can
+be immobilized magnetically
+
+to the surface of an electrode.
+Unbound substances are removed during a wash step using
+
+ProCell. A chemiluminescent substrate is then added to the reaction tube.
+Application of a
+
+voltage to the electrode induces a chemiluminescent emission
+which is measured by a
+
+photomultiplier.
+
+The presence or absence of anti-TP antibodies in the specimen
+is determined by comparing
+
+the chemiluminescent signal in the reaction to the cutoff index
+(COI) determined from an
+
+active calibration.
+The strength of the signal generated is proportional to the
+amount of bound
+
+enzyme and thus the amount of anti-_T. pallidum_ antibodies
+present in the specimen.
+If the
+
+chemiluminescent signal in the reaction is greater than or
+equal to the cutoff signal,
+the
+
+specimen is considered reactive for anti-TP antibodies.
+If the chemiluminescent signal is
+
+below the cutoff signal,
+the specimen is considered nonreactive for the anti-TP antibodies.
+
+=== The results are printed out as follows:
+
+COI ≥ 1.00 Reactive
+
+COI ++<++ 1.00 Nonreactive
+
+[.underline]##Interpretation of results:##
+
+Reactive Reactive for treponemal antibodies
+
+Nonreactive Nonreactive for treponemal antibodies
+
+Test results are intended to aid in diagnosis only.
+As with all serological tests for
+
+syphilis, results should always be interpreted in conjunction with additional
+
+treponemal or non-treponemal serologic test results (as appropriate),
+the patient’s
+
+clinical symptoms,
+medical history,
+and other clinical and/or laboratory findings to
+
+produce a diagnosis of syphilis by disease stage.
+
+All initially reactive samples should be retested in duplicate
+with the Elecsys
+
+Syphilis assay.
+If cutoff index values ++<++ 1.00 are found in both cases,
+the samples are
+
+considered negative for anti-_Treponema pallidum_ antibodies.
+
+Initially reactive samples with cutoff index values of ≥ 1.00
+in either of the retests are
+
+considered repeatedly reactive.
+Repeatedly reactive samples must be confirmed
+
+according to recommended confirmatory algorithms.
+
+The PreciControl Syphilis 1 and 2 controls and Syphilis Cal1
+and Cal2 calibrators are for use
+
+with the Elecsys Syphilis Assay.
+
+[.underline]##Syphilis Cal1 and Cal2 Calibrators##
+
+Provided with the assay;
+intended for the calibration of the Elecsys Syphilis immunoassay.
+
+The calibrators are provided as two 1.0 mL bottles of
+lyophilized human serum each.
+Cal1
+
+contains human serum which is non-reactive for anti-TP antibodies.
+Cal2 contains human
+
+serum which is reactive for anti-TP antibodies.
+
+[.underline]##Elecsys Syphilis Assay Controls##
+
+The PreciControl Syphilis 1 and 2 controls are intended for the
+monitoring of accuracy for
+
+the Elecsys Syphilis assay and are sold as an accessory.
+The controls consist of two bottles of
+
+human serum positive or negative for anti-_Treponema pallidum_
+antibodies plus a
+
+preservative.
+Target values for the cutoff index are available electronically
+or provided in the
+
+control reagent kit.
+
+== J. Substantial Equivalence Information:
+
+. [.underline]##Predicate device name(s):##
++
+Immulite 2000 Syphilis Screen Test
+
+. [.underline]##Predicate 510(k) number(s):##
++
+K091361
+
+. [.underline]##Comparison with predicate:##
+
+[cols="<17,<1,<39,<42",width=100%,options=header]
+|===
+2+|Characteristics ^|Elecsys Syphilis |Immulite 2000 Syphilis Screen Test System (K091361)
+
+4+h|Similarities
+
+2+|Intended Use
+|Immunoassay for the _in vitro_ qualitative detection of total antibodies (IgG and IgM) to _Treponema pallidum_ in human serum and plasma. The test is intended as an aid in the diagnosis of syphilis infection in conjunction with clinical signs and symptoms.
+
+The Elecsys Syphilis immunoassay is not intended for use in screening blood or tissue donors. The effectiveness of this assay in testing blood or tissue donors has not been established.
+
+The electrochemiluminescence immunoassay “ECLIA” is intended for use on cobas e 411 analyzer.
+|The IMMULITE 2000 Syphilis Screen test is a treponemal testing procedure for the qualitative detection of antibodies to _Treponema pallidum_ in human serum or heparinized plasma on the IMMULITE 2000 analyzer as an aid I the diagnosis of syphilis.
+
+The IMMULITE 2000 Syphilis Screen test is not intended for use in screening blood or plasma donors.
+
+2+|Analytes |Antibodies to _Treponema pallidum_ |Same
+
+2+|Specimen Types |Serum and plasma |Same
+
+2+|Controls |2 (Negative and Positive) |Same
+
+4+h|Differences
+
+|Cut-off Index 2+|++<++1.00 Non-reactive ≥1.00 Reactive |++<++0.9 Non-reactive ≥0.9 to ++<++1.1 Indeterminate ≥1.1 Reactive
+
+|Instrument 2+|Cobas e 411 |Immulite 2000 System
+
+|Antigens used 2+|Recombinant antigens TpN17, TpN15, and TpN47 |Recombinant antigen Tp17
+
+|Sample types 2+|Serum, K2 EDTA, K3 EDTA, CPDA, NaCitrate and Li Heparin |Serum, heparinized plasma
+
+|Assay methodology 2+|Double antigen sandwich, electrochemiluminescence immunoassay |Enzyme labeled, single step chemiluminescent immunoassay
+|===
+
+== K. Standard/Guidance Document Referenced (if applicable):
+
+Not applicable.
+
+== L. Test Principle:
+
+Electrochemiluminescence Immunoassay
+
+== M. Performance Characteristics (if/when applicable):
+
+. [.underline]##Analytical performance:##
+
+[loweralpha]
+.. _Precision/Reproducibility:_
++
+[.underline]##Internal Precision##
++
+The precision of the Elecsys Syphilis assay was evaluated in an
+internal study using six
++
+human serum samples (spiked),
+the PreciControl 1 and PreciControl 2 controls,
+and one
++
+lot of reagents.
+Two replicates of each serum sample and control were tested two times
+
+[.text-center]
+per day for 21 days.
+Samples were run in randomized order on the analyzer.
+Human
+
+serum samples were prepared to create a panel of two negative
+samples (COI ++<++ 1.0),
+two
+
+low positive samples (COI approximately = 1.0),
+and two positive samples (COI ++>++ 1.0).
+
+[.text-center]
+The mean COI value,
+within-run Standard Deviation (SD) and percent coefficient of
+
+variation (%CV) as well as between-run SD and %CV were
+calculated for each group of
+
+samples and a summary of the results is shown below.
+
+[cols="^28,^10,^13,^15,^9,^15,^10",width=86%,options=noheader]
+|===
+<| <| <| 2+h|Repeatability 2+h|Between Run
+
+h|Sample h|N h|Mean COI h|SD COI h|%CV h|SD COI h|%CV
+
+|HS^1^, negative 1 |84 |0.103 |0.002 |1.6 |0.003 |3.2
+
+|HS, negative 2 |84 |0.821 |0.0174 |2.1 |0.019 |2.3
+
+|HS, low positive 1 |84 |1.01 |0.028 |2.8 |0.033 |3.2
+
+|HS, low positive 2 |84 |1.12 |0.018 |1.6 |0.022 |1.9
+
+|HS, positive 3 |84 |*COI* 9.99 |0.171 |1.7 |0.262 |2.6
+
+|HS, positive 4 |84 |50.2 |0.986 |2.0 |1.24 |2.5
+
+|PreciControl Syphilis1 |84 |0.106 |0.003 |2.4 |0.004 |4.1
+
+|PreciControl Syphilis2 |84 |4.95 |0.101 |2.1 |0.161 |3.2
+|===
+
+1&#41; HS = human serum
+
+[.underline]##Multi-site Reproducibility##
+
+A reproducibility study was conducted following CLSI EP5-A2 at three sites
+
+incorporating a seven member panel consisting of five serum pools:
+high negative (COI
+
+[.text-center]
+++<++1.0; HSP 08 and HSP09),
+low positive (COI close to 1.0;
+HSP 06 and HSP 07) and +
+moderate positive (COI ++>++1.0;
+HSP 10). The five serum pools and two controls were +
+assayed for five days,
+two runs per day,
+and three replicates per sample.
+Data from all
+
+three sites were combined to examine the standard deviation and
+percent coefficient of
+
+variance for repeatability within-run,
+between run,
+between-day,
+between site,
+and overall
+
+reproducibility.
+Data are summarized in the tables below.
+
+[cols="^14,^7,<10,^12,^17,^11,^13,^15",width=79%,options=noheader]
+|===
+<| <| h|Mean 3+h|Within [.underline]##Run Repeatability## 2+h|Between Run
+
+h|Sample h|N h|COI^1^ h|SD^2^ h|95% CI h|%CV h|SD h|%CV
+
+h|HSP^3^ 06 |90 |1.02 |0.01 |(0.01, 0.01) |1.16 |0.02 |2.28
+
+h|HSP 07 |90 |1.13 |0.02 |(0.02, 0.03) |1.90 |0.03 |2.57
+
+h|HSP 08 |90 |0.94 |0.01 |(0.01, 0.02) |1.58 |0.02 |2.55
+
+h|HSP 09 |90 |0.85 |0.02 |(0.01, 0.02) |1.88 |0.02 |2.49
+
+h|HSP 10 |90 |3.24 |0.09 |(0.08, 0.11) |2.78 |0.08 |2.61
+
+h|SYPH PC1^4^ |90 |0.12 |0.00 |(0.00, 0.00) |2.41 |0.00 |2.39
+
+h|SYPH PC2 |90 |4.76 |0.08 |(0.07, 0.10) |1.65 |0.14 |2.89
+|===
+
+[cols="^14,^7,<8,^8,^9,^9,^9,^9,^14,^11",width=94%,options=noheader]
+|===
+<| <| h|[.underline]##Mean## 2+h|Between Day 2+h|Between Site 3+h|Overall Reproducibility
+
+h|Sample h|N h|COI h|SD h|%CV h|SD h|%CV h|SD h|95% CI h|%CV
+
+h|HSP 06 |90 |1.02 |0.00 |0.00 |0.01 |1.29 |0.03 |(0.02, 0.04) |2.86
+
+h|HSP 07 |90 |1.13 |0.00 |0.00 |0.01 |0.79 |0.04 |(0.03, 0.05) |3.29
+
+h|HSP 08 |90 |0.94 |0.00 |0.00 |0.01 |0.75 |0.03 |(0.02, 0.04) |3.09
+
+h|HSP 09 |90 |0.85 |0.00 |0.00 |0.01 |1.23 |0.03 |(0.02, 0.04) |3.36
+
+h|HSP 10 |90 |3.24 |0.00 |0.00 |0.00 |0.00 |0.12 |(0.11, 0.15) |3.82
+
+h|SYPH PC1 |90 |0.12 |0.00 |1.15 |0.01 |4.47 |0.01 |(0.00, 0.02) |5.73
+
+h|SYPH PC2 |90 |4.76 |0.00 |0.00 |0.03 |0.70 |0.16 |(0.13, 0.21) |3.40
+|===
+
+^1^COI = cutoff index
+
+^2^SD = standard deviation
+
+^3^HSP = Human serum pool
+
+^4^PC1/PC2 = PreciControl 1 / PreciControl 2
+
+[loweralpha]
+[start=2]
+. _Linearity/assay reportable range:_
++
+Not applicable;
+this is a qualitative assay.
+
+. _Traceability, Stability, Expected values (controls, calibrators, or methods):_
+
+[.underline]##Calibrator##
+
+Calibrators are provided with the assay and are intended for
+the calibration of the Elecsys
+
+[.text-center]
+Syphilis immunoassay.
+The calibrator is referenced to a Roche internal reference +
+standard. This internal reference standard is manufactured by dilution of high titer
+
+positive serum with nonreactive human serum.
+
+[.underline]##External Controls##
+
+[.text-center]
+The Elecsys Syphilis immunoassay controls are sold as an
+accessory to the test.
+The
+
+Negative Control is made from human serum shown to be
+non-reactive for antibodies to
+
+TP. The Positive Control is made from TP-non-reactive human serum
+spiked with high
+
+titer anti-TP reactive human serum.
+During the clinical study,
+the positive control was
+
+analyzed 270 times;
+the mean COI was 4.63 with a SD of 0.207.
+
+[.underline]##Sample Stability Studies##
+
+The stability of TP antibodies in serum,
+K2-EDTA, K3-EDTA,
+Li-Heparin,
+and CPDA
+
+[.text-center]
+plasma/Sodium-Citrate plasma was evaluated using eight
+different spiked samples +
+(negative human serum spiked with varying levels of anti-TP antibodies).
+Reference
+
+samples, in their respective matrix,
+were stored at -80°C for the duration of the
+
+experiment and then thawed and tested along with paired test
+samples for each storage
+
+[.text-center]
+condition.
+Recovery for samples stored under the test condition was determined by
+
+comparing the COI of the reference samples to the test samples.
+Acceptance criteria for
+
+recovery were:
+
+* For reference COI ˂ 1.0 deviation ± 0.2 COI
+* For reference COI ++>++ 1.0 deviation ± 20% COI
+
+Of the eight samples tested for each condition,
+three samples were prepared just below
+
+the cutoff for reactivity (COI ++<++ 1.0),
+three samples near the cutoff (COI = 1.0) and two
+
+samples were tested above the cutoff (COI ++>++ 1.0).
+All samples were tested in triplicate for
+
+a total of 24 tests per storage condition.
+
+The stability of TP antibodies in various storage matrices was evaluated for:
+
+* Refrigerated stability (at 2 to 8°C) for 21 days
+* Room temperature stability (at 15 to 25°C) for 8 days
+* Frozen stability (at -15 to -25°C) for 12 months
+* Freeze/thaw stability after 5 cycles (a freeze/thaw cycle was defined as frozen at ≤
++
+-10°C for ++>++ 12 hours)
+
+[.text-center]
+All tests met the acceptance criteria for all the
+anti-coagulants and storage conditions
+
+tested. Roche is claiming the following storage conditions for specimens:
+
+[.text-center]
+Serum, K2-EDTA,
+K3-EDTA, Li-Heparin,
+CPDA plasma,
+Sodium-Citrate plasma at:
+
+* 2 to 8°C for 14 days
+* 15 to 25°C for 5 days
+* -15 to -25°C for 12 months
+* Samples may be frozen and thawed up to 5 times
+
+[.underline]##Reagent Stability##
+
+[.text-center]
+To test reagent stability,
+a fresh reagent Rack-Pack was placed on the analyzer and
+
+calibrated.
+Reference values were determined and the kit was removed from the analyzer
+
+and stored at 2 to 8°C for 56 days.
+On days 28 and 56 the kit was placed on the analyzer,
+
+[.text-center]
+calibrated and samples were tested again.
+Eight spiked samples plus a positive and
+
+negative control were tested in duplicate both for the
+reference point and days 28 and 56.
+
+[.text-center]
+Of the eight samples tested,
+three samples were prepared just below the cutoff for
+
+reactivity (COI ++<++ 1.0),
+three samples near the cutoff (COI = 1.0) and two samples were
+
+tested above the cutoff (COI ++>++ 1.0).
+Acceptance criteria for recovery were:
+
+* For reference COI ˂ 1.0 deviation ± 0.2 COI
+* For reference COI ++>++ 1.0 deviation ± 20% COI
+
+All samples tested met the acceptance criteria.
+Roche has claimed reagent stability up to
+
+day 56 after opening a reagent Rack-Pack when the pack is kept at 2 to 8°C.
+
+[.underline]##On-board Reagent Stability##
+
+The stability of Elecsys Syphilis reagent Rack-Pack left on the
+instrument was evaluated
+
+on days 0,
+1, 8,
+15, 22,
+and 30. Day 0 was used as the reference point to determine COI
+
+deviation.
+Eleven human serum samples plus two controls were evaluated on each day
+
+[.text-center]
+using the same reagents kept at 20 °C on-board the instrument.
+Calibration curves
+
+established for the previous time-point were used for days 8,
+15, 22,
+and 30.
+
+Acceptance criteria for recovery were:
+
+* For reference COI ˂ 1.0 deviation ± 0.2 COI
+* For reference COI ++>++ 1.0 deviation ± 20% COI
+
+All samples tested met the acceptance criteria.
+Roche has claimed 28 days in the package
+
+insert for on-board reagent stability.
+
+[.underline]##Shelf Life##
+
+The control reagent was measured after 7,
+9, 13,
+16, and 19 months storage at 2 to 8°C.
+
+Studies were performed with three lots of stored reagents and
+tested in duplicate for each
+
+[.text-center]
+lot. Percent recovery was calculated based on the target value of
+the Control Reagent.
+
+Acceptance criteria for recovery were:
+
+* For reference COI ˂ 1.0 deviation ± 0.2 COI
+* For reference COI ++>++ 1.0 deviation ± 20% COI
+
+The data demonstrated reagent stability for at least 18 months
+when stored at 2 to 8°C.
+
+Roche has indicated a 15 month shelf life for the control reagents.
+
+[.underline]##Calibrator Stability##
+
+[.text-center]
+Roche performed a calibration study using spiked human serum
+samples and fresh +
+reagent kits on a single analyzer calibrated with a single lot of reagents.
+Recovery (%
+
+COI) was determined on days 28 and 56 and compared to the
+results obtained on day 0.
+
+Eight human serum samples plus controls were tested in duplicate.
+Acceptance criteria
+
+for recovery were:
+
+* For reference COI ˂ 1.0 deviation ± 0.2 COI
+* For reference COI ++>++ 1.0 deviation ± 20% COI
+
+All samples met the acceptance criteria on days 28 and 56.
+Roche is claiming a Calibrator
+
+stability of 28 days in the package insert.
+
+[.underline]##On-Board Calibrator Stability##
+
+The stability of Elecsys Syphilis calibrator left on the
+instrument was evaluated on days 0
+
+and 8. Day 0 was used as the reference point to determine COI deviation.
+Eleven human
+
+[.text-center]
+serum samples plus two controls were evaluated in duplicate
+using the same reagents
+
+kept at 20 °C on-board the instrument.
+The calibration curve established on day 0 was
+
+used for the day 8 testing.
+
+Acceptance criteria for recovery were:
+
+* For reference COI ˂ 1.0 deviation ± 0.2 COI
+* For reference COI ++>++ 1.0 deviation ± 20% COI
+
+[.text-center]
+All samples tested met the acceptance criteria.
+Roche has claimed seven days in the
+
+package insert for on-board calibrator stability.
+
+[.underline]##Hook Effect##
+
+The sponsor conducted a study to demonstrate that the Elecsys
+Syphilis immunoassay
+
+does not produce false non-reactive results when testing
+samples with high levels of anti-
+
+TP antibody.
+The study utilized six samples with medium to high levels of TP-antibody
+
+[.text-center]
+which were diluted with negative (TP-Ab non-reactive) serum.
+Each of the diluted
+
+samples was tested with the Elecsys Syphilis assay.
+Total RFU counts were plotted for
+
+each sample as a function of dilution level.
+Acceptance criterion set by Roche described
+
+the data as acceptable if there were no samples which resulted
+in a COI less than 3 due to
+
+high antibody concentration.
+The COI of undiluted serum samples ranged from 276 to
+
+345.
+
+[.text-center]
+The acceptance criteria were met in all samples tested.
+Plots of each sample dilution +
+series supported the conclusion that there was no high dose hook effect.
+These data +
+demonstrate that the Elecsys Syphilis assay is not susceptible
+to interference from
+
+specimens with high levels of anti-syphilis TP.
+
+[.underline]##Carryover##
+
+Previous carryover studies performed on the same instrument
+demonstrated the absence
+
+of carry-over on the cobas e 411 analyzer for other Elecsys assays.
+In addition,
+cobas e
+
+411 analyzer utilizes disposable materials to reduce the
+probability of contamination due
+
+to carryover.
+
+[loweralpha]
+[start=4]
+. _Detection limit:_
++
+Not applicable.
+
+. _Analytical specificity:_
++
+[.underline]##Interference by Endogenous Substances##
+
+[.text-center]
+Interference by endogenous substances was evaluated by testing
+three anti-_T._
+
+_pallidum_ antibody concentrations (negative,
+near cut-off and positive).
+Negative
+
+sample pools were prepared with an expected COI value between 0
+and 1. Near cut-
+
+off sample pools were prepared such that the expected COI value
+was between 1.0
+
+and 2.0. Positive sample pools were prepared with an expected
+COI of greater than
+
+5.0. Each serum pool was spiked with the interferent at varying
+concentrations up to
+
+the maximum concentrations indicated in the table below.
+A total of 10 samples (ten
+
+10-fold dilutions) were tested for each serum pool for each
+potential interferent.
+
+Recovery was calculated for the COI of each sample as the
+percent of the expected
+
+result (sample with no interferent present).
+Acceptance criteria for recovery were:
+
+* For reference COI ˂ 1.0 deviation ± 0.2 COI
+* For reference COI ++>++ 1.0 deviation ± 15% COI
+
+[cols="^27,^24,^24,^24",width=91%,options=header]
+|===
+|Potential Interferent |Substance Measured up to |No Interference Seen up to |Label Claim
+
+|Intralipid (Lipemia) |2000 mg/dL |2000 mg/dL |2000 mg/dL
+
+|Biotin |70 ng/mL |70 ng/mL |60 ng/mL
+
+|Bilirubin |66 mg/dL |66 mg/dL |66 mg/dL
+
+|Hemoglobin |1000 mg/dL |1000 mg/dL |500 mg/dL
+
+|Rheumatoid Factor |1500 IU/mL |1500 IU/mL |1500 IU/mL
+
+|Human Serum Albumin |10 g/dL |10 g/dL |10 g/dL
+
+|Human IgG |7.0 g/dL |6.3 g/dL |32 g/L
+
+|Human IgM |1.0 g/dL |1.0 g/dL |10 g/L
+
+|Human IgA |7.0 g/dL |2.8 g/dL |2.8 g/dL
+|===
+
+[.underline]##Drug Interference##
+
+Potential interference due to the presence of common
+pharmaceutical compounds was
+
+tested in a drug interference study.
+Human serum samples were spiked with anti-TP
+
+antibodies at high negative (COI ++<++1.0) or at low positive
+levels (COI ++<++2.0).
+These
+
+serum samples were tested in the presence or absence of sixteen commonly used
+
+pharmaceuticals.
+Absolute COI (for high negative samples) and % COI (for low
+
+[.text-center]
+positive samples) were compared to the reference COI to
+determine whether
+
+interference occurred.
+A list of the drugs and concentrations tested are shown in the
+
+table below.
+No interference was observed at the levels tested.
+
+[cols="^46,^54",width=63%,options=header]
+|===
+|Drug Tested |Concentrations Tested
+
+h|Acetylcystein h|150 mg/L
+
+|Ampicillin-Na |1000 mg/L
+
+|Ascorbic Acid |300 mg/L
+
+|Cyclosporine |5 mg/L
+
+|Cefoxitin |2500 mg/L
+
+|Heparin |5000 U/L
+
+|Levodopa |20 mg/L
+
+|Methyldopa + 1.5 |20 mg/L
+
+|Metronidazole |200 mg/L
+
+|Phenylbutazone |400 mg/L
+
+|Doxycyclin |50 mg/L
+
+|Acetylsalicylic Acid |1000 mg/L
+
+|Rifampicin |60 mg/L
+
+|Acetaminophen |200 mg/L
+
+|Ibuprofen |500 mg/L
+
+|Theophylline |100 mg/L
+|===
+
+[.underline]##Cross-reactivity in Specimens with Medical
+Conditions not Related to Syphilis##
+
+Specimens from individuals diagnosed with other diseases were obtained from
+
+commercial vendors or were sourced from leftover clinical specimens.
+The presence
+
+of the given analyte (microorganism or antibody) was confirmed with an FDA-
+
+cleared assay.
+The specimens were tested by the Elecsys Syphilis assay.
+Positive
+
+samples were also tested by the BioRad Syphilis EIA II Total
+Antibody Assay.
+The
+
+results of the specificity study in samples from individuals
+with other diseases are
+
+shown below.
+
+[cols="^35,^32,^32",width=69%,options=header]
+|===
+|Potential Cross-reactant |Number Tested |Number of Positive Samples
+
+h|_Borrelia_ h|50 h|0
+
+h|EBV IgG h|21 h|1
+
+|Rubella IgG |17 |1
+
+|_E.coli_ antibodies |18 |1
+
+|Hepatitis A |25 |1
+
+|Hepatitis B |10 |2
+
+|Hepatitis C |13 |0
+
+|ANA^1^ |15 |1
+
+|RF^2^ |19 |0
+
+|HSV 1/2 |12 |1
+
+|CMV IgG |20 |0
+
+|HIV-1 |25 |1
+
+|_Toxoplasma_ IgG |21 |0
+
+|Total |266 |9
+|===
+
+^1^ Anti-nuclear antigen
+
+^2^ Rheumatoid factor
+
+The nine samples that were reactive with the Elecsys Syphilis
+assay were confirmed
+
+positive for anti-treponemal antibodies with the BioRad
+Syphilis EIA II Total Antibody
+
+Assay. The Elecsys Syphilis assay does not appear to cross-react with any of the
+
+analytes tested above.
+
+[loweralpha]
+[start=6]
+. _Assay cut-off:_
+
+In order to define the cut-off for the Elecsys Syphilis assay,
+native human serum samples
+
+were measured with a prototype lot of the Elecsys Syphilis
+assay and a preliminary cut-
+
+off was set.
+Next, the Elecsys syphilis results from patient samples were compared to the
+
+results from other commercially available assays.
+The results of the subsequent multi-
+
+center clinical studies conducted in the EU and the US provided
+final validation for the
+
+cut-off value.
+
+Result classification:
+
+Sample result ++<++ 1.0 COI sample is interpreted as “non-reactive”
+
+Sample result ≥ 1.0 COI sample is interpreted as “reactive”
+
+[start=2]
+. [.underline]##Comparison studies:##
+
+[loweralpha]
+.. _Method comparison with predicate device:_
++
+The results of the Elecsys Syphilis assay were compared to a
+composite comparator
++
+based on an algorithm of results obtained from three
+commercially available syphilis
+
+[.text-center]
+assays: (a) a treponemal chemiluminescent immunoassay (Predicate),
+a non-
+
+treponemal assay (Rapid Plasma Reagin ++[++RPR++]++),
+and a second treponemal assay
+
+(_Treponema Pallidum_ Particle Agglutination ++[++TP-PA++]++).
+Additional details of how the
+
+final comparator result was determined are provided below in
+the “Clinical Studies”
+
+section.
+
+[loweralpha]
+[start=2]
+. _Matrix comparison:_
+
+[.text-center]
+The effect of anticoagulants in the samples on the performance of the Elecsys
+
+Syphilis Immunoassay was determined by comparing values
+obtained from native
+
+samples spiked with anti-_T. pallidum_ antibodies (single
+donors) drawn into the
+
+following vacutainer tube types:
+
+* Serum (plastic)-Used as the reference
+* Serum separator tubes (SST)
+* CPDA
+* Dipotassium-EDTA plasma
+* Tripotassium-EDTA plasma
+* Lithium-Heparin plasma
+* Sodium-Citrate
+* Dipotassium-EDTA plasma preparation tube (PPT)
+
+A total of 57 serum/plasma pairs were tested for each
+anti-coagulant tube.
+The
+
+matrices were spiked with anti-_T. pallidum_ antibodies to
+produce samples ranging
+
+from below the COI cutoff (COI ++<++ 1.0) to high positive (COI ++>++ 10).
+The panel also
+
+included many samples near the cutoff (COI close to 1.0).
+Recovery of the analyte as
+
+[.text-center]
+measured by COI or % COI in the presence of different
+anticoagulants was
+
+determined.
+Acceptance criteria for recovery were:
+
+* For reference COI ˂ 1.0 deviation ± 0.2 COI
+* For reference COI ++>++ 1.0 deviation ± 20% COI
+
+[cols="^19,^19,^19,^21,^23",width=96%,options=header]
+|===
+|Matrix |Sample Size |Range |Maximum Deviation from Reference (%) |Maximum Absolute Deviation from Reference (COI)
+
+h|Serum h|57 h|0.130-62.8 h|N/A h|N/A
+
+h|SST h|57 h|0.130-60.9 h|16% h|0.030
+
+h|K2-EDTA plasma h|57 h|0.130-66 h|9% h|0.040
+
+h|K3-EDTA plasma h|57 h|0.130-66.3 h|12% h|0.050
+
+|Li-Heparin plasma |57 |0.120-51.9 |15% |0.070
+
+|CPDA |57 |0.130-55.3 |7% |0.120
+
+|Na-Citrate |57 |0.120-65.8 |5% |0.090
+
+|K2-EDTA (PPT) |57 |0.130-70 |12% |0.070
+|===
+
+The specifications were met for all anticoagulants.
+The resulting data support the
+
+package insert claim that serum,
+serum separation tubes,
+Li-Heparin plasma,
+K2-
+
+EDTA- and K3-EDTA-plasma,
+Na–citrate,
+CPDA plasma and K2-EDTA (PPT)
+
+[.text-center]
+specimens are acceptable for use with the Elecsys Syphilis Immunoassay.
+
+[start=3]
+. [.underline]##Clinical Studies:##
++
+A multicenter study was conducted from June 2014 to December
+2014 (5 sites) and from
++
+August 2015 to November 2015 (4 sites) to evaluate the ability
+of the Elecsys Syphilis
++
+assay to detect antibodies (IgG and IgM) directed against
+_Treponema pallidum_ (TP).
+A
++
+total of 2697 subjects were involved in the clinical study of
+which 37 did not meet the
++
+inclusion/exclusion criteria.
+The remaining 2660 specimens were tested in the Elecsys
++
+Syphilis Immunoassay clinical study.
+There were no samples excluded from the study
+
+[.text-center]
+after enrollment.
+The 2660 specimens consisted of 2282 specimens obtained through
+
+routine syphilis testing,
+169 pre-selected samples presumed to be positive for antibodies
+
+directed against TP based on previous laboratory testing
+(including 15 pregnant women
+
+known to be reactive for syphilis antibodies),
+and 209 specimens from apparently healthy
+
+individuals.
+An additional 40 specimens from pregnant females negative for _T. pallidum_
+
+antibodies and spiked with individual high antibody-positive
+specimens were also tested
+
+in a separate study.
+
+The 2660 specimens analyzed in the Elecsys Syphilis Immunoassay
+clinical study were
+
+collected at clinical sites in the following locations:
+
+* Miami, Florida: 6.84%
+* Spartanburg, North Carolina: 26.28%
+* Baltimore, Maryland: 21.95%
+* Minneapolis, Minnesota: 0.98%
+* Whittier, California: 29.14%
+* Miami Beach, Florida: 0.41%
+* Tamarac, Florida: 8.20%
+* Buenos Aires, Argentina: 5.64%
+* Nanikon, Switzerland: 0.56%
+
+[.text-center]
+The clinical performance of the Elecsys Syphilis assay was
+evaluated by calculating +
+positive percent agreement and negative percent agreement of
+the assay with the final +
+comparator result based on an algorithm of results from three
+commercially available
+
+syphilis assays:
+an FDA-cleared treponemal chemiluminescent immunoassay
+
+[.text-center]
+(“Predicate”),
+a non-treponemal assay (Rapid Plasma Reagin ++[++RPR++]++),
+and a second +
+treponemal assay (_Treponema Pallidum_ Particle Agglutination
+++[++TPPA++]++.
+Because the +
+clinical diagnosis of syphilis must be supported by two
+reactive laboratory tests,
+
+consisting of a treponemal assay and a non-treponemal assay,
+or at least two treponemal
+
+assays, employing an algorithm of three syphilis tests to determine the
+comparator result
+
+presents information closest to the serological “truth.”
+
+The final comparator result was determined using a two out of
+three rule (Predicate,
+RPR,
+
+and TPPA).
+The table below shows how the final comparator result was
+interpreted for
+
+the Elecsys Syphilis assay clinical study.
+
+[cols="^20,^21,^19,^39",width=81%,options=header]
+|===
+|Treponemal (Predicate) |Non-treponemal (RPR) |2^nd^ Treponemal (TPPA) |Final Comparator Result
+
+.3+h|Negative .3+h|Negative h|Positive h|Negative
+
+h|Negative h|Negative
+
+h|Inconclusive h|Negative
+
+.3+|Negative .3+|Positive |Positive |*Positive*
+
+|Negative |*Negative*
+
+|Inconclusive |*Negative*
+
+.3+|Positive .3+|Positive |Positive |*Positive*
+
+|Negative |*Positive*
+
+|Inconclusive |*Positive*
+
+.3+|Positive .3+|Negative |Positive |*Positive*
+
+|Negative |*Negative*
+
+|Inconclusive |*Negative*
+
+.3+|Indeterminate .3+|Negative |Positive |*Positive*
+
+|Negative |*Negative*
+
+|Inconclusive |*Indeterminate*
+
+.3+|Indeterminate .3+|Positive |Positive |*Positive*
+
+|Negative |*Negative*
+
+|Inconclusive |*Indeterminate*
+|===
+
+[.text-center]
+[.underline]##Clinical Performance in Prospectively Collected
+Specimens in the Intended Use##
+
+[.underline]##Population##
+
+The 2282 prospectively collected specimens in the intended use population,
+analyzed in
+
+[.text-center]
+the Elecsys Syphilis assay clinical study consisted of 1524
+specimens sent for routine
+
+syphilis testing (60% female,
+40% male, 18-79 years old),
+301 pregnant females (18–45
+
+years old),
+and 457 HIV positive individuals (40% female,
+60% male, 18–70 years old).
+
+Each of those specimens was analyzed with the Elecsys Syphilis
+assay and with the three
+
+reference assays.
+
+A summary of the serological test profile for all
+prospectively-collected specimens in the
+
+intended use population is presented in the following table.
+
+[cols="^15,^16,^18,^18,^16,^16",width=94%,options=header]
+|===
+|Predicate Result |RPR |TPPA |Final Comparator Result |Elecsys Syphilis <|Number of Subjects
+
+h|NR^1^ h|NR h|N/A^2^ h|Negative h|NR h|2023
+
+h|NR h|NR h|Inconclusive h|Negative h|NR h|1
+
+h|NR h|NR h|NR h|Negative h|NR h|1
+
+h|NR h|NR h|NR h|Negative h|Reactive h|1
+
+h|NR h|NR h|Reactive h|Negative h|Reactive h|4
+
+|NR |Reactive |NR |Negative |NR |4
+
+|Reactive |NR |Inconclusive |Negative |Reactive |2
+
+|Reactive |NR |NR |Negative |NR |9
+
+|Reactive |NR |NR |Negative |Reactive |9
+
+|Reactive |NR |Reactive |Positive |Reactive |166
+
+|Reactive |Reactive |N/A |Positive |Reactive |62
+|===
+
+^1^ NR = Non-reactive
+
+^2^ N/A = Test not performed
+
+The comparison between the Elecsys Syphilis assay result and
+the final comparator result
+
+for the prospectively-collected specimens in the intended use
+population is shown in the
+
+following table.
+
+[.text-center]
+*Percent Agreement in Prospective Specimens*
+
+[cols="^26,^27,^29,^17",width=98%,options=noheader]
+|===
+<| 2+h|Final Comparator Results <|
+
+h|Elecsys Syphilis h|Positive for Syphilis h|Negative for Syphilis h|Total
+
+|Reactive |228 |16 |244
+
+|Non reactive |0 |2038 |2038
+
+|Total |228 |2054 |2282
+|===
+
+Positive percent agreement for the Elecsys Syphilis assay in
+the prospective cohort was
+
+100% (228/228) with a 95% confidence interval of 98.4% to 100.0%.
+Negative percent
+
+agreement was 99.2% (2038/2054) with a 95% confidence interval
+of 98.7% to 99.6%.
+
+**Percent Agreement by Categ**[.underline]##*ory for
+Prospective*## *Specimens*
+
+[cols="^15,^10,^15,^15,^10,^16,^19",width=96%,options=header]
+|===
+|Cohort 2+|Positive Percent Ageement |PPA 95 % CI 2+|Negative Percent Agreement |NPA 95 % CI
+
+<| h|% h|Ratio <| h|% h|Ratio <|
+
+|Routine Syphilis |100 |66/66 |94.56 to 100.00 |99.8 |1455/1458 |99.40 to 99.96
+
+|HIV |100 |162/162 |97.75 to 100.00 |95.6 |282/295 |92.58 to 97.63
+
+|Pregnant |N/A |0/0 |N/A |100 |301/301 |98.78 to 100.00
+
+|Total |100 |228/228 |98.40 to 100.00 |99.2 |2038/2054 |98.74 to 99.55
+|===
+
+[.underline]##Clinical Performance in Retrospective Samples
+(Pre-selected)##
+
+Clinical performance in the pre-selected retrospective cohort
+was evaluated by testing a
+
+[.text-center]
+total of 169 specimens,
+including 15 pregnant positive women and 154 subjects +
+medically diagnosed with syphilis at different stages.
+The comparison between the
+
+Elecsys Syphilis results and the final comparator results is
+shown in the following table.
+
+[cols="^29,^27,^26,^17",width=84%,options=noheader]
+|===
+<| 2+h|Final Comparator Results <|
+
+h|Elecsys Syphilis h|Positive for Syphilis h|Negative for Syphilis h|Total
+
+|Reactive |155 |0 |155
+
+|Non-reactive |2 |12 |14
+
+|Total |157 |12 |169
+|===
+
+Positive percent agreement for the Elecsys Syphilis assay in
+the retrospective cohort was
+
+98.7% (155/157) with a 95% confidence interval of 95.5% to 99.85%.
+Negative percent
+
+[.text-center]
+agreement was 100.0% (12/12) with a 95% confidence interval of
+73.5% to 100.0%
+
+*Percent Agreement by Category for Retrospective Specimens*
+
+[cols="^20,^10,^14,^16,^10,^14,^16",width=100%,options=header]
+|===
+|Category 2+|Positive Percent Ageement |PPA 95 % CI 2+|Negative Percent Agreement |NPA 95 % CI
+
+<| h|% h|Ratio <| h|% h|Ratio <|
+
+|Pregnant (Retrospective) |100 |15/15 |78.20 to 100.00 |N/A |0/0 |N/A
+
+|Staged |98.6 |140/142 |95.00 to 99.83 |100 |12/12 |73.54 to 100.00
+
+|Overall (Retrospective) |98.7 |155/157 |95.47 to 99.85 |100 |12/12 |73.54 to 99.55
+|===
+
+[.underline]##Clinical Performance in Medically Diagnosed Individuals##
+
+Samples were collected from 154 individuals diagnosed with primary,
+secondary or latent
+
+syphilis. They included 10 females and 144 males.
+Results of the Elecsys Syphilis assay
+
+for this cohort are summarized below.
+
+*Reactivity of the Elecsys Syphilis Assay in Subjects Medically
+Diagnosed with*
+
+*Syphilis*
+
+[cols="^20,^22,^18,^20,^20",width=91%,options=header]
+|===
+3+|Medically Diagnosed Individuals 2+|Elecsys Syphilis Result
+
+h|Syphilis Stage h|Treatment Status h|N h|Reactive h|Nonreactive
+
+.2+h|Primary |Treated |29 |16 |13++*++
+
+|Untreated |25 |25 |0
+
+.2+h|Secondary |Treated |25 |24 |1
+
+|Untreated |25 |25 |0
+
+.2+h|Latent |Treated |25 |25 |0
+
+|Untreated |25 |25 |0
+|===
+
+[.text-center]
+++*++ 12 of these samples also tested negative for Syphilis
+with the composite testing algorithm
+
+[.underline]##Clinical Performance in Pregnant Females##
+
+[.text-center]
+A total of 316 pregnant female samples were tested in the study.
+Of these, 301 were +
+prospectively collected and 15 were retrospectively collected.
+The percent agreement +
+between the Elecsys Syphilis results and the final comparator
+results is shown below,
+
+stratified by pregnancy trimesters compared with the Composite
+Algorithm for pregnant
+
+women.
+
+[.text-center]
+*Percent Agreement in Pregnant Women*
+
+[cols="^19,^11,^12,^15,^13,^13,^16",width=95%,options=noheader]
+|===
+.2+h|Category 2+h|PPA .2+h|PPA 95% CI 2+h|NPA .2+h|NPA 95% CI
+
+h|% h|Ratio h|% h|Ratio
+
+h|Pregnant (Prospective) |N/A |0/0 |N/A |100 |301/301 |98.8-100.0
+
+h|1^st^ Trimester |N/A |0/0 |N/A |100 |100/100 |96.4-100.0
+
+h|2^nd^ Trimester |N/A |0/0 |N/A |100 |125/125 |97.1-100.0
+
+h|3^rd^ Trimester |N/A |0/0 |N/A |100 |76/76 |95.3-100.0
+
+h|Pregnant (Retrospective) |100 |15/15 |78.2–100.0 |N/A |0/0 |N/A
+
+h|1^st^ Trimester |100 |7/7 |59.0-100.0 |N/A |0/0 |N/A
+
+h|3^rd^ Trimester |100 |8/8 |63.1-100.0 |N/A |0/0 |N/A
+|===
+
+[.text-center]
+In addition,
+40 specimens from nonreactive pregnant females,
+spiked with samples
+
+known to be highly reactive for TP antibodies,
+were analyzed with the Elecsys Syphilis
+
+assay. All samples tested reactive.
+
+[.underline]##Clinical Performance in Apparently Healthy Individuals##
+
+[.text-center]
+Specimens were collected from 209 apparently healthy individuals.
+Of these, 80 were
+
+female and 129 male.
+The results of the Elecsys Syphilis assay for this group are shown
+
+below.
+
+[cols="^25,^30,^31,^14",width=74%,options=noheader]
+|===
+<| 3+h|Elecsys Syphilis Result
+
+<| h|++#++ Reactive h|++#++ Non-reactive <|
+
+h|Female |9 (11.3%) |71 (88.7%) |80
+
+h|Male |11 (8.5%) |118 (91.5%) |129
+
+h|Total |20 (9.6%) |189 (90.4%) |209
+|===
+
+[loweralpha]
+. _Clinical Sensitivity:_
+
+[.text-center]
+The clinical sensitivity of the assay was expressed as percent
+agreement of the
+
+Elecsys Syphilis assay results with the final comparator result,
+as explained above.
+
+[loweralpha]
+[start=2]
+. _Clinical specificity_*_:_*
++
+The clinical specificity of the assay was expressed as percent
+agreement of the
++
+Elecsys Syphilis assay results with the final comparator result,
+as explained above.
+
+. _Other clinical supportive data (when a. and b. are not applicable_)_:_
++
+There were no invalid results recorded by the Elecsys Syphilis
+Immunoassay during
++
+the clinical study.
+
+[start=4]
+. [.underline]##Clinical cut-off##[.underline]##*:*##
++
+Not applicable.
+
+. [.underline]##Expected values/Reference range:##
+
+== In this clinical study there were 2282 prospectively collected specimens for the intended
+
+== use population that were tested with the Elecsys Syphilis assay. There were 244 reactive
+
+== samples for a 10.7% prevalence of _T. pallidum_ antibodies in the study population. The
+
+== distribution of the Elecsys Syphilis reactive and non-reactive results is summarized below
+
+== by age and gender.
+
+[cols="^20,^19,^22,^22,^18",width=91%,options=noheader]
+|===
+<| <| 3+h|El[.underline]##ecsys Syphilis Results##
+
+h|Age Range (years) h|Gender h|Reactive h|Non-reactive h|Total
+
+|18-21 |Female |0 (0.00%) |247 (100%) |247
+
+<| |Male |6 (3.5%) |165 (96.5%) |171
+
+|22-29 |Female |0 (0.00%) |358 (100%) |358
+
+<| |Male |19 (10.7%) |159 (89.3%) |178
+
+|30-39 |Female |10 (3.7%) |261 (96.3%) |271
+
+<| |Male |13 (12.3%) |93 (87.7%) |106
+
+|40-49 |Female |29 (12.1%) |210 (87.9%) |239
+
+<| |Male |29 (20.0%) |116 (80.0%) |145
+
+|50-59 |Female |47 (20.8%) |179 (79.2%) |226
+
+<| |Male |55 (27.1%) |148 (72.9%) |203
+
+|60-69 |Female |11 (23.9%) |35 (76.1%) |46
+
+<| |Male |23 (29.5%) |55 (70.5%) |78
+
+|70-79 |Female |0 (0.00%) |5 (100%) |5
+
+<| |Male |2 (22.2%) |7 (77.8%) |9
+
+|Combined |Total |244 (10.7%) |2038 (89.3%) |2282
+|===
+
+== N. Instrument Name:
+
+cobas e 411 Analyzer
+
+== O. System Descriptions:
+
+The Elecsys Syphilis Immunoassay is performed on the cobas e
+411 analzyer using
+
+previously cleared software.
+The software version has been updated to include the Elecsys
+
+Syphilis test to the test menu.
+
+. [.underline]##Modes of Operation:##
++
+This is a fully automated immunoassay analyzer.
++
+Does the applicant’s device contain the ability to transmit
+data to a computer,
+webserver,
++
+or mobile device?
++
+Yes ++___X_____++ or No ++________++
+
+[.text-center]
+Does the applicant’s device transmit data to a computer,
+webserver,
+or mobile device
+
+using wireless transmission?
+
+Yes ++________++ or No ++___X_____++
+
+[start=2]
+. [.underline]##Software:##
++
+The latest Elecsys Syphilis Immunoassay is performed on the
+cobas e 411 analyzer using
++
+software version 02-04.
++
+FDA has reviewed applicant’s Hazard Analysis and software
+development processes for
++
+this line of product types:
++
+Yes ++_++[.underline]##++__X_____++## or No ++________++
+
+. [.underline]##Specimen Identification:##
++
+The specimens are identified by an internal barcode reader.
+
+. [.underline]##Specimen Sampling and Handling:##
+
+[.text-center]
+The specimen processing is automated.
+The operator only needs to place the primary
+
+sample tube in the instrument sample carrier (disk or rack systems).
+
+[start=5]
+. [.underline]##Calibration:##
++
+Assays do not need to be calibrated every time they are run;
+however, certain variables
++
+make recalibration necessary.
+Calibration must be performed when a new reagent lot is
++
+used, when documentation accompanying a new version of an existing
+assay states that
++
+calibration is required,
+and when the controls are out of range.
+
+. [.underline]##Quality Control:##
+
+[.text-center]
+Quality control is performed using the Elecss PreciControl
+Syphilis Cal1 and Syphilis
+
+Cal2. The positive control (inactivated) is reactive for anti-TP.
+Controls are not barcode
+
+labeled and need to be run like external controls.
+
+== P. Other Supportive Instrument Performance Characteristics Data Not Covered In The
+
+*“Performance Characteristics” Section above:*
+
+Not applicable.
+
+== Q. Proposed Labeling:
+
+The labeling is sufficient and it satisfies the requirements of
+21 CFR Part 809.10.
+
+== R. Conclusion:
+
+The submitted information in this premarket notification is
+complete and supports a
+
+substantial equivalence decision.

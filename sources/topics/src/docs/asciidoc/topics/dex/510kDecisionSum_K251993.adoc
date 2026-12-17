@@ -1,0 +1,1451 @@
+// dex-k251993
+// Topic: 510kDecisionSum_K251993
+// Type: reference
+// Status: review
+:topic-id: dex-k251993
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K251993, PCH, OOI, Panther Fusion, GI Expanded Bacterial Assay, Hologic, multiplex real-time PCR, Yersinia enterocolitica, Vibrio, STEC O157, Plesiomonas shigelloides, BioFire FilmArray, K160459, substantial equivalence
+:topic-summary: Whole-document DeX record of K251993: Hologic's Panther Fusion GI Expanded Bacterial Assay on the Panther Fusion System, a qualitative multiplex real-time PCR for Yersinia, Vibrio, STEC O157 and Plesiomonas in Cary-Blair stool, compared with the BioFire FilmArray GI Panel (K160459), with analytical and clinical performance and the substantial equivalence conclusion.
+:topic-notes: DeX record: whole document, verbatim as converted except the hand changes listed below, exempt from size bounds per IKE-DEX-INGEST. Classified by its first page: 510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION, DECISION SUMMARY, ASSAY AND INSTRUMENT, and section I.A 510(k) Number K251993, so this is a DeX record under topics/dex and not a regulatory memo. Source PDF SHA-256 fd94be3d4e6cf21caae950e3ba6f9439bacdf39968d4667665790b632d0e6b66 (file date December 15, 2026; 24 pages; not a scan, the text layer is real text; PDF created October 10, 2025 with Acrobat PDFMaker, document-properties title K251993). Applicant: Hologic Inc. The PDF asserts no copyright, trademark-ownership or license terms (K-Y and Conceptrol appear only as product names in Table 9, with no owner named) and no reuse terms are stated. The assay and the Panther Fusion System instrument are covered together. The PDF carries no URL; the URL is the source tracker's download address (http, kept as the tracker has it) and was not opened. No date, revision or template number is printed; the page furniture 'K251993 - Page N of 24' and the FDA letterhead address on page 1 are not in the topic. By decision (Fix it, after side-by-side pictures) six groups of hand changes were made after conversion; they are not reproducible by re-running the converter. (1) Section V.C Comparison with Predicate(s), PDF pages 6 to 8, converted lines 179-257: the converter scrambled the table (cells of the K160459 column interleaved with the K251993 column, words broken such as 'gastrointesti', 'nal microo', 'dete', 'ction', the predicate organism bullets placed outside the table); it was rebuilt as one 3-column table (Device & Predicate Device(s), K251993, K160459) from the page text layer, with the two section rows spanning the table, italics as the pages print them, the predicate organism list as bullets as printed, and the last paragraph of the predicate Intended Use cell ('A gastrointestinal microorganism multiplex nucleic acid-based assay also aids in the detection and identification of acute gastroenteritis in the context of outbreaks.') kept at the top of page 8 order after 'disease.'. (2) Table 6, pages 12 and 13: the converter put the 109 microorganisms in a 9-column table with misplaced spans; rebuilt as 4 columns (Microorganism, Test Concentration, twice) with the same words, the header row repeated at the top of page 13 not repeated. (3) Table 7, pages 14 and 15: rows merged by the converter (33845 with 43996, CCUG 47321 with 29306, and others) and a 15-column layout; rebuilt as 5 columns with the organism cell spanning its rows, STEC O157: H7 spanning the page break, the repeated header row not repeated. (4) Table 8, page 16: rebuilt as 8 columns with Analyte 1 name and 3xLOD spanning their groups, the percentages in bold as the page prints them. (5) Table 11, pages 20 and 21: rebuilt with Panel type and the NA cells spanning their 7 rows each, as the pages draw it. (6) Table 12, pages 21 and 22: the converter merged rows (Female Male, 6 to 11 years 12 to 17 years) and repeated a header in the middle; rebuilt as 5 columns with Sex and Age Group spanning their rows, the header repeated on page 22 not repeated. Also removed, as the standards require and not as content edits: the document title line, the :table-caption! attribute and the converter's comment lines. Left as converted by decision: the pictures Tables 1, 2, 4 and 5 (they have no text layer and are not ruled tables the converter's OCR step can read; the OCR step was run again and left them as pictures), the page-1 FDA letterhead picture, Tables 3, 9, 10 and 13 to 17 (checked against the page images), the numbering of the lettered and numbered lists, and the converter's DATA-CHECK flags: O157 (42 places), O139 and O17 are bacterial serogroup names printed with the letter O, so those LETTER-IN-NUMBER flags are false alarms (checked against the page images). Experimental converter fixes, checked on this file: 2 lines ending in ' +' (converted lines 17 and 18) and 1 [.text-center] block (line 16) are the real title block 510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION, DECISION SUMMARY, ASSAY AND INSTRUMENT, all legitimate (3 checked, 0 wrong); one [start=5] remains (line 807); it is correct, because the numbered list 1 to 4 of VII.A is interrupted by Table 9 and the PDF continues with items 5 to 10, but it is the very pattern the fix aimed to remove; the other numbered lists restart at 1 correctly under their headings. Wrongly merged or split text: the V.C table and Tables 6, 7, 8, 11 and 12 as above; no paragraph was split mid-sentence. check_fidelity.py crashed on this PDF (StatisticsError: no median for empty data in _column_major, from a PDF text run with no visible characters), so no fidelity report exists; instead the PDF text layer was compared with the final file word by word: every word is present except the page furniture and the table header rows that the PDF repeats at the top of continued pages. Eleven index terms, within the 5-15 range for DeX.
+:topic-related: gudid-15420045517509, ext-fda-k251993-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary, Assay and Instrument: K251993, Panther Fusion GI Expanded Bacterial Assay. Applicant: Hologic Inc. Document K251993, 24 PDF pages. Accessed December 15, 2026. http://www.accessdata.fda.gov/cdrh_docs/reviews/K251993.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k251993]]
+= 510kDecisionSum_K251993
+
+indexterm:[510(k) number, K251993]
+indexterm:[Panther Fusion GI Expanded Bacterial Assay]
+indexterm:[FDA product codes PCH and OOI]
+indexterm:[Class II device]
+indexterm:[predicate device, BioFire FilmArray Gastrointestinal (GI) Panel]
+indexterm:[predicate 510(k) number, K160459]
+indexterm:[multiplex real-time PCR]
+indexterm:[Cary-Blair preserved stool specimens]
+indexterm:[limit of detection]
+indexterm:[clinical performance, positive and negative percent agreement]
+indexterm:[Panther Fusion System]
+
+image::dex/k251993/k251993-510k-decision-summary-image-01.jpg["Picture on page 1",width=255]
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY* +
+ASSAY AND INSTRUMENT
+
+== I Background Information:
+
+=== A 510(k) Number
+
+K251993
+
+=== B Applicant
+
+Hologic Inc.
+
+=== C Proprietary and Established Names
+
+Panther Fusion GI Expanded Bacterial Assay
+
+=== D Regulatory Information
+
+[cols="^25,^25,^25,^25",width=100%,options=noheader]
+|===
+|*Product Code(s)* |*Classification* |*Regulation Section* |*Panel*
+
+|PCH |Class II |21 CFR 866.3990 - Gastrointestinal Microorganism Multiplex Nucleic Acid-Based Assay |MI - Microbiology
+
+|OOI |Class II |21 CFR 862.2570 - Instrumentation for clinical multiplex test systems |CH - Clinical Chemistry
+|===
+
+== II Submission/Device Overview:
+
+=== A Purpose for Submission:
+
+To obtain substantial equivalence determination for the Panther
+Fusion Expanded GI Bacterial Assay on the Panther Fusion System
+using preserved Cary-Blair stool specimens.
+
+=== B Measurand:
+
+Target DNA sequences with the Panther Fusion GI Expanded
+Bacteria Panel:
+
+* _Yersinia enterocolitica_,
+* _Vibrio_ (_V. parahaemolyticus_, _V. vulnificus_, _V. cholerae_),
+* _Escherichia coli_ O157, and
+* _Plesiomonas shigelloides_
+
+=== C Type of Test:
+
+The Panther Fusion GI Expanded Bacterial Assay is a qualitative
+multiplex real time polymerase chain reaction (PCR) assay for
+the amplification and detection of DNA from _Yersinia
+enterocolitica_,
+_Vibrio_ (_V. parahaemolyticus_,
+_V. vulnificus_,
+_V. cholerae_),
+_Escherichia coli_ O157,
+and _Plesiomonas shigelloides._
+
+== III Intended Use/Indications for Use:
+
+=== A Intended Use(s):
+
+See Indications for Use below.
+
+=== B Indication(s) for Use:
+
+The Panther Fusion GI Expanded Bacterial Assay is a multiplex
+real-time PCR in vitro diagnostic test for the rapid and
+qualitative detection and differentiation of _Yersinia
+enterocolitica_,
+_Vibrio_ (_V. parahaemolyticus_,
+_V. vulnificus_,
+_V. cholerae_),
+_Escherichia coli_ O157,
+and _Plesiomonas shigelloides_.
+Nucleic acids are isolated and purified from Cary-Blair
+preserved stool specimens collected from individuals exhibiting
+signs and symptoms of gastroenteritis.
+
+This assay is intended to aid in the differential diagnosis of
+_Yersinia enterocolitica_,
+_Vibrio_ (_V. parahaemolyticus_,
+_V. vulnificus_,
+_V. cholerae_),
+_Escherichia coli_ O157,
+and _Plesiomonas shigelloides_ infections.
+The results of this assay should be used in conjunction with
+clinical presentation,
+laboratory findings,
+and epidemiological information and should not be used as the
+sole basis for diagnosis,
+treatment,
+or other patient management decisions.
+Positive results do not rule out coinfection with other
+organisms that are not detected by this test and may not be the
+sole or definitive cause of patient illness.
+Negative results in the setting of clinical illness compatible
+with gastroenteritis may be due to infection by pathogens that
+are not detected by this test,
+or non-infectious causes such as ulcerative colitis,
+irritable bowel syndrome,
+or Crohn’s disease.
+This assay is designed for use on the Panther Fusion System.
+
+=== C Special Conditions for Use Statement(s):
+
+Rx - For Prescription Use Only
+
+=== D Special Instrument Requirements:
+
+Panther Fusion System
+
+== IV Device/System Characteristics:
+
+=== A Device Description:
+
+The Panther Fusion GI Expanded Bacterial Assay is a multiplex
+real-time PCR _in vitro_ diagnostic test for the rapid and
+qualitative detection and differentiation of _Yersinia
+enterocolitica_,
+_Vibrio_ (_V. parahaemolyticus_,
+_V. vulnificus_,
+_V. cholerae_),
+_Escherichia coli_ O157,
+and _Plesiomonas shigelloides_.
+Nucleic acids are isolated and purified from Cary-Blair
+preserved stool specimens collected from individuals exhibiting
+signs and symptoms of gastroenteritis.
+
+The Panther Fusion System fully automates specimen processing,
+including sample lysis,
+nucleic acid capture,
+amplification,
+and detection for the Panther Fusion GI Expanded Bacterial Assay.
+Nucleic acid capture and elution takes place in a single tube
+on the Panther Fusion System.
+The eluate is transferred to the Panther Fusion System reaction
+tube containing the assay reagents.
+Multiplex real-time PCR is then performed for the eluted
+nucleic acid on the Panther Fusion System.
+
+=== B Principle of Operation:
+
+*_Sample Collection and Transfer_*
+
+Prior to processing and testing on the Panther Fusion System,
+Cary-Blair preserved stool (CBS) sample is transferred into an
+Aptima Multitest tube containing 2.9 mL of specimen transport
+media (STM) by using Aptima multi-test specimen collection kit swab.
+The amount of CBS transferred by a swab is approximately 150μL,
+equating to a 1:20 dilution of the CBS sample.
+The sample transport tube is placed on the Panther Fusion and
+360μL of the sample is transferred into a multi-tube unit (MTU)
+to undergo lysis and target capture.
+
+*_Lysis, Nucleic Acid Capture and Elution_*
+
+Specimen transport media (STM) lyses the cells,
+releases target nucleic acid and protects them from degradation
+during storage.
+Additionally,
+specimens are subjected to further lysis with Panther Fusion
+Enhancer Reagent-B (FER-B).
+The Internal Control (IC) is added to each test specimen and
+controls via the working Panther Fusion Capture Reagent (wFCR).
+The IC in the reagent monitors specimen processing,
+amplification and detection.
+Capture oligonucleotides hybridize to nucleic acid in the test specimen.
+Hybridized nucleic acid is then separated from the specimen in
+a magnetic field.
+Wash steps remove extraneous components from the reaction tube.
+The elution step elutes purified nucleic acid.
+During the nucleic acid capture and elution step,
+total nucleic acid is isolated from specimens.
+
+*_Elution Transfer and Multiplex PCR_*
+
+During the elution transfer step,
+eluted nucleic acid is transferred to a Panther Fusion reaction
+tube already containing oil and reconstituted master mix.
+Target amplification occurs by PCR.
+Target specific forward and reverse primers and probes then
+amplify targets while simultaneously detecting and
+discriminating multiple target types via multiplex PCR.
+The Panther Fusion system compares the fluorescence signal to a
+predetermined cut-off to produce a qualitative result for the
+presence or absence of the analyte.
+The analytes and the channel used for their detection on the
+Panther Fusion system are summarized in the table below.
+
+[[table-1]]
+.Table 1. Summary of analytes detected by the Panther Fusion GI Expanded Bacterial Assay and channels for their detection on the Panther Fusion system
+image::dex/k251993/k251993-510k-decision-summary-image-02.png["Picture on page 3",width=624]
+
+*_Kit Components_*
+
+The reagents required to perform the Panther Fusion GI Expanded
+Bacterial Assay are packaged and sold separately.
+There are seven boxes containing nine reagents which are
+required for sample processing.
+
+* *Box 1*: _Panther Fusion GI Expanded Bacterial Assay Cartridges – 96 Tests_ (P/N PRD-07121). Contains eight Panther Fusion GI Expanded Bacterial Assay Cartridges - individually pouched in foil containing one desiccant (12 tests per cartridge). Storage at 2° – 8°C. Each well contains lyophilized, unit dose, assay specific, master mix required for PCR reaction.
+* *Box 2*: _Panther Fusion Extraction Reagent-B – 960 Tests_ (P/N PRD-06232). Contains:
++
+~o~ Four Panther Fusion Capture Reagent-B bottles (240 tests per bottle).
+Storage at 15° – 30°C. buffered salt solution containing solid
+phase (magnetic particles) and non-infectious nucleic acids.
++
+~o~ Four Panther Fusion Enhancer Reagent-B bottles (240 tests per bottle).
+Storage at 15° – 30°C.
+To enhance the disruption of bacterial particles and
+denaturation of nucleic acids that may be present in sample.
+
+* *Box 3*: _Panther Fusion Internal Control-B - 960 Tests_ (P/N PRD-06234). Contains four Panther Fusion Internal Control-B bottles. Storage at 2° – 8°C. Added to each reaction to determine validity of each individual reaction.
+* *Box 4*: _Panther Fusion Reconstitution Buffer I– 1920 Tests_ – (P/N PRD-04333). Storage at 15° – 30°C.
+* *Box 5*: _Panther Fusion Elution Buffer – 2400 Tests_ – (P/N PRD-04334). Storage at 15° – 30°C.
+* *Box 6*: Panther Fusion Oil – 1920 Tests – (P/N PRD-04335). Storage at Storage at 15° – 30°C.
+* *Box 7*: _Panther Fusion GI Expanded Bacterial Assay Controls – 5 Tests_ (P/N PRD-07122). Storage at 2° – 8°C. Contains:
++
+~o~ Five Panther Fusion GI Expanded Bacterial Positive Control
+tubes (single use).
+To validate the accuracy of the calibration curve
++
+~o~ Five Panther Fusion GI Expanded Bacterial Negative Control
+tubes (single use).
+Controls for any potential contaminations of reagents or environment.
+
+The Panther Fusion GI Expanded Bacterial Assay requires one
+ancillary kit and one specimen collection kit,
+neither of which are provided with the assay and can be
+acquired separately:
+
+. Aptima Assay Fluids Kit (303014)
+. Aptima Multitest Swab Specimen Collection Kit (PRD-03546)
+
+Additionally,
+the Panther Fusion Reconstitution Buffer I,
+Elution Buffer,
+and Oil Reagents are universally used for all Panther Fusion system assays.
+The Elution Buffer and Oil Reagents may also be bundled and
+ordered under the Panther Fusion Universal Fluids Kit.
+
+=== C Instrument Description Information:
+
+. [.underline]##Instrument Name:##
++
+Panther Fusion
+
+. [.underline]##Specimen Identification:##
++
+A barcode reader reads the barcodes assigned to the specimens.
+
+. [.underline]##Specimen Sampling and Handling:##
++
+Stool specimens are collected from patients using commercially
+available collection kits and transferred into Cary-Blair media.
+The stool is diluted approximately 1:3 in Cary-Blair media
+following the instructions given by the Cary Blair manufactures.
+The Cary-Blair preserved stool (CBS) sample is then transferred
+into an Aptima Multitest tube containing 2.9 mL of specimen
+transport media (STM) by using Aptima multi-test specimen
+collection kit swab into the CBS.
+The amount of CBS transferred by a swab is approximately 150μL,
+equating to a 1:20 dilution of the CBS sample.
+The sample transport tube is placed on the Panther Fusion and
+360 μL of the sample is transferred into a multi-tube unit
+(MTU) to undergo lysis and target capture.
+
+. [.underline]##Calibration:##
++
+The instrument is calibrated by the manufacturer on-site as
+part of the installation procedure.
+
+. [.underline]##Quality Control:##
++
+To generate valid results,
+the Panther Fusion GI Expanded Bacterial Assay uses internal
+and external controls:
+
+* _Internal control_ (IC) is added to each test specimen and controls via the working Panther Fusion Capture Reagent (wFCR). The IC in the reagent monitors specimen processing, amplification and detection.
+* _Assay Controls_: Two types of controls are provided by Hologic to the user: one negative control; and one positive control that contains inactivated _Yersinia enterocolotica_ cells and plasmids for other targets. One replicate of the negative assay control and one replicate of positive assay control must be tested each time a new lot of assay cartridges is loaded on the system or when the current set of valid controls for an active cartridge lot have expired.
++
+The Panther system is configured to require assay controls run
+at an administrator-specified interval of up to 30 days.
+During processing,
+the internal control acceptance criteria is automatically
+verified by the Panther Fusion system software.
+Detection of the internal control is not required for samples
+that are positive for _Yersinia enterocolitica_,
+_Vibrio_ species,
+_Escherichia coli_ O157,
+and _Plesiomonas shigelloides_.
+The internal control must be detected in all samples that are
+negative for all intended analytes.
+Samples that fail to meet that criteria will be reported as Invalid.
+Each sample with an Invalid result must be retested.
+Both types of controls must generate results within predefined
+specifications to be valid.
+
+== V Substantial Equivalence Information:
+
+=== A Predicate Device Name(s):
+
+FilmArray Gastrointestinal Panel (GI) for use with FilmArray Torch
+
+=== B Predicate 510(k) Number(s):
+
+K160459
+
+=== [.underline]##C Comparison with Predicate(s):##
+
+[cols="<20,<40,<40",width=100%,options=noheader]
+|===
+|*Device & Predicate Device(s):* |[.underline]#K251993# |[.underline]#K160459#
+
+|Device Trade Name |Hologic Panther Fusion GI Expanded Bacterial Assay |BioFire FilmArray Gastrointestinal (GI) Panel
+
+3+h|General Device Characteristic Similarities
+
+|Intended Use/Indications For Use
+a|
+The Panther Fusion GI Expanded Bacterial Assay is a multiplex real-time PCR _in vitro_ diagnostic test for the rapid and qualitative detection and differentiation of _Yersinia enterocolitica_, _Vibrio_ (_V. parahaemolyticus_, _V. vulnificus_, _V. cholerae_), _Escherichia coli_ O157, and _Plesiomonas shigelloides_. Nucleic acids are isolated and purified from Cary-Blair preserved stool specimens collected from individuals exhibiting signs and symptoms of gastroenteritis.
+
+This assay is intended to aid in the differential diagnosis of _Yersinia enterocolitica_, _Vibrio_ (_V. parahaemolyticus_, _V. vulnificus_, _V. cholerae_), _Escherichia coli_ O157, and _Plesiomonas shigelloides_ infections. The results of this assay should be used in conjunction with clinical presentation, laboratory findings, and epidemiological information and should not be used as the sole basis for diagnosis, treatment, or other patient management decisions. Positive results do not rule out coinfection with other organisms that are not detected by this test and may not be the sole or definitive cause of patient illness. Negative results in the setting of clinical illness compatible with gastroenteritis may be due to infection by pathogens that are not detected by this test, or non-infectious causes such as ulcerative colitis, irritable bowel syndrome, or Crohn's disease. This assay is designed for use on the Panther Fusion System
+
+a|
+The FilmArray Gastrointestinal (GI) Panel is a qualitative multiplexed nucleic acid-based _in vitro_ diagnostic test intended for use with FilmArray systems. The FilmArray GI Panel is capable of the simultaneous detection and identification of nucleic acids from multiple bacteria, viruses, and parasites directly from stool samples in Cary Blair transport media obtained from individuals with signs and/or symptoms of gastrointestinal infection. The following bacteria (including several diarrheagenic _E. coli/Shigella_ pathotypes), parasites, and viruses are identified using the FilmArray GI Panel:
+
+* _Campylobacter_ (_C. jejuni/C. coli/C. upsaliensis_)
+* _Clostridium difficile_ (_C. difficile_) toxin A/B
+* _Plesiomonas shigelloides_
+* _Salmonella_
+* _Vibrio_ (_V. parahaemolyticus/V. vulnificus/V. cholerae_) including specific identification of _Vibrio cholerae_
+* _Yersinia enterocolitica_
+* Enteroaggregative _Escherichia coli_ (EAEC)
+* Enteropathogenic _Escherichia coli_ (EPEC)
+* Enterotoxigenic _Escherichia coli_ (ETEC) _lt/st_
+* Shiga-like toxin-producing _Escherichia coli_ (STEC) _stx1/stx2_ (including specific identification of the _E. coli_ O157 serogroup within STEC)
+* _Shigella/_Enteroinvasive _Escherichia coli_ (EIEC)
+* _Cryptosporidium_
+* _Cyclospora cayetanensis_
+* _Entamoeba histolytica_
+* _Giardia lamblia_ (also known as _G. intestinalis_ and _G. duodenalis_)
+* Adenovirus F 40/41
+* Astrovirus
+* Norovirus GI/GII
+* Rotavirus A
+* Sapovirus (Genogroups I, II, IV, and V)
+
+The FilmArray GI Panel is indicated as an aid in the diagnosis of specific agents of gastrointestinal illness and results are meant to be used in conjunction with other clinical, laboratory, and epidemiological data. Positive results do not rule out co-infection with organisms not included in the FilmArray GI Panel. The agent detected may not be the definite cause of the disease. Concomitant culture is necessary for organism recovery and further typing of bacterial agents.
+
+This device is not intended to monitor or guide treatment for _C. difficile_ infection.
+
+Due to the small number of positive specimens collected for certain organisms during the prospective clinical study, performance characteristics for _E. coli_ O157, _Plesiomonas shigelloides_, _Yersinia enterocolitica,_ Astrovirus, and Rotavirus A were established primarily with retrospective clinical specimens.
+
+Performance characteristics for _Entamoeba histolytica,_ and _Vibrio (V. parahaemolyticus, V. vulnificus,_ and _Vibrio cholerae)_ were established primarily using contrived clinical specimens.
+
+Negative FilmArray GI Panel results in the setting of clinical illness compatible with gastroenteritis may be due to infection by pathogens that are not detected by this test or noninfectious causes such as ulcerative colitis, irritable bowel syndrome, or Crohn’s disease.
+
+A gastrointestinal microorganism multiplex nucleic acid-based assay also aids in the detection and identification of acute gastroenteritis in the context of outbreaks.
+
+|Technology |Fully automated nucleic acid amplification, detection and result interpretation (multiplex PCR) |Same
+
+|Specimen type |Human stool in Cary Blair transport medium |Same
+
+|Sample preparation |Automated sample processing |Same
+
+3+h|General Device Characteristic Differences
+
+|Analyte |DNA |DNA/RNA
+
+|Organisms detected |_Yersinia enterocolitica_, _Vibrio_ (_V. parahaemolyticus_, _V. vulnificus_, _V. cholerae_), _Escherichia coli_ O157, and _Plesiomonas shigelloides_ |_Campylobacter_ (_C. jejuni/C. coli/C. upsaliensis_), _Clostridium difficile_ (_C. difficile_) toxin A/B, _Plesiomonas shigelloides_, _Salmonella_, _Vibrio_ (_V. parahaemolyticus/V. vulnificus/V. cholerae_) including specific identification of _Vibrio cholerae_, _Yersinia enterocolitica_, Enteroaggregative _Escherichia coli_ (EAEC), Enteropathogenic _Escherichia coli_ (EPEC), Enterotoxigenic _Escherichia coli_ (ETEC) _lt/st_, Shiga-like toxin-producing _Escherichia coli_ (STEC) _stx1/stx2_ (including specific identification of the _E. coli_ O157 serogroup within STEC), _Shigella/_ Enteroinvasive _Escherichia coli_ (EIEC), _Cryptosporidium, Cyclospora cayetanensis, Entamoeba histolytica, Giardia lamblia_ (also known as _G. intestinalis_ and _G. duodenalis_)_,_ Adenovirus F 40/41_,_ Astrovirus_,_ Norovirus GI/GII_,_ Rotavirus A_,_ Sapovirus (Genogroups I, II, IV, and V)
+
+|Amplification mode |Real Time PCR |Nested multiple PCR
+
+|Detection Mode |Fluorogenic target-specific hybridization |Fluorogenic double stranded DNA binding dye
+
+|Instrumentation |Panther Fusion System |BioFire Film Array Systems
+
+|Time to Results |Approximately 2.4 hours |Approximately 1 hour
+
+|Controls |Internal control in each sample. External control processed at periodic interval |Two controls are included in each reagent pouch to control for sample processing and both stages of PCR and melt analysis.
+
+|===
+
+== VI Standards/Guidance Documents Referenced:
+
+_Special Controls and Guidance Documents:_
+
+* Class II Special Controls Guideline: Gastrointestinal Microorganism Multiplex Nucleic Acid-Based Assays for Detection and Identification of Microorganisms and Toxin Genes from Human Stool Specimens (November 2015)
+* The 510(k) Program: Evaluating Substantial Equivalence in Premarket Notifications ++[++510(k)++]++, Guidance for Industry and Food and Drug Administration Staff, July 2014
+
+_Standards_
+
+* CLSI EP07 3^rd^ Edition. Interference Testing in Clinical Chemistry.
+* CLSI EP05-A3 Evaluation of Precision of Quantitative Measurement Procedures; Approved Guideline - Third Edition.
+* CLSI EP12 3^rd^ Edition. Evaluation of Qualitative Binary Output Examination Performance.
+* CLSI EP17-A2. Evaluation of Detection Capability for Clinical Laboratory Measurement Procedures; Approved Guideline - Second Edition.
+* CLSI EP24-A2. Assessment of the Diagnostic Accuracy of Laboratory Tests Using Receiver Operating Characteristic Curves; Approved Guideline - Second Edition. (Replaces GP10-A)
+* CLSI EP25. Evaluation of Stability of in vitro Medical Laboratory Test Reagents. 2^nd^ Edition.
+* CLSI MM03 3^rd^ Edition. Molecular Diagnostic Methods for Infectious Diseases; Approved Guideline. 2^nd^ Edition. (Replaces MM03-A2).
+* CLSI EP37. Supplemental Tables for Interference Testing in Clinical Chemistry. 1^st^ Edition.
+* ISO 15223-1 Medical devices - Symbols to be used with information to be supplied by the manufacturer - Part 1: General requirements. Fourth Edition 2021-07.
+
+== VII Performance Characteristics (if/when applicable):
+
+=== A Analytical Performance:
+
+. [.underline]##Precision:## Within-laboratory precision for the Panther Fusion GI Expanded Bacterial Assay was evaluated at one internal site, using three lots of reagents on three instruments by three operators, and each operator performed two runs per day. Testing was conducted over nine days extended over 22 calendar days. Each sample was tested with three replicates in each run, for a total of 162 replicates per sample. The study included a panel of five samples: (1) negative sample, (2) low positive sample with _Yersinia enterocolitica_ at 1.5x LoD, (3) moderate positive sample with _Yersinia enterocolitica_ at 3xLoD, (4) low positive sample with _Vibrio_, STEC O157, and _Plesiomonas shigelloides_ at 1.5xLoD, and (5) moderate positive sample with _Vibrio_, STEC O157, and _Plesiomonas shigelloides_ at 3xLoD. All panel samples were generated in Cary-Blair Stool (CBS) matrix. All five samples were in 100% agreement with the expected results. Within-laboratory precision study results are summarized in table 2 below.
++
+[[table-2]]
+.Table 2. Precision Study Results.
+image::dex/k251993/k251993-510k-decision-summary-image-03.png["Picture on page 10",width=624]
+
+. [.underline]##Reproducibility:## Reproducibility for the Panther Fusion GI Expanded Bacterial Assay was evaluated at three U.S. clinical testing sites. Testing was performed using one Panther Fusion System at each site and the Panther Fusion GI expanded Bacterial Assay Controls. The study included the same sample panel tested during the within-laboratory precision. Testing was conducted by two operators per site over at least five days using one reagent lot. Each operator tested each panel member in replicates of three in each run for a total of 90 replicates per panel member. All sample panels showed 100% agreement with the expected results. Study results are summarized in tables below.
++
+[[table-3]]
+.Table 3. Reproducibility Study: Overall Agreement
+[cols="<,<,<,<,<",options=noheader]
+|===
+|*Target* |**Concentration**^1^ |*Expected Result* |*Agreed/N* |**Agreement (%) 95% CI**^2^
+
+|_Yersinia_ |Negative |Negative |89/89 |100 (95.9-100)
+
+| |Low Positive |Positive |90/90 |100 (95.9-100)
+
+| |Mod Positive^3^ |Positive |90/90 |100 (95.9-100)
+
+|_Vibrio_ |Negative |Negative |89/89 |100 (95.9-100)
+
+| |Low Positive |Positive |90/90 |100 (95.9-100)
+
+| |Mod Positive |Positive |90/90 |100 (95.9-100)
+
+|O157 |Negative |Negative |89/89 |100 (95.9-100)
+
+| |Low Positive |Positive |90/90 |100 (95.9-100)
+
+| |Mod Positive |Positive |90/90 |100 (95.9-100)
+
+|_Plesiomonas_ |Negative |Negative |89/89 |100 (95.9-100)
+
+| |Low Positive |Positive |90/90 |100 (95.9-100)
+
+| |Mod Positive |Positive |90/90 |100 (95.9-100)
+|===
++
+Mod = moderate.
++
+^1^The concentration category of ‘negative’ only includes
+results from the negative panel member (i.e.,
+matrix only).
++
+^2^Score CI.
++
+^3^There was one positive _Vibrio_ result on the _Yersinia_
+moderate positive panel.
++
+[[table-4]]
+.Table 4. Reproducibility Study: Signal Variability of the Panther Fusion GI Expanded Bacterial Assay.
+image::dex/k251993/k251993-510k-decision-summary-image-04.png["Picture on page 11",width=588]
++
+[[table-5]]
+.Table 5. Reproducibility Study: Signal variability of the Panther Fusion GI Expanded Bacterial Assay Positive Control.
+image::dex/k251993/k251993-510k-decision-summary-image-05.png["Picture on page 11",width=624]
+
+. [.underline]##Linearity:##
++
+Not applicable.
+
+. [.underline]##Analytical Specificity/Interference:##
++
+[.underline]##_Cross-reactivity_##
++
+Cross-reactivity and microbial interference for the Panther
+Fusion GI Expanded Bacterial Assay were evaluated in the
+presence of non-targeted microorganisms that are either
+phylogenetically related to the assay analytes or potentially
+found in clinical specimens.
+Panels, consisting of 109 bacteria,
+viruses, parasites,
+and yeast (listed in Table 6),
+were tested in negative CBS matrix in the absence and in the
+presence of GI Expanded Bacterial Assay analytes at 3x LoD.
+Except where noted,
+bacteria, yeast,
+and parasites were evaluated at 10^6^ CFU/mL or 10^6^ rRNA
+copies/mL or 10^6^ cells/mL;
+viruses were evaluated at 10^5^ TCID50/mL.
+If cross-reactivity or interference was observed in the initial testing,
+then the organism was tested at lower concentrations until the
+expected result was observed.
+No cross-reactivity or microbial interference was observed with
+any of the organisms tested on the Panther Fusion GI Expanded
+Bacterial Assay at the indicated concentrations.
+
+[[table-6]]
+.Table 6. Microorganisms tested for Cross-Reactivity and Microbial Interference
+[cols="<30,<20,<30,<20",width=100%,options=header]
+|===
+|*Microorganism* |*Test Concentration* |*Microorganism* |*Test Concentration*
+
+|_Arcobacter cryaerophilus_ |10^6^ CFU/mL |_Entercoccus faecalis_ |10^6^ CFU/mL
+
+|_Neisseria gonorrhoeae_ |10^6^ CFU/mL |_Enterobacter aerogenes_ |10^6^ CFU/mL
+
+|_Streptococcus pyogenes_ |10^6^ CFU/mL |_Enterobacter cloacae_ |10^6^ CFU/mL
+
+|_Trabulsiella guamensis_ |10^6^ CFU/mL |_Escherichia fergusonii_ |10^6^ CFU/mL
+
+|_Faecalibacterium prausnitzii_ |10^6^ rRNA copies /mL |_Escherichia hermanii_ |10^6^ CFU/mL
+
+|_Escherichia coli (non-shigatoxigenic)_ |10^6^ CFU/mL |_Escherichia vulneris_ |10^6^ CFU/mL
+
+|_Giardia lamblia BG-A_^a^ |10^6^ copies/mL |_Gardnerella vaginalis_ |10^6^ CFU/mL
+
+|_Cyclospora_^a^ |10^6^ copies/mL |_Helicobacter pylori_ |10^6^ CFU/mL
+
+|_Cryptosporidium_^a^ |10^6^ copies/mL |_Klebsiella oxytoca_ |10^6^ CFU/mL
+
+|_Norovirus (Noro GII)_^a^ |10^6^ copies/mL |_Klebsiella ozaenae_ |10^6^ CFU/mL
+
+|_Astrovirus_^a^ |10^6^ copies/mL |_Klebsiella pneumoniae_ |10^6^ CFU/mL
+
+|_Sapovirus (GII)_^a^ |10^5^ copies/mL |_Lactobacillus acidophilus_ |10^6^ CFU/mL
+
+|_Enterovirus (Ent V)_^a^ |10^5^ copies/mL |_Lactobacillus crispatus_ |10^6^ CFU/mL
+
+|_Rhinovirusa_ |10^5^ copies/mL |_Lactococcus lactis_ |10^6^ CFU/mL
+
+|_Coronavirus 229E_ |10^5^ TCID50/mL |_Listeria grayi_ |10^6^ CFU/mL
+
+|_Coxsakeivirus Type B4_ |10^5^ TCID50/mL |_Listeria monocytogenes_ |10^6^ CFU/mL
+
+|_Adenovirus Type 7A_ |10^5^ TCID50/mL |_Morganella morganii_ |10^6^ CFU/mL
+
+|_Rotavirusa_ |10^5^ copies/mL |_Peptostreptococcus anaerobius_ |10^6^ CFU/mL
+
+|_Anaerococcus tetradius_ |10^6^ CFU/mL |_Peptostreptococcus micros_ |10^6^ rRNA copies /mL
+
+|_Abiotrophia defectivia_ |10^6^ CFU/mL |_Photobacterium damselae_ |10^6^ CFU/mL
+
+|_Acinetobacter baumannii_ |10^6^ CFU/mL |_Prevotella bivia_ |10^6^ CFU/mL
+
+|_Acinetobacter lwoffii_ |10^6^ CFU/mL |_Prevotella melaninogenica_ |10^6^ CFU/mL
+
+|_Aeromonas hydrophila_ |10^6^ CFU/mL |_Proteus mirabilis_ |10^6^ rRNA copies /mL
+
+|_Alcaligenes faecalis_ |10^6^ CFU/mL |_Proteus penneri_ |10^6^ CFU/mL
+
+|_Campylobacter upsaliensis_ |10^6^ CFU/mL |_Proteus vulgaris_ |10^6^ CFU/mL
+
+|_Anaerococcus vaginalis_ |10^6^ CFU/mL |_Providencia alcalifaciens_ |10^6^ CFU/mL
+
+|_Arcobacter butzleri_ |10^6^ CFU/mL |_Providencia rettgeri_ |10^6^ CFU/mL
+
+|_Bacillus cereus_ |10^6^ CFU/mL |_Providencia stuartii_ |10^6^ CFU/mL
+
+|_Bacteriodes fragilis_ |10^6^ CFU/mL |_Pseudomonas aeruginosa_ |10^6^ CFU/mL
+
+|_Bacteroides thetaiotaomicron_ |10^6^ CFU/mL |_Pseudomonas fluorescens_ |10^6^ CFU/mL
+
+|_Bacteroides vulgatus_ |10^6^ CFU/mL |_Serratia liquefaciens_ |10^6^ CFU/mL
+
+|_Bifidobacterium adolescentis_ |10^6^ CFU/mL |_Serratia marcescens_ |10^6^ CFU/mL
+
+|_Bifidobacterium longum_ |10^6^ rRNA copies /mL |_Staphylococcus aureus_ |10^6^ CFU/mL
+
+|_Campylobacter fetus_ |10^6^ CFU/mL |_Staphylococcus epidermidis_ |10^6^ CFU/mL
+
+|_Campylobacter hyointestinalis_ |10^6^ CFU/mL |_Stenotrophomonas maltophilia_ |10^6^ CFU/mL
+
+|_Campylobacter rectus_ |10^6^ CFU/mL |_Streptococcus anginosus_ |10^6^ CFU/mL
+
+|_Campylobacter sputorum_ |10^6^ CFU/mL |_Streptococcus dysgalactiae_ |10^6^ CFU/mL
+
+|_Candida albicans_ |10^6^ CFU/mL |_Yersinia bercovieri_ |10^6^ CFU/mL
+
+|_Citrobacter freundii_ |10^6^ CFU/mL |_Yersinia pseudotuberculosis_ |10^6^ CFU/mL
+
+|_Citrobacter koseri_ |10^6^ CFU/mL |_Yersinia rohdei_ |10^6^ CFU/mL
+
+|_Clostridium difficile_ |10^6^ CFU/mL |_Campylobacter lari_ |10^6^ CFU/mL
+
+|_Clostridium perfringens_ |10^6^ CFU/mL |_Entamoeba histolytica_ |10^4^ cells/mL
+
+|_Clostridium ramosum_ |10^6^ CFU/mL |_Megasphaeara elsdenii_ |10^6^ CFU/mL
+
+|_Clostridium sordellii_ |10^6^ CFU/mL |_Chlamydia trachomatis_ |10^5^ IFU/mL
+
+|_Clostridium tertium_ |10^6^ CFU/mL |_Leptotrichia buccalis_ |10^6^ CFU/mL
+
+|_Collinsella aerofaciens_ |10^6^ CFU/mL |_Cytomegalovirus_ |10^5^ TCID50/mL
+
+|_Corynebacterium genitalium_ |10^6^ CFU/mL |_Salmonella enterica_ |10^6^ CFU/mL
+
+|_Cronobacter sakazakii_ |10^6^ CFU/mL |_Campylobacter jejuni_ |10^6^ CFU/mL
+
+|_Edwardsiella tarda_ |10^6^ CFU/mL |_Shigella sonnei_ |10^6^ CFU/mL
+
+|_Egglerthella lenta_ |10^6^ rRNA copies /mL |_STEC - stx1_ |10^6^ CFU/mL
+
+|_STEC - stx2_ |10^6^ CFU/mL |_Vibrio mimicus_ |10^6^ CFU/mL
+
+|_Vibrio fluvialis_ |10^6^ CFU/mL |_Yersinia frederiksenii_ |10^6^ CFU/mL
+
+|_Vibrio furnissii_ |10^6^ CFU/mL |_Yersinia kristensenii_ |10^6^ CFU/mL
+
+|_Vibrio metschnikovii_ |10^6^ CFU/mL |_Vibrio alginolyticus_^b^ |10^4^ CFU/mL
+
+|===
+
+CFU = colony forming units,
+IFU = inclusion forming units,
+rRNA copies = ribosomal ribonucleic acid copies,
+TCID50 = Median Tissue Culture Infectious Dose.
+
+a _In vitro_ transcripts were used to evaluate cross-reactivity
+and microbial interference as cultured virus or whole genome
+purified nucleic acid are not readily available.
+
+_b_ Cross reactivity was observed at concentrations ≥10^5^ CFU/mL.
+
+[.underline]##_Inclusivity/Reactivity_##
+
+The inclusivity/reactivity of the Panther Fusion GI Expanded
+Bacterial Assay was determined by testing multiple bacterial
+strains for each of the intended analytes in negative CBS matrix.
+Each strain was tested in triplicate at 3x LoD with 1 reagent
+lot in single or multi-analyte configuration. _Vibrio
+vulnificus_ ATCC++#++ CCUG 38297 strain was not detected at 3x
+LoD and additional testing at higher concentrations was
+performed until 100% positivity was observed at 5x LoD.
+Table 7 shows the lowest concentration of each strain at which
+100% positivity was observed.
+
+[[table-7]]
+.Table 7. Summary of inclusivity/reactivity study results.
+[cols="<17,<13,<34,<18,<18",width=100%,options=noheader]
+|===
+.2+h|Organism .2+h|ATCC# or Source .2+h|Strain/ serovar/ serotype/ antigenic properties 2+h|Test Concentration (3xLoD) (CFU/mL)
+h|Aptima Multitest Tube h|Preserved Stool
+
+.11+|_Yersinia enterocolitica_ |BEI NR-207 |CDC 497-70, O:8 |282 |5,640
+|BEI NR-212 |NCTC 11175, O:3 |282 |5,640
+|23715 |Billups-1803-68, O:8 |282 |5,640
+|49397 |1375, O:8^c^ |282 |5,640
+|NCTC 10463 |P 77, O:5, 27 |282 |5,640
+|CCUG 4588 |Type 2, O:9 |282 |5,640
+|CCUG 8050 |N/A |282 |5,640
+|CCUG 8232 |Type 5, O:1, 2, 3 \| O:2, 3 \| O:3/XI |282 |5,640
+|CCUG 8234 |Type 4 |282 |5,640
+|55075 |O:9 |282 |5,640
+|27729 |WA, Type 1, O:8 |282 |5,640
+
+.12+|_Vibrio parahaemolyticus_ |BEI NR-21990 |48057, O4: K12 |270 |5,400
+|BEI NR-21992 |KXV 755, O4: K41 |270 |5,400
+|BAA-242 |VP250, O1:KUT |270 |5,400
+|27969 |FC 1011 |270 |5,400
+|BAA-241 |VP232, O4:K68 |270 |5,400
+|33845 |117 [CDC KC830] |270 |5,400
+|43996 |NCTC 10884 [70/116655] |270 |5,400
+|33846 |205 [9302] |270 |5,400
+|49529 |MDL 3875-7-83, O4:K12 |270 |5,400
+|CCUG 34902 |N/A |270 |5,400
+|CCUG 67711 |N/A |270 |5,400
+|33847 |279 [11590] |270 |5,400
+
+.8+|_Vibrio vulnificus_ |33817 |329 [CDC B3547], Biotype 2 |33 |660
+|BAA-86 |CDC 9505-95 |33 |660
+|CCUG 38297 |N/A |33 |660
+|CCUG 47321 |N/A |33 |660
+|29306 |CDC A1402 [P. Baumann 328] |33 |660
+|43382 |VVL1 |33 |660
+|29307 |CDC A8694 |33 |660
+|CCUG 38297 |N/A^b^ |55 |1,110
+
+.15+|_Vibrio cholerae_ |BEI NR-147 |N16961, O:1 |99 |1,980
+|BEI NR-148 |CVD 101, O:1 |99 |1,980
+|BEI NR-149 |Nanking 32/123, O:2 |99 |1,980
+|BEI NR-152 |Nanking 32/124 (NCTC 8042), O:7 |99 |1,980
+|14033 |NCTC 8457 [R. Hugh 1092], O1, Inaba |99 |1,980
+|9459 |AMC 20-A-10 [R. Hugh 583], Inaba |99 |1,980
+|CCUG 2573 |NAG/NCV |99 |1,980
+|CCUG 2569 |NAG/NCV |99 |1,980
+|CCUG 4070 |Non O-1 |99 |1,980
+|CCUG 21589 |18 |99 |1,980
+|CCUG 56875 |N/A |99 |1,980
+|CCUG 53725 |O1/O139 |99 |1,980
+|CCUG14542 |NA |99 |1,980
+|9458 |AMC 20-A-41 [R. Hugh 582], Ogawa |99 |1,980
+|25870 |569B |99 |1,980
+
+.4+|STEC O157: H7 |43890 |CDC C984 [CDC 3526-87], H7 |159 |3,180
+|43895 |CDC EDL 933, H7 |159 |3,180
+|43894 |CDC EDL 932, H7 |159 |3,180
+|700927 |EDL 933, H7:K- |159 |3,180
+
+.7+|STEC O157: NM |700375 |CDC 94-G7771, NM |1,197 |23,940
+|700377 |CDC 92-3099, NM |1,197 |23,940
+|700378 |CDC 92-3073, NM |1,197 |23,940
+|AR Bank # 427^a^ |N/A |1,197 |23,940
+|AR Bank # 428a |N/A |1,197 |23,940
+|AR Bank # 429a |N/A |1,197 |23,940
+|AR Bank # 430a |N/A |1,197 |23,940
+
+.7+|_Plesiomonas shigelloides_ |14030 |CDC 16408 [Ferguson and Henderson C27, RH 864], O:17 |195 |3,900
+|51903 |GNI 14^c^ |195 |3,900
+|51572 |CIP 69.35 [2886] |195 |3,900
+|CCUG 7041A |O17: H2 |195 |3,900
+|CCUG 9221 |O17 |195 |3,900
+|CCUG 14309 |O17: H2 |195 |3,900
+|CCUG 14597 |N/A |195 |3,900
+
+|===
+
+CFU = colony forming units.
+
+a These strains were evaluated using the higher LoD of the 2
+serotypes which is the NM serotype.
+
+b For this strain 100% positivity was observed at ++~++ 5X LoD.
+_In silico_ analysis showed 100% homology to amplification region.
+
+c Strains used to establish LoD.
+
+The inclusivity/reactivity of the Panther Fusion GI Expanded
+Bacterial Assay was also evaluated _in silico_ for each
+intended analyte. _In silico_ analysis was performed using
+analyte sequences available in the NCBI database and the whole
+genome shotgun sequence database.
+For each analyte,
+corresponding oligonucleotide sequences (primers and probes)
+were evaluated against the database sequences.
+Any sequences with insufficient lengths (not covering the
+entire amplicon region) were excluded from the analysis.
+
+Based on _in silico_ analysis of all sequences available up to May 30,
+2023, in the databases,
+the Panther Fusion GI Expanded Bacterial Assay is predicted to
+detect 99.9% of 1,054 Y__ersinia Enterocolitica__,
+99.5% of 1,337 _Vibrio parahaemolyticus_,
+99.1% of 1,180 _Vibrio vulnificus_,
+98.0% of 1,189 _Vibrio cholerae_,
+100% of 2,004 STEC O157,
+and 91.5% of 47 _Plesiomonas shigelloides_ sequences evaluated.
+
+[.underline]##_Competitive interference_##
+
+Competitive interference in the Panther Fusion GI Expanded
+Bacterial Assay was evaluated in triplicate using pairs of
+assay analytes at low/high concentrations in negative CBS matrix.
+The low concentration analyte was tested at 3xLoD against a
+high concentration analyte at 10^6^ CFU/mL.
+Additionally,
+analytes were also tested in the absence of a second analyte.
+If less than 100% positivity was observed for the low
+concentration analyte,
+the high concentration analyte was diluted until a
+concentration was reached where 100% positivity was achieved
+for the low concentration analyte.
+This was observed when high concentrations of _Vibrio_ (10^6^
+and 10^5^ CFU/mL) and low concentrations for Yersinia or STEC
+O157 were present.
+The highest concentration of competing analyte at which the low
+concentration analyte maintained a 100% positivity is shown in
+Table 8. When the analytes were tested at high concentration,
+all results for other analytes maintained expected positivity.
+
+[[table-8]]
+.Table 8. Summary of Competitive Interference study results.
+[cols="<14,<12,<14,<14,<11,<11,<11,<13",width=100%,options=noheader]
+|===
+2+h|Analyte 1 2+h|Analyte 2 h|_Yersinia_ h|_Vibrio_ h|STEC h|_Plesiomonas_
+h|Name h|3xLOD (CFU/mL)^a^ h|Name h|High Conc (CFU/mL) h|% Pos h|% Pos h|O157 % Pos h|% Pos
+
+|Negative |NA |Negative |NA |0% |0% |0% |0%
+
+.7+|_Yersinia_ .7+|282 |None |0 |*100%* |0% |0% |0%
+|_Vibrio_ |1.0E+6 |0% |*100%* |0% |0%
+|_Vibrio_ |1.0E+5 |66% |*100%* |0% |0%
+|_Vibrio_ |1.0E+4 |*100%* |*100%* |0% |0%
+|_Vibrio_ |1.0E+3 |*100%* |*100%* |0% |0%
+|STEC O157 |1.0E+6 |*100%* |0% |*100%* |0%
+|_Plesiomonas_ |1.0E+6 |*100%* |0% |0% |*100%*
+
+.4+|_Vibrio_ .4+|270 |None |0 |0% |*100%* |0% |0%
+|_Yersinia_ |1.0E+6 |*100%* |*100%* |0% |0%
+|STEC O157 |1.0E+6 |0% |*100%* |*100%* |0%
+|_Plesiomonas_ |1.0E+6 |0% |*100%* |0% |*100%*
+
+.7+|STEC O157 .7+|1197 |None |0 |0% |0% |*100%* |0%
+|_Yersinia_ |1.0E+6 |*100%* |0% |*100%* |0%
+|_Vibrio_ |1.0E+6 |0% |*100%* |0% |0%
+|_Vibrio_ |1.0E+5 |0% |*100%* |33% |0%
+|_Vibrio_ |1.0E+4 |0% |*100%* |*100%* |0%
+|_Vibrio_ |1.0E+3 |0% |*100%* |*100%* |0%
+|_Plesiomonas_ |1.0E+6 |0% |0% |*100%* |*100%*
+
+.4+|_Plesiomonas_ .4+|195 |None |0 |0% |0% |0% |*100%*
+|_Yersinia_ |1.0E+6 |*100%* |0% |0% |*100%*
+|_Vibrio_ |1.0E+6 |0% |*100%* |0% |*100%*
+|STEC O157 |1.0E+6 |0% |0% |*100%* |*100%*
+
+.4+|None .4+|0 |_Yersinia_ |1.0E+6 |*100%* |0% |0% |0%
+|_Vibrio_ |1.0E+6 |0% |*100%* |0% |0%
+|STEC O157 |1.0E+6 |0% |0% |*100%* |0%
+|_Plesiomonas_ |1.0E+6 |0% |0% |0% |*100%*
+
+|===
+
+CFU = colony forming units,
+Pos = positive.
+
+^a^ Analyte concentration in Aptima Multitest tube.
+
+[.underline]##_Interference_##
+
+Potential inhibitory effects of endogenous and exogenous
+substances that may be present in a specimen were evaluated in
+the Panther Fusion GI Expanded Bacterial Assay.
+Clinically relevant concentrations of potentially interfering
+substances were added to negative CBS matrix and tested in the
+absence and in the presence of GI Expanded Bacterial Assay
+analytes at 3x LoD.
+Tests were performed in triplicate.
+The substances and test concentrations are shown in Table 9 below.
+Interference was observed with Mucin at concentrations higher
+than 0.1% (_w:v_),
+generating false negative results for _Vibrio_,
+_Yersinia_ and _Plesiomonas_.
+ParaPak 10% Buffered Formalin showed interference in the
+detection of _Vibrio_ and _Yersinia_,
+and ParaPak LV-PVA also showed interference for all analytes
+detected with the device.
+
+[[table-9]]
+.Table 9. Summary of Interference study results.
+[cols="^11,^16,^31,^16,^26",width=100%,options=noheader]
+|===
+|*Pool ++#++* |*Substance Type* |*Generic Name* |*% Positivity: Negative Panels* |*% Positivity: Positive Panels*
+
+|Neg Control .2+|*NA* |Negative CBS matrix |0.0% |NA
+
+|Pos Control A |_Yersinia_ and _V.prahaemolyticus_ in CBS Matrix |NA |100%
+
+|Pos Control B |*NA* |STEC O157 and _P.shigelloides_ in CBS Matrix |NA |100%
+
+.4+|1 .5+|*Antibiotics* |Amoxicillin .5+|0.0% .5+|100%
+
+|Ampicillin
+
+|Doxycycline
+
+|Metronidazole
+
+.3+|2 |Neosporin
+
+.2+|*Anti-microbial and anti- fungal* |BZK Antiseptic Towelettes .2+|0.0% .2+|100%
+
+|Nystatin
+
+.4+|3 .7+|*Laxatives and Stool Softeners* |Dulcolax suppository .4+|0.0% .4+|100%
+
+|Colace
+
+|Fleet mineral oil enema
+
+|Ex-Lax
+
+.3+|4 |Miralax .3+|0.0% .3+|100%
+
+|Milk of Magnesia
+
+|Visicol
+
+|5 |*Anti-diarrheal* |Imodium |0.0% |100%
+
+.2+|6 .2+|*Anti-Itch* |Vagisil .2+|0.0% .2+|100%
+
+|Preparation H
+
+.3+|7 .3+|*Anti-Inflammatory* |Phenylephrine hydrochloride (for hemorrhoids) .3+|0.0% .3+|100%
+
+|Mesalazine (Rx only, for Crohns disease/ ulcerative colitis)
+
+|Aleve
+
+.2+|8 .2+|*Antacid* |Pepto-Bismol .2+|0.0% .2+|100%
+
+|Tums
+
+|9 |*Radiopaque contrast material* |Barium Sulfate |0.0% |100%
+
+.3+|10 .3+|*Lubricants and Skin Protectants* |[.underline]##K-Y®Personal Lubricant Jelly Glycerin## .3+|0.0% .3+|100%
+
+|Vaseline Original 100% Pure Petroleum Jelly White
+
+|Desitin
+
+|11 |*Spermicide* |Options Conceptrol®Vaginal Contraceptive Gel |0.0% |100%
+
+.4+|12 .5+|*Endogenous* |Cholesterol .4+|0.0% .4+|100%
+
+|Fatty acids
+
+|Fatty acids
+
+|Triglycerides, total (Fecal fat, Intralipid)
+
+.2+|13 |Human Bile .2+|0.0% .2+|100%
+
+<| |Urine
+
+|14 <| |Human Whole Blood |0.0% |100%
+
+|15 <| |Mucin (1.3% w/v) |0.0% (66% IC valid) |33% _Yersinia_, STEC O157, and 0% _Vibrio_ and _Plesiomonas_
+
+|*Pool ++#++* |*Substance Type* |*Generic Name* |*% Positivity: Negative Panels* |*% Positivity: Positive Panels*
+
+|15a <| |Mucin (1% w/v) |0.0% |0% _Yersinia_, _Vibrio_, 33% _Plesiomonas_ and 67 % STEC O157
+
+|15b <| |Mucin (0.5% w/v) |0.0% |0% _Yersinia, Vibrio,_ 33% _Plesiomonas_ and 67 % STEC O157
+
+|15c <| |Mucin (0.1% w/v) |0.0% |100%
+
+|15d <| |Mucin (0.05% w/v) |0.0% |100%
+
+|16 .3+|*Fixation Buffer* |Fisher 10% Buffered Formalin |0.0% |100%
+
+|17 |Parapak 10% Buffered Formalin |0.0% |0% _Yersinia_ and _Vibrio_
+
+|18 |ParaPak LV-PVA |[.underline]##0.0% (0% IC valid)## |0%
+
+|19 .2+|*Solvent Control* |Ethanol |0.0% |100%
+
+|20 |Cary- Blair Media |0.0% |100%
+|===
+
+[start=5]
+. [.underline]##Assay Reportable Range:##
++
+Not applicable.
+
+. [.underline]##Traceability, Stability, Expected Values (Controls, Calibrators, or Methods):##
++
+[.underline]##_Sample stability in Cary-Blair transport medium._##
++
+The stability of Panther Fusion GI Expanded Bacterial assay
+analytes was determined when specimens are stored as Cary-Blair
+preserved stool (CBS) under various storage durations and conditions,
+prior to transfer to an Aptima Multitest tube for testing.
+Stability testing panels were prepared by spiking bacterial
+cells into 10 unique negative stools from individual donors.
+GI Expanded Bacterial Assay analytes were tested in single
+analyte format at 3x,
+10x and/or 20x LoD concentrations.
+Aliquots of the spiked CBS samples were tested at baseline
+(immediately after preparation) and then stored at 4°C,
+15°C, and 30°C.
+Stored aliquots are tested after 72 hours or 96 hours.
+A total of 2 replicates/stool were tested per analyte,
+concentration,
+and storage temperature condition.
+A negative condition (no target spike) was also tested using 14
+unique negative stools (2 replicates/stool) at baseline and
+after 96 hours.
+Specimen stability for each analyte was determined as the
+longest stability duration at which ≥ 90% positivity was maintained.
+The study results support the following storage recommendations
+in Cary-Blair medium:
+
+* 2° to 8°C for up to 96 hours.
+* 15° to 30°C for up to 72 hours.
++
+[.underline]##_Sample stability in Multitest tubes (containing
+Sample Transport Medium)_##
++
+The stability of Panther Fusion GI Expanded Bacterial assay
+analytes after transferring to the Aptima Multitest tube
+(processed) was established when stored under various storage
+durations and conditions.
+To assess processed specimen stability,
+samples were first subjected to primary specimen stability in
+Cary-Blair summarized in the above section,
+and then processed into the Aptima Multitest tubes.
+Once in the Aptima lysis tube,
+samples were stored at 30°C for ≥ 7 days (for 6 days stability),
+at 4°C for ≥ 31 days (for 30 days stability),
+and at -20°C for ≥ 91 days (for 90 days stability).
+To assess processed stability storage at room temperature (15 –
+30°C) testing was only performed at 30°C to evaluate the
+worst-case scenario.
+A total 2 replicates/stool were tested per analyte,
+concentration,
+and storage temperature condition.
+A negative condition (no target spike) was also tested using 14
+unique negative stools (2 replicates/stool) at baseline and
+after 96 hours.
+The study results support the following storage conditions
+after collection:
+
+* CB samples stored at 2 – 8°C for up to 96 hours or at 15 – 30°C for up to 72 hours can be transferred to the Aptima tubes and stored at:
++
+o 15-30°C for up to 6 days,
++
+o 2-8°C for up to 30 days,
+or
++
+o -20°C for up to 90 days
++
+[.underline]##_Fresh versus Frozen stability of Cary-Blair
+preserved stools (CBS)_##
++
+The impact of freezing and multiple freeze/thaw (F/T) cycles on
+the stability of CBS specimens positive for GI Expanded
+Bacterial assay analytes relative to corresponding fresh
+specimens was performed.
+For this study 10 unique CBS pools were used to prepare the
+negative and contrived positive panels.
+Contrived positive panels were spiked with one GI Expanded
+Bacterial analyte at final concentrations of approximately 5xLoD,
+2xLoD, and 0.99xLoD.
+Up to two freeze/thaw cycles were tested.
+This study demonstrated that freezing and thawing up to 2
+cycles at the concentrations tested does not negatively impact
+the detection of _Plesiomonas shigelloides_ and STEC O157 positivity.
+However, _Yersinia enterocolitica_ and _Vibrio_ positivity decreased
+after 1 F/T cycle.
+Therefore,
+it is not recommended to freeze stool samples in Cary Blair
+prior to testing with the Panther Fusion GI Expanded Bacterial Assay.
+
+. [.underline]##Detection Limit:##
++
+The Limit of Detection (LoD) of the Panther Fusion GI Expanded
+Bacterial Assay was determined by testing dilutions of negative
+CBS matrix spiked with bacterial cultures of _Yersinia
+enterocolitica_ (2 strains),
+_Vibrio_ (3 strains,
+one strain per organism detected),
+_Plesiomonas shigelloides_ (2 strains),
+and STEC O157 (2 strains).
+A minimum of 24 replicates were tested with each of 3 reagent lots.
+The LoD for each analyte was determined by Probit analysis for
+each reagent lot and was confirmed with an additional 24
+replicates using a single reagent lot in single analyte and
+multi- analyte configuration.
+LoD is defined as the lowest concentration at which ≥95% of all
+replicates tested positive,
+as summarized in Table 10 below.
++
+[[table-10]]
+.Table 10. Limit of detection (LoD) for each analyte detected by the Panther Fusion GI Expanded Bacterial Assay.
+[cols="<46,^29,^25",width=89%,options=noheader]
+|===
+.2+h|Strains 2+h|LoD Concentration (CFU/mL)^a^
+
+^h|Aptima Multitest Tube |*Preserved Stool*
+
+h|_Yersinia enterocolitica_, 33114 |91 |1,820
+
+h|_Yersinia enterocolitica_, 1375, O:8 |94 |1,880
+
+h|_Vibrio parahaemolyticus_, EB101 |90 |1,800
+
+h|_Vibrio vulnificus_, B9629 |10 |200
+
+h|_Vibrio cholerae_, 8021 |33 |660
+
+h|STEC O157:H7, EDL 931 |53 |1,060
+
+h|O157:NM, CDC 92-3073 |357 |7,140
+
+h|_Plesiomonas shigelloides_, CDC 3085-55 |65 |1,300
+
+h|_Plesiomonas shigelloides_, GNI 14 |34 |680
+|===
++
+CFU = colony forming units.
++
+^a^ Analyte concentrations in Aptima Multitest tube are ++~++
+20X dilute compared to preserved stool (++~++150µL preserved
+stool in ++~++3 mL.
+
+. [.underline]##Assay Cut-Off:##
++
+Not Applicable
+
+. [.underline]##Accuracy (Instrument):##
++
+Not applicable
+
+. [.underline]##Carry-Over:##
++
+Panther Fusion GI Bacterial Assay and GI Expanded Bacterial
+Assay belong to the same family of assays,
+and both utilize Cary Blair Stool as the sample type and follow
+identical assay processing steps.
+Carryover contamination was evaluated using Panther Fusion GI
+Bacterial Assay as a representative assay and demonstrated a 0%
+carryover rate.
+Please refer to K251868.
+
+=== B Comparison Studies:
+
+. [.underline]##Method Comparison with Predicate Device:##
++
+Not applicable.
+
+. [.underline]##Transport Media Equivalency:##
++
+Equivalency between the Cary Blair (CB) transport media from
+different vendors for use with the Panther Fusion GI Expanded
+Bacterial assay was conducted using 7 unique CB transport medium.
+GI Expanded Bacterial Assay analytes were tested in each of the
+CB medium at approximately 3x LoD.
+Positive target panels were prepared in a multi-analyte format
+containing 2 analytes:
+
+* Positive CB Panel 1: contains _Yersinia enterocolitica_ and _Vibrio_ group.
+* Positive CB panel 2: contains STEC O157 and _Plesiomonas shigelloides._
++
+For each transport medium under evaluation,
+positive (with GI Expanded Bacterial analytes) and negative (no
+analytes) panels were tested at a minimum of 20 replicates.
+Testing was performed with one lot of Panther Fusion GI
+Expanded Bacterial Assay reagents and one Panther Fusion instrument.
+Overall, a ≥ 95% positivity for all analytes was observed for all CB media tested,
+demonstrating equivalency when tested with the Panther Fusion
+GI Expanded Bacterial assay.
++
+[[table-11]]
+.Table 11. Summary of Transport Media Equivalency Study results.
+[cols="<20,<30,<25,<25",width=90%,options=noheader]
+|===
+h|Panel type h|Transport Media h|% Positivity: Negative Panels h|% Positivity: Positive Panels
+
+.7+|Negative CB Panel |Cardinal Health C&S |0.0% .7+|NA
+|ETM |0.0%
+|MCC C&S |0.0%
+|Para-Pak Enteric Plus |0.0%
+|Para-Pak C&S |0.0%
+|Protocol CB Medium |0.0%
+|Remel CB w/ Indicator |0.0%
+
+.7+|Positive CB Panel 1 |Cardinal Health C&S .7+|NA |100%
+|ETM |100%
+|MCC C&S |≥95%
+|Para-Pak Enteric Plus |100%
+|Para-Pak C&S |100%
+|Protocol CB Medium |≥95%
+|Remel CB w/ Indicator |100%
+
+.7+|Positive CB Panel 2 |Cardinal Health C&S .7+|NA |100%
+|ETM |≥95%
+|MCC C&S |100%
+|Para-Pak Enteric Plus |100%
+|Para-Pak C&S |≥95%
+|Protocol CB Medium |100%
+|Remel CB w/ Indicator |≥95%
+|===
+
+=== C Clinical Studies:
+
+. [.underline]##Clinical Sensitivity:##
++
+Not applicable.
+
+. [.underline]##Clinical Specificity:##
++
+Not applicable.
+
+. [.underline]##Other Clinical Supportive Data (When 1. and 2. Are Not Applicable):##
+
+A multicenter study was conducted using remnant stool specimens
+in Cary-Blair preservative medium collected as part of routine
+patient care at 10 US clinics.
+Samples were collected from pediatric or adult patients
+suspected of acute gastroenteritis.
+All specimens were tested with the Panther Fusion GI Expanded
+Bacterial Assay and with comparator assays:
+a PCR plus bidirectional sequencing (run in duplicate) for STEC
+O157 and an FDA-cleared Nucleic Acid Amplification Test (NAAT)
+for all other targets.
+An alternate FDA-cleared NAAT was used for discordant analysis,
+if applicable.
+Positive (PPA) and negative (NPA) percent agreement,
+with corresponding two-sided 95% Confidence Intervals (CI) were
+calculated relative to comparator results,
+by target and by specimen category.
+
+A total of 1,548 prospective specimens and 251 retrospective
+archived specimens were enrolled in the study;
+94 specimens were excluded from the performance analyses (e.g.,
+duplicate individuals or invalid Panther Fusion or comparator
+results for all targets).
+An additional 189 contrived specimens were tested to supplement
+the prospective and retrospective data for all targets.
+Of the 1,919 specimens tested in valid Panther Fusion GI
+Expanded Bacterial Assay runs,
+36 (1.9%) had initial invalid results.
+Upon retest,
+25 of the 36 specimens yielded valid results,
+for a total of 11 (0.6%) specimens with final invalid results.
+The final data set consisted of 1,894 evaluable specimens
+(1,523 prospective samples,
+182 retrospective samples,
+and 189 contrived samples).
+Demographic information for the 1,705 evaluable prospective and
+retrospective archived specimens is provided in Table 12.
+
+[[table-12]]
+.Table 12. Summary of Study Subject Demographics.
+[cols="<14,<26,<20,<20,<20",width=100%,options=noheader]
+|===
+| | h|Total N (%) h|Prospective N (%) h|Retrospective N (%)
+
+| |Total Specimens |1,705 |1,523 |182
+
+.2+|Sex |Female |888 (52.1) |793 (52.1) |95 (52.2)
+|Male |817 (47.9) |730 (47.9) |87 (47.8)
+
+.8+|Age Group |0 to 28 days |7 (0.4) |7 (0.5) |0 (0)
+|29 days to <2 years |74 (4.3) |67 (4.4) |7 (3.8)
+|2 to 5 years |55 (3.2) |50 (3.3) |5 (2.7)
+|6 to 11 years |68 (4.0) |66 (4.3) |2 (1.1)
+|12 to 17 years |73 (4.3) |71 (4.7) |2 (1.1)
+|18 to 21 years |47 (2.8) |44 (2.9) |3 (1.6)
+|22 to 64 years |825 (48.4) |724 (47.5) |101 (55.5)
+|≥65 years |556 (32.6) |494 (32.4) |62 (34.1)
+|===
+
+Performance characteristics for _Yersinia enterocolitica_,
+_Vibrio_ (_V. cholerae_,
+_V. parahaemoliticus_,
+and _V. vulnificus_),
+STEC O157,
+and _Plesiomonas shigelloides_ are presented by study cohort in tables below.
+No coinfections were detected by the Panther Fusion GI Expanded
+Bacterial Assay or by the comparator methods in prospective of
+retrospectively collected specimens.
+
+[[table-13]]
+.Table 13. Summary of Clinical Performance – _Yersinia enterocolitica_
+[cols="<18,<16,<11,<11,<11,<11,<11,<11",width=100%,options=header]
+|===
+| | 2+^|PROSPECTIVE 2+|RETROSPECTIVE 2+^|CONTRIVED
+
+h| | 2+^|*Comparator* 2+^|*Comparator* 2+^|*Comparator*
+
+h| | |*Positive* |*Negative* |*Positive* |*Negative* |*Positive* |*Negative*
+
+.5+^h|Panther Fusion GI Expanded Bacterial Test |*Positive* |10 |9^a^ |15 |3^c^ |63 |0
+
+h|Negative |1^b^ |1487 |0 |164 |0 |126
+
+h|Total |11 |1496 |15 |167 |63 |126
+
+h|PPA (95%CI) 2+^|90.9% (62.3% - 98.4%) 2+^|100% (79.6% - 100%) 2+^|100% (94.2% - 100%)
+
+h|NPA (95%CI) 2+^|99.4% (98.9% - 99.7%) 2+^|98.2% (94.8% - 99.4%) 2+^|100% (97.0% - 100%)
+|===
+
+^a^ 6 of 9 discordant false positive prospective specimens were
+positive for Yersinia by the alternate NAAT.
+
+^b^ The discordant false negative prospective specimen was
+negative for _Yersinia_ by the alternate NAAT.
+
+^c^ The 3 discordant false positive retrospective specimens
+were positive for Yersinia by the alternate NAAT.
+
+[[table-14]]
+.Table 14. Summary of Clinical Performance – _Vibrio_ spp.
+[cols="<18,<16,<11,<11,<11,<11,<11,<11",width=100%,options=header]
+|===
+| | 2+^|PROSPECTIVE 2+|RETROSPECTIVE 2+^|CONTRIVED
+
+h| | 2+^|*Comparator* 2+^|*Comparator* 2+^|*Comparator*
+
+h| | |*Positive* |*Negative* |*Positive* |*Negative* |*Positive* |*Negative*
+
+.5+^h|Panther Fusion GI Expanded Bacterial Test |*Positive* |1 |0 |9 |6^b^ |63 |1^c^
+
+h|Negative |1^a^ |1505 |0 |167 |0 |125
+
+h|Total |2 |1505 |9 |173 |63 |126
+
+h|PPA (95%CI) 2+^|50.0% (9. 5% - 90.5%) 2+^|100% (70.1% - 100%) 2+^|100% (94.3% - 100%)
+
+h|NPA (95%CI) 2+^|100% (99.7% - 100%) 2+^|96.5% (92.6% - 98.4%) 2+^|99.2% (95.6% - 99.9%)
+|===
+
+^a^ The discordant false negative prospective specimen was
+positive for Vibrio by the alternate NAAT.
+
+^b^ All 6 discordant false positive retrospective specimens
+were positive for Vibrio by the alternate NAAT.
+
+^c^ The discordant false positive contrived specimen was
+negative for Vibrio by the alternate NAAT.
+
+[[table-15]]
+.Table 15. Summary of Clinical Performance – STEC O157
+[cols="<18,<16,<11,<11,<10,<12,<11,<11",width=100%,options=header]
+|===
+| | 2+^|PROSPECTIVE 2+|RETROSPECTIVE 2+^|CONTRIVED
+
+h| | 2+^|*Comparator* 2+^|*Comparator* 2+^|*Comparator*
+
+h| | |*Positive* |*Negative* |*Positive* |*Negative* |*Positive* |*Negative*
+
+.5+^h|Panther Fusion GI Expanded Bacterial Test |*Positive* |1 |2^a^ |3 |1^b^ |62 |1^c^
+
+h|Negative |0 |1519 |0 |178 |1^d^ |125
+
+h|Total |1 |1521 |3 |179 |63 |126
+
+h|PPA (95%CI) 2+^|100% (20.7% - 100%) 2+^|100% (43.9% - 100%) 2+^|98.4% (91.54% - 99.7%)
+
+h|NPA (95%CI) 2+^|99.9% (99.5% - 100%) 2+^|99.4% (96.9% - 99.9%) 2+^|99.2% (95.6% - 99.9%)
+|===
+
+^a^ 1 of 2 discordant false positive prospective specimens was
+negative for STEC O157 by the alternate NAAT.
+The other discordant was positive for O157 but negative for
+stx1/stx2 by the alternate NAAT.
+
+^b^ The discordant false positive retrospective specimen was
+positive for STEC O157 by the alternate NAAT.
+
+^c^ The discordant false positive contrived specimen was
+negative for STEC O157 by the alternate NAAT
+
+^d^ The discordant false negative contrived specimen was not
+retested by the alternate NAAT
+
+[[table-16]]
+.Table 16. Summary of Clinical Performance – _Plesiomonas shigelloides_
+[cols="<18,<16,<11,<11,<10,<12,<11,<11",width=100%,options=header]
+|===
+| | 2+^|PROSPECTIVE 2+|RETROSPECTIVE 2+^|CONTRIVED
+
+h| | 2+^|*Comparator* 2+^|*Comparator* 2+^|*Comparator*
+
+h| | |*Positive* |*Negative* |*Positive* |*Negative* |*Positive* |*Negative*
+
+.5+^h|Panther Fusion GI Expanded Bacterial Test |*Positive* |1 |1^a^ |8 |1^b^ |62 |0
+
+h|Negative |0 |1505 |0 |173 |1^c^ |126
+
+h|Total |1 |1506 |8 |174 |63 |126
+
+h|PPA (95%CI) 2+^|100% (20.7% - 100%) 2+^|100% (67.6% - 100%) 2+^|98.4% (91.5% - 99.7%)
+
+h|NPA (95%CI) 2+^|99.9% (99.6% - 99.9%) 2+^|99.4% (96.8% - 99.9%) 2+^|100% (97.0% - 100%)
+|===
+
+^a^ The discordant false positive prospective specimen was
+positive for _Plesiomonas_ by the alternate NAAT.
+
+^b^ The discordant false positive retrospective specimen was
+positive for _Plesiomonas_ by the alternate NAAT.
+
+^c^ The discordant false negative contrived specimen was not
+retested by the alternate NAAT.
+
+=== D Clinical Cut-Off:
+
+Not applicable
+
+=== E Expected Values/Reference Range:
+
+In the Panther Fusion GI Expanded Bacterial Assay clinical study,
+reportable results from evaluable specimens were obtained from
+four geographically diverse sites and compared to the
+comparator method.
+The number and percentage of positive cases by target and site
+as determined by the Panther Fusion GI Expanded Bacterial Assay
+during the prospective segment of the clinical study are
+presented in table 17 below.
+
+[[table-17]]
+.Table 17. Prevalence Values Observed during the Clinical Study
+[cols="<,<,<,<,<",options=noheader]
+|===
+| 4+|*% Positivity (++#++* [.underline]##*positive/++#++ evaluable)*##
+
+|*Collection site* |*_Yersinia_* |*_Vibrio_* |*O157* |*_Plesiomonas_*
+
+|Total evaluable for target, N |1507 |1507 |1522 |1507
+
+|All Sites |1.3 (19/1507) |0.1 (1/1507) |0.2 (3/1522) |0.1 (2/1507)
+
+|Site 1 |2.3 (10/441) |0 (0/441) |0.2 (1/447) |0 (0/441)
+
+|Site 2 |1.0 (5/489) |0.2 (1/489) |0.2 (1/498) |0 (0/489)
+
+|Site 3 |0.8 (4/482) |0 (0/482) |0.2 (1/482) |0.2 (1/482)
+
+|Site 4 |0 (0/95) |0 (0/95) |0 (0/95) |1.1 (1/95)
+|===
+
+=== F Other Supportive Instrument Performance Characteristics Data:
+
+Not applicable
+
+== VIII Proposed Labeling:
+
+The labeling supports or the finding of substantial equivalence
+for this device.
+
+== IX Conclusion:
+
+The submitted information in this premarket notification is
+complete and supports a substantial equivalence decision.

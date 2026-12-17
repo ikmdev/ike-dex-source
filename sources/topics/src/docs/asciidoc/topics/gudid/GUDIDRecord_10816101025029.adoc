@@ -1,0 +1,218 @@
+// gudid-10816101025029
+// Topic: GUDIDRecord_10816101025029
+// Type: reference
+// Status: review
+:topic-id: gudid-10816101025029
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 48031, thermal cycler, Integrated Cycler (220V), 3M Integrated Cycler, DiaSorin Molecular, real-time PCR, OOI, K102314, MOL1011, prescription use
+:topic-summary: Describes the AccessGUDID device record for DI 10816101025029: Integrated Cycler (220V), version and catalog number MOL1011, from DIASORIN MOLECULAR LLC, a prescription real-time PCR thermal cycler with GMDN term 48031, FDA product code OOI and premarket submission K102314.
+:topic-notes: GUDID record: whole document, as converted from the PDF except the hand change listed below, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 188fb6978537f6c4e3d366f94d4e3c3228bc045bbff7db12838a96f1983de6b7 (file date December 15, 2026; 3 pages; not a scan, the text layer is real text). The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (the AccessGUDID logo and an information icon; no text layer). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record names K102314 (supplement 000) as its FDA premarket submission, product code OOI. The brand name is 'Integrated Cycler (220V)', the Version or Model and the Catalog Number are both MOL1011, the labeler is DIASORIN MOLECULAR LLC and the Device Description says only 'No description.' The record does not mention Focus Diagnostics or a change of name; the two 510(k) documents of this device (K102314) call it the '3M Integrated Cycler' of Focus Diagnostics, Inc. (the DiaSorin Molecular link comes from the source tracker, not from these documents), and the decision summary names a 110 V model MOL1001 and a 220 V model MOL1101 whereas this record lists MOL1011 for the 220 V unit: each is kept as printed and the difference is not reconciled here. The PDF carries no URL; the URL is the source tracker's download address and was not opened. By decision one change was made by hand after conversion and is not reproducible by re-running the converter: the converter dropped words that the PDF prints in the GMDN table on page 2 (read from the PDF text layer and the page image, which agree; the automated fidelity check did not flag it), so they were restored: the end of the GMDN Term Name for term 48031, 'analyser IVD, laboratory' (converted: 'Thermal cycler nucleic acid ampliﬁcation'), and the end of the GMDN Term Definition, from 'oligonucleotide markers as it is produced' to 'prior to amplification.' (the converted text stopped at 'quantiﬁed using'); the restored words use plain letters, while the converted text keeps the PDF's ﬁ ligatures. Left as converted by decision, and reported as converter issues for the experimental converter fixes: on page 1 (converted file lines 3 to 35) the converter still wraps the NIH banner, the AccessGUDID logo, the 'DEVICE: Integrated Cycler (220V) (10816101025029)' title, the Notice, the Device Identifier fields and the GMDN notice in one invented single-column table (the first table), although the title and the Notice are now separate paragraphs, each field label sits with its own value, no field is missing, duplicated or swapped between the two columns, and no second table is invented; the one misplacement is that 'Device Description: No description.', the last item of the left column, follows the right-column fields. The new line-break fixes did not need to act here: the file has no line ending in ' +', no [.text-center] block and no [start=N] (0 checked, 0 wrong). As converted, before the hand change, the automated fidelity check reported 100% content recall and 94.5% in-order recall, 3 PDF pictures against 2 in the AsciiDoc, 2 PDF list items against none, 13 level-1 headings and one bold Notice label that is not an admonition, all left as converted. Six index terms.
+:topic-related: dex-k102314, ext-fda-k102314-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 10816101025029: Integrated Cycler (220V), DIASORIN MOLECULAR LLC. Public Version Number 7, Public Version Date July 14, 2025, DI Record Publish Date September 24, 2016. Accessed December 15, 2026. https://accessgudid.nlm.nih.gov/devices/10816101025029
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-10816101025029]]
+= GUDIDRecord_10816101025029
+
+indexterm:[primary DI, 10816101025029]
+indexterm:[GMDN term, Thermal cycler nucleic acid amplification analyser IVD, laboratory]
+indexterm:[labeler, DiaSorin Molecular]
+indexterm:[Integrated Cycler (220V) thermal cycler]
+indexterm:[FDA product code OOI]
+indexterm:[premarket submission K102314]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/10816101025029/10816101025029-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: Integrated Cycler (220V) (10816101025029)
+
+*Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/10816101025029/10816101025029-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## Integrated Cycler (220V)
+
+[.underline]##Version or Model:## MOL1011
+
+[.underline]##Commercial Distribution Status:## In Commercial Distribution
+
+Catalog Number: MOL1011
+
+Company Name: DIASORIN MOLECULAR LLC
+
+[.underline]##Primary DI Number:## 10816101025029
+
+[.underline]##Issuing Agency:## GS1
+
+Commercial Distribution End Date:
+
+[.underline]##Device Count:## 1
+
+[.underline]##Labeler D-U-N-S® Number++*++:## 080271715 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use]
+
+Device Description: No description.
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|48031 |Thermal cycler nucleic acid ampliﬁcation analyser IVD, laboratory |An electrically-powered automated or semi-automated laboratory instrument intended to amplify target deoxyribonucleic acid (DNA) or ribonucleic acid (RNA) in a clinical specimen using heat-stable polymerase enzymes and cycles of repeated heating and cooling (i.e., thermal cycling) to replicate a product ++[++i.e., a polymerase chain reaction (PCR)++]++. Ampliﬁed product is detected and/or quantiﬁed using oligonucleotide markers as it is produced (i.e., in real-time) or at the end-point. The analyser may also isolate, extract and/or prepare nucleic acid from the clinical specimen and/or culture isolate prior to amplification. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<24,<76",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|OOI |Real Time Nucleic Acid Ampliﬁcation System
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K102314 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 15 and 30 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+cbaae525-c3b0-4be7-8629-28b9fecce244
+
+[.underline]##Public Version Date:## July 14,
+2025
+
+[.underline]##Public Version Number:## 7
+
+[.underline]##DI Record Publish Date:## September 24,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+No
+
+Serial Number:
+Yes
+
+Expiration Date:
+No
+
+Manufacturing Date:
+Yes
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: 562-240-6500
+
+Email: TS.Molecular@DiaSorin.com

@@ -1,0 +1,197 @@
+// gudid-00075537598849
+// Topic: GUDIDRecord_00075537598849
+// Type: reference
+// Status: review
+:topic-id: gudid-00075537598849
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, LFR, Roche Diabetes Care, Accu-Chek Compact Plus, blood glucose test strip, glucose IVD reagent, K113614, not in commercial distribution
+:topic-summary: Describes the AccessGUDID device record for DI 00075537598849: the Accu-Chek Compact Plus test strip (version or model and catalog number 05919967160) from Roche Diabetes Care GmbH, a glucose IVD reagent under GMDN term 53307, FDA product code LFR and premarket submission K113614, not in commercial distribution since January 14, 2021.
+:topic-notes: GUDID record: whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (no text layer). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record names K113614 as its FDA premarket submission (supplement 000). The PDF carries no URL; the URL follows the AccessGUDID pattern and was not opened. The printed heading 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' repeats its words in the PDF. By decision, two changes were made by hand after conversion and are not reproducible by re-running the converter: the GMDN Term Definition cell, which the converter cut off at 'in an', was completed with the two printed lines 'assay that is used for the quantitative measurement of glucose in a clinical specimen.'; and the page-1 text was re-ordered to read the title block, then the left block, then the right block of the Device Identifier fields (the Device Description last), and the GMDN notice was moved out of the first table to follow the Device Characteristics table, as in the pilot record. Words are otherwise as converted. The converter's two automatic corrections (the package DI 10075537598846 and the DI 00075537598849 in the Package DI table, each split across two lines in the PDF) agree with the page text; the checker's text gate reports content recall 99.2% against its 99.5% gate, with in-order recall 99.2%, only because of those two numbers, which the PDF prints split across two lines. The automated fidelity checker also reports 3 PDF pictures against 2 in the AsciiDoc, one bold Notice label that is not an admonition and 13 level-1 headings, all left as converted. Six index terms.
+:topic-related: dex-k113614, ext-fda-k113614-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00075537598849: Accu-Chek Compact Plus, Roche Diabetes Care GmbH. Public Version Number 4, Public Version Date January 15, 2021, DI Record Publish Date August 26, 2016. Accessed December 1, 2026. https://accessgudid.nlm.nih.gov/devices/00075537598849
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-00075537598849]]
+= GUDIDRecord_00075537598849
+
+indexterm:[primary DI, 00075537598849]
+indexterm:[GMDN term, glucose IVD reagent]
+indexterm:[labeler, Roche Diabetes Care]
+indexterm:[Accu-Chek Compact Plus test strip]
+indexterm:[FDA product code LFR]
+indexterm:[premarket submission K113614]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/00075537598849/00075537598849-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: Accu-Chek Compact Plus (00075537598849) *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/00075537598849/00075537598849-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## Accu-Chek Compact Plus [.underline]##Version or Model:## 05919967160 [.underline]##Commercial Distribution Status:## Not in Commercial Distribution Catalog Number: 05919967160 Company Name: Roche Diabetes Care GmbH [.underline]##Primary DI Number:## 00075537598849 [.underline]##Issuing Agency:## GS1 Commercial Distribution End Date: January 14, 2021 [.underline]##Device Count:## 6 [.underline]##Labeler D-U-N-S® Number++*++:## 313212471 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: ACCU-CHEK COMPACT PLUS 102CT RTL STR 24
+
+DEVICE CHARACTERISTICS
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |No
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<100",width=100%,options=noheader]
+|===
+|GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|53307 |Glucose IVD, reagent |A substance or reactant intended to be used together with a parent IVD to perform a speciﬁc function in an assay that is used for the quantitative measurement of glucose in a clinical specimen. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<29,<71",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|LFR |Glucose Dehydrogenase, Glucose
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K113614 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|No storage/handling found
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+447db7cd-477f-45c2-b7a9-78f482c7824e
+
+[.underline]##Public Version Date:## January 15,
+2021
+
+[.underline]##Public Version Number:## 4
+
+[.underline]##DI Record Publish Date:## August 26,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<15,<16,<16,<19,<22,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+|10075537598846 |24 |00075537598849 |2021-01-14 |Not in Commercial Distribution |
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+50075537598844
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently deﬁned

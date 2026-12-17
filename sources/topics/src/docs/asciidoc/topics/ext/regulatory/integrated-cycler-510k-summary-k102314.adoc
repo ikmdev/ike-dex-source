@@ -1,0 +1,441 @@
+// ext-fda-k102314-510k-summary
+// Topic: 3M Integrated Cycler 510(k) Summary K102314
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k102314-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K102314, clearance letter, 3M Integrated Cycler, Focus Diagnostics, thermocycler, real-time PCR, OOI, Simplexa, indications for use, prescription use, SmartCycler Dx, K062948, K100148, scan
+:topic-summary: Reproduces, as converted from a page scan with OCR text, the applicant's 510(k) Summary of October 13, 2010, the FDA clearance letter of October 29, 2010 and the Indications for Use form for K102314, the 3M Integrated Cycler real-time PCR thermocycler of Focus Diagnostics (product code OOI; predicate K062948).
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 6-page PDF (the applicant's 510(k) Summary, pages 1 to 3, prepared October 13, 2010; the FDA clearance letter dated October 29, 2010, pages 4 and 5; and the Indications for Use form, page 6) is reproduced. Whole-document handling is a project decision; the standard default for external sources is decomposition. Not a regulatory memo: the decision document is the separate DeX record dex-k102314. Source PDF SHA-256 7598adba5b086d8c46042dd02ce111e6e5046d1db97ed43ad924eceb9aac9b2d (file date December 15, 2026). SCAN: the PDF is a scan; all 6 pages are whole-page images and the text under them is invisible OCR (9,364 characters from a garbled OCR layer; the file properties name no creator or producer). The converter produced no pictures for it and none were added, so the text below is the OCR layer as converted and the page scans are authoritative; the topic is kept at status review. Every number, date, identifier, address, phone number and web address in this topic is unverified OCR unless named below. No copyright notice is stated and no license or use terms are stated (read from the OCR layer and the page images). The PDF carries no URL; the URL is the source tracker's download address and was not opened. Applicant: Focus Diagnostics, Inc., 11331 Valley View Street, Cypress, California; the FDA letter is addressed to Tara Viviani, Regulatory Affairs Project Manager. The documents call the device the '3M Integrated Cycler' (the logo reads 'FOCUS Diagnostics'; the summary is headed 3M Integrated Cycler), while the GUDID record (DI 10816101025029) calls it 'Integrated Cycler (220V)' with catalog number MOL1011 and labeler DIASORIN MOLECULAR LLC; the decision summary names a 110 V model MOL1001 and a 220 V model MOL1101. None of these differences is reconciled here. The predicate is the Cepheid SmartCycler Dx system (K062948). By decision the following changes were made by hand after conversion, each read from the page image, and are not reproducible by re-running the converter. A three-engine OCR vote (RapidOCR, Tesseract and EasyOCR, run at the user's request on the page images as a check only, not used for the text) corrected the email address, 'Tara' and the 'Cross-Reactivity' heading but misread the product code as '001', dropped letters in ordinary words and fixed none of the layout problems, so the corrections come from the page images. Line numbers are those of the converted file. High-risk values: (1) the contact email on page 1 (line 34), converted as 'tvivian i~focusdx. corn', is tviviani@focusdx.com; (2) the contact name 'Tare Viviani' (line 34) is Tara Viviani; (3) the heading 'Crass-Reactivity' on page 3 (line 160) is Cross-Reactivity; (4) the letter's Product Code on page 4 (lines 191 to 193, converted as 'OCT') is OOI; (5) the stamp dates 'OCT 2 9 2010' (lines 30 and 237) and the heading '=== OCT 29201o0' on page 4 (line 183) are written 'OCT 29 2010', the last as a paragraph, not a heading. Further misread values, each corrected from the page image: the K-number in the page headers 'K1 02314' (lines 12 and 144) is K102314; 'k<100148' on page 2 (line 142) and 'ki100148' twice on page 3 (lines 162 and 166) are k100148; '21 CIFR Part 809.1 0' on page 3 (line 170) is 21 CFR Part 809.10; 'Sections 5'3 1-542' and '21 CFR 1 000-' on pages 4 and 5 (line 215) are Sections 531-542 and 21 CFR 1000- (the '1050.' that completes the citation stays at the start of the next paragraph, line 217, where '{empty}' was written in front of it so that AsciiDoc does not read the paragraph as a numbered list item, which would print '1.' and lose 1050; the words are unchanged); the letterhead on page 4 (lines 176 to 180), garbled into one line with 'Doctument Mail Center - W066-0609' and 'Silver Spring., MD', is DEPARTMENT OF HEALTH & HUMAN SERVICES, then Food and Drug Administration, 10903 New Hampshire Avenue, Document Mail Center – WO66-0609 (the page prints the letter O in WO66) and Silver Spring, MD 20993-0002; the two web addresses of the letter on page 5 (lines 219 and 221) are http://www.fda.gov/MedicalDevices/Safety/ReportaProblem/default.htm and http://www.fda.gov/cdrh/industry/support/index.html; 'October 13. 2010' (line 38) is October 13, 2010. Layout by decision: the blocks the converter merged into one paragraph or one line were written one line per line with line breaks (' +') as the pages print them: the applicant address (lines 24 and 26, where '1 1331' is 11331), the contact block (line 34), the letterhead address, the addressee block (lines 185 to 189, where 'd/o' is c/o), the 'Re:' block with each label beside its value (lines 191 to 201) and the signature block (lines 223 to 228); the two wrongly kept [.text-center] blocks (line 54, the value 'Cepheid SmartCycler Dx system', and line 223, 'Sincerely yours,') were removed. The converter's title line, header comments and DATA-CHECK comments (SCAN-OCR-LAYER, IDENTIFIER-SPLIT, LETTER-IN-NUMBER) were removed. Left as converted by decision, and reported as converter issues for the experimental converter fixes (page, converted file line): the logo and page-header text garbled into headings and bold runs of '~' (pages 1 to 3, lines 12 to 20 and 144 to 154); the predicate table of page 1 and the Similarities and Differences comparison table of pages 1 and 2 flattened into run-together text with the header row repeated and rows interleaved (lines 67 to 134); the letter's page-2 header 'Page 2 - Tara Viviani' inside a paragraph (line 213) with the sentence continuing after the page break (lines 215 and 217), and a sentence split in two at an OCR period (lines 207 and 209); the Indications for Use form row 'Prescription Use X ... Over-The-Counter Use' with 'AN/R' for AND/OR (lines 249 to 253) and the stamp and sign-off OCR noise (lines 258 to 268: 'CDRI-', 'OJVD', 'Division S n-O7', '510(k) Lc0 Iozt q', 'Page I of 1'); the OCR spelling slips in ordinary words (for example 'flourometric' is the source's own spelling, but 'Intede Use', 'po1ymerase', 'regulatioii', 'wvith', 'wviil', 'ThieFDA', 'equivalenceof', '(OS) regulation' for QS and 'Limit af Detection' are OCR errors), and other numbers in the tables (wavelengths, dates) which are unverified. The handwritten signature and the handwritten '510(k) k102314' of the sign-off are drawings with no text. Experimental converter fixes checked on this file: 4 [.text-center] blocks (lines 54, 223, 232, 257), all 4 checked, 2 wrong (lines 54 and 223, removed by hand; 'Indications for Use' and 'Concurrence of CDRH, Office of In Vitro Diagnostics' are legitimate centred form titles); 0 lines end in ' +' in the converted file (the ' +' line breaks above are hand additions); no list or [start=N]; wrongly merged or split text: the 5 blocks and the 2 split sentences above, 7 wrong. As converted, the automated fidelity check reported 98.6% content recall and 98.3% in-order recall, 6 of 6 pages as whole-page images, 0 pictures, the words '3M', 'integrated', 'cycler' (3 times each) and a few logo fragments missing from the OCR text, 2 level-1 and 2 level-2 headings, and 3 data checks. Eight index terms.
+:topic-related: gudid-10816101025029, dex-k102314
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Focus Diagnostics, Inc. 510(k) clearance letter, Indications for Use and 510(k) Summary: K102314, 3M Integrated Cycler. FDA letter dated October 29, 2010 (submission dated August 13, 2010, received August 16, 2010); 510(k) Summary prepared date October 13, 2010; Indications for Use form; 6 PDF pages. Accessed December 15, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf10/K102314.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k102314-510k-summary]]
+= 3M Integrated Cycler 510(k) Summary K102314
+
+indexterm:[510(k) number, K102314]
+indexterm:[clearance letter, FDA substantial equivalence]
+indexterm:[3M Integrated Cycler thermocycler]
+indexterm:[FDA product code OOI]
+indexterm:[predicate device, Cepheid SmartCycler Dx system, K062948]
+indexterm:[Focus Diagnostics, Inc.]
+indexterm:[indications for use, prescription use]
+indexterm:[scanned document, OCR text layer]
+
+== K102314
+
+*510(k) Summary*
+
+=== CU S
+
+++~++ ++~++*I*++~++*n*++~++*te*++~++*g*++~++*ra*++~++*t*++~++*ed*++~++
+++~++*C*++~++*y*++~++*c*++~++*le*++~++**r**3M
+
+*Diagnostics Prepared Date:
+October 13,
+2010 Page 1 of 3*
+
+*Applicant*
+
+Focus Diagnostics,
+Inc. +
+11331 Valley View Street +
+Cypress, California 90630 +
+USA
+
+*Establishment Registration No.* 2023365
+
+OCT 29 2010
+
+*Contact Person*
+
+Tara Viviani +
+tel 714.822.2115 +
+fax 714.822.3898 +
+tviviani@focusdx.com
+
+*Summary Date*
+
+October 13,
+2010
+
+*Proprietary Name*
+
+3M Integrated Cycler
+
+*Generic Name*
+
+Thermocycler
+
+*Classification*
+
+Class II
+
+*Predicate Devices*
+
+Cepheid SmartCycler Dx system
+
+*Intended Use*
+
+The Integrated Cycler and accompanying Studio Software are
+intended for in vitro diagnostic use in conjunction with
+legally marketed Simplexa^Tm^ reagent kits and assay protocols
+labeled for in vitro diagnostic use.
+
+The Integrated Cycler is a rapid real-time Polymerase Chain
+Reaction (PCR) thermocycler used for identification of nucleic
+acid from prepared biological samples.
+The instrument utilizes disc media to contain and to process samples.
+The instrument uses real-time flourometric detection to
+identify targets within the sample wells,
+The instrument's operation parameters are controlled by the use
+of an external personal computer and associated software.
+This instrument is intended to be used by laboratory
+professionals trained in laboratory techniques and in a
+laboratory environment.
+
+*Device Description*
+
+The 3M Integrated Cycler is a rapid real-time Polymerase Chain
+Reaction thermocycler used for the identification of nucleic
+acid from prepared biological samples.
+The instrument utilizes disk media to contain and to process samples.
+The instrument uses real time flourometric detection to
+identify targets within the sample wells.
+The instrument is controlled by an external computer running
+the Integrated Cycler Studio Software.
+
+*Predicate Device Information*
+
+*Trad IN Matm hod 510(k) 510(k) Decision PnlProduct submite
+numerDate Code(s)*
+
+SmartCycler Dx system Cepheid K062948 12/08/2006 (83) NJR (assay)
+
+I
+
+++~++++~++++~++++~++++~++++~++++~++Microbiology ++_______++
+
+*Item Device,
+Predicate*
+
+*Name*
+
+Integrated Cycler Cepheid SmartCycler Dx system
+
+*Similarities*
+
+IntededUseThe Integrated Cycler and accompanying The Cepheid
+SmartCycler Dx System Intnde Us ++~++Studio Software are
+intended for in vitro Iutilizes real-time po1ymerase chain reactio
+
+*4cCuU S s* *K1 02314*++~++
+5++~++++~++*I*++~++*n*++~++++~++*t*++~++*e*++~++*g*++~++++~++*r*++~++*a*++~++*St*++~++++~++*eu*++~++*d*++~++*m*
+++~++++~++*Cm*++~++++~++*y*++~++++~++*ac*++~++++~++*rley*++~++++~++**r**31M0( k)
+
+*Diagnostics Prepared Datd:
+October 13,
+2010*
+
+++________________________________________________Page++ *2 of 3*
+
+*Item Device Predicate*
+
+*Name*
+
+Integrated Cycler Cepheid SmartCycler Ox system
+
+diagnostic use in conjunction with legally (PCR) for a unique
+gene-specific sequence marketed Simplexa^Tm^ reagent kits and
+amplification nucleic acids recovered from assay protocols
+labeled for in vitro clinical samples and fluorogenic target
+diagnostic use.
+
+specific hybridization for the detection of
+
+The Integrated Cycler is a rapid real-time the amplified DNA.
+
+Polymerase Chain Reaction (PCR) thermocycler used for
+identification of nucleic acid from prepared biological samples.
+The instrument utilizes disc media to contain and to process samples.
+
+The instrument uses real-time flourometric detection to
+identify targets within the sample wells.
+The instrument's operation parameters are controlled by the use
+of an external personal computer and associated software.
+This instrument is intended to be used by laboratory
+professionals trained in laboratory techniques and in a
+laboratory environment.
+
+PCR-based system for detecting the PCR-based system for detecting the
+
+Assay presence _I_ absence of DNA or RNA in presence _I_
+absence of DNA or RNA in Methodology clinical specimens
+clinical specimens Detection Multiplex assay using different
+reporter Multiplex assay using different reporter Techniques
+dyes for each target.
+
+dyes for each target.
+
+4 channels 4 channels
+
+Detection Excitation (nm) 475,
+520 nm. 580 nm,
+640 Excitation (nm) 450-495,
+500-550, 565-590,
+Channels nm 630-650 Emission (nm) 520,560 nm,
+610, 682 nm Emission (nm) *510-527,
+565-590, 606-650,*
+
+++_______________++
+
+*++~++++~++++~++++~++++~++++~++670-750*
+
+*Differences*
+
+Up to 96 specimens and controls in a Up to 16 specimens and controls per
+
+Sample single run using the Universal Disc.
+
+modular unit.
+Up to 6 modules may be
+
+Capacity installed for a total of 96 specimens and controls
+Sample 96 well Universal Disc with Universal Disc Individual
+Smart Tube and *Smart* Cap system.
+Handling Sealer Protocol Assays using the same protocol Up to
+96 individual assay protocols may be Protocol parameters may be
+assayed on a single randomly accessed.
+
+Access Universal Disc.
+
+*Performance Characteristics Reproducibility:*
+
+Reproducibility was assessed during the clearance of the assay
+(k100148) and will be addressed for each assay to be run on this system.
+
+*Limit af Detection*
+
+Limit of Detection was assessed during the clearance of the
+assay (k100148) and will be addressed for each assay to be run
+on this system.
+
+== K102314
+
+*510(k) Summary*
+
+*CU S*
+
+++~++ ++~++*I*++~++*n*++~++*te*++~++*g*++~++*ra*++~++*t*++~++*ed*++~++
+++~++*C*++~++*y*++~++*c*++~++*le*++~++**r**3M
+
+*Diagnostics ++~++++~++++~++++~++++~++++~++++~++Prepared Date:
+October 13,
+2010*
+
+Diagnostics ++~++++~++++~++++~++++~++*3*++~++ ++~++*of*++~++
+*3*++~++++~++++~++++~++++~++++~++Page
+
+*Analytical Reactivity*
+
+Analytical Reactivity was assessed during the clearance of the
+assay (k100148) and will be addressed for each assay to be run
+on this system.
+
+*Cross-Reactivity*
+
+Cross-Reactivity was assessed during the clearance of the assay
+(k100148) and will be addressed for each assay to be run on this system.
+
+*Clinical Agreement*
+
+Clinical Agreement was assessed during the clearance of the
+assay (k100148) and will be addressed for each assay to be run
+on this system.
+
+*Proposed Labeling:*
+
+The labeling is sufficient and it satisfies the requirements of
+21 CFR Part 809.10.
+
+*Conclusion:*
+
+The submitted information in this premarket notification is
+complete and supports a substantial equivalence decision.
+
+*DEPARTMENT OF HEALTH & HUMAN SERVICES*
+
+Food and Drug Administration +
+10903 New Hampshire Avenue +
+Document Mail Center – WO66-0609 +
+Silver Spring,
+MD 20993-0002
+
+OCT 29 2010
+
+Focus Diagnostics Inc. +
+c/o Tara Viviani +
+Regulatory Affairs Project Manager +
+11331 Valley View St. +
+Cypress, CA 90630
+
+Re: k102314 +
+Trade/Device Name:
+3M Integrated Cycler +
+Regulation Number:
+21CFR §862.2570 +
+Regulation Name:
+Instrumentation for clinical multiplex test systems +
+Regulatory Class:
+Class II +
+Product Code:
+OOI +
+Dated: August 13,
+2010 +
+Received: August 16,
+2010
+
+Dear Ms. Viviani:
+
+We have reviewed your Section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (Act) that do not require approval of a
+premarket approval application (PMA).
+
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of.
+
+devices, good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+
+if your device is classified (see above) into class II (Special Controls),
+it may be subject to such additional controls.
+Existing major regulations affecting your device can be found
+in the Code of Federal Regulations,
+Title 21, Parts 800 to 898. In addition,
+FDA may publish further announcements concerning your device in
+the Federal Register.
+
+Please be advised that FDA's issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies.
+You must comply wvith all the Act's requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Parts 801 and 809);
+medical device reporting (reporting of medical device-related
+adverse events) (21 CFR 803);
+good manufacturing practice requirements as set forth in the
+quality systems (OS) regulation (21 CFR Part 820);
+and, if applicable,
+the Page 2 - Tara Viviani
+
+electronic product radiation control provisions (Sections
+531-542 of the Act);
+21 CFR 1000-
+
+{empty}1050. This letter wviil allow you to begin marketing
+your device as described in your Section 510(k) premarket notification.
+ThieFDA finding of substantial equivalenceof your device to a
+legally marketed predicate device results in a classification
+for your device and thus,
+permits your device to proceed to the market.
+
+If you desire specific advice for your device on our labeling
+regulation (21 CFR Part 801 and 809),
+please contact the Office of _In Vitro_ Diagnostic Device
+Evaluation and Safety at (301) 796-5450. Also,
+please note the regulation entitled,
+"Misbranding by reference to premarket notification" (21 CFR Part 807.97).
+For questions regarding the reporting of adverse events under
+the MDR regulatioii (21 CFR Part 803),
+please go to
+http://www.fda.gov/MedicalDevices/Safety/ReportaProblem/default.htm
+for the CDRH 's Office of Surveillance and Biometrics/Division
+of Postmarket Surveillance.
+
+You may obtain other general information on your
+responsibilities under the Act from the Division of Small Manufacturers,
+International and Consumer Assistance at its toll-free number
+(800) 638-2041 or (301) 796-7100 or at its Internet address
+http://www.fda.gov/cdrh/industry/support/index.html.
+
+Sincerely yours, +
+Sally A. Hojvat,
+M.Sc., Ph.D. +
+Director +
+Division of Microbiology Devices +
+Office of _In Vitro_ Diagnostic Device Evaluation and Safety +
+Center for Devices and Radiological Health
+
+Enclosure
+
+[.text-center]
+*Indications for Use*
+
+510(k) Number (ifknown):
+K102314
+
+OCT 29 2010
+
+Device Name:
+
+3M Integrated Cycler
+
+Indications for Use:
+
+*The Integrated Cycler and accompanying Studio Software are
+intended for* *_in vitro_* *diagnostic use in conjunction with
+legally marketed SimplexaTM reagent kits and assay protocols
+labeled for in vitro diagnostic use.*
+
+*The Integrated Cycler is a rapid real-time Polymerase Chain
+Reaction (PCR) thermocycler used for identification of nucleic
+acid from prepared biological samples.
+The instrument utilizes disc media to contain and to process samples.
+The instrument uses real-time flourometric detection to
+identify targets within the sample wells.
+The instrument's operation parameters are controlled by the use
+of an external personal computer and associated software.
+This instrument is intended to be used by laboratory
+professionals trained in laboratory techniques and in a
+laboratory environment.*
+
+Prescription Use X
+
+AN/ROver-The-Counter Use ++_++ ++_++
+
+(Part 21 CFR 801 Subpart D) AN/R(21 CFR 801 Subpart C)
+
+(PLEASE DO NOT WRITE BELOW THIS LINE-CONTINUE ON ANOTHER PAGE OF NEEDED)
+
+[.text-center]
+Concurrence of CDRI-,
+Office of InVitro Diagnostics (OJVD)
+
+Division S n-O7
+
+*Office* of In *Vitro* Diagnostic *Device*
+
+Evaluation and Safety
+
+510(k) Lc0 _Iozt_ q
+
+Page I of 1

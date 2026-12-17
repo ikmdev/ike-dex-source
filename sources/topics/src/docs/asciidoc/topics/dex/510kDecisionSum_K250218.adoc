@@ -1,0 +1,104 @@
+// dex-k250218
+// Topic: 510kDecisionSum_K250218
+// Type: reference
+// Status: review
+:topic-id: dex-k250218
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K250218, Special 510(k), Xpert FII & FV, Cepheid, Factor II, Factor V Leiden, NPR, NPQ, OOI, GeneXpert, predicate K223046, substantial equivalence
+:topic-summary: Whole-document DeX record of K250218: the Special 510(k) decision summary for Cepheid's modified Xpert FII & FV test, which removes an erroneous pediatric-performance limitation statement, simplifies the instrument name and adds catalog number GXFIIFV-US-10, with the review summary and the substantial equivalence recommendation against predicate K223046.
+:topic-notes: DeX record: whole document, verbatim as converted, exempt from size bounds per IKE-DEX-INGEST. Source file K250218_510k_decision_summary.pdf, SHA-256 82560a5a556904e73448e9bc7cc65c0ee30292512b80951b538c3ba4d188d5a6. Classified as a DeX record because page 1 carries the 510(k) gate text: the title 'SPECIAL 510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION DECISION SUMMARY' and 'A 510(k) Number K250218'; this is the Special 510(k) form of the decision summary (two pages) and was confirmed with the user. Roman-numeral sections are level-2 headings and lettered subsections are level-3 headings, as converted. The PDF asserts no copyright, trademark-ownership or license terms (the only mark is the registered-trademark sign in 'Xpert FII & FV'), and no reuse terms are stated. The PDF carries no printed date (PDF created February 27, 2025) and no URL; the URL is the source URL recorded in the project's document tracker (the address the file was downloaded from) and follows the FDA pattern; it was not opened. By decision no hand change was made after conversion, so the topic can be reproduced by re-running the converter. The one picture (the FDA logo on page 1) has no text layer and stays as a picture; the converter's REVIEW comment is kept. Automated fidelity gates on the converter output: content recall 99.6% with in-order recall 99.6%; the two numbers the checker reports missing are the list numbers 4 and 5, which AsciiDoc renders from the continued list, and the checker's list-item counts (13 in the PDF against 7 in the AsciiDoc) differ because it counts the printed numbers and letters of the list and sub-list. The checker also reports 2 level-1 and 4 level-2 headings, left as converted. Eleven index terms.
+:topic-related: gudid-07332940009519, ext-fda-k250218-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Special 510(k) Substantial Equivalence Determination Decision Summary: K250218, Xpert FII & FV. Applicant: Cepheid. Document K250218, 2 pages, PDF created February 27, 2025. Accessed December 1, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K250218.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k250218]]
+= 510kDecisionSum_K250218
+
+indexterm:[510(k) number, K250218]
+indexterm:[Special 510(k)]
+indexterm:[Xpert FII & FV]
+indexterm:[Cepheid, applicant]
+indexterm:[Factor V Leiden DNA mutation detection system]
+indexterm:[FDA product codes NPR, NPQ, OOI]
+indexterm:[21 CFR 864.7280]
+indexterm:[Class II device]
+indexterm:[predicate device, K223046]
+indexterm:[device modification, removal of limitation statement]
+indexterm:[pediatric patients, K082118]
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::dex/k250218/k250218-510k-decision-summary-image-01.jpg["Picture on page 1",width=255]
+
+[.text-center]
+*SPECIAL 510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY*
+
+== I Background Information:
+
+=== A 510(k) Number
+
+K250218
+
+=== B Applicant
+
+Cepheid
+
+=== C Proprietary and Established Names
+
+Xpert® FII & FV
+
+=== D Regulatory Information
+
+[cols="^25,^25,^25,^25",width=100%,options=noheader]
+|===
+|*Product Code(s)* |*Classification* |*Regulation Section* |*Panel*
+
+|NPR |Class II |21 CFR 864.7280 - Factor V Leiden DNA Mutation Detection Systems |PA - Pathology
+
+|NPQ |Class II |21 CFR 864.7280 - Factor V Leiden DNA mutation detection systems |PA - Pathology
+
+|OOI |Class II |21 CFR 862.2570 – Instrumentation for clinical multiplex test systems |CH - Clinical Chemistry
+|===
+
+== II Review Summary:
+
+This 510(k) submission contains information/data on
+modifications made to the submitter's own Class II device
+requiring 510(k).
+The following items are present and acceptable.
+
+. The name and 510(k) number of the SUBMITTER'S previously cleared device (K223046).
+. Submitter's statement that the *INDICATIONS FOR USE/INTENDED USE* of the modified device as described in its labeling *HAS NOT CHANGED* along with the proposed labeling which includes instructions for use, package labeling, and, if available, advertisements or promotional materials (labeling changes are permitted as long as they do not affect the intended use).
+. A description of the device *MODIFICATION(S)*, including clearly labeled diagrams, engineering drawings, photographs, user's and/or service manuals in sufficient detail to demonstrate that the *FUNDAMENTAL SCIENTIFIC TECHNOLOGY* of the modified device *has not changed.*
++
+This change was to remove the following statement from the labeling,
+“The performance of the Xpert Factor II & Factor V test has not
+been evaluated with samples pediatric patients”,
+because pediatric subjects were evaluated in the method
+comparison study that was submitted for the device in premarket
+notification K082118. No changes have been made to the Xpert
+FII & FV cartridge components,
+reagents, and design.
+
+. Comparison Information (i.e., similarities and differences) to the submitter's legally marketed predicate device including, labeling, intended use, and physical characteristics.
+. A Design Control Activities Summary which includes:
+
+[loweralpha]
+.. Identification of Risk Analysis method(s) used to assess the impact of the modification on the device and its components, and the results of the analysis.
+.. Based on the Risk Analysis, an identification of the verification and/or validation activities required, including methods or tests used and acceptance criteria to be applied.
+
+The labeling for this modified subject device has been reviewed
+to verify that the indication/intended use for the device is
+unaffected by the modification.
+In addition,
+the submitter's description of the particular modification(s)
+and the comparative information between the modified and
+unmodified devices demonstrate that the fundamental scientific
+technology has not changed.
+The submitter has provided the design control information as
+specified in The New 510(k) Paradigm and on this basis,
+I recommend the device be determined substantially equivalent
+to the previously cleared (or their preamendment) device.

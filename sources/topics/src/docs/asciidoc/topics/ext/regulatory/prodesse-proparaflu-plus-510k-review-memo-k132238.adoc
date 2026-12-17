@@ -1,0 +1,454 @@
+// ext-fda-k132238-review-memo
+// Topic: Prodesse ProParaflu+ Assay Special 510(k) Review Memorandum K132238
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k132238-review-memo
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K132238, special 510(k), device modification, review memorandum, Prodesse ProParaflu+, Gen-Probe Prodesse, Hologic, internal control, positive control, K091053
+:topic-summary: Reproduces the FDA Special 510(k) Device Modification Review Memorandum for K132238, the Prodesse ProParaflu+ Assay (Gen-Probe Prodesse, Inc.), covering the previously cleared device K091053, the unchanged intended use, the outsourced internal control and positive-control changes, and the conclusion.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records. By decision it is handled as a regulatory source, not a DeX record: it is a Special 510(k) review memorandum with no '510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION' or 'DECISION SUMMARY' heading and no '510(k) Number' line, so the 510(k) gate text is absent. The file is rebuilt in the device folder under the name 510kDecisionSum_K132238. The PDF asserts no copyright, trademark-ownership or license terms, and no reuse terms are stated. The PDF carries no printed date. The URL follows the pattern recorded in the source tracker and was not opened. Automated fidelity gates were run on the converter output and several fail: content recall 99.0% (gate 99.5%); 1 of 5 tables differ from the PDF tags; 3 of 4 ruled tables have a different column count. The converter flagged one DATA-CHECK item and one hidden-text item (clipped text '(K110968)', dropped from the output). By default nothing was hand-edited, so these results stand as deviations. Nine index terms.
+:topic-related: gudid-15420045506398, ext-fda-k132238-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Special 510(k) Device Modification Review Memorandum: K132238, Prodesse ProParaflu+ Assay. Submitter: Hologic, Inc. (Gen-Probe Prodesse, Inc.). Previously cleared device K091053. Accessed December 1, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K132238.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k132238-review-memo]]
+= Prodesse ProParaflu+ Assay Special 510(k) Review Memorandum K132238
+
+indexterm:[510(k) number, K132238]
+indexterm:[special 510(k), device modification]
+indexterm:[review memorandum, substantial equivalence]
+indexterm:[Prodesse ProParaflu+ Assay]
+indexterm:[parainfluenza viruses 1, 2 and 3]
+indexterm:[internal control, universal]
+indexterm:[positive control handling]
+indexterm:[predicate device, ProParaflu+ K091053]
+indexterm:[Gen-Probe Prodesse, Inc.]
+
+*SPECIAL 510(k):
+Device Modification*
+
+[.text-center]
+*Review Memorandum*
+
+*To:* Hologic,
+Inc. (Gen-Probe Prodesse,
+Inc.) *RE:* K132238
+
+This 510(k) submission contains information/data on
+modifications made to the SUBMITTER’S own
+
+Class II devices requiring 510(k).
+The following items are present and acceptable:
+
+. The name and 510(k) number of the SUBMITTER’S previously cleared device: +
+Prodesse^®^ ProParaflu^TM^+ Assay
++
+510(k) number:
+K091053
+
+. Submitter’s statement that the *INDICATION/INTENDED USE* of the modified device as described in
++
+its labeling *HAS NOT CHANGED* along with the proposed labeling
+which includes instructions for use
++
+and package labeling.
+
+. A description of the device *MODIFICATION(S)* to demonstrate that the *FUNDAMENTAL*
++
+*SCIENTIFIC TECHNOLOGY* of the modified device *has not changed*_._
++
+The 510k submission contained modifications to the Internal
+Control and Positive Control.
+The
++
+modifications are summarized as follows:
+
+[loweralpha]
+.. Outsourcing of the manufacturing of the Internal Control and subsequent minor changes to 5’ and
++
+3’ ends of the internal control sequence.
++
+The current Internal Control (RIC) in ProParaflu+ Assay
+contains a RNA _in vitro_ transcript (IVT).
++
+The new Universal Internal Control (UIC-A) will contain a RNA
+_in vitro_ transcript (IVT) and a DNA
++
+plasmid to allow users to perform one nucleic acid extraction
+and test with any combination of the
++
+Pro{plus} Series Assays including ProFlu{plus},
+ProhMPV{plus},
+ProParaflu{plus},
+ProFAST{plus},
+and ProAdeno{plus}.
++
+Due to the different vector being used in the Universal
+Internal Control (UIC-A),
+minor changes
++
+were made to the 5’ and 3’ ends of the UIC-A sequence.
++
+The concentration of the RNA IVT in the Universal Internal
+Control (UIC-A) is the same as in the
++
+current Internal RNA Control (RIC).
+Handling of Universal Internal Control is identical to that of
++
+the current Internal RNA Control (RIC) included in the
+ProParaflu+ Assay.
+
+.. The handling of the Positive Control for the ProParaflu+ Assay will be changed to eliminate the
++
+customer dilution that occurs immediately prior to RT-PCR setup,
+effectively raising the testing
++
+concentration one log.
+
+. *Comparison Information* (similarities and differences) to applicant’s legally marketed predicate
++
+device including,
+labeling, intended use,
+and physical characteristics.
++
+[cols="<1,<9,<16,<1,<1,<20,<6,<1,<1,<42,<1",width=94%,options=noheader]
+|===
+| 9+^h|Similarities |
+
+| h|Element | | .2+| h|Modified Prodesse | .2+| .2+| h|Current Prodesse ProParaflu+ Assay .2+|
+
+4+| h|ProParaflu+ Assay | h|(K091053)
+
+11+|Organisms Same HPIV-1, HPIV-2, and HPIV-3 Detected Analyte Same RNA Technological Same Multiplex nucleic acid amplification Principles
+|===
++
+Specimen
++
+Types
++
+Same
++
+Nasopharyngeal Swab
++
+User Complexity
++
+Same
++
+High
++
+Sample Preparation
++
+Method
++
+Same
++
+Up front sample processing is required to
++
+extract nucleic acid.
++
+Instrumentation
++
+Same
++
+bioMérieux NucliSENS easyMAG or
++
+Roche MagNA Pure and Cepheid
++
+SmartCycler II Instrument
++
+Time to result
++
+Same
++
+Approximately 4 hours
++
+Controls
++
+Same
++
+Internal control in each sample.
++
+External control processed with each
++
+batch of samples. (see below for
++
+differences)
++
+[cols="<14,<16,<35,<35",width=95%,options=header]
+|===
+4+^|Differences
+
+2+h|Element >h|Modified ProParaflu+ Assay ^h|Current Prodesse ProParaflu+ Assay
+
+.2+|Controls
+|Internal
+a|* Universal Internal Control
+* Contains DNA plasmid in addition to RNA IVT
+* Control Stocks outsourced
+* Change in manufacturer leading to change in control vectors and minor sequence changes at the 5’ and 3’ ends of RNA IVT
+a|* Internal RNA Control
+* Contains RNA IVT
+* Control stocks manufactured in house
+
+|Positive
+a|* PC does not require dilution;
+* PC is provided as “at use concentration”
+a|* End user must dilute PC 1:10 prior to use for RT-PCR
+|===
+
+== 5. A Design Control Activities Summary:
+
+[loweralpha]
+. Identification of Risk Analysis method used to assess the impact of the modification on the device
++
+and its components,
+and the results of the analysis;
++
+Failure Mode and Effects Analysis (FMEA) was performed to
+determine whether the current
++
+design changes create new risks or failure modes or affect the
+risk priority number (RPN) value.
++
+No additional risk or change in RPN value was identified in the Risk Analysis.
+
+. To demonstrate that the modifications in Internal Control do not change the assay performance,
++
+Analytical Studies and a Comparison Study were conducted.
+
+* [.underline]##Analytical Performances:##
+** Analytical Sensitivity Confirmation
++
+The LoD, which was established in K091053,
+was confirmed for Parainfluenza I,
++
+Parainfluenza 2,
+and Parainfluenza 3 when tested with the UIC-A side by side with the
++
+current RIC.
+The confirmed LoDs are as follows:
++
+HPIV-1 1X 10^2^ TCID50/mL
++
+HPIV-2 1X 10^2^ TCID50/mL
++
+HPIV-3 5X 10^1^ TCID50/mL
+
+** IC Interference Study
++
+The IC Interference Study demonstrated that the new control,
+UIC-A, did not inhibit the
++
+detection of target organisms at levels close to LoD.
+
+** Sample Stability Study
++
+The study demonstrated that the stability of the samples would
+not be affected by a
++
+change in the internal control.
+
+** Extractor Equivalency Studies
++
+The study for equivalency of nucleic acid extraction methods
+between the bioMérieux
++
+NucliSENS easyMAG automated extractor and Roche MagNA Pure LC extractor
++
+demonstrated the equivalency between the two extraction methods.
+
+* [.underline]##Comparison Study:##
++
+The comparison study was conducted for all Pro{plus} Series
+Assays including ProFlu{plus},
++
+ProhMPV{plus},
+ProParaflu{plus},
+ProFAST{plus},
+and ProAdeno{plus} using 366 positive samples and 66
++
+negative samples.
+Among the 366 positive samples,
+330 were retrospective pre-selected
++
+archived NPS specimens with 30 positive samples per target (11
+targets total) and 36 were
++
+contrived samples,
+generated by spiking individual negative retrospective NPS samples with
++
+whole organism (Influenza A/Seasonal H1 or Parainfluenza 2).
+Each sample was split into 3
++
+aliquots; one aliquot was tested using the current Internal RNA Control (RIC),
+one aliquot was
++
+tested using the Universal Internal Control (UIC-A),
+and one aliquot was tested using the
++
+current Universal Internal Control (UIA-P) for ProAdeno+ Assay.
+All samples were then split
++
+into 72 panels with 6 samples per panel,
+extracted and tested by four different operators.
++
+Half of the panel samples were extracted using the bioMérieux
+NucliSENS easyMAG method
++
+and the other half using the Roche MagNA Pure LC method.
+Of the 432 samples utilized in
++
+the study,
+27 samples were removed from analysis due to the invalid
+controls or incomplete
++
+test results.
+The results for ProParaflu+ Assay are summarized in the
+following tables:
++
+[cols="<1,<11,<13,<13,<13,<11,<37,<1",width=91%,options=noheader]
+|===
+| 6+|ProParaflu+ Assay Parainfluenza 1 Results |
+
+3+| 3+|Samples with RIC 2+|
+
+2.3+|Samples with UIC-A | |Positive |Negative |Total 2+|Comments
+
+|Positive |28 |0 |28 2+|Percent Positive Agreement 100% (87.9% - 100%) 95% CI
+
+|Negative |0 |377 |377 2+|Percent Negative Agreement 100% (99.0% - 100%) 95% CI
+
+3+|Total |28 |377 |405 2+|
+|===
++
+[cols="<1,<11,<13,<13,<13,<11,<37,<1",width=91%,options=noheader]
+|===
+| 6+|ProParaflu+ Assay Parainfluenza 2 Results |
+
+3+| 3+|Samples with RIC 2+|
+
+2.3+|Samples with UIC-A | |Positive |Negative |Total 2+|Comments
+
+|Positive |30 |1++*++ |31 2+|Percent Positive Agreement 96.8% (83.8% - 99.4%) 95% CI
+
+|Negative |1++*++++*++ |373 |374 2+|Percent Negative Agreement 99.7% (98.5% - 100%) 95% CI
+
+3+|Total |31 |374 |405 2+|
+|===
++
+++*++Sample Parainfluenza 2 positive with original source
+laboratory method (Luminex RVP)
++
+++*++++*++Sample Parainfluenza 2 positive with original source
+laboratory method (Luminex RVP)
++
+[cols="<1,<11,<13,<13,<13,<11,<37,<1",width=91%,options=noheader]
+|===
+| 6+|ProParaflu+ Assay Parainfluenza 3 Results |
+
+3+| 2+|Samples with RIC |Total 2+|
+
+2.3+|Samples with UIC-A | |Positive |Negative |Total 2+|Comments
+
+|Positive |28 |0 |28 2+|Percent Positive Agreement 93.3% (78.7% - 98.2%) 95% CI
+
+|Negative |2++*++ |375 |377 2+|Percent Negative Agreement 100% (99.0% - 100.0%) 95% CI
+
+3+|Total |30 |375 |405 2+|
+|===
++
+++*++Samples Parainfluenza 3 positive with original source
+laboratory method (Luminex RVP)
++
+The results of analytical studies and the clinical study
+confirmed the original performance
++
+claims of the ProParaflu+ Assay and demonstrated that assay
+performance was not affected
++
+by the incorporation of the modified Universal Internal Control (UIC-A).
+The ProParaflu{plus}
++
+Assay package insert has been updated to reflect the changes in the controls
+
+. To evaluate whether eliminating customer dilution prior to RT-PCR setup will affect the
++
+effectiveness of the Positive Control at detecting any errors
+occurred in the target channels,
++
+several defective mixtures that either lacked the _Taq_
+polymerase or MMLV,
+or did not include
++
+sufficient concentration of reverse primers,
+or contained a PCR inhibitor were tested with Positive
++
+Control at supplied concentration without customer dilution.
+The study demonstrated that the
++
+Positive Control used at the supplied concentration can
+effectively detect any global errors in the
++
+target channels.
+The ProParaflu+ Assay package insert has been updated to
+reflect the changes
++
+in the Positive Control.
+
+. A declaration of conformity with design controls was submitted for the manufacturing facility which
++
+includes:
+
+[lowerroman]
+.. A statement signed by the Senior Director of R & D, Gen-Probe Prodesse, Inc., was
++
+submitted confirming that,
+as required by the risk analysis,
+all verification and validation
++
+activities were performed by the designated individual(s) and
+the results demonstrated that
++
+the predetermined acceptance criteria were met,
+and
+
+.. A “Declaration of Conformity” statement signed by the Associate Director of Quality and
++
+Regulatory,
+Gen-Probe Prodesse,
+Inc., was submitted stating that the manufacturing facility
++
+is in conformance with design control procedure requirements as
+specified in 21 CFR 820.30
++
+and the records are available for review.
+
+[start=6]
+. A *Truthful and Accurate Statement*, a *510(k) Summary or Statement* and the *Indications for*
++
+*Use Enclosure.*
++
+The labeling for this modified subject device has been reviewed
+to verify that the indication/intended
++
+use for the device is unaffected by the modification.
+In addition,
+the submitter’s description of the
++
+particular modification(s) and the comparative information
+between the modified and unmodified
++
+devices demonstrate that the fundamental scientific technology
+has not changed.
+The submitter has
++
+provided the design control information as specified in The New
+510(k) Paradigm and on this basis,
+I
++
+recommend the device be determined substantially equivalent to
+the previously cleared (or their
++
+preamendment) device.

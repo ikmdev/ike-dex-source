@@ -1,0 +1,336 @@
+// dex-k140447
+// Topic: 510kDecisionSum_K140447
+// Type: reference
+// Status: review
+:topic-id: dex-k140447
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K140447, OOI, BD Viper LT System, Becton Dickinson, strand displacement amplification, SDA, nucleic acid extraction, instrument, K081825, BD Viper System, software level of concern, substantial equivalence
+:topic-summary: Whole-document DeX record of K140447: the BD Viper LT System, a table-top instrument of Becton, Dickinson and Company that automates nucleic acid extraction, strand displacement amplification and two-colour fluorescence detection, compared with the BD Viper System (K081825), with its software review and the substantial equivalence conclusion.
+:topic-notes: DeX record: whole document, as converted except the hand changes listed below, exempt from size bounds per IKE-DEX-INGEST. Classified by its first page: 510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION, DECISION SUMMARY, and section A. 510(k) Number K140447, so this is a DeX record under topics/dex and not a regulatory memo. Source PDF SHA-256 a3cee2801a46864467be16a42864872afafece6dc157b0f34a7beb29c22c02c7 (file date December 15, 2026; 6 pages; not a scan, the text layer is real text; PDF created June 18, 2014 with iTextSharp, no document-properties title). Applicant: Becton, Dickinson and Company (section C). The PDF asserts no copyright, trademark-ownership or license terms and no reuse terms are stated. No date, revision or template number is printed; the page numbers 1 to 6 at the foot of each page are not in the topic. The PDF carries no URL; the URL is the source tracker's download address (http, kept as the tracker has it) and was not opened. By decision (Fix it, after page pictures on the review board, item vlt-dec-01) hand changes were made after conversion and are not reproducible by re-running the converter: (1) every printed line of a paragraph had become its own paragraph joined by a line holding only '+' (84 such lines in the converted file); the lines of each PDF paragraph were joined into one paragraph in sections E, G and J (49 joins; 49 of the 84 '+' lines removed, the other 35 are list-continuation lines that attach a paragraph to its list item and were kept) and in sections I and L, where the converter had written each printed line as a separate blank-line paragraph (1 join in I, 2 in L); (2) in E.6 the line break inside 'EN 61326-' / '2-6: 2006' left a space, 'EN 61326- 2-6: 2006', closed to 'EN 61326-2-6: 2006'; (3) the converter's level-1 title '510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION DECISION SUMMARY' was replaced by the topic title as the standards require, and the printed title block is written as one centred block with a hard break, as page 1 prints it. Left as converted by decision: item vlt-dec-02 (the F.3 item '3 Product code:' that the PDF prints without a full stop is plain text between two numbered items, the list after it uses [start=4], and the lettered list a to e of J.1 is five one-item lists with [start=2] to [start=5]) and item vlt-dec-03 (the section E items are auto-numbered and will render 1 to 6 where the PDF prints 1, 2, 3, 5, 6, 8, and the line break in 'Appendix / A. Software design specifications' in E.6, PDF pages 2 and 3, became a false lettered list item that also takes the rest of E.6 as its continuation). The comparison table of section H.2 (PDF pages 4 and 5) was converted as two tables with the header repeated at the top of page 5 not repeated, checked against the page images; Q__x__ in E.6 is the converter's reading of 'Q' with a lowered 'x' (the PDF text layer puts the x on a separate line). Experimental converter fixes, checked on this file: 5 lines ending in ' +' (J.1 a to e, '_Accuracy_: +' and the four like it, printed as a label with its value 'See K140446 and K140448' on the next line): 5 checked, 0 wrong; 0 [.text-center] blocks in the converted file, but the printed title block on page 1 is centred and was converted as a heading without centring (1 checked, 1 wrong, fixed by hand as above); 84 lines holding only '+' were the wrong paragraph splitting described above; 5 [start=N] remain (F.4 and J.1 b to e), which are the pattern the fix aimed to remove and were left by decision. The automated fidelity check reported 99.4% content recall and 99.4% in-order recall; its missing words '2', '3', '5', '6', '8' are the printed item numbers 5, 6 and 8 that the auto-numbered list does not reproduce. Eleven index terms, within the 5-15 range for DeX.
+:topic-related: gudid-00382904428396, ext-fda-k140447-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary: K140447, BD Viper LT System. Applicant: Becton, Dickinson and Company. Document K140447, 6 PDF pages. Accessed December 15, 2026. http://www.accessdata.fda.gov/cdrh_docs/reviews/K140447.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k140447]]
+= 510kDecisionSum_K140447
+
+indexterm:[510(k) number, K140447]
+indexterm:[BD Viper LT System]
+indexterm:[FDA product code OOI]
+indexterm:[Class II device, 21 CFR 862.2570]
+indexterm:[predicate device, BD Viper System, K081825]
+indexterm:[predicate 510(k) number, K081825]
+indexterm:[strand displacement amplification, SDA]
+indexterm:[automated nucleic acid extraction, FOX particles]
+indexterm:[software level of concern, moderate]
+indexterm:[Walkaway and High Throughput modes]
+indexterm:[referenced submissions, K140446 and K140448]
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY*
+
+== A. 510(k) Number:
+
+K140447
+
+== B. Purpose for Submission:
+
+Clearance of BD Viper LT
+
+== C. Manufacturer and Instrument Name:
+
+Becton, Dickinson and Company
+
+BD Viper LT System
+
+== D. Type of Test or Tests Performed:
+
+Nucleic acid amplification by strand displacement with
+fluorescence detection
+
+== E. System Descriptions:
+
+. [.underline]##Device Description:##
++
+The BD Viper LT System is intended for _in vitro_ diagnostic
+(IVD) use in clinical laboratories to perform automated
+extraction of nucleic acids from multiple specimen types,
+amplification of target nucleic acid sequences by Strand
+Displacement Amplification (SDA) and detection of amplified
+nucleic acid using a two color fluorescence detection system.
+The BD Viper LT is for use only with _in vitro_ diagnostic
+tests labeled for use on the system.
+
+. [.underline]##Principles of Operation:##
++
+The BD Viper LT system uses homogeneous Strand Displacement
+Amplification (SDA) as the amplification method and fluorescent
+energy transfer (ET) as the detection method to test for the
+presence of pathogens by their genetic content in clinical specimens.
+For both SDA and PCR assays,
+specimens are logged in and undergo a pre-warm step in the BD
+Prewarm heater.
+The pre-warm step disrupts cells and releases DNA.
+After cooling,
+the specimens are loaded onto the BD Viper LT instrument.
+The pre-warmed specimen is transferred to an extraction tube
+that contains FOX particles.
+High pH is used to lyse the bacterial cells and to liberate
+their DNA into solution.
+Acid is then added to lower the pH and induce a positive charge
+on the FOX particles,
+which in turn binds to the negatively charged DNA.
+The particles and bound DNA are then pulled to the sides of the
+extraction tube by magnets and the unbound material is
+aspirated to waste.
+The particles are washed and a high pH elution buffer is added
+to recover the purified DNA.
+Finally, a neutralization buffer is used to bring the pH of the
+extracted solution to optimum conditions for amplification of the target.
+The BD Viper LT instrument transfers extracted specimens and
+positive and negative assay controls to plates containing
+either SDA priming microwells.
+A warming step in each prime microwell ensures specific
+hybridization of SDA primers to target (if present) after which
+the reaction mixture is transferred to a corresponding gray SDA
+amplification microwell.
+After the plate is sealed,
+the onboard reader door closes over the plate.
+Amplification and detection occur and results are reported
+automatically based on the algorithm identified in the assay
+specific package insert(s).
+
+. [.underline]##Modes of Operation:##
++
+The BD Viper LT Instrument has two modes,
+Walkaway and High Throughput.
+The user may enable or disable Walkaway mode through use of a
+check box on the screen.
+Walkaway mode enables the instrument to perform a complete run
+without pausing to allow the user to enter additional
+consumables prior to the prime to amplification plate transfer.
+In High Throughput mode,
+the instrument pauses prior to the prime to amplification
+transfer to allow the user to remove the tested amplification
+plates from the previous run and load new amplification plates
+for the next run.
+In High Throughput mode,
+the user must acknowledge a message before the instrument will
+perform the prime to amplification transfer.
+In either mode,
+the user may setup and begin a new run while the plates are
+being tested in the readers.
++
+[.underline]##Specimen Identification:##
++
+Two barcode scanners are located on the instrument deck:
+one at the specimen rack station and one at the extraction
+reagent trough.
+There is also a built-in barcode scanner on the Pre-warm heater
+that reads the specimen rack barcode.
+A separate hand-held scanner is provided to help automate
+specimen login and identification
+
+. [.underline]##Specimen Sampling and Handling:##
++
+See K140446 and K140448
+
+. [.underline]##Calibration:##
++
+The instrument is calibrated at the time of manufacturing.
+The thermal and optical systems are under closed loop feedback
+control therefore no user performed calibration is needed.
+
+. [.underline]##Software:##
++
+FDA has reviewed applicant’s Hazard Analysis and Software
+Development processes for this line of product types:
++
+Yes [.underline]##++__X__++## or ++No_____++
++
+[.underline]##Level of Concern:## Moderate
++
+[.underline]##Device Hazard Analysis:## Acceptable
++
+The Hazard Analysis for the BD ProbeTec CT & GC Q__x__
+Amplified DNA Assays on the BD Viper LT System is presented in Appendix B:
+Risk Management Documentation.
++
+[.underline]##Architecture Design Chart:## Acceptable
++
+The relationship between the hardware and the data flow are
+presented in Appendix A.
++
+[.underline]##Software Specifications:## Acceptable
++
+A summary of the implementation of the product requirements is
+provided in Appendix
+
+[upperalpha]
+.. Software design specifications for the heater, QC, Start Run/User Assistance, Consumables, Run Status, System Data, System Alert, Configuration Screen, Consumable Management, Login, Main Screen, Reports and Results, Specimen Rack, System Alert, related to SDA assays is presented in Appendix A.
++
+[.underline]##Development Environment:## Acceptable
++
+The software development plan was presented including
+procedures for developing requirements and specifications,
+change control,
+design approach,
+risk management,
+configuration control plan,
+V&V and a summary of the design deliverables.
++
+[.underline]##Verification and Validation Testing:## Acceptable
++
+Software verification and validation plans describe the
+software review process to be followed and the total scope of
+software testing to be performed.
+The plan describes the software design verification activities
+that will occur during development and establish the pan for
+conducting software tests to complete V&V testing.
++
+[.underline]##Revision Level History:## Acceptable
++
+Release notes for revisions of the software previous to 1.01D were provided.
++
+[.underline]##Unresolved Anomalies:## Acceptable
++
+Anomalies left unresolved in software revision 1.01D were
+reported along with an analysis of the impact on the device and
+plans/timeframe for addressing each line item.
++
+[.underline]##EMC and Electrical Testing:## Acceptable
++
+Third party vendor reports are provided stating that the system
+complies with EN 61326-2-6: 2006,
+IEC 61010-1:2001 and IEC 61326-2-6-2005.
+
+== F. Regulatory Information:
+
+. [.underline]##Regulation section:##
++
+862.2570
+
+. [.underline]##Classification:##
++
+Class II
+
+3 [.underline]##Product code:##
+
+OOI
+
+[start=4]
+. [.underline]##Panel:##
++
+Clinical Chemistry
+
+== G. Intended Use:
+
+. [.underline]##Indication(s) for Use:##
++
+The BD Viper LT System is intended for _in vitro_ diagnostic
+(IVD) use in clinical laboratories to perform automated
+extraction of nucleic acids from multiple specimen types,
+amplification of target nucleic acid sequences by Strand
+Displacement Amplification (SDA),
+and detection of amplified nucleic acids using a two color
+fluorescence detection system.
+The BD Viper LT is for _in vitro_ diagnostic use only with
+tests labeled for use on the system
+
+. [.underline]##Special Conditions for Use Statement(s):##
++
+Prescription use only.
+
+== H. Substantial Equivalence Information:
+
+. [.underline]##Predicate Device Name(s) and 510(k) numbers:##
++
+BD Viper LT System (K081825)
+
+. [.underline]##Comparison with Predicate Device:##
++
+[cols="<33,<34,<33",width=93%,options=header]
+|===
+3+^|Similarities
+
+^h|Item ^h|BD Viper LT ^h|Predicate Device BD Viper System (K081825)
+
+|Intended Use |The BD Viper LT System is intended for _in vitro_ diagnostic (IVD) use in clinical laboratories to perform automated extraction of nucleic acids from multiple specimen types, amplification of target nucleic acid sequences by Strand Displacement Amplification (SDA), and detection of amplified nucleic acids using a two color fluorescence detection system. The BD Viper LT is for _in vitro_ diagnostic use only with tests labeled for use on the system |The BD Viper System, when used with the BD ProbeTec amplified nucleic assay(s), is intended for the _in vitro_ detection of targeted organisms from specimens as identified in the assay-specific reagent package insert(s).
+
+|Technology |Strand displacement amplification (SDA) |Same
+
+|Assay Results |Qualitative |Same
+
+|Sample Login |Manual barcode scan |Same
+
+|Nucleic Acid Extraction Method |FOX Extraction |Same
+
+|Optical Channels |Green and Orange |Same
+
+|Pipetting Volume Range |50 – 1000 μL |Same
+|===
++
+[cols="<33,<34,<33",width=93%,options=header]
+|===
+3+^|Differences
+
+^h|Item ^h|BD Viper LT ^h|Predicate Device BD Viper System (K081825)
+
+|Sample Rack Capacity |48 |96
+
+|Optical System |Filtered CCD camera fluorescent detection |Fiber optic bundles lead to individual PMT fluorescent detection
+
+|Thermal Control |Conductive heating via Peltier-based thermal system. |Conductive heating via resistive heating system.
+|===
+
+== I. Special Control/Guidance Document Referenced (if applicable):
+
+FDA Guidance Document,
+“Guidance for the Content of Premarket Submissions for Software
+Contained in Medical Devices” issued on May 11,
+2005.
+
+== J. Performance Characteristics__:__
+
+. [.underline]##Analytical Performance:##
+
+[loweralpha]
+.. _Accuracy_: +
+See K140446 and K140448
+
+[loweralpha]
+[start=2]
+.. _Precision/Reproducibility_: +
+See K140446 and K140448
+
+[loweralpha]
+[start=3]
+.. _Linearity_: +
+See K140446 and K140448
+
+[loweralpha]
+[start=4]
+.. _Carryover_: +
+See K140446 and K140448
+
+[loweralpha]
+[start=5]
+.. _Interfering Substances_: +
+See K140446 and K140448
+. [.underline]##Other Supportive Instrument Performance Data Not Covered Above:##
++
+None
+
+== K. Proposed Labeling:
+
+The labeling is sufficient and it satisfies the requirements of
+21 CFR Part 809.10.
+
+== L. Conclusion:
+
+The submitted information in this premarket notification along
+with the performance data submitted in K140446 and K140448 is
+complete and supports a substantial equivalence decision.
