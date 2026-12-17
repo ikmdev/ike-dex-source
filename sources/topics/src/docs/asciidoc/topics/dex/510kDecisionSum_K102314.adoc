@@ -1,0 +1,292 @@
+// dex-k102314
+// Topic: 510kDecisionSum_K102314
+// Type: reference
+// Status: review
+:topic-id: dex-k102314
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K102314, OOI, Integrated Cycler, 3M Integrated Cycler, Focus Diagnostics, thermocycler, real-time PCR, Simplexa, substantial equivalence, SmartCycler Dx, K062948, 21 CFR 862.2570, K100148
+:topic-summary: Whole-document DeX record of K102314: Focus Diagnostics' 3M Integrated Cycler, a real-time PCR thermocycler with Studio Software for Simplexa reagent kits, compared with the Cepheid SmartCycler Dx system (K062948), with its regulatory data and the substantial equivalence conclusion.
+:topic-notes: DeX record: whole document, verbatim as converted except the hand changes listed below, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the 510(k) gate text (510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION, DECISION SUMMARY, and 'A. 510(k) Number: K102314'), so this is a DeX record and not a regulatory memo, although the PDF's document-properties title is 'REVIEW MEMORANDUM' (author CDRH, company FDA/CDRH; the page-1 title wins). Source PDF SHA-256 af3d05315217e6b41dd12f154f8748cd283fa44dc772a76e672e33bbc56faa8c (file date December 15, 2026; 6 pages; not a scan, the text layer is real text; created November 12, 2010 per the file properties). The PDF asserts no copyright, trademark-ownership or license terms, and no reuse terms are stated (the Simplexa™ mark in the text names no owner). The decision summary names the manufacturer as 'Focus Diagnostic's 3M Integrated Cycler with Integrated Cycler Studio Software' (the 510(k) summary names the applicant Focus Diagnostics, Inc.; DiaSorin Molecular is the GUDID labeler, and the documents state no change of name). It says the instrument comes in a 110 V model (MOL1001) and a 220 V model (MOL1101), whereas the GUDID record of the 220 V device lists the catalog and model number MOL1011; each is kept as printed and not reconciled. The document is titled '3M Integrated Cycler' in the 510(k) summary and clearance letter and 'Integrated Cycler' here; the GUDID record says 'Integrated Cycler (220V)'. No date, revision or template number is printed on the summary. By decision three groups of changes were made by hand after conversion and are not reproducible by re-running the converter. (1) Page 3, section F Regulatory Information: the converter lost the list marker of item 3 ('3 Product code:' came out as plain text) and then restarted the list with [start=4]; item 3 is a normal list item with its value attached and [start=4] is removed, so the list reads 1. 2. 3. 4. as the page prints it (converted file lines 91 to 95). (2) Page 5, section I: the guidance URL that the PDF wraps at 'GuidanceDocum / ents/ucm077819.htm' came out as a link followed by a second copy with a space inside it and a NUL (U+0000) character between them (the converter's CONTROL-CHAR check); it is one link, http://www.fda.gov/MedicalDevices/DeviceRegulationandGuidance/GuidanceDocuments/ucm077819.htm, checked against the page image (converted file lines 152 and 153). (3) Pages 4 and 5, section H.2 Comparison with Predicate Device: the converter made two 9-column tables, with the 'Assay Methodology' row split in two by the page break and the header row repeated inside the table; they were rebuilt as one 3-column table per heading (Item, Device, Predicate; Similarities and Differences) with the same words, the repeated header row is not repeated, the split row is joined, and the two Intended Use paragraphs of the Device cell are two paragraphs (converted file lines 120 to 146). The converter's document title line '= REVIEW MEMORANDUM' (taken from the file properties), its header comments and its DATA-CHECK comments were removed (the topic header supplies the title). Left as converted by decision, and reported as converter issues for the experimental converter fixes: on page 1 the two centred title lines '510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION' and 'DECISION SUMMARY' are one merged bold line without centring (converted file line 11); all level-2 headings (the converter turned the section lines A. to L. into headings); the 'Yes___X_____ or No________' answer line as printed; and the page numbers 1 to 6, which are not in the topic. Experimental converter fixes checked on this file: wrapped body text is now one paragraph throughout (no wrongly split paragraph; paragraphs that continue across pages 1-2, 3-4 and 4-5 are joined); 5 lines end in ' +' (the 'a. Accuracy:' to 'e. Interfering Substances:' labels of section J.1, converted file lines 162 to 170), all 5 checked and legitimate as label and value lines, 0 wrong; no [.text-center] block (0 checked); list numbering: 1 wrong ([start=4], fixed by hand, item 1 above) and 0 other restarts. As converted, before the hand changes, the automated fidelity check reported 99.2% content recall and 99.1% in-order recall, flagged the comparison tables as 9 columns against 3 on pages 4 and 5, 12 level-1 headings, and 2 invisible-text data checks (the CONTROL-CHAR one is item 2 above); an independent look at the page images found no other difference. Eleven index terms, within the 5-15 range for DeX.
+:topic-related: gudid-10816101025029, ext-fda-k102314-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary: K102314, Focus Diagnostic's 3M Integrated Cycler with Integrated Cycler Studio Software. Applicant: Focus Diagnostics, Inc. Document K102314, 6 PDF pages. Accessed December 15, 2026. http://www.accessdata.fda.gov/cdrh_docs/reviews/K102314.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k102314]]
+= 510kDecisionSum_K102314
+
+indexterm:[510(k) number, K102314]
+indexterm:[Integrated Cycler thermocycler, 3M]
+indexterm:[real-time PCR instrument]
+indexterm:[FDA product code OOI]
+indexterm:[Class II device]
+indexterm:[predicate device, Cepheid SmartCycler Dx system]
+indexterm:[predicate 510(k) number, K062948]
+indexterm:[Focus Diagnostics, Inc.]
+indexterm:[Simplexa reagent kits]
+indexterm:[regulation 21 CFR 862.2570]
+indexterm:[assay clearance K100148]
+
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION DECISION SUMMARY*
+
+== A. 510(k) Number:
+
+K102314
+
+== B. Purpose for Submission:
+
+Clearance of the Integrated Cycler
+
+== C. Manufacturer and Instrument Name:
+
+Focus Diagnostic’s 3M Integrated Cycler with Integrated Cycler
+Studio Software
+
+== D. Type of Test or Tests Performed:
+
+Real-Time PCR;
+see K100148 for more details on influenza 2009 A/H1N1 analyte
+
+== E. System Descriptions:
+
+. [.underline]##Device Description:##
++
+The Integrated Cycler is a thermocycler that is capable of heating,
+cooling, mixing of sample and reagents,
+and real-time detection of flourophores set at four distinct wavelengths.
+Sensors on the instrument monitor the status of the primary
+functions of the system.
+The instrument comes in two power formats one for 110
+V(MOL1001) and one at 220 V (MOL1101).
+
+. [.underline]##Principles of Operation:##
++
+Extracted nucleic acid from clinical samples is pipetted into
+appropriate sample injection wells on the Universal Disc.
+The instrument utilizes disc media to contain and to process
+samples and real-time fluorometric detection to identify
+targets within the sample reaction wells.
+The instrument's operation parameters are controlled by the use
+of an external personal computer and associated software.
+The disc can process up to 96 independent samples.
++
+*Thermal Control Functions*
++
+Heating is controlled by activating an optical light source
+until the desired temperature is reached.
+A 500 watt tungsten halogen bulb is mounted in an elliptical
+reflector and is controlled by a dimmer control to heat a
+portion of a rotating platform.
+The light source is located underneath the disc platen and
+causes warming of the outer ring of platen called the light ring.
+Cooling of the reaction chamber is achieved by activating an
+internal fan that draws in ambient air.
+Air is directed onto the light ring cooling the disc.
+The heating system is capable of reaching a maximum temperature of 99 °C;
+and is capable of maintaining the temperature within ±0.5 °C.
+Heating can occur at a rate of ≥5 °C/sec and cooling occurs at
+a rate of ≥4 °C/sec with an ambient temperature of 22 °C.
++
+*Motor Functions*
++
+The motor that controls the motion of the disc platen can be
+operated in two modes dependent on the type of processing:
+velocity and position modes.
+Velocity mode is used for maintaining a constant velocity for
+heater/cooler control and data acquisition of the fluorescence reader.
+Position mode is used for precisely positioning the sample
+discs at known locations for laser valving.
++
+*Microfluidics*
++
+The instrument mixes the reagents with the extracted sample by
+centrifugal force.
+The Universal Disc spins on the platen forcing the sample from
+the injection well to the sample reaction well on the perimeter of the Disc.
++
+*Optical Subsystem*
++
+The optical subsystem of the Integrated Cycler performs two
+distinct functions.
+The primary function of the system is the detection of
+fluorescence in each of the four optical channels.
+An additional function of the subsystem,
+for future iterations of the disposable media,
+is the activation of specific valves located in the media using laser light.
+The Integrated Cycler uses fluorescence to quantify the amount
+of certain nucleic acid sequences in a sample.
+The measurement is performed by optical modules that are
+optimized for specific detection dyes determined by the
+spectral characteristics of the dyes.
+Each module contains a LED excitation source,
+filters, lenses and a fiber port.
+Fluorescence is collected at the fiber port and transmitted to
+a single photomultiplier detector.
+This design allows for optimized detection of up to four
+targets simultaneously.
+A high degree of flexibility is achieved by allowing users to
+interchange modules for other targets.
+The optic system is contained within a protective housing and
+is controlled by a gantry system which can move the optic
+system into place to control the sensing optics and laser
+valving optics.
+The sensing and valving optics are mounted on the gantry to
+allow the ability to sense and open valves over the entire area
+of the sample disc.
+
+. [.underline]##Modes of Operation:##
++
+Batch
+
+. [.underline]##Specimen Identification:##
++
+Entered manually by user
+
+. [.underline]##Specimen Sampling and Handling:##
++
+Specimens are processed according to assay instructions.
+
+. [.underline]##Calibration:##
++
+In-field calibration for the Integrated Cycler is not necessary.
+Calibration of the optical modules (excitation and emission
+gain settings) is performed during the manufacturing process
+and the values are stored in the instrument firmware.
+
+. [.underline]##Quality Control:##
++
+Quality control is addressed for each separately cleared
+specific assay to be run on the instrument.
+
+. [.underline]##Software:##
++
+FDA has reviewed applicant’s Hazard Analysis and Software
+Development processes for this line of product types:
++
+++Yes_++[.underline]##++__X_____++## or ++No________++
+
+== F. Regulatory Information:
+
+. [.underline]##Regulation section:##
++
+862.2570 Instrumentation for clinical multiplex test systems
+
+. [.underline]##Classification:##
++
+Class II
+
+
+. [.underline]##Product code:##
++
+OOI (Real-Time Nucleic Acid Amplification System)
+
+. [.underline]##Panel:##
++
+Clinical Chemistry (75)
+
+== G. Intended Use:
+
+. [.underline]##Indication(s) for Use:##
++
+The Integrated Cycler and accompanying Studio Software are
+intended for in vitro diagnostic use in conjunction with
+legally marketed Simplexa™ reagent kits and assay protocols
+labeled for in vitro diagnostic use.
++
+The Integrated Cycler is a rapid real-time Polymerase Chain
+Reaction (PCR) thermocycler used for identification of nucleic
+acid from prepared biological samples.
+The instrument utilizes disc media to contain and to process samples.
+The instrument uses real-time flourometric detection to
+identify targets within the sample wells.
+The instrument’s operation parameters are controlled by the use
+of an external personal computer and associated software.
+This instrument is intended to be used by laboratory
+professionals trained in laboratory techniques and in a
+laboratory environment.
+
+. [.underline]##Special Conditions for Use Statement(s):##
++
+Prescription use only
+
+== H. Substantial Equivalence Information:
+
+. [.underline]##Predicate Device Name(s) and 510(k) numbers:##
++
+Cepheid SmartCycler Dx system,
+K062948
+
+. [.underline]##Comparison with Predicate Device:##
+
+[cols="<18,<44,<38",width=96%,options=header]
+|===
+3+^|*Similarities*
+
+|*Item* |*Device* |*Predicate*
+
+|Intended Use
+|The Integrated Cycler and accompanying Studio Software are intended for in vitro diagnostic use in conjunction with legally marketed Simplexa™ reagent kits and assay protocols labeled for in vitro diagnostic use.
+
+The Integrated Cycler is a rapid real-time Polymerase Chain Reaction (PCR) thermocycler used for identification of nucleic acid from prepared biological samples. The instrument utilizes disc media to contain and to process samples. The instrument uses real-time flourometric detection to identify targets within the sample wells. The instrument’s operation parameters are controlled by the use of an external personal computer and associated software. This instrument is intended to be used by laboratory professionals trained in laboratory techniques and in a laboratory environment.
+|The Cepheid SmartCycler Dx System utilizes real-time polymerase chain reaction (PCR) for a unique gene-specific sequence amplification nucleic acids recovered from clinical samples and fluorogenic target specific hybridization for the detection of the amplified DNA.
+
+|Assay Methodology
+|PCR-based system for detecting the presence / absence of DNA or RNA in clinical specimens
+|PCR-based system for detecting the presence / absence of DNA or RNA in clinical specimens
+
+|Detection Techniques
+|Multiplex assay using different reporter dyes for each target.
+|Multiplex assay using different reporter dyes for each target.
+|===
+
+[cols="<18,<44,<38",width=96%,options=header]
+|===
+3+^|*Differences*
+
+|*Item* |*Device* |*Predicate*
+
+|Sample Capacity
+|Up to 96 specimens and controls in a single run using the Universal Disc.
+|Up to 16 specimens and controls per modular unit. Up to 6 modules may be installed for a total of 96 specimens and controls.
+
+|Sample Handling
+|96 well Universal Disc with Universal Disc Sealer.
+|Individual Smart Tube and Smart Cap system.
+|===
+
+== I. Special Control/Guidance Document Referenced (if applicable):
+
+Class II Special Controls Guidance Document:
+Instrumentation for Clinical Multiplex Test Systems:
+
+link:http://www.fda.gov/MedicalDevices/DeviceRegulationandGuidance/GuidanceDocuments/ucm077819.htm[{empty}http://www.fda.gov/MedicalDevices/DeviceRegulationandGuidance/GuidanceDocuments/ucm077819.htm]
+
+== J. Performance Characteristics__:__
+
+All assay analytical and clinical testing was reviewed in
+K100148. This submission is linked to the assay data presented there.
+
+. [.underline]##Analytical Performance:##
+
+[loweralpha]
+.. _Accuracy_: +
+Accuracy was assessed during the clearance of the assay (K100148) and will be addressed for each assay to be run on this system.
+.. _Precision/Reproducibility_: +
+Precision/Reproducibility was assessed during the clearance of the assay (K100148) and will be addressed for each assay to be run on this system.
+.. _Linearity_: +
+N/A since 2009 A/H1N1 is a qualitative assay.
+.. _Carryover_: +
+Carryover was assessed during the clearance of the assay (K100148) and will be addressed for each assay to be run on this system.
+.. _Interfering Substances_: +
+Interfering Substances were assessed during the clearance of the assay (K100148) and will be addressed for each assay to be run on this system.
+. [.underline]##Other Supportive Instrument Performance Data Not Covered Above:##
+
+== K. Proposed Labeling:
+
+The labeling is sufficient and it satisfies the requirements of
+21 CFR Part 809.10.
+
+== L. Conclusion:
+
+. The submitted information in this premarket notification is complete and supports a substantial equivalence decision.
