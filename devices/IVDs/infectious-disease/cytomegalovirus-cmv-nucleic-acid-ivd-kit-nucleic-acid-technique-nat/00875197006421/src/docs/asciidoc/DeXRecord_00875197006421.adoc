@@ -1,0 +1,133 @@
+= DeX Record: cobas® CMV (Roche Molecular Systems)
+:toc: left
+:toclevels: 4
+:sectnums:
+:source-highlighter: none
+:record-name: cobas® CMV
+:primary-author: To be assigned
+:reviewer: To be assigned
+:review-date: To be assigned
+:src-gudid: GUDIDRecord_00875197006421.adoc
+:src-gudid-id: gudid-00875197006421
+:src-pma: fda-p160041-approval-order.adoc
+:src-pma-id: ext-fda-p160041-approval-order
+:src-ssed: fda-p160041-ssed.adoc
+:src-ssed-id: ext-fda-p160041-ssed
+
+[abstract]
+DRAFT DeX record for the cobas® CMV test (Roche Molecular Systems, Inc., DI 00875197006421), a premarket approval (PMA P160041) quantitative nucleic acid amplification test for cytomegalovirus DNA in human EDTA plasma.
+Items marked "To be assigned" are not yet authored or reviewed. The record is not reviewed.
+
+[[record-metadata]]
+== Record Metadata
+
+Primary Author::
+{primary-author}
+
+Reviewer::
+{reviewer}
+
+Reviewer Sign-off Date::
+{review-date}
+
+[[sources]]
+== Sources
+
+GUDID::
+U.S. Food and Drug Administration and U.S. National Library of Medicine.
+AccessGUDID, device record for DI 00875197006421: cobas® CMV, Roche Molecular Systems, Inc. Public version 1, December 22, 2021. Source URL not stated in the document. +
+Document: xref:{src-gudid}#{src-gudid-id}[{src-gudid}]
+
+PMA approval order::
+U.S. Food and Drug Administration, Center for Devices and Radiological Health.
+Approval order for premarket approval application P160041, cobas® CMV, dated June 1, 2017. Applicant: Roche Molecular Systems, Inc. +
+Document: xref:{src-pma}#{src-pma-id}[{src-pma}]
+
+Summary of Safety and Effectiveness Data::
+U.S. Food and Drug Administration, Center for Devices and Radiological Health.
+Summary of Safety and Effectiveness Data, PMA P160041, cobas® CMV. FDA notice of approval June 1, 2017. +
+Document: xref:{src-ssed}#{src-ssed-id}[{src-ssed}]
+
+[[device]]
+== Device
+
+[[device-identity]]
+=== Device Identity
+
+[cols="2,5a,2",options="header"]
+|===
+| Data Element | Value | Source
+
+| Brand name
+| cobas® CMV
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Primary DI (GS1)
+| 00875197006421
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Version or model
+| 09040897190
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Company name
+| Roche Molecular Systems, Inc.
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| GMDN term
+| Cytomegalovirus (CMV) nucleic acid IVD, kit, nucleic acid technique (NAT) (GMDN term code 30798)
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Product code
+| PAB
+| xref:{src-pma}#{src-pma-id}[PMA approval order]
+
+| Use
+| Prescription use; not single-use; not a kit; not packaged sterile
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Storage
+| Approved at 24 months when stored at 2 to 8 degrees Celsius (storage and handling field of the GUDID is empty)
+| xref:{src-pma}#{src-pma-id}[PMA approval order]
+
+| Premarket number
+| P160041 (the GUDID premarket field reads "Premarket Submission Number Not Available/Not Released"; see open items)
+| xref:{src-pma}#{src-pma-id}[PMA approval order]
+|===
+
+[[indication]]
+=== Indication for Use
+
+cobas® CMV is an in vitro nucleic acid amplification test for the quantitation of cytomegalovirus (CMV) DNA in human EDTA plasma.
+It is intended for use as an aid in the management of CMV in solid organ transplant patients and in hematopoietic stem cell transplant patients.
+In patients receiving anti-CMV therapy, serial DNA measurements can be used to assess viral response to treatment.
+The results must be interpreted within the context of all relevant clinical and laboratory findings.
+It is not intended for use as a screening test for blood or blood products.
+Source: xref:{src-pma}#{src-pma-id}[PMA approval order].
+
+[[regulatory]]
+=== Regulatory Status
+
+[cols="2,5,2",options="header"]
+|===
+| Data Element | Value | Source
+
+| Premarket approval
+| PMA P160041; FDA approval order dated June 1, 2017
+| xref:{src-pma}#{src-pma-id}[PMA approval order]
+
+| Prescription restriction
+| Prescription use only, under 21 CFR 801.109
+| xref:{src-pma}#{src-pma-id}[PMA approval order]
+
+| Summary of safety and effectiveness
+| Summary of Safety and Effectiveness Data for P160041
+| xref:{src-ssed}#{src-ssed-id}[SSED]
+|===
+
+[[open-items]]
+== Open Items
+
+* GUDID premarket field is "Premarket Submission Number Not Available/Not Released", but the approval order and SSED name P160041. Confirm the GUDID premarket field with the labeler before the record is reviewed.
+* GUDID storage and handling field is empty. The approval order gives 2 to 8 degrees Celsius; confirm whether the label carries this storage condition.
+* Primary author, reviewer and review date are not yet assigned.
