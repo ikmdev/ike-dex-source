@@ -1,0 +1,196 @@
+// gudid-03607360025031
+// Topic: GUDIDRecord_03607360025031
+// Type: reference
+// Status: review
+:topic-id: gudid-03607360025031
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 53967, CEF, CAPI 3 PROTEINE 6, protein electrophoresis IVD kit, SEBIA, 2503, prescription use, in commercial distribution, exempt from premarket submission, K161928
+:topic-summary: Describes the AccessGUDID device record for DI 03607360025031: CAPI 3 PROTEINE 6 (version or model and catalog number 2503, device count 1) from SEBIA, a prescription protein electrophoresis IVD kit under GMDN term 53967 and FDA product code CEF, in commercial distribution, with no premarket submission number listed (exempt: yes).
+:topic-notes: GUDID record: whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 5b43bc2f390672d59bffdad36b775d4c7a2b8fd2c245f43b7bad4e5d30491256 (3 pages, real text layer, not a scan; a headless-browser print of the AccessGUDID web page; the PDF's own creation date is December 1, 2026; the file was copied into the repository on December 17, 2026; retrieval date December 1, 2026 as chosen by the user, which is also the original file's last-write time). OPEN LINK FLAG, confirmed by the user on December 17, 2026 ('Yes, proceed'): this record prints no premarket submission number ('Premarket Submission Number Not Available/Not Released') and states 'Device Exempt from Premarket Submission: Yes', while the K161928 decision memorandum and 510(k) summary do not clear this device: they name 'CAPI 3 PROTEIN(E) 6' (PN 2503) only as the companion reagent of the CAPI 3 IMMUNOTYPING kit and list it among the 'additional reagents not included in the kit'. The names correspond (the record's 'CAPI 3 PROTEINE 6', catalog number 2503, is the kit the 510(k) calls 'CAPI 3 PROTEIN(E) 6', PN 2503, and product code CEF is one of the K161928 product codes), but the K161928 assignment to this DI is the user's decision and not a statement of the record. The page-1 NIH banner text (including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The PDF carries no URL; the URL is built from the DI and was not opened. By decision nothing was changed by hand after conversion, so re-running the converter reproduces this topic (converter engine: tagged, OCR off). Converter issues left as converted by the user's decision, with PDF page images compared: on page 1 the converter wraps the banner, logo, title, notice and the Device Identifier information in one invented single-column table, splits the title 'DEVICE: CAPI 3 PROTEINE 6 (03607360025031)' around the notice text and runs the Device Identifier fields together; all headings are level 1; 'DEVICE IDENTIFIER (DI) INFORMATION' and 'DEVICE CHARACTERISTICS' are plain text; the PDF has 3 pictures against 2 in the AsciiDoc; 'Notice:' is not an admonition and the PDF's ligatures are kept. Automated fidelity check: content recall 100% and in-order recall 91.7% (gate 99.0%, so the text gate fails on page-1 reading order, as for the other GUDID records), 9 tagged tables against 10, 4 of 4 links, columns, rendering and data-integrity checks pass. Edits that the standards require, not changes to the text: the converter's title line was replaced by the topic title, the header, anchor and index terms were added, and the two pictures were moved to images/gudid/03607360025031/. Six index terms.
+:topic-related: dex-k161928, ext-fda-k161928-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 03607360025031: CAPI 3 PROTEINE 6, SEBIA. Public Version Number 1, Public Version Date December 16, 2022, DI Record Publish Date December 08, 2022. Accessed December 1, 2026. https://accessgudid.nlm.nih.gov/devices/03607360025031
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-03607360025031]]
+= GUDIDRecord_03607360025031
+
+indexterm:[primary DI, 03607360025031]
+indexterm:[GMDN term, protein electrophoresis IVD kit]
+indexterm:[labeler, SEBIA]
+indexterm:[CAPI 3 PROTEINE 6]
+indexterm:[FDA product code CEF]
+indexterm:[catalog number, 2503]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/03607360025031/03607360025031-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: CAPI 3 PROTEINE 6 *Notice:* Any discrepancies with this record compared to the label? (03607360025031) If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/03607360025031/03607360025031-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## CAPI 3 PROTEINE 6 [.underline]##Primary DI Number:## 03607360025031 [.underline]##Version or Model:## 2503 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: 2503 [.underline]##Device Count:## 1 Company Name: SEBIA [.underline]##Labeler D-U-N-S® Number++*++:## 276801933 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: PROTEIN SEPARATION USING CAPILLARYS 3
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|53967 |Protein electrophoresis IVD, kit, electrophoresis |A collection of reagents and other associated materials intended to be used for determining the qualitative and/or quantitative separation of proteins in a clinical specimen, using an electrophoresis method. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<28,<72",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|CEF |Electrophoretic, Protein Fractionation
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+2+|Premarket Submission Number Not Available/Not Released
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## Yes
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=98%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 30 Degrees Celsius
+
+|Special Storage Condition, Specify: DO NOT FREEZE FRAGILE HANDLE WITH CARE KEEP DRY THIS WAY UP
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+98b060fe-0095-4b2c-b5ef-3237edee3a0d
+
+[.underline]##Public Version Date:## December 16,
+2022
+
+[.underline]##Public Version Number:## 1
+
+[.underline]##DI Record Publish Date:## December 08,
+2022
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently deﬁned

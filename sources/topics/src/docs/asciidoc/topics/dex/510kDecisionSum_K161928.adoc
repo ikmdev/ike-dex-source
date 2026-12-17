@@ -1,0 +1,869 @@
+// dex-k161928
+// Topic: 510kDecisionSum_K161928
+// Type: reference
+// Status: review
+:topic-id: dex-k161928
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K161928, CFF, DFH, DEH, CEF, JJY, CAPI 3 IMMUNOTYPING, CAPILLARYS 3 TERA, IT/IF Control, capillary zone electrophoresis, monoclonal immunoglobulins, immunotyping, K130500, SEBIA, substantial equivalence
+:topic-summary: Whole-document DeX record of K161928: the Sebia CAPI 3 IMMUNOTYPING kit on the CAPILLARYS 3 TERA instrument with the IT/IF Control, a capillary zone electrophoresis test for monoclonal immunoglobulins (IgG, IgA, IgM, kappa, lambda), with its comparison to the predicates K130500, performance data and the substantial equivalence conclusion.
+:topic-notes: DeX record: whole document, as converted except the hand fix below, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the 510(k) gate text (510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION, A. 510(k) Number K161928) but its title line reads 'DECISION MEMORANDUM' where the gate text says 'DECISION SUMMARY'; by the user's decision (December 17, 2026) it is treated as a DeX decision document. The PDF's file metadata names the title '510(k) Substantial Equivalence Determination Decision Memorandum Assay and Instrument Combination Template', author CDRH, subject K161928, created January 5, 2017 (not printed). Source PDF SHA-256 a2f854bc73e357500a154a19c1ea5e774cae622bd5889b17a132fc6ae3fac72b (14 pages; not a scan, the text layer is real text; copied into the repository on December 17, 2026; retrieval date December 1, 2026, the original file's last-write time, as chosen by the user). The PDF asserts no copyright, trademark-ownership or license terms and no reuse terms are stated; the product names carry only a trademark mark (SEBIA PHORESIS). Applicant: SEBIA, INC. The PDF carries no URL; the URL is built from the K-number on the pattern of K182692 and was not opened. This 510(k) names CAPI 3 PROTEIN(E) 6 (PN 2503, GUDID DI 03607360025031) only as the companion reagent of the CAPI 3 IMMUNOTYPING kit; the GUDID record for that DI lists no premarket number, and the link to K161928 is the user's decision. HAND FIX by the user's decision, not reproducible by re-running the converter: the page 4 and 5 comparison tables ('Similarities' and 'Differences' of CAPI 3 IMMUNOTYPING against CAPILLARYS IMMUNOTYPING) were rebuilt from the page images as two three-column tables (the converter made a five-column Similarities table and put the page-5 continuation of the Intended use cell into it); no word was added or removed, the repeated page-5 table header row was not repeated. Converter issues left as converted by decision: all 18 headings are level 1; the tables on pages 7 and 8 (the Differences table with the Storage stability row, and others) are drawn with 3 columns in the PDF but have 5 in the AsciiDoc (the Storage stability row on page 8 is present); several cells carry the converter's 'cell spans could not be recovered' comment; the numbered lists are interrupted by headings and tables ([start=N] markers). The data check's '25.0 mg/dL' mismatch on page 5 is a false alarm (the PDF prints three such values and all three are present). Automated fidelity check before the hand fix: content recall 99.4% (gate 99.5%) and in-order recall 99.3%, 9 tagged tables against 8, 3 column differences. The converter's title line was replaced by the topic title (the standards require it); the header, anchor and index terms were added. Twelve index terms, within the 5-15 range for DeX.
+:topic-related: gudid-03607360025031, ext-fda-k161928-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Memorandum: K161928, CAPI 3 IMMUNOTYPING, CAPILLARYS 3 TERA, IT/IF Control. Applicant: SEBIA, INC. Document K161928, 14 PDF pages. Accessed December 1, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K161928.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k161928]]
+= 510kDecisionSum_K161928
+
+indexterm:[510(k) number, K161928]
+indexterm:[CAPI 3 IMMUNOTYPING kit]
+indexterm:[CAPILLARYS 3 TERA instrument]
+indexterm:[IT/IF Control]
+indexterm:[FDA product code CFF]
+indexterm:[Class II device, 21 CFR 866.5510]
+indexterm:[predicate 510(k) number, K130500]
+indexterm:[capillary zone electrophoresis]
+indexterm:[monoclonal immunoglobulins, immunotyping]
+indexterm:[CAPI 3 PROTEIN(E) 6 kit]
+indexterm:[precision study]
+indexterm:[limit of detection study]
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION*
+
+*DECISION MEMORANDUM*
+
+== A. 510(k) Number:
+
+K161928
+
+== B. Purpose for Submission:
+
+Modification to previously cleared devices and previously
+cleared instrument and renamed as
+
+CAPI 3 IMMUNOTYPING using The CAPILLARYS TERA Instrument.
+
+== C. Measurand:
+
+Monoclonal Immunoglobulins (IgG,
+IgA, IgM,
+Kappa, Lambda)
+
+== D. Type of Test:
+
+Capillary Zone Electrophoresis
+
+== E. Applicant:
+
+SEBIA, INC.
+
+== F. Proprietary and Established Names:
+
+CAPI 3 IMMUNOTYPING,
+CAPILLARYS 3 TERA,
+IT/IF Control
+
+== G. Regulatory Information:
+
+. [.underline]##Regulation section:##
+
+[.text-center]
+21 CFR § 866.5510 Immunoglobulins (A,
+G, M,
+D, E) Immunological Test Systems +
+21 CFR § 866.5550 Immunoglobulin (light chain specific)
+Immunological Test
+
+21 CFR § 862.1630 Electrophoretic,
+Protein Fractionation
+
+21 CFR § 862.1660 Quality Control Material (assayed and unassayed)
+
+[start=2]
+. [.underline]##Classification:##
++
+Class II (test systems)
++
+Class I (control and Electrophoretic,
+protein fractionation devices)
+
+. [.underline]##Product codes:##
++
+CFF - Immunoelectrophoretic,
+Immunoglobulins (G,
+A, M)
++
+DFH – Kappa,
+Antigen, Antiserum,
+Control
++
+DEH – Lambda,
+Antigen, Antiserum,
+Control
++
+CEF – Electrophoretic,
+Protein Fractionation
++
+JJY – Multi-analyte controls,
+all kinds (assayed)
+
+. [.underline]##Panel:##
++
+Immunology (82)
++
+Clinical Chemistry (75)
+
+== H. Intended Use:
+
+. [.underline]##Intended use(s):##
++
+[.underline]##CAPI 3 Immunotyping using CAPILLARYS 3 TERA instrument:##
+
+[.text-center]
+The CAPI 3 IMMUNOTYPING kit is designed for the qualitative detection and +
+characterization of monoclonal proteins (immunotyping) in human serum with the +
+CAPILLARYS 3 TERA instrument,
+SEBIA, for capillary electrophoresis.
+It is +
+used in conjunction with CAPI 3 PROTEIN(E) 6 kit,
+SEBIA, designed for protein
+
+separation into 6 major fractions in alkaline buffer (pH 9.9).
+
+The CAPILLARYS 3 TERA instrument performs all procedural sequences
+
+[.text-center]
+automatically to obtain a protein profile for qualitative analysis.
+Each serum sample +
+is mixed with individual antisera that are specific against gamma (Ig G),
+alpha (Ig
+
+[upperalpha]
+. and mu (Ig M) heavy chains, and kappa (free and bound) light chains and
+
+lambda (free and bound) light chains,
+respectively.
+
+The proteins,
+separated in silica capillaries,
+are directly detected by their
+
+[.text-center]
+absorbance at 200 nm.
+The electrophoregrams are evaluated visually to detect the
+
+presence of specific reactions with the suspect monoclonal proteins.
+
+For _In Vitro_ Diagnostic Use.
+
+[.underline]##IT/IF Control:##
+
+The IT/IF Control is designed to quality control the
+qualitative detection and
+
+characterization of human monoclonal immunoglobulins (IgG,
+IgA, IgM,
+Kappa and
+
+Lambda) with the electrophoresis methods:
+
+* Immunotyping performed using capillary electrophoresis on SEBIA
++
+CAPILLARYS 2,
+CAPILLARYS 2 FLEX-PIERCING and CAPILLARYS 3
++
+TERA instruments and on SEBIA MINICAP instrument,
+
+* Immunofixation methods: SEBIA HYDRAGEL IF, HYDRAGEL IF Penta,
+
+[.text-center]
+HYDRAGEL BENCE JONES (Standard mask and Dynamic mask)
+
+performed using the HYDRASYS and HYDRASYS 2 instruments and the K20
+
+electrophoresis chamber.
+
+The IT/IF Control is designed for laboratory use.
+It should be used (with its barcode
+
+[.text-center]
+label for CAPILLARYS and MINICAP procedure) like a human serum sample.
+The
+
+electrophoretic pattern obtained is specific for each batch of IT/IF control.
+
+For _In Vitro_ Diagnostic Use.
+
+[start=2]
+. [.underline]##Indication(s) for use:##
++
+Same as Intended Use.
+
+. [.underline]##Special conditions for use statement(s):##
+
+[.text-center]
+The device is to be used with the CAPILLARYS 3 TERA instrument and the IT/IF
+
+Control
+
+The device is for prescription use only.
+
+[start=4]
+. [.underline]##Special instrument requirements:##
++
+For CAPI 3 IMMUNOTYPING KIT:
+CAPILLARYS 3 TERA instrument
++
+FOR IT/IF CONTROL:
+
+* CAPILLARYS 3 TERA instrument
+* CAPILLARYS 2 and CAPILLARYS 2 FLEX-PIERCING cleared in K130500
+* MINICAP System (capillary electrophoresis) cleared in K073002
+* HYDRASYS 1 and HYDRASYS 2 (IF) cleared in K960029
+* K20 electrophoresis chamber (IF) cleared in K951536
+
+== I. Device Description:
+
+[.underline]##CAPI 3 IMMUNOTYPING:##
+
+CAPI 3 IMMUNOTYPING kit (PN 2600) contains the sample diluent,
+ELP solution and
+
+specific antisera against gamma (IgG),
+alpha (IgA),
+mu (IgM) heavy chains,
+and free
+
+and bound Kappa and Lambda light chains.
+
+A sample dilution is prepared and injected at the anodic end of
+six capillaries.
+The
+
+reference pattern (ELP pattern),
+which is a complete electrophoretic pattern of the sample’s
+
+proteins, is obtained by mixing the sample with the ELP solution and
+injecting it into
+
+the first capillary.
+The antisera patterns are obtained by sample aspiration into the five
+
+subsequent capillaries.
+Separation is performed in a high-voltage electrical field and
+
+proteins are detected using absorbance at 200 nm.
+
+The CAPI 3 IMMUNOTYPING kit is designed for the SEBIA
+CAPILLARYS 3 TERA
+
+intrument (PN 1246),
+a complete automated capillary electrophoresis system.
+
+[.underline]##IT/IF Control:##
+
+The IT/IF Control is obtained from a pool of human sera
+complemented with monoclonal
+
+immunoglobulins displaying the five specificities IgG,
+IgA, IgM,
+and Kappa and Lambda light
+
+chains.
+
+The IT/IF Control is supplied in a stabilized lyophilized form.
+
+== J. Substantial Equivalence Information:
+
+. [.underline]##Predicate device names and 510(k) numbers:##
++
+SEBIA CAPILLARYS IMMUNOTYPING,
+K130500
++
+SEBIA CAPILLARYS 2 and CAPILLARYS 2 FLEX-PIERCING Instruments,
+K130500
++
+SEBIA IT/IF Control,
+K130500
+
+. [.underline]##Comparison with predicate:##
++
+[.underline]##CAPILLARYS IMMUNOTYPING:##
+
+[cols="<22,<36,<42",width=100%,options=header]
+|===
+3+^|Similarities
+
+^h|Item ^h|CAPI 3 IMMUNOTYPING ^h|CAPILLARYS IMMUNOTYPING
+
+|IFE Antisera Specificity |IgG, IgA, IgM heavy chains and Kappa, Lambda light chains |Same
+
+|IFE Antisera Storage |2–8ºC |Same
+
+|Buffer pH |pH 9.9 |Same
+
+|Technology |Serum Capillary Electrophoresis: Capillary Electrophoretic Migration with Immunofixation by Subtraction (Immunotyping) |Same
+
+|On board stability |Two months |Same
+
+|Results |Qualitative Interpretation |Same
+|===
+
+[cols="<22,<36,<42",width=100%,options=header]
+|===
+3+^|Differences
+
+^h|Item ^h|CAPI 3 IMMUNOTYPING ^h|CAPILLARYS IMMUNOTYPING
+
+|Intended use/ Indication for use
+|The CAPI 3 IMMUNOTYPING kit is designed for the qualitative detection and characterization of monoclonal proteins (immunotyping) in human serum with the CAPILLARYS 3 TERA instrument, SEBIA, for capillary electrophoresis. It is used in conjunction with CAPI 3 PROTEIN(E) 6 kit, SEBIA, designed for protein separation into 6 major fractions in alkaline buffer (pH 9.9).
+
+The CAPILLARYS 3 TERA instrument performs all procedural sequences automatically to obtain a protein profile for qualitative analysis. Each serum sample is mixed with individual antisera that are specific against gamma (IgG), alpha (IgA) and mu (IgM) heavy chains, and kappa (free and bound) light chains and lambda (free and bound) light chains, respectively.
+
+The proteins, separated in silica capillaries, are directly detected by their absorbance at 200 nm.
+
+The electrophoregrams are evaluated visually to detect the presence of specific reactions with the suspect monoclonal proteins.
+
+For _In Vitro_ Diagnostic Use.
+|The CAPILLARYSIMMUNOTYPING kit is designed for the detection and the characterization of monoclonal proteins (immunotyping) in human urine and serum with the CAPILLARYS, the CAPILLARYS 2 and the CAPILLARYS 2 FLEX-PIERCING, SEBIA, for capillary electrophoresis. It is used in conjunction with the CAPILLARYS PROTEIN(E) 6 kit, SEBIA, designed for proteins separation into 6 major fractions in alkaline buffer (pH 9.9).
+
+The CAPILLARYS, CAPILLARYS 2 and the CAPILLARYS 2 FLEX-PIERCING perform all procedural sequences automatically to obtain a protein profile for qualitative analysis. Each urine or serum sample is mixed with individual antisera that are specific against gamma (IgG), alpha (IgA) and mu (IgM) heavy chains, and kappa (free and bound) light chains and lambda (free and bound) light chains, respectively.
+
+The proteins, separated in silica capillaries, are directly detected by their absorbance at 200 nm.
+
+The electrophoregrams are evaluated visually to detect the presence of specific reactions with the suspect monoclonal proteins.
+
+For _In Vitro_ Diagnostic Use.
+
+|Sample type |Serum |Serum and urine
+
+|Shelf-life stability |18 months at 2–8ºC |Two months at 2–8ºC
+
+|Equipment |Automated CAPILLARYS 3 TERA electrophoresis System |Automated CAPILLARYS 2 or CAPILLARYS 2 Flex-Piercing, electrophoresis System
+
+|Detection Limit |IgG Lambda: 30.9 mg/dL IgA Kappa: 13.3 mg/dL IgM Kappa: 25.0 mg/dL |IgG Kappa: 25.0 mg/dL IgA Lambda: 50.0 mg/dL IgM Lambda: 25.0 mg/dL
+|===
+
+[.underline]##CAPILLARYS INSTRUMENT:##
+
+[cols="<22,<36,<42",width=100%,options=header]
+|===
+3+^|Similarities
+
+^h|Item ^h|CAPILLARYS 3 TERA ^h|CAPILLARYS 2 FLEX-PIERCING
+
+|Results |Qualitative Monoclonal Protein Interpretation |Same
+
+|Temperature control |Peltier device |Same
+
+|Software for data processing |SEBIA PHORESIS^™^ software |Same
+
+|Samples tubes |Uncapped tubes or capped tubes depending on the procedure |Same
+|===
+
+[cols="<22,<36,<42",width=100%,options=header]
+|===
+3+^|Differences
+
+^h|Item ^h|CAPILLARYS 3 TERA ^h|CAPILLARYS 2 FLEX-PIERCING
+
+|Intended Use |The CAPILLARYS 3 TERA instrument performs all procedural sequences automatically to obtain a protein profile for qualitative analysis. Each serum sample is mixed with individual antisera that are specific against gamma (IgG), alpha (IgA), and mu (IgM) heavy chains, kappa (free and bound) light chains, and lambda (free and bound) light chains, respectively. The proteins, separated in silica capillaries, are directly detected by their absorbance at 200 nm. The electrophoregrams are evaluated visually to detect the presence of specific reactions with the suspect monoclonal proteins. For _In Vitro_ Diagnostic Use. |The CAPILLARYS, CAPILLARYS 2 and the CAPILLARYS 2 FLEX-PIERCING perform all procedural sequences automatically to obtain a protein profile for qualitative analysis. Each urine or serum sample is mixed with individual antisera that are specific against gamma (IgG), alpha (IgA), and mu (IgM) heavy chains, kappa (free and bound) light chains, and lambda (free and bound) light chains, respectively. The proteins, separated in silica capillaries, are directly detected by their absorbance at 200 nm. The electrophoregrams are evaluated visually to detect the presence of specific reactions with the suspect monoclonal proteins. For _In Vitro_ Diagnostic Use.
+
+|Instrument
+|SEBIA CAPILLARYS 3 TERA, PN 1246
+|SEBIA CAPILLARYS 2 FLEX-PIERCING instrument, PN 1227
+
+SEBIA CAPILLARYS 2 instrument, PN 1222
+
+|Analysis throughput |21 analyses in two hours |16 analyses in two hours
+
+|Detection system |Deuterium lamp and LED |Deuterium lamp
+
+|Number of separation units |12 parallel capillaries |Eight parallel capillaries
+
+|Reagent identification |Yes (RFID labels on reagent vials) |No
+
+|[.underline]##Dimensions## |L. 90 cm x H. 54 cm x D. 67 cm |L. 95 cm x H. 39 cm x D. 63 cm
+|===
+
+[.underline]##IT/IF CONTROL:##
+
+[cols="<23,^49,<1,<26,<1",width=93%,options=header]
+|===
+5+^|Similarities
+
+^h|Item 2+h|IT/IF CONTROL 2+^h|IT/IF CONTROL
+
+|Intended Use
+2+<a|The IT/IF Control is designed to quality control the qualitative detection and characterization of human monoclonal immunoglobulins (IgG, IgA, IgM, Kappa and Lambda) with the electrophoresis methods:
+
+* Immunotyping performed using capillary electrophoresis on SEBIA CAPILLARYS 2, CAPILLARYS 2 FLEX-PIERCING and CAPILLARYS 3 TERA instruments and on SEBIA MINICAP instrument,
+* Immunofixation methods: SEBIA HYDRAGEL IF, HYDRAGEL IF Penta, HYDRAGEL BENCE JONES (Standard mask and Dynamic mask) performed using the HYDRASYS and HYDRASYS 2 instruments and the K20 electrophoresis chamber. The IT/IF Control is designed for laboratory use. It should be used (with its barcode label for CAPILLARYS and MINICAP procedure) like a human serum sample. The electrophoretic pattern obtained is specific for each batch of IT/IF control. For _In Vitro_ Diagnostic Use.
+2+|Same
+
+|Results 2+<|Qualitative Monoclonal Protein Interpretation 2+|Same
+
+|Format 2+<|One vial (lyophilized; 1.0 mL) 2+|Same
+
+|Preparation 2+<|Reconstitute the lyophilized control with 1.0 mL distilled or deionized water 2+|Same
+
+|Storage temperature 2+<|Before reconstitution, the lyophilized control must be stored between 2–8ºC. They are stable until the expiration date indicated on the vial. 2+|Same
+
+4+^h|Differences |
+
+^h|Item h|IT/IF CONTROL 2+^h|IT/IF CONTROL |
+
+|Storage stability <|Four years at 2–8 ºC 2+|Three years at 2–8 ºC |
+|===
+
+== K. Standard/Guidance Document Referenced:
+
+None Provided.
+
+== L. Test Principle:
+
+The CAPILLARYS 3 TERA instrument electrophoresis system uses
+the principle of capillary
+
+electrophoresis in liquid medium.
+With this technique,
+charged molecules are separated by their
+
+electrophoretic mobility in an alkaline buffer with a specific pH.
+Separation also occurs according
+
+to the electrolyte pH and electroosmotic flow.
+The CAPILLARYS 3 TERA instrument has silica
+
+capillaries functioning in parallel allowing 12 simultaneous analyses.
+
+In immunotyping,
+a sample dilution is prepared and injected at the anodic end of six
+
+capillaries.
+The reference pattern (ELP pattern),
+which is a complete electrophoretic pattern
+
+of the sample’s proteins,
+is obtained by mixing the sample with the ELP solution and
+
+injecting it into the first capillary.
+The antisera patterns are obtained by sample aspiration
+
+into the five subsequent capillaries.
+Previously diluted samples are mixed with specific
+
+antisera against gamma (IgG),
+alpha (IgA),
+mu (IgM) heavy chains,
+and free and bound
+
+Kappa and Lambda light chains.
+Protein separation is performed in a high voltage electrical
+
+field. The separated proteins are detected using absorbance at 200 nm
+at the cathodic end
+
+of the capillary.
+After the analysis,
+the capillaries are immediately washed with a wash
+
+solution and filled with buffer which prepares the capillaries
+for the next analysis.
+
+The immunotyping is performed in four automated steps:
+
+. Dilution of serum samples with a specific diluent in the pre-dilution well of the
++
+reagent cup.
+This dilution is made according to the sample's immunoglobulin
++
+concentration.
+
+. Mixing diluted serum sample with specific antisera. The antigen-antibody complex is
++
+formed rapidly in liquid medium.
+
+. Injection of the prepared samples with simultaneous aspiration into six capillaries at
+
+[.text-center]
+the anodic end.
+Protein separation occurs when a high-voltage field is applied to the
+
+alkaline buffer.
+The separated proteins are detected using absorbance at 200 nm at the
+
+cathodic end of the capillary
+
+[start=4]
+. Overlay of the ELP pattern on the antisera patterns (IgG, IgA, IgM, Kappa and
++
+Lambda light chains) allows the qualitative characterization
+and result interpretation of
++
+suspected monoclonal component.
+
+== M. Performance Characteristics:
+
+. [.underline]##Analytical performance:##
+
+[loweralpha]
+.. _Precision/Reproducibility:_
++
+All results met the manufacturer’s pre-specified acceptance criteria.
++
+[.underline]##Within-run and between-capillary precision:##
++
+Six different serum samples (five pathological samples with
+monoclonal proteins and
++
+one normal sample) were qualitatively tested 12 times in two
+runs using the CAPI 3
++
+IMMUNOTYPING on 12 capillaries on the CAPILLARYS 3 TERA instrument.
+One
++
+lot of the CAPI 3 IMMUNOTYPING was used.
+Each sample was anaylzed with
++
+each reagent:
+ELP solution,
+anti-IgG, anti-IgA,
+anti-IgM, anti-kappa and anti-lambda
++
+antisera. For each tested reagent,
+all samples gave concordant results within-run and
++
+between-capillaries.
++
+[.underline]##Within-run reproducibility of IT/IF Control:##
++
+Three IT/IF control lots were run six times within a run and
+the run was repeated with
++
+three different immunotyping antisera lot numbers on the
+CAPILLARYS 3 TERA
++
+instrument.
+The IT/IF controls were comprised of one monoclonal IgGL,
+one IgAL,
++
+and one IgMK.
+According to the identified monoclonal protein,
+concordant and
++
+reproducible within-run results were obtained.
++
+[.underline]##Between-run and between-lot reproducibility of
+CAPILLARYS 3 IMMUNOTYPING##
++
+[.underline]##and IT/IF Control on three CAPILLARYS 3 TERA instrument:##
++
+Five pathological and one normal serum sample were analyzed
+three times and
++
+repeated in three different runs (with a total of 18 runs) over
+five working days.
+The
++
+tests were performed with three different CAPILLARYS 3
+IMMUNOTYPING kit lot
++
+numbers, three different IT/IF Control lots,
+and three different CAPILLARYS 3
++
+TERA instruments.
+According to the identified monoclonal protein characterization,
++
+concordant and reproducible results were obtained for both
+pathological and normal
++
+serum samples on all lots and instruments.
+
+.. _Linearity/assay reportable range:_
++
+Not applicable.
+
+.. _Traceability, Stability, Expected values (controls, calibrators, or methods):_
++
+No reference standards and methods available.
+Controls are internally manufactured
++
+by the manufacturer from myeloma serum samples with
+representative IgGK,
+IgAK,
++
+and IgML monoclonal proteins,
+and are validated by both Immunofixation Gel
++
+Electrophoresis and Capillary Electrophoresis methods.
++
+Stability:
+The manufacturer provided data to support real-time stability of 18 months
++
+and on-board stability of two months for the CAPI 3 IT Kit.
+
+.. _Detection limit:_
++
+Limit of detection was performed on three pathological samples:
+IgA Kappa,
+IgG
++
+Lambda and IgM Kappa with concentration levels of 3.40 g/L,
+3.96 g/L and 1.60 g/L,
++
+respectively.
+These three samples were serially diluted at 1:2 down to 1:512 dilution
++
+for IgG Lambda and IgM Kappa and down to 1:1024 dilution for
+IgA Kappa to obtain
++
+the variable monoclonal component concentration.
+The testing was performed on
++
+both the Capillarys on Capillarys 2 Flex-Piercing predicate
+device and CAPI 3 IT on
++
+CAP 3 TERA new device.
+The new device met the acceptance criteria and the Limit
++
+of detection results using CAPI 3 IT on CAPILLARY 3 TERA are listed below:
++
+[cols="<27,^37,^36",width=47%,options=header]
+|===
+^|Sample |Type |Dection Limit (mg/L)
+
+|1 |IgA, Kappa |13.3
+
+|2 |IgG, Lambda |30.9
+
+|3 |IgM, Kappa |25.0
+|===
+
+.. _Analytical specificity:_
++
+The Immunotyping interference study was perfomed by testing two
+samples (normal
++
+and pathological) with the interferents.
+These were tested using the CAPI 3 IT on
++
+CAPILLARY 3 TERA instrument.
+The interferents tested were:
+hemoglobin,
+lipids
++
+(cholesterol and triglycerides),
+bilirubin,
+and rheumatoid factor .
+No interference was
+
+[.text-center]
+observed in anysample.
+The results of testing pathological serum samples
+
+representing IgGK,
+IgGL, IgAK,
+IgAL, IgMK and one normal serum sample are
+
+shown in the table below:
+
+[cols="<43,^34,^23",width=87%,options=header]
+|===
+3+^|Immunotyping Interference Study
+
+^h|Interferents h|Number samples h|Results
+
+|Hemoglobin : 0.2 g/dL |Four Pathological: IgA, K (6.4 g/L), IgG, L (7.6 g/L), IgM, K (3.6 g/L), IgM, L (3.4 g/L) and one Normal |No interference
+
+|Triglycerides: 3.59 g/dL (41 mM) |Three Pathological: IgA, L (7.2 g/L), IgM, K (16.4 g/L), IgG, K (17.4 g/L) and one Normal |No interference
+
+|Bilirubin : 20 mg/dL (342 µM) |Four Pathological: IgG, L (4.8 g/L), IgA, L (1.2 g/L), IgM, K (8.1 g/L), IgM, L (1.8 g/L) and one Normal |No interference
+
+|Rheumatoid Factor : 981 IU/mL |Four Pathological: IgA, L (7.2 g/L), IgM, K (16.4 g/L), IgG, K (17.4 g/L), IgA, K (57.2 g/L), IgM, L (3.4 g/L) and one Normal |No interference
+|===
+
+[.text-center]
+Note: The Package Insert Interference and Limitation section states:
+“A therapeutic +
+monoclonal antibody,
+such as daratumumab,
+present in samples from patients with
+
+plasma cell discrasia may interfere with the CAPI 3
+IMMUNOTYPING procedure,
+and
+
+[.text-center]
+cites the literature reference:
+“Monitoring multiple myeloma patients treated with
+
+daratumumab:
+teasing out monoclonal antibody interference - Christopher McCudden et.
+
+al., Clin.
+Chem. Lab.
+Med. 2016”
+
+[loweralpha]
+[start=6]
+. _Assay cut-off:_
++
+Not applicable.
+
+[start=2]
+. [.underline]##Comparison studies:##
+
+[loweralpha]
+.. _Method comparison with predicate device:_
++
+A total of 115 serum samples (103 pathological and 12 normal)
+were evaluated using
++
+the CAPILLARYS IMMUNOTYPING devices on the CAPILLARYS 2 FLEX-
+
+[.text-center]
+PIERCING instrument and the CAPI 3 IMMUNOTYPING devices on the
+
+CAPILLARYS 3 TERA instrument.
+There was 100% agreement between the two
+
+methods. The results are presented in the table below:
+
+[cols="<35,^18,^47",width=91%,options=header]
+|===
+|Sample |N |Percent Agreement Between Devices
+
+|Normal |12 |100%
+
+|IgG Kappa |37 |100%
+
+|IgG Lambda |27 |100%
+
+|IgA Kappa |6 |100%
+
+|IgA Lambda |4 |100%
+
+|IgM Kappa |14 |100%
+
+|IgM Lambda |4 |100%
+
+|2 IgA, Kappa |3 |100%
+
+|2 IgM, Kappa |2 |100%
+
+|Kappa free |1 |100%
+
+|2 Lambda free |1 |100%
+
+|IgG, Kappa / IgG, Lambda (Biclonal) |2 |100%
+
+|2 IgA, Kappa/ IgG, Kappa (Triclonal) |1 |100%
+
+|IgG, Kappa/ IgA, Kappa/ IgM, Lambda (Triclonal) |1 |100%
+
+|Grand Total |115 |100%
+|===
+
+[loweralpha]
+[start=2]
+. _Matrix comparison:_
++
+Not applicable.
+
+[start=3]
+. [.underline]##Clinical studies:##
+
+[loweralpha]
+.. _Clinical Sensitivity:_
++
+Not applicable.
+
+.. _Clinical specificity_*_:_*
++
+Not applicable.
+
+.. _Other clinical supportive data (when a. and b. are not applicable_)_:_
++
+Not applicable
+
+. [.underline]##Clinical cut-off##[.underline]##*:*##
++
+Same as Expected values/Reference range.
+
+. [.underline]##Expected values/Reference range:##
++
+Absence of monoclonal immunoglobulins in apparently healthy individuals.
+
+== N. Instrument Name:
+
+SEBIA CAPILLARYS 3 TERA
+
+== O. System Descriptions:
+
+. [.underline]##Modes of Operation:##
++
+Closed tube batch mode with the following automated steps:
+
+[loweralpha]
+.. Bar code reading of sample tubes and sample racks
+.. Sample injection from antisera segments
+.. Direct detection of monoclonal proteins by Immunotyping
+. [.underline]##Software:##
++
+FDA has reviewed applicant’s Hazard Analysis and software
+development processes for
++
+this line of product types:
++
+Yes ++__X____++ or No ++________++
+
+. [.underline]##Specimen Identification:##
++
+Bar code reader
+
+. [.underline]##Specimen Sampling and Handling:##
++
+Open tubes are placed in the sample racks
+
+. [.underline]##Calibration:##
++
+Not applicable
+
+. [.underline]##Quality Control:##
++
+IT/IF Control analysis
+
+== P. Other Supportive Instrument Performance Characteristics Data Not Covered In The
+
+*“Performance Characteristics” Section above:*
+
+The CAPI 3 IMMUNOTYPING test using the CAPILLARYS 3 Tera
+instrument is a
+
+modification of a previously cleared CAPILLARYS IT Kit for
+CAPILLARYS 2 and
+
+CAPILLARYS 2 FLEX PIERCING instruments (K103500) which was for
+the detection and
+
+characterization of monoclonal proteins in serum and urine.
+The SEBIA CAPILLARYS
+
+IMMUNOTYPING Kit and SEBIA IT/IF Control (k130500) was used as a comparative
+
+method for detection of the monoclonal proteins.
+
+== Q. Proposed Labeling:
+
+The labeling is sufficient and it satisfies the requirements of
+21 CFR Part 809.10.
+
+== R. Conclusion:
+
+The submitted information in this premarket notification is
+complete and supports substantial
+
+equivalence decision.
