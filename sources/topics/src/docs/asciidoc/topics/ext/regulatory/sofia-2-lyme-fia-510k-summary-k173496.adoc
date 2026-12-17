@@ -1,0 +1,644 @@
+// ext-fda-k173496-510k-summary
+// Topic: Sofia 2 Lyme FIA 510(k) Summary K173496
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k173496-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K173496, Sofia 2 Lyme FIA, Sofia Lyme Control Set, LSR, Vidas Lyme IgM, Vidas Lyme IgG, K122979, K122986, Quidel, Lyme disease, Borrelia burgdorferi, immunofluorescence, finger-stick whole blood, substantial equivalence
+:topic-summary: Reproduces the applicant's 510(k) Summary (section 5, pages 5-1 to 5-12, date prepared November 10, 2017) of K173496, the Sofia 2 Lyme FIA and Sofia Lyme Control Set of Quidel Corporation, with its predicate comparison to the Vidas Lyme IgM and IgG tests, performance studies and conclusion.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 12-page 510(k) Summary (section 5 of the applicant's submission, printed 'Sofia 2 Lyme FIA – 510k Summary Page 5-1' to 'Page 5-12') is reproduced. Whole-document handling is a project decision; the standard default for external sources is decomposition. Not a DeX record: the decision document is the separate topic dex-k173496. The source is the file K173496_510k_summary_extracted_from_portfolio.pdf, which the team extracted from the FDA's PDF portfolio for K173496; it is not a separate FDA download. Source PDF SHA-256 07239d439d1283a2edbee1bd1a947750222b072c9417a98d7308586b6a949a62 (file date December 1, 2026; not a scan, the text layer is real text). Portfolio, not ingested by decision: the file K173496_510k_summary.pdf (SHA-256 780057e4f8ce816a54321f9b80f821e8ddba21db592fadfb4559faec5d32bc9b, file date December 1, 2026, 1 page, PDF creation date August 31, 2018) is the portfolio as FDA serves it: a cover page ('For the best experience, open this PDF portfolio in Acrobat X or Adobe Reader X, or later.') holding three embedded PDFs (the 510(k) summary, the Indications for Use form (Form FDA 3881) and the clearance letter). The converter produced only that sentence and two pictures of the Acrobat portfolio icon (fidelity check: all 17 words, 1 link missing, 3 pictures against 2), so no topic was made from it. The clearance letter and Form FDA 3881 were not supplied as separate files and are not part of this topic. The PDF asserts no copyright, trademark-ownership or license terms and no reuse terms are stated; the product name carries the registered-trademark sign ('Sofia®') in the page footer. The PDF carries no URL; the URL is the source tracker's download address (it serves the portfolio) and was not opened. The PDF's metadata title reads 'QuickVue® RSV' (created August 30, 2018); it is not printed in the document and does not belong to this device. The converter used it as its title line, which was replaced by the topic title; the document's own title is 'Sofia® 2 Lyme FIA – 510k Summary'. As printed and kept: both predicate columns of the comparison table spell 'Borrelia burdorferi' (page 3, text layer and page image agree). By decision the text was changed by hand in one place after conversion, so the hand change below is not reproducible by re-running the converter: the table 'Comparison with Predicate' of section 5.10 (pages 3 to 5, converter output lines 77 to 137), which the converter wrote with nine columns, the page-3 Intended Use cell broken at 'regarding testing and' and continued in a spanning row after the headers, and the header rows repeated at the top of pages 4 and 5, was rebuilt as the four-column table of the PDF (Item, Proposed Device, Predicate IgM Device, Predicate IgG Device) with the same words: the Intended Use cell was joined across the page break ('... consulted regarding testing and treatment for Lyme disease when acute B. burgdorferi infection is suspected.', then the Sofia Lyme Control Set paragraph), the two repeated header rows and the converter's comment 'Cell spans could not be recovered from the page borders' were dropped, and the Quality Control Features row has its four bullets in the proposed-device cell and one bullet in each predicate cell, as printed. No other word changed. Edits that the standards require, not changes to the text: the converter's title line was replaced by the topic title, the header, anchor and index terms were added. Converter issues left as converted by decision (converter output lines, PDF pages in brackets): two table notes are headings, 'Note: The results obtained with Leptospirosis (6) and Rickettsia (3) ...' (line 309, page 8) and the footnote 'Of the 13 samples that were equivocal ...' (line 414, page 10); the second-tier tables of the IgM method comparison (page 11, lines 462 to 471) and of the IgG method comparison (page 12, lines 494 to 503) are each two side-by-side tables on the page and are written as one eight-column table with rows read across; the IgG first-tier table on page 12 has one empty padding column (the PDF has only Positive and Negative columns for IgG; the IgM first-tier table keeps its Equivocal column); several table titles carry partial underline markup (for example line 447). Counts for the experimental converter fixes: wrapped body text is joined into one paragraph in every place checked; no lines end in ' +' and no [.text-center] blocks occur (0 of 0 wrong); the 6 [start=N] lists (lines 191, 214, 314, 335, 371 and 436) number as printed (b, c, f, g, h and j), none false; the running header 'Sofia® 2 Lyme FIA – 510k Summary Page 5-n' and the logo are not in the text, so none sits inside a sentence; no Form FDA 3881 and no merged address or signature blocks (the submitter and contact lines are separate paragraphs); the comparators '<' and '>' in the sensitivity tables and '->' in '77.3->99.9' are plain characters as printed and none is underlined. The automated fidelity check reports 98.6% content recall and 97.0% in-order recall (99.9% and 99.5% before the hand change; the missing words are the dropped repeated header rows), 5 of 21 column checks wrong (the two second-tier pairs and the IgG first-tier table above), 0 pictures in both, and no data findings except one information item (the bullet glyphs of the symbol font on page 5, compared with the page image: bullets). Eight index terms.
+:topic-related: gudid-30014613337799, dex-k173496
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Quidel Corporation. 510(k) Summary: K173496, Sofia 2 Lyme FIA and Sofia Lyme Control Set (Sofia 2 Lyme FIA – 510k Summary, section 5, pages 5-1 to 5-12). Applicant: Quidel Corporation. Date Prepared November 10, 2017. Accessed December 1, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf17/K173496.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k173496-510k-summary]]
+= Sofia 2 Lyme FIA 510(k) Summary K173496
+
+indexterm:[510(k) number, K173496]
+indexterm:[510(k) summary, Quidel Corporation]
+indexterm:[Sofia 2 Lyme FIA]
+indexterm:[Sofia Lyme Control Set]
+indexterm:[FDA product code LSR]
+indexterm:[predicate device, Vidas Lyme IgM and IgG]
+indexterm:[substantial equivalence, K122979 and K122986]
+indexterm:[Lyme disease, Borrelia burgdorferi antibodies]
+
+== 5. 510(K) SUMMARY
+
+=== 5.1. Submitter
+
+Quidel Corporation
+
+12544 High Bluff Drive,
+Suite 200
+
+San Diego,
+California 92130
+
+Telephone:
+858-552-7910
+
+Fax: 858-646-8045
+
+=== 5.2. Submission Contact
+
+Jennifer S. Rial
+
+=== 5.3. Date Prepared
+
+November 10,
+2017
+
+=== 5.4. Proprietary and Established Names
+
+Sofia 2 Lyme FIA
+
+Sofia Lyme Control Set
+
+=== 5.5. Common Name
+
+Lyme IgG and Lyme IgM test and assayed external controls
+
+=== 5.6. Regulatory Information
+
+[cols="<20,<23,<26,<31",width=90%,options=header]
+|===
+|Product Code |Classification |Regulatory Section |Panel
+
+h|LSR |II |21 CFR 866.3830 |Immunology and Microbiology Devices
+|===
+
+=== 5.7. Predicate Device
+
+Vidas Lyme IgG and Vidas Lyme IgM
+
+=== 5.8. Device Description
+
+The Sofia 2 Lyme FIA is an immunofluorescence-based,
+lateral flow assay for detection of IgM and/or IgG antibodies
+to _Borrelia burgdorferi_ in patient specimens.
+Reagents for the assay are ready-to-use and provided in the kit.
+
+The assay uses a bidirectional test strip format to detect both
+IgM and IgG antibodies to _B. burgdorferi_.
+One side of the test strip detects IgM antibodies to _B.
+burgdorferi_ and the other side of the test strip detects IgG
+antibodies to _B. burgdorferi_.
+
+To perform the test,
+the patient finger-stick whole blood specimen is obtained with
+the provided Capillary Tube (a.k.a. whole blood separator device).
+The Capillary Tube stands or is held vertically to allow the
+blood to drain.
+This device separates the red blood cells from the whole blood
+specimen using a gravimetric flow through a sample pad coated
+with rabbit anti-human red blood cell (RBC) antibodies.
+The user dispenses all of the Reagent Solution into the Reagent
+Tube and inserts the Capillary Tube into the Reagent Tube and
+shakes the tube vigorously.
+Two drops of diluted sample are dispensed into the round sample
+well located near the center of the Test Cassette.
+
+The Test Cassette is loaded into Sofia 2 in either the READ NOW
+Mode or WALK AWAY Mode.
+In READ NOW Mode,
+the user allows the cassette to develop on the countertop for 15 minutes.
+In WALK AWAY Mode,
+the user immediately after adding the specimen to the cassette,
+the cassette is inserted into Sofia 2. Sofia 2 will analyze the
+test strip at 3,
+5, 8,
+10, and 15 minutes until both IgM and IgG positive results are received.
+This feature allows for earlier read times.
+
+Each Sofia 2 Lyme FIA kit will contain one Positive and one
+Negative Control—each provided in separate dropper bottles.
+The external controls will be provided separately as well in a
+Sofia Lyme Control Set.
+The Positive and Negative QC controls are formulated with
+patient Lyme IgM and IgG positive serum that are diluted into
+1X PBS and 0.3% Microcide is added to the solution as an antimicrobial.
+The External Controls will be tested by adding 2 drops to the test cassette.
+
+=== 5.9. Intended Use
+
+Intended Use Statements for Sofia 2 Lyme FIA and Sofia Lyme Control Set:
+
+Sofia 2 Lyme FIA:
+
+The Sofia 2 Lyme FIA employs immunofluorescence for the rapid
+differential detection of human IgM and IgG antibodies to
+_Borrelia burgdorferi_ from finger-stick whole blood specimens
+from patients suspected of _B. burgdorferi_ infection of at
+least 2 weeks’ duration.
+The Sofia 2 Lyme FIA is intended for use as an aid in diagnosis
+of Lyme disease.
+A negative result does not preclude infection with _B. burgdorferi_.
+Positive results must be confirmed by testing with a
+corresponding second-tier _B. burgdorferi_ Western blot assay.
+Test results are to be used in conjunction with information
+obtained from the patient’s clinical evaluation and other
+diagnostic procedures.
+The assay is to be performed on the Sofia 2 instrument.
+Professional guidelines should be consulted regarding testing
+and treatment for Lyme disease when acute _B. burgdorferi_
+infection is suspected.
+
+Sofia Lyme Control Set:
+
+The Sofia Lyme Control Set is intended for use as assayed
+quality control materials to verify the performance of the
+Sofia Lyme FIA and Sofia 2 Lyme FIA test system.
+
+=== 5.10. Substantial Equivalence Information:
+
+. Predicate Device Name: Vidas Lyme IgM and Vidas Lyme IgG
+. Predicate 510(k) Numbers: K122979 and K122986
++
+*Comparison with Predicate*
+
+[cols="<14,<30,<28,<28",width=100%,options=header]
+|===
+|*Item* |*Proposed Device* |*Predicate IgM Device* |*Predicate IgG Device*
+
+|*Features* |*Sofia 2 Lyme FIA with Sofia* |*Biomerieux Vidas Lyme IgM* |*Biomerieux Vidas Lyme IgG*
+
+|Intended Use
+a|Sofia 2 Lyme FIA: The Sofia 2 Lyme FIA employs immunofluorescence for the rapid differential detection of human IgM and IgG antibodies to _Borrelia burgdorferi_ from finger-stick whole blood specimens from patients suspected of _B. burgdorferi_ infection of at least 2 weeks’ duration. The Sofia 2 Lyme FIA is intended for use as an aid in diagnosis of Lyme disease. A negative result does not preclude infection with _B. burgdorferi_. Positive results must be confirmed by testing with a corresponding second-tier _B. burgdorferi_ Western blot assay. Test results are to be used in conjunction with information obtained from the patient’s clinical evaluation and other diagnostic procedures. The assay is to be performed on the Sofia 2 instrument. Professional guidelines should be consulted regarding testing and treatment for Lyme disease when acute _B. burgdorferi_ infection is suspected.
+
+Sofia Lyme Control Set: The Sofia Lyme Control Set is intended for use as assayed quality control materials to verify the performance of the Sofia Lyme FIA and Sofia 2 Lyme FIA test system.
+|The VIDAS Lyme IgM assay is an automated qualitative enzyme immunoassay intended for use on the instruments of the VIDAS family in the presumptive detection of human IgG antibodies to _Borrelia burdorferi_ in human serum or plasma. It should be used to test patients with a history and/or symptoms of infection with _B. burgdorferi_. All VIDAS Lyme IgG positive specimens should be further tested with a Western Blot IgG assay to obtain supportive evidence of infection with _B. burgdorferi_.
+|The VIDAS Lyme IgG assay is an automated qualitative enzyme immunoassay intended for use on the instruments of the VIDAS family in the presumptive detection of human IgG antibodies to _Borrelia burdorferi_ in human serum or plasma. It should be used to test patients with a history and/or symptoms of infection with _B. burgdorferi_. All VIDAS Lyme IgG positive specimens should be further tested with a Western Blot IgG assay to obtain supportive evidence of infection with _B. burgdorferi_.
+
+|Instrument |Sofia 2 |VIDAS and miniVIDAS |VIDAS and miniVIDAS
+
+|Analyte |Human IgM and IgG antibodies against _B. burgdorferi_ proteins |Human IgM antibodies against _B. burgdorferi_ proteins |Human IgG antibodies against _B. burgdorferi_ proteins
+
+|Automated Analysis |Yes |Yes |Yes
+
+|Read Results |Read results on instrument screen or print with optional printer |Result report is printed |Result report is printed
+
+|Read Result Time |Potential for early read in Walk-Away Mode. Sofia 2 will image cassette at 3, 5, 8, 10, and 15 minutes until both IgM and IgG positive results are received. |27 minutes |27 minutes
+
+|Specimen Types |Finger-stick whole blood |Serum and plasma |Serum and plasma
+
+|Qualitative |Yes |Yes |Yes
+
+|Test Principle |Immunofluorescence Device |Immunofluorescence Device |Immunofluorescence Device
+
+|Format |Lateral-flow Bi-directional Test Cassette |Enzyme-linked fluorescent assay (ELFA) |Enzyme-linked fluorescent assay (ELFA)
+
+|Antibodies Used |Monoclonal anti-human IgG and polyclonal anti-human IgM |Anti-human IgM antibodies |Anti-human IgG antibodies
+
+|Antigens Used |Recombinant Proteins and synthetic peptides of _B. burgdorferi_ |Recombinant proteins of _B. burgdorferi_ |Recombinant proteins of _B. burgdorferi_
+
+|Detection Method |Polystyrene microparticles dyed with Europium chelate |Alkaline phosphatase/4-MUP |Alkaline phosphatase/4-MUP
+
+|Storage |Room Temperature (15-30°C) |2-8°C |2-8°C
+
+|Running Buffer Solution |One pre-filled vial containing PBS |Sample diluent and wash buffer |Sample diluent and wash buffer
+
+|Quality Control Features
+a|Built-in features include:
+
+* Built-in procedural control zone scanned by the analyzer to determine whether adequate flow occurred on the IgG side of the assay.
+* Built-in reference control line scanned by the analyzer to determine whether adequate flow occurred on the IgM side of the assay.
+* Analyzer prevents used or expired cartridge from being read by the reader
+* Cassette must be properly inserted
+a|* One positive and one negative control are included and must be tested after opening a new kit to monitor reagent failure.
+a|* One positive and one negative control are included and must be tested after opening a new kit to monitor reagent failure.
+|===
+
+=== 5.11. Performance Data
+
+Studies were undertaken to document the performance
+characteristics of Sofia 2 Lyme FIA and the Sofia Lyme Control Set,
+as well as to compare the performance between Sofia 2 Lyme and
+the Vidas IgG and IgM tests.
+The studies included the following:
+
+*ANALYTICAL STUDIES*
+
+[loweralpha]
+. [.underline]##Precision##
++
+The precision of the Sofia Lyme FIA with Sofia 2 was evaluated
+at one Quidel site utilizing 2 operators and 2 Sofia 2 instruments.
+Contrived samples were prepared at levels that ranged from
+negative to moderate positive for both IgM and IgG.
+Each sample was tested by 2 operators in duplicate with a total
+of 24 different runs (2 runs per day over a total of 12 days)
+for a total of 96 times over the course of the study.
++
+*Sofia Lyme FIA with Sofia 2 Precision – Within Run*
+
+[cols="^16,^13,^12,^20,^12,^13,^15",width=96%,options=noheader]
+|===
+.2+h|IgM or IgG Sample
+2+h|IgM Positive
+.2+h|IgM % Positivity
+
+Total (n=96)
+2+h|IgG Positive
+.2+h|IgG % Positivity Total (n=96)
+
+|*Run 1* |*Run 2* |*Run 1* |*Run 2*
+
+h|Negative |0/48 |0/48 |0% |0/48 |0/48 |0%
+
+h|High Negative (C5) |0/48 |0/48 |0% |0/48 |0/48 |0%
+
+h|Low Positive (C95) |48/48 |48/48 |100% |48/48 |46/48 |100%
+
+h|Moderate Positive (2-3X) |48/48 |48/48 |100% |48/48 |48/48 |100%
+|===
+
+*Sofia Lyme FIA with Sofia 2 Precision – Between Operator*
+
+[cols="^15,^13,^13,^19,^15,^13,^12",width=96%,options=noheader]
+|===
+.2+h|IgM or IgG Sample 2+h|IgM Positive .2+h|IgM % Positivity Total (n=96) 2+h|IgG Positive .2+h|IgG % Positivity Total (n=96)
+
+|*Operator 1* |*Operator 2* |*Operator 1* |*Operator 2*
+
+h|Negative |0/48 |0/48 |0% |0/48 |0/48 |0%
+
+h|High Negative (C5) |0/48 |0/48 |0% |0/48 |0/48 |0%
+
+h|Low Positive (C95) |48/48 |48/48 |100% |48/48 |48/48 |100%
+
+h|Moderate Positive (2-3X) |48/48 |48/48 |100% |48/48 |48/48 |100%
+|===
+
+[loweralpha]
+[start=2]
+. [.underline]##Reproducibility##
++
+This study demonstrated intra- and inter-laboratory
+reproducibility with a panel of test samples at various
+concentrations of IgM and IgG antibodies to _B. burgdorferi_.
+The operators and laboratories obtained accurate results with
+the Sofia Lyme FIA on Sofia 2.
++
+[.underline]##*Sofia Lyme FIA with Sofia 2 Reproducibility
+Study Inter-Laboratory*## *Agreement*
+
+[cols="^11,<10,<11,<11,<11,<11,<11,<11,<11",width=93%,options=noheader]
+|===
+h|Site ^h|IgM Negative (C0) ^h|IgM High Negative (C5) ^h|IgM Low Positive (C95) ^h|IgM Moderate Positive (2-3X LOD) h|IgG Negative (C0) ^h|IgG High Negative (C5) ^h|IgG Low Positive (C95) ^h|IgG Moderate Positive (2-3X LOD)
+
+h|1 |30/30 |30/30 |30/30 |30/30 |30/30 |30/30 |30/30 |30/30
+
+h|2 |30/30 |30/30 |30/30 |30/30 |30/30 |30/30 |30/30 |30/30
+
+h|3 |30/30 |30/30 |27/30 |28/30 |30/30 |30/30 |25/30 |30/30
+
+h|Total |*90/90* |*90/90* |*87/90* |*88/90* |*90/90* |*90/90* |*85/90* |*90/90*
+
+h|% Overall Agreement (95% CI) |*100% (95.1-100%)* |*100% (95.1-100%)* |*96.7% (90.3-99.3%)* |*97.8% (91.8-99.9%)* |*100% (95.1-100%)* |*100% (95.1-100%)* |*94.4% (87.3-97.9%)* |*100% (95.1-100%)*
+|===
+
+[loweralpha]
+[start=3]
+. [.underline]##Assay Cutoff##
++
+An Assay Cutoff Study was performed to determine and confirm
+the two separate assay cutoff limits for the Sofia 2 Lyme FIA.
+One cutoff limit was established for Lyme IgG and one cutoff
+limit was established for Lyme IgM.
+The general procedure was to test matched finger-stick whole blood,
+serum and plasma samples with the aim of setting the whole
+blood assay cutoff so that the clinical performance,
+percent positive agreement (PPA) and the percent negative
+agreement (NPA),
+of the whole blood assay is statistically similar to the FDA
+cleared Sofia Lyme FIA serum and plasma assay.
+After the cutoffs were established,
+the values were validated as part of the clinical trial as well
+as other analytical studies
+
+. [.underline]##Interference Substances##
++
+A study was performed to assess potential interfering
+substances with the Sofia Lyme FIA with Sofia.
+There was no interference or cross-reactivity results when
+tested with the Sofia Lyme FIA.
++
+*Sofia* [.underline]##*Lyme FIA with Sofia Interfering*## *Substances*
++
+[cols="^52,^48",width=47%,options=header]
+|===
+|Interfering Substance |Concentrations Tested
+
+h|Bilirubin |15 mg/dL
+
+h|Hemoglobin |20 g/dL
+
+h|Lipids |750 mg/dL
+
+h|Albumin |5.0 g/dL
+
+h|Acetylsalicylic Acid |3.62 mmol/L
+
+h|Amoxicillin |206 µmol/L
+
+h|Azithromycin |15.3 µmol/L
+
+h|Ceftriaxone |1460 µmol/L
+
+h|Cefuroxime Axetil |1416 µmol/L
+
+h|Doxycycline Hyclate |67.5 µmol/L
+
+h|Erythromycin |81.6 µmol/L
+
+h|Ibuprofen |2425 µmol/L
+
+h|Minocycline |10.33 µmol/L
+
+h|Penicillin G |33.67 µmol/L
+
+h|Penicillin Phenoxymethyl |14.27 µmol/L
+
+h|Prednisolone |8.31 µmol/L
+
+h|Tetracyclines |34 µmol/L
+|===
+
+. [.underline]##Cross Reactivity##
++
+The cross-reactivity of the Sofia Lyme FIA with Sofia was
+evaluated with 17 disease state sample types that have the
+potential to interfere.
++
+*Sofia Lyme* [.underline]##*FIA with Sofia Cross-Reactivity*##
+
+[cols="^40,^15,^23,^23",width=80%,options=header]
+|===
+|Disease State Diagnosis |[.underline]##++#++ of Samples## |[.underline]##IgM Positive Results## |[.underline]##IgG Positive Results##
+
+|Anti-Nuclear Antibodies |10 |4/10 |1/10
+
+|Babesiosis |12 |3/12 |4/12
+
+|Chronic Fatigue Syndrome |12 |2/12 |2/12
+
+|Cytomegalovirus |11 |2/11 |1/11
+
+|Epstein Barr Virus |10 |4/10 |0/10
+
+|Fibromyalgia |10 |1/10 |0/10
+
+|H. pylori |10 |4/10 |0/10
+
+|HIV |11 |2/11 |0/11
+
+|Influenza |11 |0/11 |0/11
+
+|Leptospirosis |6 |1/6 |2/6
+
+|Lupus |20 |8/20 |4/20
+
+|Multiple Sclerosis |10 |1/10 |1/10
+
+|Parvovirus B19 |15 |4/15 |1/15
+
+|Rheumatoid Factor |10 |0/10 |0/10
+
+|Rickettsia |3 |0/3 |0/3
+
+|Rocky Mountain Spotted Fever |10 |0/10 |0/10
+
+|Syphilis |28 |8/28 |4/28
+|===
+
+== Note: The results obtained with Leptospirosis (6) and Rickettsia (3) samples may not be conclusive due to low number of samples tested. See also the Limitations section.
+
+*CLINICAL STUDIES*
+
+[loweralpha]
+[start=6]
+. [.underline]##Matrix Equivalency##
++
+The finger-stick whole blood matrix on the Sofia 2 Lyme FIA was
+demonstrated to be equivalent to the serum/plasma matrix on the
+Sofia Lyme FIA.
+A field study was conducted using matched finger-stick whole blood,
+serum and plasma.
++
+*Matrix Equivalency*
+
+[cols="^14,^19,^14,^12,^16,^11,^13",width=88%,options=noheader]
+|===
+.2+h|n=321 3+h|IgM 3+h|IgG
+
+|*Finger-stick Whole Blood* |*Serum* |*Plasma* <|*Finger-stick Whole Blood* |*Serum* |*Plasma*
+
+h|Positive |136 |135 |133 |105 |96 |98
+
+h|Negative |185 |186 |188 |216 |225 |223
+
+h|% Positivity |*42.4%* |*42.1%* |*41.4%* |*32.7%* |*29.9%* |*30.5%*
+|===
+
+[loweralpha]
+[start=7]
+. [.underline]##CDC Reference Panel##
++
+When testing the CDC reference panel,
+the overall agreement for Clinical Status of IgG and IgM
+samples between Sofia Lyme FIA and Clinical Status and Western Blot was good.
++
+*Sofia Lyme FIA with Sofia tested with CDC Panel – IgM Results*
+
+[cols="<16,^8,<7,^7,^24,^8,^7,^24",width=82%,options=header]
+|===
+|Clinical Status <| 3+^|Sofia Lyme IgM 3+|Western Blot Lyme IgM
+
+| |n |Pos |Neg |% Agreement with clinical Status |Pos |Neg |% Agreement with clinical Status
+
+h|Negative Controls |190 |33 |157 |82.6% |0 |190 |100.0%
+
+h|Early Lyme EM Positive |60 |49 |11 |81.7% |31 |29 |51.7%
+
+h|Late Lyme |30 |22 |8 |73.3% |17 |13 |56.7%
+|===
+
+*Sofia Lyme FIA with Sofia tested with CDC Panel – IgG Results*
+
+[cols="<16,<7,<7,^7,^23,^8,^7,^25",width=82%,options=header]
+|===
+|Clinical Status | 3+^|Sofia Lyme IgG 3+|Western Blot Lyme IgG
+
+| ^|n |Pos |Neg |% Agreement with clinical Status |Pos |Neg |% Agreement with clinical Status
+
+h|Negative Controls |190 |25 |165 |86.8% |0 |190 |100.0%
+
+h|Early Lyme EM Positive |60 |49 |11 |81.7% |19 |41 |31.7%
+
+h|Late Lyme |30 |30 |0 |100% |26 |4 |86.7%
+|===
+
+[loweralpha]
+[start=8]
+. [.underline]##Specificity Study##
++
+This study evaluated the analytical specificity of the Sofia
+Lyme FIA on Sofia 2 using samples obtained from asymptomatic (healthy,
+normal) populations in both endemic and non-endemic regions.
+The overall specificity of the Sofia Lyme FIA was very good.
++
+*Sofia Lyme FIA with Sofia 2 and Predicate Analytical Specificity*
++
+[cols="^18,<8,<13,<23,<5,<14,<19",width=75%,options=noheader]
+|===
+<| h|n h|Sofia IgM h|Predicate IgM++*++ h| h|Sofia IgG h|Predicate IgG
+
+h|Endemic |100 |86.0% |80.0% | |95.0% |98.0%
+
+h|[.underline]##Non-Endemic## |100 |93.0% |93.0% | |98.0% |99.0%
+
+h|Total |*200* |*89.5%* |*86.5%* | |*96.5%* |*98.5%*
+|===
++
+^++*++^Equivocal results were considered Positive.
+
+. [.underline]##Sensitivity Study##
+
+This study evaluated the clinical sensitivity of the Sofia Lyme
+FIA device using well-characterized clinically or culture
+confirmed Lyme disease samples.
+The clinical sensitivity was compared to a 510(k) cleared test
+and the performance was comparable.
+
+*Lyme IgM Results for Sofia Lyme FIA with Sofia Compared to
+Predicate Assay*
+
+[cols="^20,^5,^5,^7,^11,^11,^5,^8,^6,^9,^12",width=100%,options=noheader]
+|===
+<| <h| 4+h|Sofia IgM 5+h|Predicate IgM
+
+h|Category h|n h|Pos h|Neg h|Sens h|95% CI h|Pos h|Equiv h|Neg h|Sens^1^ h|95% CI
+
+h|Acute, ++<++ 1 month, with EM h|64 h|39 h|25 h|60.9% h|48.7-72.0% h|28 h|8 h|28 h|56.3% h|44.1-67.7%
+
+h|Acute, 1-2 months, with EM h|4 h|3 h|1 h|75.0% h|28.9-96.6% h|2 h|0 h|2 h|50.0% h|15.0-85.0%
+
+h|Convalescent, 3-12 months, with EM h|15 h|11 h|4 h|73.3% h|47.6-89.5% h|6 h|2 h|7 h|53.3% h|30.1-75.2%
+
+h|Late Lyme (++>++1 yr), Neuro or Arthritic h|12 h|8 h|4 h|66.7% h|38.8-86.5% h|7 h|3 h|2 h|83.3% h|54.0-96.5%
+
+h|All Categories h|95 h|61 h|34 h|64.2% h|54.2-73.1% h|43 h|13 h|39 h|58.9% h|48.9-68.3%
+|===
+
+== ^1^Of the 13 samples that were “equivocal” by the predicate, 12 of 13 were negative by FDA approved western blot.
+
+**Lyme IgG R**[.underline]##*esults for Sofia Lyme FIA with
+Sofia Compared*## *to Predicate Assay*
+
+[cols="^21,^6,^6,^6,^8,^16,^8,^6,^8,^12",width=100%,options=noheader]
+|===
+<| <h| 4+<h|Sofia IgG 4+<h|Predicate IgG
+
+h|Category |*n* |*Pos* |*Neg* |*Sens* |*95%CI* |*Pos* |*Neg* |*Sens* |*95%CI*
+
+h|Acute, ++<++ 1 month, with EM |*64* |50 |14 |78.1% |66.5-86.6% |28 |36 |43.8% |32.3-55.9%
+
+h|Acute, 1-2 months, with EM |*4* |4 |0 |100% |54.3-100.0% |3 |1 |75.0% |28.9-96.6%
+
+h|Convalescent, 3-12 months, with EM |*15* |10 |5 |66.7% |41.5-85.0% |6 |9 |40.0% |19.8-64.3%
+
+h|Late Lyme (++>++1 yr), Neuro or Arthritic |*12* |12 |0 |100% |78.4-100.0% |10 |2 |83.3% |54.0-96.5%
+
+h|All Categories |*95* |76 |19 |80.0% |70.8-86.9% |47 |48 |49.5% |39.6-59.4%
+|===
+
+[loweralpha]
+[start=10]
+. [.underline]##Method Comparison##
++
+This study demonstrated that Sofia 2 Lyme FIA with Sofia 2 has
+comparable performance to the Vidas Lyme IgG and Vidas Lyme IgM
+tests when testing prospectively collected specimens from
+subjects suspected of having Lyme disease.
+
+*Lyme IgM Results for Sofia 2 Lyme FIA with Sofia 2 Compared to
+Predicate Assay*
+
+**IgM Method Comparison:
+1**^st^ *Tier PPA and NPA Analysis*
+
+[cols="^7,^13,^10,^12,^11,^26,^21",width=95%,options=noheader]
+|===
+<| <h| 3+h|P[.underline]##redicate Lyme## IgM <h| <h|
+
+2+<| |*Positive* |*Equivocal* |*Negative* |*% Agreement* |*95% CI*
+
+.2+h|Sofia 2 IgM |*Positive* |57 |18 |47 |*PPA* = 82.4% (75/91) |73.2%-89.0%
+
+|*Negative* |5 |11 |186 |*NPA* =79.8% (186/233) |74.2%-84.5%
+
+2+h|Total |62 |29 |233 2+<|
+|===
+
+*IgM Second Tier Testing*
+
+**IgM Method Comparison:
+2**^st^ *Tier PPA Analysis*
+
+[cols="^16,^15,^13,^15,<3,^16,^15,<8",width=98%,options=noheader]
+|===
+<| h|Tier 1 + or ± h|IgM WB {plus} h|IgM WB - h| h|1st Tier PPA (95% CI) h|82.4% (73.2-89.0%) h|75/91
+
+h|Predicate IgM |91 |51 |40 | |*2nd Tier PPA (95% CI)* |94.1% (83.5-98.6%) |48/51
+
+h|Sofia 2 IgM |122 |52 |70 4+|
+
+h|Predicate + Sofia IgM |75 |48 |27 4+|
+|===
+
+*Lyme IgG Results for Sofia 2 Lyme FIA with Sofia 2 Compared to
+Predicate Assay*
+
+*IgG Method Comparison:*
+[.underline]##**1**##[.underline]##^st^## [.underline]##*Tier
+PPA and NPA Analysis*##
+
+[cols="^8,^14,^12,^13,^30,^24",width=85%,options=noheader]
+|===
+<| <h| 2+h|Predicate Lyme IgG <h| <h|
+
+2+<| |*Positive* |*Negative* |*% Agreement* |*95% CI*
+
+.2+h|Sofia 2 IgG |*Positive* |48 |38 |*PPA* = 88.9% (48/54) |77.5%-95.2%
+
+|*Negative* |6 |232 |*NPA* = 85.9% (232/270) |81.2%-89.6%
+
+2+h|Total |54 |270 <| <|
+|===
+
+*IgG Second Tier Testing*
+
+*IgG Method* [.underline]##**Comparison:
+2**##[.underline]##^st^## [.underline]##*Tier PPA Analysis*##
+
+[cols="^13,^12,^14,^14,<3,^18,^16,^10",width=89%,options=noheader]
+|===
+<| h|Tier 1 {plus} h|IgG WB {plus} h|IgG WB - h| h|1st Tier PPA (95% CI) h|88.9% (77.5-95.2%) h|48/54
+
+h|Predicate IgG |54 |23 |31 | |*2nd Tier PPA (95% CI)* |95.7% (77.3++->++99.9) |22/23
+
+h|Sofia 2 IgG |86 |23 |63 4+|
+
+h|Predicate + Sofia 2 IgG |48 |22 |26 4+|
+|===
+
+=== 5.12. Conclusion
+
+These studies demonstrated the substantial equivalence of the
+Sofia 2 Lyme FIA to the Vidas Lyme IgG and Vidas Lyme IgM tests.
+Such studies are a critical element in establishing the
+fundamental safety and effectiveness of the product and its
+appropriateness for commercial distribution.

@@ -1,0 +1,216 @@
+// gudid-30014613337799
+// Topic: GUDIDRecord_30014613337799
+// Type: reference
+// Status: review
+:topic-id: gudid-30014613337799
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 50556, LSR, Sofia, QUIDEL CORPORATION, 20319, K173496, Borrelia burgdorferi total antibody, fluorescent immunoassay, Lyme disease, prescription use, kit, in commercial distribution
+:topic-summary: Describes the AccessGUDID device record for DI 30014613337799: Sofia (version or model and catalog number 20319, 'Sofia2 Lyme WB 25T, US') from QUIDEL CORPORATION, a prescription single-use kit under GMDN term 50556 (Borrelia burgdorferi total antibody IVD, kit, fluorescent immunoassay) and FDA product code LSR, premarket submission K173496, in commercial distribution.
+:topic-notes: GUDID record: whole document, as converted from the PDF except the one hand change listed below, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 33c5df7742f0b9158309e30961e19e04c5e9c5fc32f55af2bffa995b6396bab5 (file date December 1, 2026, the same as the PDF creation date; the PDF was printed from a web browser and has a real text layer, not a scan). The record states premarket submission K173496 (supplement 000) and lists FDA product code LSR. Its Device Description reads 'Sofia2 Lyme WB 25T, US' (one line in the PDF, matched); the source tracker notes that the manufacturer lists catalog number 20319 as a 15-test kit while the description says 25T, which the record does not resolve and which was not checked or changed. The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (no text layer). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The PDF carries no URL; the URL is the source tracker's download address and was not opened. Hand change after conversion, approved: the GMDN Term Name and the end of the GMDN Term Definition were cut short in the converted table cell (converter output line 77) and were restored from the PDF text layer on page 2: ' fluorescent immunoassay' (24 characters) after 'kit,' in the name, and 'fluorescent immunoassay method. The assay is designed to detect infection with Borrelia burgdorferi, the bacteria associated with Lyme disease.' (143 characters) after 'using a' in the definition, so re-running the converter does not reproduce that cell. Converter issues left as converted by decision (PDF page 1, converter output lines 11 to 50): the converter wraps the page-1 banner, logo, title, Notice, both Device Identifier columns and the GMDN notice in one invented single-column table; the title and the Notice share a cell; 'DEVICE IDENTIFIER (DI) INFORMATION' and 'DEVICE CHARACTERISTICS' are plain text, not headings; the GMDN notice (line 49) comes before the MRI-safety table (line 52) although it follows it in the PDF; the heading 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' repeats a word, as printed; the PDF's fi ligatures are kept (for example in 'Sofia' and 'Definition'). Every field label sits with its own value, no other field is missing or duplicated, and no words are split. Package DI 50014613337793 is printed in one table cell on page 3 over two lines ('5001461333779' and '3'); the converter joined them (its automatic correction, WRAP-JOIN) and the user confirmed the join against the page image; its GS1 check digit is valid, as are those of the primary DI 30014613337799 and the Contains DI. The phone number +1(858)552-1100 and the e-mail technicalsupport@quidel.com on page 3 match the page. No hard line breaks (' +') and no [.text-center] blocks occur in this file (0 of 0 wrong), and there are no [start=N] lists, no running headers or footers inside sentences, no Form FDA 3881 check boxes, no underlined comparators and no tables split by page breaks. The automated fidelity check reports 99.6% content recall and 93.8% in-order recall (the two missing items are the split package number; page 1 reads 88% in order because of the invented table), 3 PDF pictures against 2 in the AsciiDoc, 13 level-1 headings, 0 of 6 column checks wrong and 1 data item, the automatic package-number join. Edits that the standards require, not changes to the text: the converter's title line was replaced by the topic title, its data-check comments were removed after the user had decided on them, the header, anchor and index terms were added, and the two pictures were moved to images/gudid/30014613337799/. Six index terms.
+:topic-related: dex-k173496, ext-fda-k173496-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 30014613337799: Sofia, QUIDEL CORPORATION. Public Version Number 3, Public Version Date November 24, 2025, DI Record Publish Date December 10, 2019. Accessed December 1, 2026. https://accessgudid.nlm.nih.gov/devices/30014613337799
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-30014613337799]]
+= GUDIDRecord_30014613337799
+
+indexterm:[primary DI, 30014613337799]
+indexterm:[GMDN term, Borrelia burgdorferi total antibody IVD kit fluorescent immunoassay]
+indexterm:[labeler, Quidel Corporation]
+indexterm:[Sofia]
+indexterm:[FDA product code LSR]
+indexterm:[premarket submission number, K173496]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/30014613337799/30014613337799-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: Soﬁa (30014613337799) *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/30014613337799/30014613337799-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## Soﬁa
+
+[.underline]##Version or Model:## 20319
+
+[.underline]##Commercial Distribution Status:## In Commercial Distribution
+
+Catalog Number: 20319
+
+Company Name: QUIDEL CORPORATION
+
+[.underline]##Primary DI Number:## 30014613337799
+
+[.underline]##Issuing Agency:## GS1
+
+Commercial Distribution End Date:
+
+[.underline]##Device Count:## 1
+
+[.underline]##Labeler D-U-N-S® Number++*++:## 079509836 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use]
+
+Device Description: Soﬁa2 Lyme WB 25T, US
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |Yes
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|50556 |Borrelia burgdorferi total antibody IVD, kit, fluorescent immunoassay |A collection of reagents and other associated materials intended to be used for the qualitative and/or quantitative detection of total antibodies to Borrelia burgdorferi in a clinical specimen, using a fluorescent immunoassay method. The assay is designed to detect infection with Borrelia burgdorferi, the bacteria associated with Lyme disease. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<23,<77",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|LSR |REAGENT, BORRELIA SEROLOGICAL REAGENT
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K173496 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 15 and 30 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+4f5d45e0-416d-4cd5-a873-6d5a90e463a2
+
+[.underline]##Public Version Date:## November 24,
+2025
+
+[.underline]##Public Version Number:## 3
+
+[.underline]##DI Record Publish Date:## December 10,
+2019
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<16,<17,<16,<19,<21,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+|50014613337793 |12 |30014613337799 | |In Commercial Distribution |Case
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: +1(858)552-1100
+
+Email: technicalsupport@quidel.com
