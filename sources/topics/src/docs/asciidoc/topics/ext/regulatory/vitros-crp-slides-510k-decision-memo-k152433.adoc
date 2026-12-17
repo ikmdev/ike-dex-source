@@ -1,0 +1,119 @@
+// ext-fda-k152433-decision-memo
+// Topic: VITROS CRP Slides and Calibrator Kit 7 510(k) Decision Memorandum K152433
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k152433-decision-memo
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K152433, Special 510(k), device modification, decision memorandum, OIR, CRP slides, Calibrator Kit 7, C-reactive protein, VITROS, Ortho-Clinical Diagnostics, ERM-DA474, K030626, substantial equivalence
+:topic-summary: Reproduces the one-page FDA Special 510(k) Device Modification OIR Decision Memorandum for K152433, the modified VITROS Chemistry Products CRP Slides and Calibrator Kit 7 (predicate K030626; calibrator reference standard changed from ERM-DA472 to ERM-DA474), recommending a substantial equivalence determination.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records. By decision this document is handled as a regulatory source, not a DeX record: page 1 is titled 'SPECIAL 510(k): Device Modification' and 'OIR Decision Memorandum' (To: THE FILE, RE: DOCUMENT NUMBER K152433) and lacks the 'DECISION SUMMARY' wording and the '510(k) Number: K######' line of the 510(k) gate; it is a one-page Special 510(k) decision memorandum, not a full decision summary (the same decision as for ext-fda-k160944-decision-memo). The file is rebuilt in the device folder under the name 510kDecisionSum_K152433. Source PDF SHA-256 c45b86c1426f6592042d2420d4c390e7d87c170c1fb406594ae3ab102a1cc50d (file date December 15, 2026; 1 page; not a scan, the text layer is real text; created October 8, 2015 per the file's own metadata). The PDF asserts no copyright, trademark-ownership or license terms, and no reuse terms are stated. The PDF carries no printed date and no signature. The URL follows the FDA pattern recorded in the source tracker and was not opened. The memo refers to the submitter's own previously cleared device K030626 (VITROS Chemistry Products CRP Slides and Calibrator Kit 7) and to the change of the calibrator reference standard from ERM-DA472 to ERM-DA474; it does not name the applicant, which is Ortho-Clinical Diagnostics, Inc. according to the clearance letter in ext-ortho-vitros-crp-slides-510k-summary-k152433. No hand change was made after conversion; the converter's own first heading line '= SPECIAL 510(k): Device Modification' was replaced by the topic title, and its bold copy of the title stays. Left as converted by decision (checked against the page image): the introduction and the closing paragraph are one paragraph per printed line, the numbered items use 12 lone '+' list continuations so each printed line becomes a hard break, the title is not centred (only the 'OIR Decision Memorandum' line is), and the last line of item 5 b) ('required, including methods or tests used and acceptance criteria to be applied') carries a stray [.text-center] and is cut off from its item; no word is missing. The name ERM-DA474 is split 'ERM-' and 'DA474.' across two lines as printed. The fidelity check reported 98.8% content recall and 98.8% in-order recall (the missing items are the list markers 2, 3, 4, 5 and b). Eight index terms.
+:topic-related: gudid-10758750008827, ext-ortho-vitros-crp-slides-510k-summary-k152433
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Special 510(k): Device Modification, OIR Decision Memorandum: K152433, VITROS Chemistry Products CRP Slides and VITROS Chemistry Products Calibrator Kit 7. Applicant: Ortho-Clinical Diagnostics, Inc. (named in the clearance letter, not in the memorandum). No printed date; 1 page. Accessed December 15, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K152433.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k152433-decision-memo]]
+= VITROS CRP Slides and Calibrator Kit 7 510(k) Decision Memorandum K152433
+
+indexterm:[510(k) number, K152433]
+indexterm:[Special 510(k), device modification]
+indexterm:[decision memorandum, OIR]
+indexterm:[VITROS Chemistry Products CRP Slides]
+indexterm:[VITROS Chemistry Products Calibrator Kit 7]
+indexterm:[predicate 510(k) number, K030626]
+indexterm:[calibrator reference standard, ERM-DA474]
+indexterm:[C-reactive protein]
+
+*SPECIAL 510(k):
+Device Modification*
+
+[.text-center]
+*OIR Decision Memorandum*
+
+*To:* THE FILE *RE:* DOCUMENT NUMBER K152433
+
+This 510(k) submission contains information/data on
+modifications made to the SUBMITTER’S own
+
+Class II devices requiring 510(k).
+The following items are present and acceptable (delete/add items as
+
+necessary):
+
+. The name and 510(k) number of the SUBMITTER’S previously cleared device. *VITROS Chemistry*
++
+*Products CRP Slides and VITROS Chemistry Products Calibrator
+Kit 7(K030626).*
+
+. Submitter’s statement that the *INDICATION/INTENDED USE* of the modified device as described in
++
+its labeling *HAS NOT CHANGED* along with the proposed labeling
+which includes instructions for
++
+use, package labeling,
+and, if available,
+advertisements or promotional materials (labeling changes
++
+are permitted as long as they do not affect the intended use).
+The labeling was updated with the
++
+current performance values obtained from the testing of the
+calibrator reference standard ERM-
++
+DA474. The changes do not affect the intended use.
+
+. A description of the device *MODIFICATION(S),* including clearly labeled diagrams, engineering
++
+drawings, photographs,
+user’s and/or service manuals in sufficient detail to
+demonstrate that the
++
+FUNDAMENTAL *SCIENTIFIC TECHNOLOGY* of the modified device *has
+not changed*_._
++
+*This change was for:*
+
+[loweralpha]
+.. Modification from calibrator reference standard from ERM-DA472 to ERM-DA474.
+. *Comparison Information* (similarities and differences) to applicant’s legally marketed predicate
++
+device including,
+labeling, intended use,
+physical characteristics,
+and performance studies of the
++
+VITROS Chemistry Products CRP Slides assay and Calibrator Kit 7.
+
+. A *Design Control Activities Summary* which includes:
+
+[loweralpha]
+.. Identification of Risk Analysis method(s) used to assess the impact of the modification on the
++
+device and its components,
+and the results of the analysis
+
+.. Based on the Risk Analysis, an identification of the verification and/or validation activities
+
+[.text-center]
+required, including methods or tests used and acceptance criteria to be applied
+
+The labeling for this modified subject device has been reviewed
+to verify that the indication/intended use
+
+for the device is unaffected by the modification.
+In addition,
+the submitter’s description of the particular
+
+modification(s) and the comparative information between the
+modified and unmodified devices
+
+demonstrate that the fundamental scientific technology has not changed.
+The submitter has provided the
+
+design control information as specified in The New 510(k)
+Paradigm and on this basis,
+I recommend the
+
+device be determined substantially equivalent to the previously
+cleared (or their preamendment) device.
