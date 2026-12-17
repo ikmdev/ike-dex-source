@@ -1,0 +1,1217 @@
+// ext-fda-k140717-510k-summary
+// Topic: CLINITEK Novus 510(k) Summary K140717
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k140717-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K140717, clearance letter, CLINITEK Novus, Siemens Healthcare Diagnostics, automated urine chemistry analyzer, urinalysis cassette, KQO, JIO, K932674, indications for use, prescription use, interfering substances
+:topic-summary: Reproduces the FDA clearance letter (November 17, 2014), the Indications for Use form (page picture) and the applicant's 510(k) Summary (prepared November 12, 2014) for K140717: the CLINITEK Novus Automated Urine Chemistry Analyzer, 10 Urinalysis Cassette and Calibration Kit (Siemens Healthcare Diagnostics; product code KQO; predicate CLINITEK Atlas, K932674).
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 22-page PDF (the FDA clearance letter, pages 1 and 2; the Indications for Use form FDA 3881 (8/14), page 3, as a page picture; and the applicant's 510(k) Summary, pages 4 to 22, footed 'Page n of 19') is reproduced. Whole-document handling is a project decision; the standard default for external sources is decomposition. Not a DeX record: the decision document is the separate regulatory topic ext-fda-k140717-decision-memo (its first page reads DECISION MEMORANDUM, not DECISION SUMMARY). One clearance, K140717, covers the analyzer, the 10-parameter cassette and the calibration kit, so this topic and the memo are shared with the sibling device 00630414590950 (calibration kit). Source PDF SHA-256 b2939517f58b8b2ceb61e6bafe33e76a9c14facc69ae9d7a5822c75c1acdde8d (file date December 15, 2026; PDF properties: title 'Siemens Healthcare Diagnostics Inc', created November 12, 2014). The PDF carries no URL; the URL is the source tracker's download address and was not opened. Dates as printed: FDA letter November 17, 2014; the Re: block's 'Dated: September 29, 2014' and 'Received: October 1, 2014' are the submission dates (review-board item nov-sum-01); Date Summary Prepared November 12, 2014. The predicate 510(k) is printed K932674 in the summary (the decision memorandum prints it k932674 in one place and k932764 in its table headings); kept as printed. No copyright notice, trademark-ownership statement or license terms were found in the text layer or on the page-3 picture (the product names carry only the registered-trademark mark, and 'PSC Publishing Services (301) 443-6740' in the footer of the form is a publisher credit, not a rights statement). SCAN: PDF page 3 (Form FDA 3881) is one whole-page picture with no text layer at all, not even an invisible OCR layer; the converter produced it as one picture (image-03) and no text. By decision (review-board items nov-sum-04 and nov-sum-09) the picture is kept as converted and no text from it is in the topic. An OCR trial with the converter's three engines (rapidocr, tesseract, easyocr) and the converter's vote was run on the page and not used: 19 of 42 lines were flagged and the vote was wrong on every line compared with the page image (for example 'Cassettes; 48.well as', and no engine read the check box). Read from the picture by eye: Prescription Use is checked and Over-The-Counter Use is empty; the 510(k) number printed on the form is k140717. The other pages are not scans (real text layer); the HHS seal and the typed signature picture are the two other pictures. By decision (item nov-sum-07, Fix it) 12 glyph codes the converter could not read were replaced by the characters the page images show: (cid:541) by the micro sign in 5 places on page 7 (3.2, 16, 33, 66 and >=131 micromol/L, as the page prints the comparator), (cid:127) by a bullet in 5 places on page 8, and (cid:149) by the greater-than-or-equal sign on page 12 ('≥ 55% of the results') and page 19 (footnote '≥8.5'). By decision (item nov-sum-08, Fix it) the four 'Results for Effect of Potentially Interfering Substances at the Lowest Concentration' tables (PDF pages 13 to 16, summary pages 10 to 13 of 19; 11, 13, 13 and 9 substance rows) were rebuilt by hand after conversion, because the converter had scrambled them (cells shifted and split, substance names, concentrations and URO values as loose lines after each table, garbled superscript text such as 'Ammonium Chloride'). Each cell was placed from the word positions in the PDF text layer by row and column (Interfering Substance, Initial Conc Tested, BIL, BLO, GLU, KET, LEU, NIT, PRO, URO) and the result was compared with the page images of all four pages; the converter's loose lines and garbled text were removed, and a word comparison with the old block showed no other difference. Substance names wrapped over two lines on the page are joined: 'P-aminosalicyclic acid' (as spelled on the page), 'Hydrochloro-thiazide' and 'Sulfamethoxazole'. These changes are not reproducible by re-running the converter. Left as converted by decision: letter page 1 (item nov-sum-02): the heading reads 'EPARTMENT OF HEALTH & HUMAN SERVICES' because the converter moved the letter D into the alt text of the seal picture ('D _'), and the letterhead and FDA address, the addressee lines and the Re: block (device names, regulation, class, product codes, Dated, Received) are run-on lines (lines 22-36 of the converted file); letter page 2 (item nov-sum-03): the running header 'Page 2-Ms. Tibedo' stands inside the sentence 'and if applicable, the ... electronic product radiation control provisions' and the signatory's title and offices are one line; the typed signature 'Courtney H. Lias -S' matches the signature picture; page 4 (item nov-sum-05): owner and address, both contacts with e-mail and telephone numbers and the date, and the three product names with the common name and classification name are run-on lines; running footers and headers (item nov-sum-06): 19 footers ('Siemens Healthcare Diagnostics', 'Page n of 19', 'CLINITEK Novus Automated Urine Chemistry Analyzer / Traditional 510(k)'), none inside a sentence, the repeated '510(k) Summary' headers on PDF pages 13 to 19, tables split at page breaks with repeated header rows, the heading '6.0 Summary Comparison of Technological Characteristics' twice, and the anchor [[table-3]] twice (Table 3 is split by a page break). Experimental converter fixes, checked on this file: 0 lines ending in ' +' and 0 [.text-center] blocks (0 checked, 0 wrong); 3 [start=N] lists (b, c and d), all correct because the PDF itself prints 'c. Matrix Comparison' after 'd. Method Comparison' (3 checked, 0 wrong); no underlined comparators (the page prints plain >= and <=); the Form FDA 3881 'Type of Use' check boxes are only in the picture. Tables split by page breaks with repeated header rows: yes, as listed above. Of the method-comparison tables on PDF pages 17 to 21 only the BIL and BLO tables on page 17 were compared with the page image (values match; the converter draws them with many spanned empty cells); the others were not checked cell by cell. Also done and not content edits: the document title line was replaced by the topic title, the converter's comment lines (DATA-CHECK, REVIEW) and the document-level attribute :table-caption!: were removed after the decisions above, and the three pictures are placed under images/ext/clinitek-novus-510k-summary-k140717/. The automated fidelity check on the converter output reported 99.4% content recall and 81.9% in-order recall; the converter's data check listed 11 glyph-code items, all handled above. Nine index terms.
+:topic-related: gudid-00630414602653, ext-fda-k140717-decision-memo
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Siemens Healthcare Diagnostics Inc. (applicant). 510(k) Summary, clearance letter and Indications for Use: K140717, CLINITEK Novus Automated Urine Chemistry Analyzer, CLINITEK Novus 10 Urinalysis Cassette and CLINITEK Novus Calibration Kit. 510(k) Summary prepared November 12, 2014 (Traditional 510(k), summary pages 1 to 19); FDA letter dated November 17, 2014 for the submission dated September 29, 2014 and received October 1, 2014; Indications for Use form FDA 3881 (8/14); 22 PDF pages. Accessed December 15, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf14/K140717.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k140717-510k-summary]]
+= CLINITEK Novus 510(k) Summary K140717
+
+indexterm:[510(k) number, K140717]
+indexterm:[clearance letter, FDA substantial equivalence]
+indexterm:[CLINITEK Novus Automated Urine Chemistry Analyzer]
+indexterm:[CLINITEK Novus 10 Urinalysis Cassette]
+indexterm:[FDA product code KQO]
+indexterm:[predicate 510(k) number, K932674]
+indexterm:[applicant, Siemens Healthcare Diagnostics]
+indexterm:[interfering substances, urine chemistry]
+indexterm:[indications for use, prescription use]
+
+image::ext/clinitek-novus-510k-summary-k140717/k140717-510k-summary-image-01.png["Picture on page 1. Text in the picture: D _",width=107]
+
+*EPARTMENT OF HEALTH & HUMAN SERVICES*
+
+Public Health Service
+
+++_________________________________________________________________________________________________________________________++
+Food and Drug Administration 10903 New Hampshire Avenue
+Document Control Center – WO66-G609 Silver Spring,
+MD 20993-0002
+
+November 17,
+2014
+
+SIEMENS HEALTHCARE DIAGNOSTICS,
+INC.
+
+SUSAN TIBEDO SR.
+MANAGER REGULATORY AFFAIRS 2 EDGEWATER DRIVE NORWOOD MA 02062
+
+Re: K140717 Trade/Device Name:
+CLINITEK Novus Automated Urine Chemistry Analyzer CLINITEK
+Novus 10 Urinalysis Cassette,
+CLINITEK Novus Calibration Kit Regulation Number:
+21 CFR 864.6550 Regulation Name:
+Occult Blood Test Regulatory Class:
+II Product Code:
+JIO, KQO,
+JJB, JIL,
+JIN, LJX,
+JMT, CEN,
+JIR, JRE,
+CDM, JIX Dated:
+September 29,
+2014 Received:
+October 1,
+2014
+
+Dear Ms. Susan Tibedo:
+
+We have reviewed your Section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (Act) that do not require approval of a
+premarket approval application (PMA).
+
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+Please note:
+CDRH does not evaluate information related to contract
+liability warranties.
+We remind you,
+however, that device labeling must be truthful and not misleading.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to additional controls.
+Existing major regulations affecting your device can be found
+in the Code of Federal Regulations,
+Title 21, Parts 800 to 898. In addition,
+FDA may publish further announcements concerning your device in
+the Federal Register.
+
+Please be advised that FDA’s issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies.
+You must comply with all the Act’s requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Parts 801 and 809);
+medical device reporting (reporting of medical device-related
+adverse events) (21 CFR 803);
+good manufacturing practice requirements as set forth in the
+quality systems (QS) regulation (21 CFR Part 820);
+and if applicable,
+the Page 2—Ms.
+Tibedo
+
+electronic product radiation control provisions (Sections
+531-542 of the Act);
+21 CFR 1000-1050.
+
+If you desire specific advice for your device on our labeling
+regulations (21 CFR Parts 801 and 809),
+please contact the Division of Industry and Consumer Education
+at its toll-free number (800) 638 2041 or (301) 796-7100 or at
+its Internet address
+http://www.fda.gov/MedicalDevices/ResourcesforYou/Industry/default.htm.
+Also, please note the regulation entitled,
+“Misbranding by reference to premarket notification” (21 CFR Part 807.97).
+For questions regarding the reporting of adverse events under
+the MDR regulation (21 CFR Part 803),
+please go to
+[.underline]##http://www.fda.gov/MedicalDevices/Safety/ReportaProblem/default.htm##
+for the CDRH’s Office of Surveillance and Biometrics/Division
+of Postmarket Surveillance.
+
+You may obtain other general information on your
+responsibilities under the Act from the Division of Industry
+and Consumer Education at its toll-free number (800) 638-2041
+or (301) 796-7100 or at its Internet address
+http://www.fda.gov/MedicalDevices/ResourcesforYou/Industry/default.htm.
+
+Sincerely yours,
+
+Courtney H. Lias -S
+
+image::ext/clinitek-novus-510k-summary-k140717/k140717-510k-summary-image-02.png["Picture on page 2",width=112]
+
+Courtney H. Lias,
+Ph.D.
+
+Director Division of Chemistry and Toxicology Devices Office of
+In Vitro Diagnostics and Radiological Health Center for Devices
+and Radiological Health
+
+Enclosure
+
+image::ext/clinitek-novus-510k-summary-k140717/k140717-510k-summary-image-03.png["Picture on page 3",width=817]
+
+*510(k) Summary (k140717)*
+
+This 510(k) summary is being submitted in accordance with the
+requirements of 21 CFR 807.92.
+
+== 1.0 Submitter Information
+
+Owner Siemens Healthcare Diagnostics,
+Inc.
+
+2 Edgewater Drive Norwood,
+MA 02062
+
+Contact Primary:
+Susan Tibedo Senior Manager Regulatory Affairs
+susan.tibedo@siemens.com 781-269-3888 TEL Secondary:
+Noor Malki VP,
+Clinical, Regulatory and Quality - POC 781-269-3401 TEL Date Summary
+Prepared November 12,
+2014
+
+== 2.0 Device Information
+
+Proprietary Names CLINITEK Novus^®^ Automated Urine Chemistry
+Analyzer CLINITEK Novus^®^ 10 Urinalysis Cassette CLINITEK
+Novus^®^ Calibration Kit Common Name Automated Urine Chemistry
+Analyzer Main Classification Name Automated urinalysis system
+21 CFR link:http://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfcfr/cfrsearch.cfm?fr=862.2900[{empty}862.2900],
+Class I Product Code KQO Subsequent Classifications
+
+[cols="<17,<22,<10,<12,<39",width=86%,options=header]
+|===
+5+|_Classification_
+
+h|_Device_ h|_Regulation Section_ h|_Device Class_ h|_Product Code_ h|_Test_
+
+|Automated urinalysis system |21 CFR 862.2900 |1 |KQO |Automated Urine Chemistry Analyzer
+
+|Bilirubin |21 CFR 862.1115 |1 |JJB |Urinary bilirubin and its conjugates (non-quantitative) test system
+
+|Blood (occult) |21 CFR 864.6550 |2 |JIO |Occult blood test
+
+|Glucose |21 CFR 862.1340 |2 |JIL |Urinary glucose (non-quantitative) test system
+
+|Ketone (acetoacetic acid) |21 CFR 862.1435 |1 |JIN |Ketones (non-quantitative) test system
+
+|Leukocytes |21 CFR 864.7675 |1 |LJX |Leukocyte peroxidase test
+|===
+
+Siemens Healthcare Diagnostics Page 1 of 19 CLINITEK Novus^®^
+Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+[cols="<17,<22,<10,<11,<39",width=86%,options=header]
+|===
+5+|_Classification_
+
+h|_Device_ h|_Regulation Section_ h|_Device Class_ h|_Product Code_ h|_Test_
+
+|Nitrite |21 CFR 862.1510 |1 |JMT |Nitrite (non-quantitative) test system
+
+|pH |21 CFR 862.1550 |1 |CEN |Urinary pH (nonquantitative) test system
+
+|Protein |21 CFR 862.1645 |1 |JIR |Urinary protein or albumin (non-quantitative) test system
+
+|Specific gravity |21 CFR link:http://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfcfr/cfrsearch.cfm?fr=862.2800[{empty}862.2800] |1 |JRE |Refractometer for clinical use
+
+|Urobilinogen |21 CFR 862.1785 |1 |CDM |Urinary urobilinogen (non-quantitative) test system
+
+|Calibrator |21 CFR 862.1150 |2 |JIX |Calibrator, multi-analyte mixture
+|===
+
+== 3.0 Predicate Device
+
+[cols="<32,<68",width=61%,options=noheader]
+|===
+| |Predicate
+
+|Device Name |CLINITEK Atlas
+
+|Common Name |Automated Urine Chemistry Analyzer
+
+|510(k) Number |K932674
+
+|Manufacturer |Siemens Healthcare Diagnostics
+|===
+
+== 4.0 Device Description
+
+The CLINITEK Novus^®^ system is a fully automated urine
+chemistry analyzer that is designed for use with the CLINITEK
+Novus^®^ 10 Urinalysis Cassette.
+The analyzer automates the process of urine strip testing by
+dispensing urine samples onto a test pad,
+and then by reading the color and intensity of light reflected
+from the reacted test pads,
+converts the results into clinically meaningful units.
+
+Test results from the test pads are qualitative and
+semi-quantitative;
+specific gravity is measured by a refractometer assembly.
+
+[cols="^17,^15,^22,^22,^22",width=95%,options=header]
+|===
+|_Analyte_ |_Abbreviation_ |_Conventional Semi-Quantitative_ |_SI Semi-Quantitative_ |_Qualitative_
+
+.4+|Bilirubin .4+h|BIL |Negative |Negative |Negative
+
+|Small |Small |1{plus}
+
+|Moderate |Moderate |2{plus}
+
+|Large |Large |3{plus}
+|===
+
+Siemens Healthcare Diagnostics Page 2 of 19 CLINITEK Novus^®^
+Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+[cols="^17,^15,^22,^22,^22",width=95%,options=header]
+|===
+|_Analyte_ |_Abbreviation_ |_Conventional Semi-Quantitative_ |_SI Semi-Quantitative_ |_Qualitative_
+
+.6+|Blood .6+h|BLO |Negative |Negative |Negative
+
+|Trace |Trace |Trace
+
+|NHT |NHT |NHT
+
+|Small |Small |1{plus}
+
+|Moderate |Moderate |2{plus}
+
+|Large |Large |3{plus}
+
+.5+|Glucose .5+h|GLU |Negative |Negative |Negative
+
+|100 mg/dL |5.5 mmol/L |Trace
+
+|250 mg/dL |14 mmol/L |1{plus}
+
+|500 mg/dL |28 mmol/L |2{plus}
+
+|1000 mg/dL |++>++=55 mmol/L |3{plus}
+
+.6+|Ketone .6+h|KET |Negative |Negative |Negative
+
+|Trace |Trace |Trace
+
+|15 mg/dL |1.5 mmol/L |1{plus}
+
+|40 mg/dL |3.9 mmol/L |2{plus}
+
+|80 mg/dL |7.8 mmol/L |3{plus}
+
+|++>++=160 mg/dL |++>++=15.6 mmol/L |4{plus}
+
+.5+|Leukocyte .5+h|LEU |Negative |Negative |Negative
+
+|Trace |Ca 15 cells/µL |Trace
+
+|Small |Ca 70 cells/µL |1{plus}
+
+|Moderate |Ca 125 cells/µL |2{plus}
+
+|Large |Ca 500 cells/µL |3{plus}
+
+.2+|Nitrite .2+h|NIT |Negative |Negative |Negative
+
+|Positive |Positive |Positive
+
+.9+|pH .9+h|pH |5.0 |5.0 |5.0
+
+|5.5 |5.5 |5.5
+
+|6.0 |6.0 |6.0
+
+|6.5 |6.5 |6.5
+
+|7.0 |7.0 |7.0
+
+|7.5 |7.5 |7.5
+
+|8.0 |8.0 |8.0
+
+|8.5 |8.5 |8.5
+
+|++>++=9.0 |++>++=9.0 |++>++=9.0
+|===
+
+Siemens Healthcare Diagnostics Page 3 of 19 CLINITEK Novus^®^
+Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+[cols="^17,^15,^22,^22,^22",width=95%,options=header]
+|===
+|_Analyte_ |_Abbreviation_ |_Conventional Semi-Quantitative_ |_SI Semi-Quantitative_ |_Qualitative_
+
+.6+|Protein .6+h|PRO |Negative |Negative |Negative
+
+|Trace |Trace |Trace
+
+|30 mg/dL |0.3 g/L |1{plus}
+
+|100 mg/dL |1.0 g/L |2{plus}
+
+|300 mg/dL |3.0 g/L |3{plus}
+
+|++>++=1000 mg/dL |++>++=10.0 g/L |4{plus}
+
+.6+|Specific Gravity (0.005 units) .6+h|SG |++<++=1.005 |++<++=1.005 |++<++=1.005
+
+|1.010 |1.010 |1.010
+
+|1.015 |1.015 |1.015
+
+|1.020 |1.020 |1.020
+
+|1.025 |1.025 |1.025
+
+|++>++=1.030 |++>++=1.030 |++>++=1.030
+
+|Specific Gravity (0.001 units) h|SG 3+|1.000 to ++<++=1.099 in increments of 0.001
+
+.5+|Urobilinogen .5+h|URO UBG (SI) |0.2 E.U./dL (mg/dL) |3.2 µmol/L |0.2 E.U./dL
+
+|1 E.U./dL |16 µmol/L |1 E.U./dL
+
+|2 E.U./dL |33 µmol/L |2 E.U./dL
+
+|4 E.U./dL |66 µmol/L |4 E.U./dL
+
+|++>++=8 E.U./dL |++>++=131µmol/L |++>++=8 E.U./dL
+
+.6+|Color .6+h|COL |Yellow |Yellow |Yellow
+
+|Dark Yellow |Dark Yellow |Dark Yellow
+
+|Orange |Orange |Orange
+
+|Red |Red |Red
+
+|Green |Green |Green
+
+|Other |Other |Other
+
+.4+|Clarity .4+h|CLA |Clear |Clear |Clear
+
+|Cloudy |Cloudy |Cloudy
+
+|Turbid |Turbid |Turbid
+
+|Sl. Cloudy |Sl. Cloudy |Sl. Cloudy
+|===
+
+Siemens Healthcare Diagnostics Page 4 of 19 CLINITEK Novus^®^
+Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+== 5.0 Intended Use Statement
+
+The CLINlTEK Novus^®^ Automated Urine Chemistry Analyzer is a
+fully automated urinalysis instrument for clinical laboratory use.
+The CLINITEK Novus analyzer is intended to read Siemens
+Healthcare Diagnostics CLINITEK Novus Cassettes,
+as well as determine urine specific gravity and urine clarity.
+
+The CLINITEK Novus 10 Urinalysis Cassette is intended for the
+semi-quantitative measurement of the following parameters in urine:
+bilirubin,
+blood (occult),
+glucose, ketone (acetoacetic acid),
+leukocytes,
+nitrite (qualitative),
+pH, protein,
+color, and urobilinogen.
+
+These measurements are used to assist diagnosis in the
+following areas:
+• Carbohydrate metabolism (such as diabetes mellitus) • Kidney
+function • Liver function • Metabolic disorders • Urinary tract
+infection For _in vitro_ diagnostic use.
+
+The CLINlTEK Novus^®^ Calibration Kit is intended to be used
+with the CLINITEK Novus Urinalysis Cassette to calibrate the
+CLINITEK Novus Automated Urine Chemistry Analyzer.
+This product is for professional _in vitro_ diagnostic use.
+
+== 6.0 Summary Comparison of Technological Characteristics
+
+[cols="<24,<44,<32",width=95%,options=header]
+|===
+|Feature |Candidate Device CLINITEK Novus analyzer |Predicate Device CLINITEK Atlas analyzer
+
+|Intended Use |Automated Urine Chemistry Analyzer intended for professional _in vitro_ diagnostic use in clinical laboratories. The analyzer is intended for the measurement of the following components in urine: bilirubin, blood (occult), glucose, ketone (acetoacetic acid), leukocytes, nitrite, pH, protein, urobilinogen and specific gravity. |Same
+
+|Urinalysis Strips Analytical Method |Light is reflected at specific wavelengths from the test pad “read area”. Reported results depend upon the degree of color change and intensity in the pad which is directly related to the concentration of the analyte in the urine. |Same
+|===
+
+Siemens Healthcare Diagnostics Page 5 of 19 CLINITEK Novus^®^
+Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+== 6.0 Summary Comparison of Technological Characteristics
+
+[cols="<24,<44,<32",width=95%,options=header]
+|===
+|Feature |Candidate Device CLINITEK Novus analyzer |Predicate Device CLINITEK Atlas analyzer
+
+|Specific Gravity |Fiber optic refractive index method. |Same
+
+|Instrument Optical System |Two pairs of LEDs illuminate the test pads and a camera in the analyzer electronically analyzes the color and intensity of the light reflected from the reacted test pads. |Reflectance photometer consisting of halogen lamp, fiber optics and lens and detector. Light travels onto a lens where it is focused onto the detector, and the intensity is converted into electrical impulses to generate clinically meaningful units.
+
+|Reagent Format |Cassette contains reagent test pads organized in strips on a test card format. |Roll containing reagent test pads in strip format.
+
+|Reagent Test Pad Chemistry |Each reagent test pad consists of impregnated paper with chemicals specific to measuring the analyte. |Same
+
+|Reagent Storage and Stability |Storage temperature: 15–30°C Shelf life: 12 months Open shelf life: 14 days |Same
+
+|Calibration Method |The system performs a cleaning cycle and dry pad calibration. Four, liquid, ready-to-use calibrators are used to calibrate the SG sensor and certain test pads. |Same without dry pad calibration
+
+|Quality Check |Conducts a quality check to assess if the test pad has been exposed to high humidity. |None
+
+|Data Storage |7,500 Patient results 200 Calibration results 400 Quality control results |1000 Patient results 200 QC / calibrator results
+
+|Connectivity |LIS, HIS and remote-diagnosis ready. Optional module enables hospital network (such as HIS/LIS) connectivity. This also allows copying a selected setup across multiple instruments via the network. |Same
+
+|Barcode |Internal barcode reader Optional handheld barcode reader – automatic entry of control lot and expiration |Same
+
+|User Interface |Integrated color touch screen |Keypad and 12-line display
+|===
+
+Siemens Healthcare Diagnostics Page 6 of 19 CLINITEK Novus^®^
+Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+Calibrators
+
+*Similarities and Differences*
+
+[cols="<24,<44,<32",width=95%,options=header]
+|===
+|Feature |Candidate Device CLINITEK Novus Calibration Kit |Predicate Device CLINITEK Atlas Calibration Kit (k932674)
+
+|Intended Use |In vitro diagnostic product for the calibration of CLINITEK Automated Urine Chemistry Analyzer |Same
+
+|Preparation |Ready to use |Same
+
+^|Matrix |Liquid |Same
+
+|Number of calibrators |Four: Calibrator ++#++1, ++#++2, ++#++3 and ++#++4 |Same
+
+|Cleaning cycle |Includes a cleaning cycle before calibration |Does not include a cleaning cycle before calibration
+
+|Stability |Shelf-life: 18 months stored at 2–8°C Open bottle: 18 months stored at 2–8°C |Same
+
+|Traceability |Calibrators have been tested using materials or calibrated devices which are traceable to the National Institute of Standards and Technology in conformance with standard EN 17511:2001. |Same
+
+|Value Assignment |Calibrators are prepared to achieve targeted analyte values. The calibrators have fixed values and are not lot specific. Calibrators must meet internal specifications before release. |Same
+|===
+
+== 7.0 Test Principle
+
+The CLINITEK Novus analyzer utilizes an optical system that has
+a digital imager.
+The concentration of each analyte is measured by the color
+change that develops when a sample is deposited on a test pad.
+The imager records the color and intensity of the light
+reflected off the reacted tested pads,
+which are illuminated by two pairs of LED lights.
+The optical system converts this data into clinically
+meaningful results.
+
+Specific gravity (SG) is determined by the fiber optic
+refractive index method.
+The SG sensor measures the amount of light passing through the
+fiber optic at one end.
+Because the refractive index is proportional to specific gravity,
+the light measured correlates to the specific gravity of the
+sample yielding a quantitative result.
+
+Siemens Healthcare Diagnostics Page 7 of 19 CLINITEK Novus^®^
+Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+== 8.0 Performance Characteristics
+
+*_Analytical Performance_*
+
+[loweralpha]
+. Precision / Reproducibility Precision was evaluated on 3 CLINITEK Novus analyzers over 10 days of testing. Two runs per day were completed with 2 replicates per run across 1 lot of CLINITEK Novus reagent urinalysis cassettes. Commercially available controls were used providing a high positive control, a low clinically significant positive control and a negative control for evaluating the percent agreement. The results are shown in the following tables:
++
+[[table-1]]
+.Table 1. Reproducibility (Within Device) for Low / Negative Control
+[cols="^22,^22,^26,^30",width=89%,options=header]
+|===
+|Analyte |Control Limits |Exact Block Agreement (%) |Agreement within ±1 Block (%)
+
+|Bilirubin |Negative |120/120 (100%) |120/120 (100%)
+
+|Blood |Negative |119/120 (99.2%) |120/120 (100%)
+
+|Glucose |Negative |120/120 (100%) |120/120 (100%)
+
+|Ketone |Negative |120/120 (100%) |120/120 (100%)
+
+|Leukocyte |Negative |120/120 (100%) |120/120 (100%)
+
+|Nitrite |Negative |120/120 (100%) |120/120 (100%)
+
+|pH |++<++ 6.5 |120/120 (100%) |120/120 (100%)
+
+|Protein |Negative |120/120 (100%) |120/120 (100%)
+
+|SG |++<++ 1.005 |120/120 (100%) |120/120 (100%)
+
+|Urobilinogen |++<++ 1.0 mg/dL |114/120 (95%) |120/120 (100%)
+|===
++
+[[table-2]]
+.Table 2. Reproducibility (Within Device) for Low Positive Control
+[cols="^22,^22,^26,^30",width=89%,options=header]
+|===
+|Analyte |Control Limits |Exact Block Agreement |Agreement within ±1 Block
+
+|Bilirubin |Moderate |120/120 (100%) |120/120 (100%)
+
+|Blood |Trace |120/120 (100%) |120/120 (100%)
+
+|Glucose |100 mg/dL |119/120 (99.2%) |120/120 (100%)
+
+|Ketone |15 mg/dL |120/120 (100%) |120/120 (100%)
+
+|Leukocyte |Small |109/120 (90.8%) |120/120 (100%)
+
+|pH |7.0-8.0 |120/120 (100%) |120/120 (100%)
+
+|Protein |30 mg/dL |120/120 (100%) |120/120 (100%)
+
+|SG |1.006 – 1.019 |120/120 (100%) |120/120 (100%)
+
+|Urobilinogen |2 mg/dL |120/120 (100%) |120/120 (100%)
+|===
++
+[[table-3]]
+.Table 3. Reproducibility (Within Device) High Positive Control
+[cols="^22,^22,^26,^30",width=89%,options=header]
+|===
+|Analyte |Control Limits |Exact Block Agreement |Agreement within ±1 Block
+
+|Bilirubin |Large |120/120 (100%) |120/120 (100%)
+
+|Blood |Large |120/120 (100%) |120/120 (100%)
+
+|Glucose |1000 mg/dL |117/120 (97.5%) |120/120 (100%)
+
+|Ketone |80 mg/dL |108/120 (90%) |120/120 (100%)
+
+|Leukocyte |Large |120/120 (100%) |120/120 (100%)
+
+|Nitrite |Positive |120/120 (100%) |120/120 (100%)
+|===
+
+Siemens Healthcare Diagnostics Page 8 of 19 CLINITEK Novus^®^
+Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+[[table-3]]
+.Table 3. Reproducibility (Within Device) High Positive Control
+[cols="^22,^22,^26,^30",width=89%,options=header]
+|===
+|Analyte |Control Limits |Exact Block Agreement |Agreement within ±1 Block
+
+|pH |++>++9.0 |120/120 (100%) |120/120 (100%)
+
+|Protein |300 mg/dL |120/120 (100%) |120/120 (100%)
+
+|SG |++>++/= 1.020 |120/120 (100%) |120/120 (100%)
+
+|Urobilinogen |4 mg/dL |115/120 (95.8%) |120/120 (100%)
+|===
+
+[loweralpha]
+[start=2]
+. Detection Limit The sensitivity of the CLINITEK Novus urinalysis cassette reagents was evaluated by spiking negative pooled human urine with known quantity of analytes. The analytes were spiked at multiple concentrations around the transition value from negative to positive. Multiple samples were tested at each concentration on the CLINITEK Novus analyzer. Sensitivity was defined as the concentration in which ≥ 55% of the results were positive. The lower limits of analyte detection for each reagent test are shown in the following table:
++
+[cols="<41,^59",width=47%,options=header]
+|===
+^|Analyte |Limit of Detection (Sensitivity)
+
+|Bilirubin |0.5 mg/dL
+
+|Blood |0.013 mg/dL
+
+|Glucose |36 mg/dL
+
+|Ketone |3.6 mg/dL
+
+|Leukocyte |6.0 cells/µL
+
+|Nitrite |0.06 mg/dL
+
+|Protein |10.8 mg/dL
+
+|Urobilinogen |0.24 mg/dL
+|===
+
+. Analytical Specificity Urine samples were spiked with a high concentration of potentially interfering substances. Substances that resulted in a change in the reported clinical block output were serially diluted to determine the concentration at which the substance interfered. The results are in the following table:
+
+Siemens Healthcare Diagnostics Page 9 of 19 CLINITEK Novus^®^
+Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+510(k) Summary
+
+*Results for Effect of Potentially Interfering Substances at
+the Lowest Concentration*
+
+[cols="<17,<11,^9,^10,^10,^10,^10,^10,^10,^10",width=100%,options=header]
+|===
+|Interfering Substance |Initial Conc Tested |BIL |BLO |GLU |KET |LEU |NIT |PRO |URO
+
+|Acetaminophen |40 mg/dL |None |None |None |None |None |None |None |None
+
+|Acetylcysteine |270 mg/dL |False Negative at 135 mg/dL |False Negative at 67.5 mg/dL |False Negative at 67.5 mg/dL |False Positive at 67.5 mg/dL |None |None |None |False Negative at 67.5 mg/dL
+
+|Ascorbic Acid |100 mg/dL |False Negative at 25 mg/dL |False Negative at 25 mg/dL |False Negative at 25 mg/dL |None |None |False Negative at 100 mg/dL |None |None
+
+|Ammonium Chloride |200 mg/dL |None |None |None |None |None |None |None |None
+
+|Boric Acid |1000 mg/dL |None |None |None |False Negative at 500 mg/dL |None |None |None |None
+
+|Calcium Chloride |100 mg/dL |None |None |None |None |False Negative at 100 mg/dL |None |None |None
+
+|Captopril |50 mg/dL |None |False Negative at 12.5 mg/dL |None |False Positive at 12.5 mg/dL |None |None |None |False Negative at 25 mg/dL
+
+|Cefoxitin |66 mg/dL |None |None |None |None |None |None |None |None
+
+|Cephalosporin |80 mg/dL |None |None |None |None |None |None |None |None
+
+|Chlorhexidine |150 mg/dL |None |False Negative at 112.5 mg/dL |None |None |False Negative at 37.5 mg/dL |None |False Positive at 37.5 mg/dL |False Negative at 75 mg/dL
+
+|Chloroquine |40 mg/dL |None |False Negative at 40 mg/dL |None |None |False Negative at 20 mg/dL |None |False Positive at 20 mg/dL |None
+|===
+
+Siemens Healthcare Diagnostics
+
+Page 10 of 19
+
+CLINITEK Novus Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+510(k) Summary
+
+*Results for Effect of Potentially Interfering Substances at
+the Lowest Concentration*
+
+[cols="<17,<11,^9,^10,^10,^10,^10,^10,^10,^10",width=100%,options=header]
+|===
+|Interfering Substance |Initial Conc Tested |BIL |BLO |GLU |KET |LEU |NIT |PRO |URO
+
+|Citric Acid |80 mg/dL |False Negative at 40 mg/dL |None |None |None |None |None |None |None
+
+|Curcuma |300 mg/dL |False Negative at 75 mg/dL |False Negative at 75 mg/dL |None |False Positive at 75 mg/dL |False Positive at 75 mg/dL |False Positive at 75 mg/dL |None |False Negative /Positive at 75 mg/dL
+
+|Formalin |370 mg/dL |None |False Negative at 185 mg/dL |None |False Negative at 92.5 mg/dL |False Positive at 92.5 mg/dL |False Negative at 185 mg/dL |None |False Negative at 92.5 mg/dL
+
+|Galactose |20 mg/dL |None |None |None |None |None |None |None |None
+
+|Gentamicin Sulfate |6 mg/dL |None |None |None |None |None |None |None |None
+
+|Glucose |5 g/dL |None |None |NA |None |False Negative at 1250 mg/dL |None |None |False Negative at 2500 mg/dL
+
+|Glycine |400 mg/dL |None |None |None |None |None |None |None |None
+
+|Glyburide |15 ug/mL |None |None |None |None |None |None |None |None
+
+|Hemoglobin |5 mg/dL |None |None |None |None |None |None |None |None
+
+|Hypochlorite |2.60% |False Negative at 1.3% |False Positive at 0.65% |False Positive at 1.3% |False Negative at 1.3% |False Negative at 0.65% |None |None |False Negative at 0.65%
+
+|Hydrochloro-thiazide |6 mg/mL |None |None |None |None |None |None |None |False Negative at 6 mg/dL
+
+|Indican |50 mg/dL |None |None |None |None |None |None |None |None
+
+|Imipenem |100 mg/dL |None |None |None |False Positive at 50 mg/dL |None |None |None |None
+|===
+
+Siemens Healthcare Diagnostics
+
+Page 11 of 19
+
+CLINITEK Novus Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+510(k) Summary
+
+*Results for Effect of Potentially Interfering Substances at
+the Lowest Concentration*
+
+[cols="<17,<11,^9,^10,^10,^10,^10,^10,^10,^10",width=100%,options=header]
+|===
+|Interfering Substance |Initial Conc Tested |BIL |BLO |GLU |KET |LEU |NIT |PRO |URO
+
+|Keflex |150 mg/dL |None |None |None |None |None |None |None |None
+
+|Keflin |50 mg/dL |None |None |None |None |None |None |None |None
+
+|Lactose |20 mg/dL |None |None |None |None |None |None |None |False Negative at 20 mg/dL
+
+|Levadopa |75 mg/dL |None |False Negative at 18.8 mg/dL |None |False Positive at 56 mg/dL |None |None |None |None
+
+|Lodine |100 mg/dL |None |None |None |None |None |None |None |None
+
+|Meropenem |100 mg/dL |None |None |None |None |None |None |None |False Negative at 100 mg/dL
+
+|Mesna |80 mg/dL |False Negative at 20 mg/dL |False Negative at 20 mg/dL |False Negative at 20 mg/dL |False Positive at 20 mg/dL |None |None |None |False Negative at 20 mg/dL
+
+|Metformin |4 mg/mL |None |None |None |None |None |None |None |None
+
+|Nitrofurantoin |120 mg/dL |None |None |None |None |None |None |None |False Negative at 120 mg/dL
+
+|Oxalic Acid |95 mg/dL |None |None |None |None |None |False Negative at 71 mg/dL |None |None
+
+|P-aminosalicyclic acid |250 mg/dL |None |None |None |None |None |None |None |False Negative at 62.5 mg/dL
+
+|Penicillin |300 mg/dL |None |None |None |None |None |None |None |None
+
+|Pyridium |200 mg/dL |None |None |None |None |None |False Positive at 50 mg/dL |False Positive at 150 mg/dL |False Positive at 100 mg/dL
+|===
+
+Siemens Healthcare Diagnostics
+
+Page 12 of 19
+
+CLINITEK Novus Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+510(k) Summary
+
+*Results for Effect of Potentially Interfering Substances at
+the Lowest Concentration*
+
+[cols="<17,<11,^9,^10,^10,^10,^10,^10,^10,^10",width=100%,options=header]
+|===
+|Interfering Substance |Initial Conc Tested |BIL |BLO |GLU |KET |LEU |NIT |PRO |URO
+
+|Potassium Chloride |1200 mg/dL |None |None |None |None |None |None |None |None
+
+|Quinidine |30 mg/dL |None |None |None |None |None |None |None |None
+
+|Riboflavin |120 mg/dL |None |None |None |None |None |False Positive at 30 mg/dL |None |None
+
+|Sodium Nitrite |3 mg/dL |None |None |None |None |None |NA |None |None
+
+|Sulfamethoxazole |70 mg/dL |None |None |None |None |None |None |None |False Negative at 17.5 mg/dL
+
+|Tagamet |10 mg/dL |None |None |None |None |None |None |None |False Negative at 5 mg/dL
+
+|Tetracycline |12 mg/dL |None |None |None |None |None |None |None |None
+
+|pH ++>++ 9 |NA |None |None |None |None |None |None |None |None
+
+|Microbial Peroxidase |NA |None |False Positive |None |None |None |None |None |None
+|===
+
+Siemens Healthcare Diagnostics
+
+Page 13 of 19
+
+CLINITEK Novus Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+510(k) Summary
+
+*_Comparison Studies_*
+
+[loweralpha]
+[start=4]
+. Method Comparison with Predicate Device The method comparison study compared the clinical results of the CLINITEK Novus analyzer to the predicate device. The study was conducted across 3 sites with up to 2773 specimens tested. The results for overall percent agreement and within one level agreement met acceptance criteria. In the following tables, results are shown for all sites combined.
++
+[cols="^18,<18,<2,>13,<2,<2,>11,<2,<2,>14,<1,<2,>13,<2",width=73%,options=noheader]
+|===
+2.2+h|BIL 12+^h|Predicate Result
+
+3+<h|Negative 3+^h|Small 3+h|Moderate 3+^h|Large
+
+.4+h|CLINITEK Novus Result h|Negative | |2234 | 3+|104 3+|1 3+|1
+
+<h|Small 3+|5 | >|190 <| 3+|15 3+|1
+
+<h|Moderate 3+| 3+|1 | >|112 <| 3+|7
+
+<h|Large 3+| 3+| 3+| | >|102 <|
+
+2+h|Total 3+|2239 3+|295 3+|128 3+|111
+
+2+h|% exact match 3+|99.8% 3+|64.4% 3+|87.5% 3+|91.9%
+
+2+h|% within 1 block 3+|100.0% 3+|100.0% 3+|99.2% 3+|98.2%
+|===
++
+[cols="^16,<15,<1,>12,<1,<1,>9,<1,<1,>11,<1,<1,>12,<1,<1,>11,<1",width=84%,options=noheader]
+|===
+2.2+h|BLO 15+^h|[.underline]##Predicate Result##
+
+3+h|Negative 3+^h|Trace 3+^h|Small 3+h|Moderate 3+^h|Large
+
+.5+h|CLINITEK Novus Result h|Negative | |1489 | 3+|4 3+|1 3+| 3+|
+
+<h|Trace/NHT 3+|34 | >|97 <| 3+|12 3+| 3+|
+
+<h|Small 3+| 3+|18 | >|127 <| 3+|10 3+|
+
+<h|Moderate 3+| 3+| 3+|5 | >|125 <| 3+|14
+
+<h|Large 3+| 3+| 3+| 3+|1 | >|204 <|
+
+2+h|Total 3+|1523 3+|119 3+|145 3+|136 3+|218
+
+2+h|% exact match 3+|97.8% 3+|81.5% 3+|87.6% 3+|91.9% 3+|93.6%
+
+2+h|% within 1 block 3+|100.0% 3+|100.0% 3+|99.7% 3+|100.0% 3+|100.0%
+|===
+
+Siemens Healthcare Diagnostics
+
+Page 14 of 19
+
+CLINITEK Novus Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+510(k) Summary
+
+[cols="^17,<15,<1,>12,<1,<13,>13,>14,<14",width=81%,options=noheader]
+|===
+2.2+h|GLU 7+^h|P[.underline]##redicate Result##
+
+3+h|Negative ^h|100 mg/dL ^h|250 mg/dL ^h|500 mg/dL ^h|1000 mg/dL
+
+.5+h|CLINITEK Novus Result h|Negative | |1563 | | <| <| |
+
+<h|100 mg/dL 3+|7 |147 | <| <|
+
+<h|250 mg/dL 3+| |19 >|95 <| <|
+
+<h|500 mg/dL 3+| | >|8 |88 <|4
+
+<h|1000 mg/dL 3+| | | |4 <|183
+
+2+h|Total 3+|1570 |166 |103 |92 |187
+
+2+h|% exact match 3+|99.6% |88.5% |92.2% |95.7% |97.9%
+
+2+h|% within 1 block 3+|100.0% |100.0% |100.0% |100.0% |100.0%
+|===
+
+[cols="^13,<12,<2,>9,<1,<1,>10,<1,<13,<12,<12,<12",width=92%,options=noheader]
+|===
+2.2+h|KET 10+^h|Predicate Result
+
+3+h|Negative 3+^h|Trace ^h|15 mg/dL ^h|40 mg/dL ^h|80 mg/dL ^h|160 mg/dL
+
+.6+h|CLINITEK Novus Result h|Negative | |1670 | 3+|14 | |1++*++ | |
+
+<h|Trace 3+|2 | >|158 <| |9 | | |
+
+<h|15 mg/dL 3+| 3+|2 |82 |6 | |
+
+<h|40 mg/dL 3+| 3+| |2 |117 |1 |
+
+<h|80 mg/dL 3+| 3+| | | |66 |
+
+<h|160 mg/dL 3+| 3+| | | |5 |28
+
+2+h|Total 3+|1672 3+|174 |93 |124 |72 |28
+
+2+h|% exact match 3+|99.9% 3+|90.8% |88.2% |94.4% |91.7% |100.0%
+
+2+h|% within 1 block 3+|100.0% 3+|100.0% |100.0% |99.2% |100.0% |100.0%
+|===
+
+++*++ This is a highly colored sample.
+Predicate labeling cautions testing of highly colored samples
+as they may yield a falsely elevated result.
+
+Siemens Healthcare Diagnostics
+
+Page 15 of 19
+
+CLINITEK Novus Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+510(k) Summary
+
+[cols="^16,<16,<1,>12,<1,<1,<11,>11,<1,<2,>13,<1,<1,>10,<1",width=82%,options=noheader]
+|===
+2.2+h|LEU 13+^h|CLI[.underline]##NITEK Atlas## Result
+
+3+h|Negative 2+^h|Trace 2+^h|Small 3+<h|Moderate 3+^h|Large
+
+.5+h|CLINITEK Novus Result h|Negative | |1600 | 2+|5 2+<|1 3+| 3+|
+
+<h|Trace 3+|79 | |80 2+|13 3+| 3+|
+
+<h|Small 3+|1 2+|10 >|129 <| 3+|3 3+|
+
+<h|Moderate 3+| 2+| 2+|16 | >|85 <| 3+|5
+
+<h|Large 3+| 2+| 2+| 3+|6 | >|157 <|
+
+2+h|Total 3+|1680 2+|95 2+<|159 3+|94 3+|162
+
+2+h|% exact match 3+|95.0% 2+|85.7% 2+<|81.1% 3+|90.4% 3+|96.6%
+
+2+h|% within 1 block 3+|99.9% 2+|100.0% 2+<|99.7% 3+|100.0% 3+|100.0%
+|===
+
+[cols="^22,<19,<2,<33,<25",width=64%,options=noheader]
+|===
+2.2+h|NIT 3+^h|Predicate Result
+
+2+h|Negative ^h|Positive
+
+.2+h|CLINITEK Novus Result h|Negative | |1707 |
+
+<h|Positive 2+|12 |399
+
+2+h|Total 2+|1719 |399
+
+2+h|% exact match 2+|99.3% |100.0%
+
+2+h|% within 1 block 2+|100.0% |100.0%
+|===
+
+[cols="^12,<9,<1,>8,<1,<1,>8,<1,<1,>5,<3,<1,>8,<1,<1,>8,<1,<1,>7,<1,<1,>7,<1,<1,>8,<1",width=100%,options=noheader]
+|===
+2.2+h|pH++*++ 24+^h|Predicate Result
+
+3+h|5 3+^h|5.5 3+^h|6 3+^h|6.5 3+^h|7 3+^h|7.5 3+^h|8 3+^h|8.5
+
+.9+h|CLINITEK Novus Result h|5 | |85 | 3+|121 3+| 3+| 3+| 3+| 3+| 3+|
+
+<h|5.5 3+|1 | >|203 <| 3+|213 3+| 3+| 3+| 3+| 3+|
+
+<h|6 3+| 3+|1 | >|42 <|6 3+|19 3+| 3+| 3+| 3+|
+
+<h|6.5 3+| 3+| 3+|26 | >|399 <| 3+|10 3+| 3+| 3+|
+
+<h|7 3+| 3+| 3+| 3+|33 | >|376 <| 3+|2 3+| 3+|
+
+<h|7.5 3+| 3+| 3+| 3+| 3+|106 | >|178 <| 3+| 3+|
+
+<h|8 3+| 3+| 3+|1 3+| 3+| 3+|64 | >|44 <| 3+|1
+
+<h|8.5 3+| 3+| 3+| 3+| 3+| 3+|1 3+|51 | >|49 <|
+
+<h|++>++=9.0 3+| 3+| 3+| 3+| 3+| 3+| 3+|2 | >|361 <|
+
+2+h|Total 3+|86 3+|325 3+|666 3+|451 3+|492 3+|245 3+|97 3+|411
+
+2+h|% exact match 3+|98.8% 3+|62.5% 3+|64.0% 3+|88.5% 3+|76.4% 3+|72.7% 3+|45.4% 3+|99.8%
+
+2+h|% within 1 block 3+|100.0% 3+|100.0% 3+|99.9% 3+|100.0% 3+|100.0% 3+|99.6% 3+|97.5% 3+|100.0%
+|===
+
+++*++Results on CLINITEK Novus of ≥8.5 were considered a match
+to a pH of 8.5 on the predicate.
+
+Siemens Healthcare Diagnostics
+
+Page 16 of 19
+
+CLINITEK Novus Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+510(k) Summary
+
+[cols="^15,<13,<1,>10,<1,<1,>9,<1,<12,<12,<12,<13",width=91%,options=noheader]
+|===
+2.2+h|PRO 10+^h|Predicate Result
+
+3+h|Negative 3+^h|Trace ^h|30 mg/dL ^h|100 mg/dL ^h|300 mg/dL ^h|1000 mg/dL
+
+.6+h|CLINITEK Novus Result h|Negative | |1511 | 3+|2 | | | |
+
+<h|Trace 3+|24 | >|207 <| |4 | | |
+
+<h|30 mg/dL 3+| 3+|20 |184 |3 | |
+
+<h|100 mg/dL 3+|1 3+| |7 |145 |1 |
+
+<h|300 mg/dL 3+| 3+| | |7 |77 |8
+
+<h|1000 mg/dL 3+| 3+| | | | |71
+
+2+h|Total 3+|1536 3+|229 |195 |155 |78 |79
+
+2+h|% exact match 3+|98.4% 3+|90.4% |94.4% |93.5% |98.7% |89.9%
+
+2+h|% within 1 block 3+|99.9% 3+|100.0% |100.0% |100.0% |100.0% |100.0%
+|===
+
+[cols="^16,<13,<16,<1,>11,<1,<1,>11,<1,<1,>11,<1,<1,>12,<1",width=87%,options=noheader]
+|===
+2.2+h|URO 13+^h|Predicate Result
+
+h|0.2 mg/dL 3+h|1 mg/dL 3+<h|2 mg/dL 3+^h|4 mg/dL 3+^h|8mg/dL
+
+.5+h|CLINITEK Novus Result h|0.2 mg/dL |1982 3+|53 3+| 3+| 3+|
+
+<h|1 mg/dL |2 | >|327 <| 3+|15 3+| 3+|
+
+<h|2 mg/dL | 3+|2 | >|209 <| 3+|10 3+|
+
+<h|4 mg/dL | 3+| 3+|5 | >|116 <| 3+|3
+
+<h|8 mg/dL | 3+| 3+| 3+|4 | >|45 <|
+
+2+h|Total |1984 3+|382 3+|229 3+|130 3+|48
+
+2+h|% exact match |99.9% 3+|85.6% 3+|91.3% 3+|89.2% 3+|93.8%
+
+2+h|% within 1 block |100.0% 3+|100.0% 3+|100.0% 3+|100.0% 3+|100.0%
+|===
+
+Siemens Healthcare Diagnostics
+
+Page 17 of 19
+
+CLINITEK Novus Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+510(k) Summary
+
+As the number of contrived samples for URO exceeded 15%,
+testing was also performed at a fourth site.
+For this fourth site,
+less than 5% of the samples were contrived.
+Results are in the following table:
+
+[cols="^15,<16,<1,>10,<1,<1,>11,<1,<1,>11,<2,<1,>11,<1,<1,>11,<1",width=81%,options=noheader]
+|===
+2.2+h|URO 15+^h|Predicate Result
+
+3+h|0.2 mg/dL 3+h|1 mg/dL 3+h|2 mg/dL 3+h|4 mg/dL 3+h|8 mg/dL
+
+.5+h|CLINITEK Novus Result h|0.2 mg/dL | |187 | 3+|2 3+| 3+| 3+|
+
+<h|1 mg/dL 3+| | >|46 <| 3+| 3+| 3+|
+
+<h|2 mg/dL 3+| 3+| | >|10 <| 3+| 3+|
+
+<h|4 mg/dL 3+| 3+| 3+| | >|12 <| 3+|
+
+<h|8 mg/dL 3+| 3+| 3+| 3+| | >|4 <|
+
+2+h|Total 3+|187 3+|48 3+|10 3+|12 3+|4
+
+2+h|% exact match 3+|100.0% 3+|95.8% 3+|100.0% 3+|100.0% 3+|100.0%
+
+2+h|% within 1 level 3+|100.0% 3+|100.0% 3+|100.0% 3+|100.0% 3+|100.0%
+|===
+
+[.underline]##*Overall Specific*## **Gravity
+Sl**[.underline]##*ope and Intercept*##
+
+[cols="^19,^18,^18,^19,^25",width=55%,options=header]
+|===
+|Site |N |R^2^ |Slope |Intercept
+
+|Overall |1993 |0.983 |1.020 |-0.019
+|===
+
+[loweralpha]
+[start=3]
+. Matrix Comparison Not applicable. The device is for urine samples only.
+
+*_Clinical Studies_*
+
+[loweralpha]
+. Clinical Sensitivity Not applicable
+. Clinical Specificity Not applicable
+
+*_Clinical Cut-off_*
+
+Not applicable
+
+*_Expected Values / Reference Range_*
+
+Complete details of the expected analyte values are provided in the labeling.
+
+== 9.0 Instrument Name:
+
+CLINITEK Novus Automated Urine Chemistry Analyzer
+
+Siemens Healthcare Diagnostics
+
+Page 18 of 19
+
+CLINITEK Novus Automated Urine Chemistry Analyzer / Traditional 510(k)
+
+510(k) Summary
+
+== 10.0 System Descriptions
+
+*_Modes of Operation_*
+
+Single and continuous testing.
+
+*_Specimen Identification_*
+
+An internal barcode reader scans the barcode labels on the
+sample tubes in the racks or sample identification may be
+entered manually using the touch screen keyboard.
+
+*_Specimen Sampling and Handling_*
+
+The CLINITEK Novus system can analyze multiple samples.
+The sample pipette aspirates a sample from the sample tube and
+dispenses sample onto each test pad.
+
+*_Calibration_*
+
+The CLINITEK Novus system uses four liquid calibration
+solutions to perform a calibration reflectance check.
+The calibrators have a fixed value with no lot specific values.
+A calibration must be performed when a new lot of reagent
+cassette is loaded onto the system or a new cassette of the
+same lot is loaded and the calibration is older than 24 hours.
+
+The calibrators are identical to those cleared in K932674.
+
+*_Quality Control_*
+
+Recommendations for testing quality control are in the labeling.
+Routinely test at least 2 levels (negative/low and positive) of
+an appropriate commercially available control to confirm
+performance of the CLINITEK Novus urinalysis cassette.
+Controls may also be randomly placed in each batch of samples tested.
+Each laboratory should establish its own goals for acceptable
+standards of performance,
+and should question handling and testing procedures if these
+standards are not met.
+
+The CLINITEK Atlas controls,
+cleared in K932674,
+may be used with the CLINITEK Novus automated urine chemistry analyzer.
+
+*_Other Supportive Instrument Performance Characteristics Data
+Not Covered in the “Performance Characteristics” Section above:_*
+
+None
+
+== 11.0 Conclusion
+
+The results of these studies demonstrate that the CLINITEK
+Novus automated urine chemistry analyzer and CLINITEK Novus 10
+urinalysis cassette is similar to the predicate in both
+Technological Characteristics and Intended Use.
+The data presented is a summary of external clinical evaluation,
+internal laboratory evaluation,
+and software development information.
+The CLINITEK Novus performance was shown to be substantially
+equivalent to the predicate urinalysis device.
+
+Siemens Healthcare Diagnostics
+
+Page 19 of 19
+
+CLINITEK Novus Automated Urine Chemistry Analyzer / Traditional 510(k)

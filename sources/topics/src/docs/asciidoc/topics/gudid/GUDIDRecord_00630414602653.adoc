@@ -1,0 +1,240 @@
+// gudid-00630414602653
+// Topic: GUDIDRecord_00630414602653
+// Type: reference
+// Status: review
+:topic-id: gudid-00630414602653
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 54514, Siemens Healthcare Diagnostics, CLINITEK Novus 10 Urinalysis Cassette 450, urinalysis cassette, catalog 10634643, K140717, KQO, rapid colorimetric, urine analytes
+:topic-summary: Describes the AccessGUDID device record for DI 00630414602653: CLINITEK Novus 10 Urinalysis Cassette 450, a cassette for the CLINITEK Novus system for determination of 10 urine parameters (450 tests, catalog number 10634643) from Siemens Healthcare Diagnostics Inc., GMDN term 54514, twelve FDA product codes, premarket submission K140717, storage 15 to 30 degrees Celsius.
+:topic-notes: GUDID record: whole document, as converted from the PDF with no hand change, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 e588899139cda842bcfaa2313111b9d7ac057fa63c483ec4540c120acd255e82 (file date December 15, 2026; 3 pages; not a scan, the text layer is real text; the PDF was printed from a web browser on December 15, 2026). The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures the converter kept (the AccessGUDID logo and an information icon; no text layer); a third picture on page 1, the 12 x 8 point flag icon in the banner, was not kept by the converter. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record names K140717 (supplement 000) as its FDA premarket submission, twelve product codes (JIL, JRE, CDM, CEN, LJX, JIR, JIN, JIO, JMT, KQO, JJB, JIX) and GMDN term 54514; Version or Model and Catalog Number are both 10634643, Company Name is Siemens Healthcare Diagnostics Inc., and the customer contact line gives a telephone number and an e-mail address. The PDF carries no URL; the URL is the source tracker's download address and was not opened. Left as converted by decision (review-board item nov-gudid-01): PDF page 1, converted lines 3-44: the banner, logo, title with Notice and the Device Identifier fields are still wrapped in ONE single-cell table, Device Description comes after the right-hand column fields (Primary DI Number, Issuing Agency, Commercial Distribution End Date, Device Count, D-U-N-S number) instead of after Company Name, and the GMDN heading is run into the notice line; no field is missing or duplicated. Checked against the page images (the known misses of the automated check): the second line of Device Description ('per cassette'), the end of the GMDN Term Definition cell ('self-testing.') and the Package DI table ('No Package DIs found', so no split Package DI numbers) are complete. Hard breaks and centring in the converted file: 0 lines ending in ' +' and 0 [.text-center] blocks (0 checked, 0 wrong); no numbered list; no comparators; the underlines are field labels as printed. The automated fidelity check reported 100% content recall and 95.5% in-order recall (page 1 out of order for the reasons above). Six index terms.
+:topic-related: ext-fda-k140717-510k-summary, ext-fda-k140717-decision-memo
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00630414602653: CLINITEK Novus® 10 Urinalysis Cassette 450 (version or model 10634643; catalog number 10634643), Siemens Healthcare Diagnostics Inc. Public Version Number 7, Public Version Date November 28, 2022, DI Record Publish Date September 24, 2016. Accessed December 15, 2026. https://accessgudid.nlm.nih.gov/devices/00630414602653
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-00630414602653]]
+= GUDIDRecord_00630414602653
+
+indexterm:[primary DI, 00630414602653]
+indexterm:[GMDN term, Multiple urine analyte IVD, kit, rapid colorimetric, clinical]
+indexterm:[labeler, Siemens Healthcare Diagnostics Inc.]
+indexterm:[CLINITEK Novus 10 Urinalysis Cassette 450]
+indexterm:[FDA product code KQO]
+indexterm:[premarket submission K140717]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/00630414602653/00630414602653-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: CLINITEK Novus® 10 Urinalysis Cassette 450 (00630414602653)
+
+*Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/00630414602653/00630414602653-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## CLINITEK Novus® 10 Urinalysis Cassette 450
+
+[.underline]##Version or Model:## 10634643
+
+[.underline]##Commercial Distribution Status:## In Commercial Distribution
+
+Catalog Number: 10634643
+
+Company Name: Siemens Healthcare Diagnostics Inc.
+
+[.underline]##Primary DI Number:## 00630414602653
+
+[.underline]##Issuing Agency:## GS1
+
+Commercial Distribution End Date:
+
+[.underline]##Device Count:## 1
+
+[.underline]##Labeler D-U-N-S® Number++*++:## 064608573 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use]
+
+Device Description: Cassette to be used on the CLINITEK Novus system for determination of 10 parameters. 450 tests guaranteed per cassette
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |No
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|54514 |Multiple urine analyte IVD, kit, rapid colorimetric, clinical |A collection of reagents and other associated materials intended to be used for the qualitative and/or (semi-)quantitative detection of urine for multiple analytes within a short period relative to standard laboratory testing procedures, using a rapid colorimetric method. This is a rapid test commonly used in the laboratory or in point-of-care analyses to screen for non-microbial markers associated with a urinary tract infection (UTI) ++[++e.g., leukocytes, blood, nitrites, proteins++]++. It is not intended to be used for self-testing. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<14,<86",width=91%,options=header]
+|===
+|Product Code |Product Code Name
+
+|JIL |METHOD, ENZYMATIC, GLUCOSE (URINARY, NON-QUANTITATIVE)
+
+|JRE |REFRACTOMETER FOR CLINICAL USE
+
+|CDM |DIAZONIUM COLORIMETRY, UROBILINOGEN (URINARY, NON-QUANT.)
+
+|CEN |DYE-INDICATOR, PH (URINARY, NON-QUANT.)
+
+|LJX |TEST, URINE LEUKOCYTE
+
+|JIR |INDICATOR METHOD, PROTEIN OR ALBUMIN (URINARY, NON-QUANT.)
+
+|JIN |NITROPRUSSIDE, KETONES (URINARY, NON-QUANT.)
+
+|JIO |BLOOD, OCCULT, COLORIMETRIC, IN URINE
+
+|JMT |DIAZO (COLORIMETRIC), NITRITE (URINARY, NON-QUANT)
+
+|KQO |AUTOMATED URINALYSIS SYSTEM
+
+|JJB |AZO-DYES, COLORIMETRIC, BILIRUBIN & ITS CONJUGATES (URINARY, NON-QUANT.)
+
+|JIX |CALIBRATOR, MULTI-ANALYTE MIXTURE
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K140717 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 15 and 30 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+492587a2-2647-481c-b6e9-b6877c7935e1
+
+[.underline]##Public Version Date:## November 28,
+2022
+
+[.underline]##Public Version Number:## 7
+
+[.underline]##DI Record Publish Date:## September 24,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: +1(877)229-3711
+
+Email: CONTACT@SIEMENS-HEALTHINEERS.COM
