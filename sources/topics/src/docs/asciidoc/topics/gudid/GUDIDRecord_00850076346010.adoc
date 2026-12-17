@@ -1,0 +1,216 @@
+// gudid-00850076346010
+// Topic: GUDIDRecord_00850076346010
+// Type: reference
+// Status: review
+:topic-id: gudid-00850076346010
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 48014, Healgen, OG-H180, Immunofluorescence analyzer, fluorescence instrument, fluorometer, KHO, K251972, prescription use
+:topic-summary: Describes the AccessGUDID device record for DI 00850076346010: the Healgen Immunofluorescence analyzer OG-H180, a portable fluorescence instrument for in vitro diagnostic use from Healgen Life Science, LLC, prescription use, GMDN term 48014, FDA product code KHO and premarket submission K251972.
+:topic-notes: GUDID record: whole document, exempt from size bounds as for the other GUDID records, as converted from the PDF except the two hand changes listed below. Source PDF SHA-256 a4a6cbaf2408507cc48721420ef3d25f898243d8269a381bc29a30f4d051aca2 (file date December 15, 2026; 3 pages; not a scan, the text layer is real text; the PDF was printed from a web browser on December 15, 2026). The record's Brand Name is Healgen, its Version or Model is OG-H180 and its Company Name is HEALGEN LIFE SCIENCE, LLC; the Catalog Number field is empty, so the catalog number OG-H180 comes from the Version or Model field. The FDA decision summary and 510(k) summary name the applicant Healgen Scientific LLC, a different name from the GUDID company name. Both FDA documents (dex-k251972 and ext-fda-k251972-510k-summary) cover the AccuFluor Fentanyl test kit and the OG-H180 analyzer together, while this DI is the analyzer alone. The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (the AccessGUDID logo and an information icon; no text layer). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record names K251972 (supplement 000) as its FDA premarket submission, product code KHO and GMDN term 48014. The PDF carries no URL; the URL is the source tracker's download address and was not opened; the retrieval date December 15, 2026 is the file date. By decision (Fix it, after review-board items hlg-gudid-02 and hlg-gudid-03; the user asked whether OCR voting would help, and it does not apply because this PDF is not a scan and its text layer is real text that already holds the lost words) two hand changes were made after conversion; they are not reproducible by re-running the converter. (1) PDF page 1, converted line 45: the converter stopped the Device Description after 'for in vitro diagnostic'; the second printed line 'use only. It is designed to perform in vitro diagnostic tests on clinical specimens including drug urine test.' was added from the PDF text layer. (2) PDF page 2, converted line 77: the GMDN Term Definition ended after 'The instrument detects ﬂuorescent'; the rest 'markers that result from the immunological reaction between the reagents and the specimen. It is mostly used for rapid in vitro diagnostic measurements at the point-of-care and in the laboratory.' was added from the PDF text layer. The automated fidelity check did not detect either loss (it reported 99.6% content recall and 94.2% in-order recall for the file as converted). Left as converted by decision (item hlg-gudid-01): the page-1 banner, logo, title with Notice and the Device Identifier fields are still wrapped in one single-cell table (converted lines 11-50), which the PDF does not have; the fields are complete and in column order, left column then right column, with nothing missing or duplicated. The converter's automatic correction (WRAP-JOIN) of the Package DI Number 10850076346017, which the PDF wraps over two lines in its cell, was checked against the page image; the Customer Contact phone and e-mail were also compared with the page image. The PDF's ligature characters (Deﬁnitions, ﬂuorescence) stay as in the text layer. After the hand changes the PDF text layer was compared with this file word by word: every word is present except the printed page furniture; the heading run-together 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' is present as separate words. Hard breaks and centring: 0 lines ending in ' +' and 0 [.text-center] blocks in the converted file (0 checked, 0 wrong); no numbered list. Six index terms.
+:topic-related: dex-k251972, ext-fda-k251972-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00850076346010: Healgen (version or model OG-H180; catalog number not stated), HEALGEN LIFE SCIENCE, LLC. Public Version Number 1, Public Version Date February 16, 2026, DI Record Publish Date February 06, 2026. Accessed December 15, 2026. https://accessgudid.nlm.nih.gov/devices/00850076346010
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-00850076346010]]
+= GUDIDRecord_00850076346010
+
+indexterm:[primary DI, 00850076346010]
+indexterm:[GMDN term, Fluorescent immunoassay analyser IVD, point-of-care]
+indexterm:[labeler, Healgen Life Science]
+indexterm:[Healgen Immunofluorescence analyzer OG-H180]
+indexterm:[FDA product code KHO]
+indexterm:[premarket submission K251972]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/00850076346010/00850076346010-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: Healgen (00850076346010) *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/00850076346010/00850076346010-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## Healgen
+
+[.underline]##Version or Model:## OG-H180
+
+[.underline]##Commercial Distribution Status:## In Commercial Distribution
+
+Catalog Number:
+
+Company Name: HEALGEN LIFE SCIENCE, LLC
+
+[.underline]##Primary DI Number:## 00850076346010
+
+[.underline]##Issuing Agency:## GS1
+
+Commercial Distribution End Date:
+
+[.underline]##Device Count:## 1
+
+[.underline]##Labeler D-U-N-S® Number++*++:## 098183434 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use]
+
+Device Description: The Healgen Immunoﬂuorescence analyzer OG-H180 is a portable ﬂuorescence instrument for in vitro diagnostic use only. It is designed to perform in vitro diagnostic tests on clinical specimens including drug urine test.
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|48014 |Fluorescent immunoassay analyser IVD, point-of-care |A portable, electrically-powered instrument typically used to scan an immunoassay reagent vehicle (e.g., test strip, cassette, or card) after exposure to a clinical specimen, to provide a quantitative, semi-quantitative, and/or qualitative in vitro determination of chemical substances and/or biological markers in a clinical specimen. The instrument detects ﬂuorescent markers that result from the immunological reaction between the reagents and the specimen. It is mostly used for rapid in vitro diagnostic measurements at the point-of-care and in the laboratory. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<32,<68",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|KHO |Fluorometer, For Clinical Use
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K251972 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 30 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+43ac51a3-b7f8-42e1-844f-a8c113da4845
+
+[.underline]##Public Version Date:## February 16,
+2026
+
+[.underline]##Public Version Number:## 1
+
+[.underline]##DI Record Publish Date:## February 06,
+2026
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<16,<17,<16,<19,<21,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+|10850076346017 |1 |00850076346010 | |In Commercial Distribution |Inner pack
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+Yes
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+Yes
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: 713-7338088
+
+Email: bryan.fang@healgen.com
