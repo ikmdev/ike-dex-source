@@ -1,0 +1,218 @@
+// gudid-08056771100199
+// Topic: GUDIDRecord_08056771100199
+// Type: reference
+// Status: review
+:topic-id: gudid-08056771100199
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 48286, LOL, LIAISON anti-HAV, DiaSorin SpA, 310200, K082049, hepatitis A virus total antibody, chemiluminescent immunoassay, IVD kit, premarket submission, in commercial distribution
+:topic-summary: Describes the AccessGUDID device record for DI 08056771100199: the LIAISON anti-HAV (version or model 310200, catalog number and device description not stated) from DIASORIN SPA, a kit under GMDN term 48286 (hepatitis A virus total antibody IVD, kit, chemiluminescent immunoassay) and FDA product code LOL, premarket submission K082049, in commercial distribution.
+:topic-notes: GUDID record: whole document, as converted from the PDF except the one hand change listed below, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 bb74e7bd7ea5da6d474fe0d2ccec5e66ead3a52a14c90a1bc0898726fc3d0a69 (file date December 1, 2026; the PDF was printed from a web browser on December 1, 2026 and has a real text layer, not a scan). The record states premarket submission K082049 (supplement 000) and lists FDA product code LOL. Catalog Number and Commercial Distribution End Date are empty in the record and the Device Description reads 'No description.' (one line, complete). The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (no text layer). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The PDF carries no URL; the URL is the source tracker's download address and was not opened. Hand change after conversion, approved: the Public Device Record Key (converter output line 127) contained the ligature character U+FB00 (the PDF text layer holds it) instead of the two letters 'ff'; it was replaced, one character, so the key reads b1ac2e1a-3615-4617-b8f6-6647cc8ff6bd and re-running the converter does not reproduce it. The other ligatures of the PDF are kept as converted (the 'fi' in 'Definition', 'Definitions' and 'Identification'). Converter issues left as converted by decision, found in a test of the experimental converter fixes (PDF page 1, converter output lines 3 to 44): the converter wraps the page-1 banner, logo, title, Notice and the Device Identifier fields in one invented single-column table; 'Device Description' (the last line of the left column in the PDF) follows the right-column fields (line 39); the GMDN notice (line 43) comes before the MRI-safety table (line 48) although it follows it in the PDF, and the heading word GMDN is merged into it; 'DEVICE IDENTIFIER (DI) INFORMATION' and 'DEVICE CHARACTERISTICS' are plain text, not headings; the heading 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' repeats a word, as the PDF text layer does. Every label sits with its own value, no field is missing or duplicated, and no words are split. The end of the GMDN Term Definition ('...using a chemiluminescent immunoassay method.') is present in the table cell; no Package DI numbers exist (page 3: 'No Package DIs found'). High-risk values (K082049, GMDN code 48286, product code LOL, DI 08056771100199, version 310200, D-U-N-S 630822989, version number and dates on page 2, phone 651-439-9710 and e-mail info@diasorin.com) were compared with the PDF text layer and the page images and are identical. No hard line breaks (' +') and no [.text-center] blocks occur in this file (0 of 0 wrong), no [start=N] lists. The automated fidelity check reports 100% content recall and 94.2% in-order recall (the page-1 field order above), 3 PDF pictures against 2 in the AsciiDoc, 6 of 6 column checks right, 13 level-1 headings and no data findings. Edits that the standards require, not changes to the text: the converter's title line was replaced by the topic title, the header, anchor and index terms were added, and the two pictures were moved to images/gudid/08056771100199/. Six index terms.
+:topic-related: dex-k082049, ext-fda-k082049-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 08056771100199: LIAISON® anti-HAV, DIASORIN SPA. Public Version Number 3, Public Version Date January 19, 2026, DI Record Publish Date September 24, 2016. Accessed December 1, 2026. https://accessgudid.nlm.nih.gov/devices/08056771100199
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-08056771100199]]
+= GUDIDRecord_08056771100199
+
+indexterm:[primary DI, 08056771100199]
+indexterm:[GMDN term, hepatitis A virus total antibody IVD kit, chemiluminescent immunoassay]
+indexterm:[labeler, DiaSorin SpA]
+indexterm:[LIAISON anti-HAV]
+indexterm:[FDA product code LOL]
+indexterm:[premarket submission number, K082049]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/08056771100199/08056771100199-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: LIAISON® anti-HAV (08056771100199)
+
+*Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/08056771100199/08056771100199-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## LIAISON® anti-HAV
+
+[.underline]##Version or Model:## 310200
+
+[.underline]##Commercial Distribution Status:## In Commercial Distribution
+
+Catalog Number:
+
+Company Name: DIASORIN SPA
+
+[.underline]##Primary DI Number:## 08056771100199
+
+[.underline]##Issuing Agency:## GS1
+
+Commercial Distribution End Date:
+
+[.underline]##Device Count:## 1
+
+[.underline]##Labeler D-U-N-S® Number++*++:## 630822989 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use]
+
+Device Description: No description.
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |No
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|48286 |Hepatitis A virus total antibody IVD, kit, chemiluminescent immunoassay |A collection of reagents and other associated materials intended to be used for the qualitative and/or quantitative detection of total antibodies to the Hepatitis A virus in a clinical specimen, using a chemiluminescent immunoassay method. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<24,<76",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|LOL |Hepatitis A Test (Antibody And Igm Antibody)
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K082049 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|No storage/handling found
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+b1ac2e1a-3615-4617-b8f6-6647cc8ff6bd
+
+[.underline]##Public Version Date:## January 19,
+2026
+
+[.underline]##Public Version Number:## 3
+
+[.underline]##DI Record Publish Date:## September 24,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: 651-439-9710
+
+Email: info@diasorin.com
