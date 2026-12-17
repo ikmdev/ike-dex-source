@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00380740135591</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00380740135591: Alinity c Hemoglobin A1c Reagent Kit 1300 Tests</name>
+    <description>Source documents for Abbott Alinity c Hemoglobin A1c Reagent Kit (AccessGUDID records for DI 00380740135591 and DI 00380740208639, placed in this folder by the user's decision; 510(k) decision summary K130255 and 510(k) Summary K130255, for the ARCHITECT c 8000 System). Rebuilt from the topic library. The 510(k) names the ARCHITECT c 8000 System and the GUDID records name the Alinity c kit, a mismatch flagged for confirmation. No IFU was supplied yet.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00380740135591</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
