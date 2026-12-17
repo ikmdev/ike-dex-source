@@ -1,0 +1,1012 @@
+// dex-k081825
+// Topic: 510kDecisionSum_K081825
+// Type: reference
+// Status: review
+:topic-id: dex-k081825
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K081825, BD ProbeTec GC Qx, Neisseria gonorrhoeae, BD Viper System, automated extraction, strand displacement amplification, LSL, 21 CFR 866.3390, predicate K984631, K003395, substantial equivalence
+:topic-summary: Whole-document DeX record of K081825: the addition of automated DNA extraction on the BD Viper System for the BD ProbeTec Neisseria gonorrhoeae (GC) Qx Amplified DNA Assay (BD Diagnostic Systems), compared with predicates K984631 and K003395, with precision, detection limit, specificity, carryover and clinical data.
+:topic-notes: DeX record: whole document, as converted, exempt from size bounds per IKE-DEX-INGEST. The first page carries the 510(k) gate text as a single heading (510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION DECISION SUMMARY) and A. 510(k) Number: K081825, and the lettered sections are an automatic list. The PDF has no usable tags, so the layout engine converted it. The decision summary describes the GC Qx assay on the BD Viper System; the GUDID record of DI 30382904413621 is the Urine Preservative Transport, and the source tracker assigns K081825 to that device. Automated fidelity gates were run: text recall passed (content 99.8%, in-order 99.6%), 1 of 13 tagged tables differs and 8 of 15 ruled tables have a different column count than the page. The PDF asserts no copyright, trademark-ownership or license terms, and no reuse terms are stated. The PDF's metadata creation date is January 30, 2009. By decision the user chose to leave every conversion problem as converted, nothing was hand-edited. Deviations: 8 ruled tables have a different column count than the page; one ruled table is not matched. The URL follows the pattern recorded in the source tracker and was not opened. 9 index terms.
+:topic-related: gudid-30382904413621, ext-fda-k081825-510k-summary, dex-k140447
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary: K081825, BD ProbeTec Neisseria gonorrhoeae (GC) Qx Amplified DNA Assay on the BD Viper System (extracted mode). Applicant: BD Diagnostic Systems (printed 'BD Diagnostic System'). Document K081825, 18 PDF pages; predicate K984631 (BD ProbeTec ET CT/NG Amplified DNA Assays) and K003395 (Gen-Probe Aptima Combo 2 Assay). Accessed December 1, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K081825.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k081825]]
+= 510kDecisionSum_K081825
+
+indexterm:[510(k) number, K081825]
+indexterm:[decision summary, FDA]
+indexterm:[BD ProbeTec GC Qx Amplified DNA Assay]
+indexterm:[BD Viper System]
+indexterm:[BD Diagnostic Systems]
+indexterm:[FDA product code LSL]
+indexterm:[Neisseria gonorrhoeae DNA]
+indexterm:[predicate device K984631]
+indexterm:[automated nucleic acid extraction]
+
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION DECISION SUMMARY*
+
+[upperalpha]
+. *510(k) Number:* K081825
+. *Purpose for Submission:* To add the option for automated extraction of DNA from
++
+TM
++
+clinical specimens using the software accessory “BD ProbeTec
+_Neisseria gonorrhoeae_
++
+x
++
+(GC) Q Amplified DNA Assay” to direct the BD Viper™ System.
+
+. *Measurand:* _Neisseria gonorrhoeae_ DNA
+. *Type of Test:* Qualitative determination of _Neisseria gonorrhoeae_ DNA using the Strand Displacement Amplification (SDA) technology
+. *Applicant:* BD Diagnostic System
++
+TM x
+
+. *Proprietary and Established Names:* BD ProbeTec _Neisseria gonorrhoeae_ (GC) Q Amplified DNA Assay
+
+== G. Regulatory Information:
+
+[cols="<1,<17,<1,<1,<16,<1,<1,<39,<1,<1,<18,<1",width=93%,options=noheader]
+|===
+| h|Product Code | | h|Classification | | h|Regulation Section | | h|Panel |
+
+3+|LSL 3+|Class II 3+|21CFR 866.3390 _Neisseria_ spp. direct serological test reagents 3+|Microbiology (83)
+|===
+
+== H. Intended Use:
+
+1.) [.underline]##Intended use:## The BD ProbeTec GC Q^x^
+Amplified DNA Assay,
+when tested with the BD Viper™ System in Extracted Mode,
+uses Strand Displacement Amplification technology for the direct,
+qualitative detection of _Neisseria gonorrhoeae_ DNA in
+clinician-collected female endocervical and male urethral swab specimens,
+patient-collected vaginal swab specimens (in a clinical setting),
+and male and female urine specimens.
+The assay is indicated for use with asymptomatic and
+symptomatic female individuals and symptomatic male individuals
+to aid in the diagnosis of gonococcal urogenital disease.
+
+2.) [.underline]##Indications for use:## Same as intended use
+
+[start=3]
+. [.underline]##Special conditions for use statement(s):## For Prescription use only
++
+*TM*
+
+. [.underline]##Special instrument requirements:## BD Viper System with automated nucleic acid extraction mode
++
+x
+
+[upperroman]
+.. *Device Description:* The *BD ProbeTec* GC Q Amplified DNA Assay is based on the simultaneous amplification and detection of target DNA using amplification primers and a fluorescently-labeled detector probe. The reagents for SDA are dried in two separate disposable microwells: the Priming Microwell contains the amplification primers, fluorescently-labeled detector probe, nucleotides and other reagents necessary for amplification, while the Amplification Microwell contains the two enzymes (a DNA polymerase and a restriction endonuclease) that are required for SDA. The *BD ViperSystem* pipettes a portion of the purified DNA solution from each Extraction Tube into a Priming Microwell to rehydrate the contents. After a brief incubation, the reaction mixture is transferred to a corresponding, pre-warmed Amplification Microwell which is sealed to prevent contamination and then incubated in one of the two thermally-controlled fluorescent readers. The presence or absence of _N. gonorrhoeae_ DNA is determined by calculating the peak fluorescence (Maximum Relative Fluorescent Units (MaxRFU)) over the course of the amplification process and by comparing this measurement to a predetermined threshold value.
+
+In addition to the fluorescent probe used to detect amplified
+_N. gonorrhoeae_ target DNA,
+a second labeled oligonucleotide is incorporated in each reaction.
+The Extraction Control (EC) oligonucleotide is labeled with a
+different dye than that used for detection of the _N.
+gonorrhoeae_ -specific target and is used to confirm the
+validity of the extraction process.
+The EC is dried in the Extraction Tubes and is rehydrated upon
+addition of the specimen and extraction reagents.
+At the end of the extraction process,
+the EC fluorescence is monitored by the *BD Viper System* and
+an automated algorithm is applied to both the EC and _N.
+gonorrhoeae_ -specific signals to report results as positive,
+negative, or EC failure.
+
+== J. Substantial Equivalence Information:
+
+[loweralpha]
+. [.underline]##Predicate device name (s):##
++
+BD ProbeTecTm ET _CT/NG_ Amplified DNA Assays Gen-Probe Aptima Combo 2 Assay
+
+. Predicate Numbers (s): K984631, K003395
+
+[.underline]##Comparison with predicate:##
+
+*Comparison of Operating and Technological Characteristics*
+
+[cols="<30,<35,<1,<32,<1",width=85%,options=noheader]
+|===
+| |BD Viper System: Extracted mode of operation | |BD Viper System Non-extracted mode of operation (K052481) |
+
+a|Thermal Module:
+
+* Priming Temperature
+* Priming to Amplification Transfer Temperature
+* Amplification Temperature
+a|* Same as BD Viper System K052481
+* 70°C
+* Same as BD Viper System K052481
+3+a|* 70°C
+* 70°C to 52.5°C
+* 52.5°C
+
+|Amplification Plate Sealing a|* Same as BD Viper System K052481 3+a|* Automated sealing of amplification plate
+|===
+
+* Same as BD Viper System K052481 • Automatic amplification
+* Same as BD Viper System plate transfer into resident K052481 readers (2 readers)
+
+Optical Module:
+
+* Extraction control read on • Target read on FAM channel
+
+Fluorescent readers ROX • ROX channel not used
+
+[cols="<30,<35,<34",width=85%,options=header]
+|===
+3+|Software Module
+
+|Sample log-in
+a|* Same as BD Viper System K052481
+* Patient Sample Location Identification (optional)
+a|* Bar-code or key entered accession numbers
+
+|Algorithm a|* MaxRFU – Maximum (normalized) Relative Fluorescence Units a|* MOTA – Method Other Than Acceleration (area under the curve)
+
+|Menu
+a|* Same as BD Viper System K052481
+* Added: CTQ, GCQ and CTQ/GCQ
+a|* CT or CT/GC
+
+3+h|Controls and System Checks
+
+|Assay Controls
+a|* Positive and negative run controls
+* Automated control rehydration
+* Extraction control
+* Specimen processing control procedure
+a|* Positive and negative run controls
+* Manual control rehydration
+* Specimen processing control procedure
+
+|System Checks
+a|* Same as BD Viper System K052481
+* Extraction reagent checks
+* Liquid Waste reservoir check
+a|* Consumables, Pipettor, Thermal, Optical, Fluid Volumes
+
+3+h|Waste and Waste Disposal
+
+a|* Waste Composition
+* Liquid Waste Disposal Container
+* Liquid Waste Neutralizer
+a|* Same as BD Viper System K052481 and liquid waste (extraction reagents)
+* Modified waste disposal bottle
+* Neutralization pouch for liquid waste
+a|* Solid waste (pipette tips)
+* Waste disposal bottle resident, not used except in aborted run condition
+* NA
+|===
+
+== K. Standard/Guidance Document Referenced (if applicable):
+
+. Guidance for the Content of Premarket Submissions for Software Contained in Medical Devices, May 11, 2005. [.underline]##http://www.fda.gov/cdrh/ode/guidance/337.pdf##
+. CLSI EP5-A2 “Evaluation of Precision Performance of Quantitative Measurement Methods”,
+. CLSI EP12-A “User Protocol for Evaluation of Qualitative Test Performance”.
+
+== L. Test Principle:
+
+The BD ProbeTec GC Q^x^ Amplified DNA Assay is designed for use
+with the BD ProbeTec _Chlamydia trachomatis/Neisseria
+gonorrhoeae_ (CT/GC) Q^x^ specimen collection and transport devices,
+applicable reagents,
+the BD Viper System and BD Fox Extraction.
+Specimens are collected and transported in their respective
+transport devices which preserve the integrity of the _N.
+gonorrhoeae_ DNA over the specified ranges of temperature and time.
+
+Urine and swab specimens undergo a pre-warm step in the BD
+Viper Lysing Heater to dissolve mucus and homogenize the specimen.
+After cooling,
+the specimens are loaded onto the BD Viper System which then
+performs all the steps involved in extraction and amplification of target DNA,
+without further user intervention.
+The specimen is transferred to an Extraction Tube that contains
+ferric oxide particles in a dissolvable film and dried
+Extraction Control.
+A high pH is used to lyse the bacterial cells and liberate
+their DNA into solution.
+Acid is then added to lower the pH and induce a positive charge
+on the ferric oxide,
+which in turn binds the negatively charged DNA.
+The particles and bound DNA are then pulled to the sides of the
+Extraction Tube by magnets and the treated specimen is
+aspirated to waste.
+The particles are washed and a high pH Elution Buffer is added
+to recover the purified DNA.
+Finally, a Neutralization Buffer is used to bring the pH of the
+extracted solution to the optimum for amplification of the target.
+
+The BD ProbeTec GC Q^x^ Amplified DNA Assay is based on the
+simultaneous amplification and detection of target DNA using
+amplification primers and a fluorescently-labeled detector probe.
+The reagents for SDA are dried in two separate disposable microwells:
+the Priming Microwell contains the amplification primers,
+fluorescently-labeled detector probe,
+nucleotides and other reagents necessary for amplification,
+while the Amplification Microwell contains the two enzymes (a
+DNA polymerase and a restriction endonuclease) that are
+required for SDA.
+The BD Viper System pipettes a portion of the purified DNA
+solution from each Extraction Tube into a Priming Microwell to
+rehydrate the contents.
+After a brief incubation,
+the reaction mixture is transferred to a corresponding,
+pre-warmed Amplification Microwell which is sealed to prevent
+contamination and then incubated in one of the two
+thermally-controlled fluorescent readers.
+The presence or absence of _N. gonorrhoeae_ DNA is determined
+by calculating the peak fluorescence (Maximum Relative
+Fluorescent Units (MaxRFU)) over the course of the
+amplification process and by comparing this measurement to a
+predetermined threshold value.
+
+In addition to the fluorescent probe used to detect amplified
+_N. gonorrhoeae_ target DNA,
+a second fluorescently-labeled oligonucleotide is incorporated
+in each reaction.
+The Extraction Control (EC) oligonucleotide is labeled with a
+different dye than that used for detection of the N.
+gonorrhoeae-specific target and is used to confirm the validity
+of the extraction process.
+The EC is dried in the Extraction Tubes and is re-hydrated upon
+addition of the specimen and extraction reagents.
+At the end of the extraction process,
+the EC fluorescence is monitored by the BD Viper instrument and
+an automated algorithm is applied to both the EC and _N.
+gonorrhoeae_-specific signals to report specimen results as positive,
+negative, or EC failure.
+
+== M. Performance Characteristics (if/when applicable):
+
+. [.underline]##Analytical performance:##
+
+[loweralpha]
+.. _Precision/Reproducibility:_
++
+Reproducibility of the BD Viper System using the BD ProbeTec GC
+Q^x^ Assay was evaluated at three clinical sites on one BD
+Viper System per site.
+A panel of simulated specimens was tested that comprised CT and
+GC organisms seeded into swab diluent for the BD ProbeTec GC Q^x^ Assay.
+Un-inoculated swab diluent for the BD ProbeTec GC Q^x^ Assay
+was used for the GC negative samples.
+Nine replicates of each panel member were tested every day for
+five days on each BD Viper System.
+The data are summarized in the following table.
++
+**Summary of Reproducibility Data on the BD Viper System for
+the GC Q**^x^ *Assay*
+
+[cols="^13,<1,<5,<1,<1,<5,<1,<1,<8,<1,<1,<7,<1,<10,<8,<8,<1,<3,<1,<5,<1,<7,<9",width=100%,options=header]
+|===
+14+<| 2+|Within Run | 3+|Between Runs Within Site | 2+|Between Site
+
+<h|Specimen Type h| h|CT EB’s/ mL h| h| h|GC Cells/ mL h| 3+h| 3+h| h|MaxRFU Mean h|SD h|%CV 3+h|SD 2+h|%CV h|SD h|%CV
+
+8+<h| 15+h|% Correct
+
+11+<| 12+|95% CI
+
+<|Endocervical / Urethral 3+^|0 3+^|0 | ^|99.3% (134/135) | | ^|(95.9%, 100.0%) | ^|13.8 ^|151.3 ^|1096.3 3+|0.0 2+^|0.0 ^|0.6 ^|4.3
+
+<| 3+^|30 3+^|0 | ^|98.5% (133/135) | | ^|(94.8%, 99.8%) | ^|28.1 ^|220.7 |785.3 3+|0.0 2+^|0.0 ^|33.8 ^|120.3
+
+<| 3+^|0 3+^|100 | ^|100.0% (135/135) | | ^|(97.3%, 100.0%) | ^|1859.5 ^|94.1 ^|5.1 3+|0.0 2+^|0.0 ^|19.2 ^|1.0
+
+<| 3+^|30 3+^|250 | ^|100.0% (135/135) | | ^|(97.3%, 100.0%) | ^|1847.3 ^|117.6 ^|6.4 3+|0.0 2+^|0.0 ^|25.9 ^|1.4
+
+<| 3+^|75 3+^|100 | ^|100.0% (135/135) | | ^|(97.3%, 100.0%) | ^|1855.9 ^|119.4 ^|6.4 3+|0.0 2+^|0.0 ^|42.2 ^|2.3
+
+<|Urine / Vaginal 3+^|0 3+^|0 | ^|99.3% (134/135) | | ^|(95.9%, 100.0%) | ^|15.7 ^|162.3 ^|1031.1 3+|0.0 2+^|0.0 ^|0.0 ^|0.0
+
+<| 3+^|30 3+^|0 | ^|100.0% (135/135) | | ^|(97.3%, 100.0%) | ^|1.1 ^|3.1 |295.8 3+|0.7 2+|69.7 ^|0.5 ^|48.3
+
+<| 3+^|0 3+^|100 | ^|100.0% (135/135) | | ^|(97.3%, 100.0%) | ^|1899.0 ^|86.1 ^|4.5 | ^|22. 8 | 2+^|1.2 ^|0.0 ^|0.0
+
+<| 3+^|30 3+^|250 | ^|100.0% (135/135) | | ^|(97.3%, 100.0%) | ^|1884.2 ^|94.0 ^|5.0 | ^|13. 8 | 2+^|0.7 ^|0.0 ^|0.0
+
+<| 3+^|75 3+^|100 | ^|100.0% (135/135) | | ^|(97.3%, 100.0%) | ^|1867.2 ^|87.7 ^|4.7 3+|0.0 2+^|0.0 ^|19.2 ^|1.0
+|===
+
+A second study was conducted internally to characterize the
+reproducibility of test results (i.e.,
+proportion positive or negative) at target levels below the
+analytical Limit of Detection (LoD) of the BD ProbeTec GC Q^x^ Assay.
+A panel of simulated specimens was tested that comprised GC and
+CT organisms seeded into Q^x^ swab diluent at two different
+levels each of which was below the respective analytical LoD
+for the organisms (1:10,
+1:100). These levels were selected to fall within the dynamic range of
+the analytical LOD curve of the assay.
+Fifteen replicates of each panel member were tested every day
+for five days across three BD Viper Systems.
+The data are summarized in the table below.
+
+**Characterization of System Reproducibility at Target Levels
+below the Analytical Limit of Detection for the GC Q**^x^ *Assay*
+
+[cols="^20,^15,^10,^12,<1,^8,<1,^10,^12,^11",width=100%,options=noheader]
+|===
+|Specimen |Dilution of Analytical LOD |% Positive |95% CI (Positive) | |Max RFU Mean (Positive) | |% Negative |95% CI (Negative) |Max RFU Mean (Negative)
+
+|Endocervical/Urethral |1:10 |92.9 (209/225) |(88.7, 95.9) 3+^|1324.6 |7.1 (16/225) |(4.1, 11.3) |41.4
+
+|Endocervical/Urethral |1:100 |30.7 (69/225) |(24.7, 37.1) 3+^|835.9 |69.3 (156/225) |(62.9, 75.3) |7.2
+
+|Urine/Vaginal |1:10 |90.7 (204/225) |(86.1, 94.1) 3+^|1165.9 |9.3 (21/225) |(5.9, 13.9) |34.2
+
+|Urine/Vaginal |1:100 |22.7 (51/225) |(17.4, 28.7) 3+^|872.7 |77.3 (174/225) |(71.3, 82.6) |7.8
+|===
+
+[loweralpha]
+[start=2]
+. _Linearity/assay reportable range_: NA
+. _Traceability, Stability, Expected values (controls, calibrators, or methods):_ The recommended Positive, Negative and Internal Control material were tested a sufficient number of times with acceptable results on all testing days.
+. _Detection limit:_ Endocervical swabs and vaginal swabs were used for LoD studies because these swabs contain higher concentration of protein, mucous, and cellular debris and are considered “worst case”. Urethral swabs were not tested for LoD studies. Endocervical swabs pool - Minipool of 72 individual swab specimens in diluent showing GC negative results was divided into 6 for spiking with strain 19424 at 5 different target levels and 1 negative target level (unspiked).
++
+Vaginal swabs pool - Minipool of 12 individual swab specimens
+in diluent showing GC negative results was divided into 6 for
+spiking with strain 19424 at 5 different target levels and 1
+negative target level (unspiked).
++
+Urine**:** Male and female urine specimens screened separately
+and equal volumes of negative specimens from male and female
+were pooled and were divided into 6 for spiking with strain
+19424 at 5 different target levels and 1 negative target level (unspiked).
++
+The Limits of Detection (LoDs) for the GC Q^x^ Assay with
+_Neisseria gonorrhoeae_ strain ATCC 19424 in urine and swab
+specimens when extracted on the *BD Viper* System were
+determined to be ++<++ 50 cells per mL for neat and Q^x^ UPT
+urine and ++<++ 100 GC cells per mL for expressed vaginal and
+endocervical swab specimens.
++
+The GC Q^x^ Assay on the *BD Viper* System in extracted mode
+was able to detect 17 GC strains (ATCC 19424,
+27628, 27629,
+27630, 27632,
+27633, 27631,
+21823, 51803,
+23051, 31407,
+31953, 35201,
+31397, 31151,
+43785, 51804) with ≥ 95% proportion positive at a concentration of 50
+cells per mL in CT/GC Q^x^ Swab Diluent.
+
+. _Analytical specificity:_
+.. Cross Reactivity: DNA from 141 organisms listed in the following table was extracted on the BD Viper System and tested with the BD ProbeTec GC Q^x^ Amplified DNA Assay. All potential cross-reactive species were tested at ++>++ 1x10^8^ cells/mL except where noted. Two _N. cinerea_ and two _N. lactamica_ strains were shown to cross-react in the GC Q^x^ assay.
+
+*Potential Cross-reacting Microorganisms*
+
+[cols="<23,<26,<26,<26",width=90%,options=noheader]
+|===
+|_Acinetobacter calcoaceticus_ |_Enterococcus faecium_ |_Peptostreptococcus asaccharolyticus_ |_Neisseria elongata_ subsp. _glycolytica_
+
+|_Acinetobacter lwoffi_ |Epstein Barr Virus++*++++*++++*++ |_Peptostreptococcus productus_ |_Neisseria elongata_ subsp. _nitroreduscens_ (2)
+
+|_Actinomyces israelii_ |_Escherichia coli_ |_Plesiomonas shigelloides_ |_Neisseria elongata_
+
+|Adenovirus++*++++*++++*++ |_Flavobacterium meningosepticum_ |_Propionibacterium acnes_ |_Neisseria flava_ (4)
+
+|_Aeromonas hydrophilia_ |_Gardnerella vaginalis_ |_Providencia stuartii_ |_Neisseria flavescens_ (4)
+
+|_Alcaligenes faecalis++*++_ |_Gemella haemolysans_ |_Pseudomonas aeruginosa_ |_Neisseria lactamica_ (7)
+
+|_Bacillus subtilis++*++_ |_Haemophilus influenzae_ |_Salmonella minnesota_ |_Neisseria meningitidis_ (12)
+
+|_Bacteroides fragilis_ |Herpes Simplex Virus ++*++++*++ |_Salmonella typhimurium_ |_Neisseria mucosa_ (5)
+
+|_Candida albicans++*++_ |Human papillomavirus (16 and 18)++*++++*++++*++ |_Staphylococcus aureus_ |_Neisseria perflava (8)_
+
+|_Candida glabrata++*++_ |_Kingella kingae_ |_Staphylococcus epidermidis_ |_Neisseria polysaccharea_ (2)
+
+|_Candida tropicalis++*++_ |_Klebsiella pneumoniae_ |_Streptococcus agalactiae_ |_Neisseria sicca_ (5)
+
+|_Chlamydia trachomatis_ |_Lactobacillus acidophilus++*++_ |_Streptococcus mitis_ |_Neisseria subflava_ (15)
+
+|_Chlamydia pneumoniae++*++++*++++*++++*++_ |_Lactobacillus brevis_ |_Streptococcus mutans_ |_Neisseria weaverii_ (3)
+
+|_Chlamydia psittaci++*++_ |_Lactobacillus jensenii++*++_ |_Streptococcus pneumoniae++*++_ .6+|
+
+|_Citrobacter freundii_ |_Listeria monocytogenes_ |_Streptococcus pyogenes_
+
+|_Clostridium perfringens_ |_Mobiluncus mulieris_ |_Streptomyces griseus++*++++*++_
+
+|_Corynebacterium renale_ |_Moraxella lacunata++*++_ |_Trichomonas vaginalis++*++++*++_
+
+|_Cryptococcus neoformans++*++_ |_Moraxella osloensis_ |_Veillonella parvula_
+
+| | |
+|===
+
+Cytomegalovirus _Morganella Vibrio_
+
+[cols="<23,<26,<26,<26",width=90%,options=noheader]
+|===
+|++*++++*++ |_morganii_ |_parahaemolyticus_ .4+|
+
+|_Edwardsiella tarda_ |_Mycobacterium gordonae_ |_Yersinia enterocolitica_
+
+|_Enterobacter cloacae_ |_Mycobacterium smegmatis_ |_Branhamella catarrhalis_ (5)
+
+|_Enterococcus faecalis_ |_Peptostreptococcus anaerobius_ |_Neisseria cinerea_ (2)
+|===
+
+[loweralpha]
+[start=14]
+. number of strains tested in the BD ProbeTec GC Q^x^ Assay ++*++ Tested at ++>++ 1x10^7^ cells or EB/mL; ++*++++*++Tested at ++>++ 1x10^6^ cells or viral particles per mL; ++*++++*++++*++Tested at ++>++ 1x10^6^ genomic equivalents per mL;++*++++*++++*++++*++ tested at ++>++ 1x10^5^ TCID50/mL
+
+[start=2]
+.. Interference: The performance of the BD ProbeTec GC Q^x^ Assay on the BD Viper System in extracted mode was evaluated in the presence of potential interfering substances which may be encountered in swab and/or urine specimens. Potential interfering substances were spiked into UPT urine and vaginal swab specimen matrices in both the presence and the absence of GC organisms (150 GC cells/mL in urine matrix and 300 GC cells/mL in swab matrix). Results are summarized in the following table.
+
+**GC Q**^x^ *Interfering Substances*
+
+[cols="<29,<33,<38",width=93%,options=header]
+|===
+|Interpretation |Swab |Urine
+
+|No Interference Observed |Blood (≤ 60%) Seminal Fluid Mucus Over The Counter vaginal products and contraceptives Hemorrhoidal cream Prescription vaginal treatments Leukocytes (1x10^6^ cells/mL) 1x10^6^ EB/mL Chlamydia trachomatis |Blood (≤1%) Seminal fluid Mucus Antibiotics Analgesics Over The Counter deodorant sprays and powders Hormones Leukocytes Albumin ++<++1 mg/mL Glucose Acidic urine (pH 4.0) Alkaline urine (pH 9.0) Bilirubin 1x10^6^ EB/mL Chlamydia trachomatis Organisms associated with Urinary Tract Infections
+
+|May cause extraction control (EC) failures |Blood (++>++ 60%) |Not applicable
+|===
+
+[loweralpha]
+[start=6]
+. _Assay cut-off:_ NA
+. _Cross Contamination and Carryover_
+
+An internal study was conducted to evaluate the risk of
+producing a false positive result in either the same run on the
+BD Viper System in extracted mode (within run
+cross-contamination) or in a subsequent run (between run carryover).
+Testing was conducted using negative and positive samples on
+three BD Viper Systems.
+Negative samples consisted of CT/GC Q^x^ Swab Diluent.
+Positive samples consisted of a representative analyte (10^5^
+CT EB/mL) spiked into CT/GC Q^x^ Swab Diluent.
+The overall rate of cross-contamination (i.e.,
+with alternating columns of positive and negative samples and a
+prevalence of 50%) was 0.41% (9/2208).
+The overall rate of carryover contamination (i.e.,
+carryover between successive runs when the prevalence was 50%
+in the previous run) was 0.36% (8/2208).
+Cross-contamination and carryover rates across the three BD
+Viper Systems are summarized in the table.
+
+*Cross Contamination and Carryover Contamination*
+
+[cols="<13,<12,<13,<12,<13,<12,<13,<12",width=95%,options=noheader]
+|===
+.2+h|Assay Dispense Mode Selected .2+h|BD Viper System 3+h|Cross-Contamination 3+h|Carryover Contamination
+
+h|n h|Positive Results h|Percent Positive h|n h|Positive Results h|Percent Positive
+
+.4+|Dual Assay |1 |736 |5 |0.68 |736 |1 |0.14
+
+|2 |736 |0 |0.00 |736 |3 |0.41
+
+|3 |736 |4 |0.54 |736 |4 |0.54
+
+|Overall |2208 |9 |0.41 |2208 |8 |0.36
+
+.4+|Single Assay |1 |190 |0 |0.00 |186 |0 |0.00
+
+|2 |188 |1 |0.53 |186 |1 |0.54
+
+|3 |188 |0 |0.00 |186 |0 |0.00
+
+|Overall |566 |1 |0.18 |568 |1 |0.18
+|===
+
+[start=2]
+. [.underline]##Comparison studies:##
+
+[loweralpha]
+.. _Method comparison with predicate method:_ See below under Performance Characteristics
+.. _Matrix comparison:_ NA
+. [.underline]##Clinical studies:##
+
+[loweralpha]
+.. _Clinical Sensitivity:_ NA
+.. _Clinical specificity_*_:_* NA
++
+*Performance Characteristics*
++
+Clinician-collected endocervical and male urethral swab specimens,
+patient-collected vaginal swab specimens (in a clinical setting),
+and male and female Q^x^ UPT and neat urine specimens were
+collected from 1059 female subjects and 479 male subjects
+attending OB/GYN,
+sexually transmitted disease (STD) and family planning clinics
+at seven geographically diverse clinical sites in North America.
+Subjects were classified as symptomatic if they reported
+symptoms such as dysuria,
+urethral discharge,
+coital pain/difficulty/bleeding,
+testicular or scrotum pain/swelling,
+abnormal vaginal discharge,
+or pelvic/uterine/adnexal pain.
+Subjects were classified as asymptomatic if they did not report symptoms.
+Sixty five female subjects and 7 male subjects were excluded
+from the data analysis due to age requirement violations,
+antibiotic treatment in the last 21 days,
+opting to withdraw from the study after initially consenting,
+failure to obtain paired swab and urine specimens,
+urine quantity less than 20 mL,
+or transport and storage errors related to specimen collection.
+Therefore,
+the final data analysis included 994 compliant female subjects
+and 472 compliant male subjects.
++
+Five specimens were collected from each of the 994 eligible
+female subjects.
+A urine specimen was collected and split into Q^x^ UPT,
+neat urine and the two reference urine specimen collection
+devices followed by a vaginal swab specimen and three
+randomized endocervical swab specimens.
+Up to four specimens were collected from each of the 472
+eligible male subjects.
+Up to three randomized urethral swab specimens were collected
+followed by a urine specimen that was split into Q^x^ UPT,
+neat urine and the two reference urine specimen collection devices.
+BD ProbeTec GC Q^x^ assay results were generated from the Q^x^
+UPT and neat urine specimens,
+the vaginal swab specimen,
+one endocervical swab specimen and one male urethral swab specimen.
+The remaining two endocervical swab specimens,
+up to two male urethral swab specimens,
+and the two reference urine specimens for each male and female
+subject were tested using two reference methods:
+the BD ProbeTec ET GC/AC assay and another commercially
+available NAAT (Nucleic Acid Amplification Test).
+Specimen testing was conducted either at the site of collection
+or at a designated BD Viper testing site.
++
+All performance calculations were based on the total number of
+BD ProbeTec GC Q^x^ assays results for endocervical,
+vaginal and male urethral swab specimens,
+and male and female Q^x^ UPT and neat urine specimens compared
+to a patient infected status (PIS) algorithm for each gender.
+In the algorithm,
+the designation of a subject as being infected with GC or not
+was based on endocervical swab and urine specimen results from
+the commercially available BD ProbeTec ET GC/AC assay and the
+other commercially available NAAT.
+Subjects were considered infected with GC if two of the four
+endocervical swab and urine specimens (or two of the three or
+four urethral swab and urine specimens) tested positive in the
+BD ProbeTec ET GC/AC assay and the other reference NAAT (one
+specimen testing positive in each NAAT).
+Subjects were considered non-infected if less than two
+reference NAAT results were positive.
+A total of 5387 BD ProbeTec GC Q^x^ assay results was used to
+calculate sensitivity and specificity.
+Sensitivity and specificity by specimen type and symptomatic
+status are presented in the table below.
++
+Performance of the assay with endocervical swabs,
+patient collected vaginal swabs specimens (in a clinical setting),
+female UPT and neat urine was assessed in the clinical study.
+Separate performance was calculated for specimens collected
+from pregnant females.
+Sensitivity compared to patient infected status for FS,
+FV, FNU,
+and FUPT was 100% (3/3).
+In each case,
+specificity was 100% (24/24) for FS,
+FV, FNU,
+and FUPT separately.
++
+**GC Q**^x^ *Assay Performance Compared to Patient Infected
+Status (by specimen type and symptomatic status)*
+
+[cols="<1,<9,<1,<13,<6,<1,<9,<1,<1,<9,<1,<1,<11,<1,<1,<9,<1,<7,<8,<1,<10,<1",width=97%,options=noheader]
+|===
+| |Specimen Type | |Symptomatic |N | | | | |PPV% |NPV% | |Error Initial/Final 7+|
+
+|Sensitivity |95% C.I. |Specificity 17+|95% C.I.
+
+| |FS |N |450 | |96.3% (26/27) | | |(81.0% - 99.9%) | | |99.5% (421/423) | | |(98.3% - 99.9%) | |92.9 |99.8 | |3/0
+
+| |Y |542 | |100.0% (38/38) | | |(90.7% - 100.0%) | | |99.8% (503/504) | | |(98.9% - 100.0%) | |97.4 |100.0 3+|2/2
+
+| |Total |992 | |98.5% (64/65) | | |(91.7% - 100.0%) | | |99.7% (924/927) | | |(99.1% - 99.9%) | |95.5 |99.9 3+|5/2
+
+|FV |N |449 | |100.0% (27/27) | | |(87.2% - 100.0%) | | |98.6% (416/422) | | |(96.9% - 99.5%) | |81.8 |100.0 3+|0/0
+
+| |Y |544 | |100.0% (38/38) | | |(90.7% - 100.0%) | | |99.6% (504/506) | | |(98.6% - 100.0%) | |95.0 |100.0 3+|0/0
+
+| |Total |993 | |100.0% (65/65) | | |(94.5% - 100.0%) | | |99.1% (920/928) | | |(98.3% - 99.6%) | |89.0 |100.0 3+|0/0
+
+|FN |N |450 | |96.3% (26/27) | | |(81.0% - 99.9%) | | |99.3% (420/423) | | |(97.9% - 99.9%) | |89.7 |99.8 3+|0/0
+
+| |Y |543 | |97.4% (37/38) | | |(86.2% - 99.9%) | | |99.6% (503/505) | | |(98.6% - 100.0%) | |94.9 |99.8 3+|0/0
+
+| |Total |993 | |96.9% (63/65) | | |(89.3% - 99.6%) | | |99.5% (923/928) | | |(98.7% - 99.8%) | |92.6 |99.8 3+|0/0
+
+|FUPT |N |450 | |100.0% (27/27) | | |(87.2% - 100.0%) | | |99.5% (421/423) | | |(98.3% - 99.9%) | |93.1 |100.0 3+|0/0
+
+| |Y |543 | |97.4% (37/38) | | |(86.2% - 99.9%) | | |99.8% (504/505) | | |(98.9% - 100.0%) | |97.4 |99.8 3+|0/0
+
+| |Total |993 | |98.5% (64/65) | | |(91.7% - 100.0%) | | |99.7% (925/928) | | |(99.1% - 99.9%) | |95.5 |99.9 3+|0/0
+
+|MS |N |215 | |100.0% (7/7) | | |(59.0% - 100.0%) | | |100.0% (208/208) | | |(98.2% - 100.0%) | |100.0 |100.0 3+|0/0
+
+| |Y |257 | |100.0% (100/100) | | |(96.4% - 100.0%) | | |98.7% (155/157) | | |(95.5% - 99.8%) | |98.0 |100.0 3+|1/0
+
+| |Total |472 | |100.0% (107/107) | | |(96.6% - 100.0%) | | |99.5% (363/365) | | |(98.0% - 99.9%) | |98.2 |100.0 3+|1/0
+
+|MN |N |215 | |100.0% (7/7) | | |(59.0% - 100.0%) | | |100.0% (208/208) | | |(98.2% - 100.0%) | |100.0 |100.0 3+|0/0
+
+| |Y |257 | |100.0% (100/100) | | |(96.4% - 100.0%) | | |98.1% (154/157) | | |(94.5% - 99.6%) | |97.1 |100.0 3+|0/0
+
+| |Total |472 | |100.0% (107/107) | | |(96.6% - 100.0%) | | |99.2% (362/365) | | |(97.6% - 99.8%) | |97.3 |100.0 3+|0/0
+
+|MUPT |N |215 | |100.0% (7/7) | | |(59.0% - 100.0%) | | |99.5% (207/208) | | |(97.4% - 100.0%) | |87.5 |100.0 3+|0/0
+
+| |Y |257 | |100.0% (100/100) | | |(96.4% - 100.0%) | | |98.7% (155/157) | | |(95.5% - 99.8%) | |98.0 |100.0 3+|0/0
+
+| |Total |472 | |100.0% (107/107) | | |(96.6% - 100.0%) | | |99.2% (362/365) | | |(97.6% - 99.8%) | |97.3 |100.0 3+|0/0
+
+|Total | |5387 | |99.3% (577/581) | | |(98.2% - 99.8%) | | |99.4% (4779/4806) | | |(99.2% - 99.6%) | |95.5 |99.9 3+|6/2
+|===
+
+**GC Q**^x^ *Assay Performance Compared to Patient Infected
+Status (by clinical site)*
+
+[cols="<11,<6,<11,<5,<1,<9,<1,<1,<8,<1,<1,<10,<1,<1,<8,<1,<1,<6,<1,<9,<9",width=100%,options=noheader]
+|===
+|Specimen Type |Site |Prevalence |n 3+|Sensitivity 3+|95% C.I. 3+|Specificity 3+|95% C.I. | |++#++ CT ({plus}) and GC ({plus}) | |PPV% |NPV%
+
+|FS^1^ |1 |8.4% |155 | |100.0% (13/13) | | |(75.3% - 100.0%) | | |99.3% (141/142) | | |(96.1% - 100.0%) | 3+|5 |92.9% |100.0%
+
+| |2 |10.4% |154 | |93.8% (15/16) | | |(69.8% - 99.8%) | | |99.3% (137/138) | | |(96.0% - 100.0%) | 3+|6 |93.7% |99.3%
+
+| |3 |6.8% |73 | |100.0% (5/5) | | |(47.8% - 100.0%) | | |98.5% (67/68) | | |(92.1% - 100.0%) | 3+|2 |83.3% |100.0%
+
+| |4 |19.0% |105 | |100.0% (20/20) | | |(83.2% - 100.0%) | | |100.0% (85/85) | | |(95.8% - 100.0%) | 3+|6 |100.0% |100.0%
+
+| |5 |1.4% |70 | |100.0% (1/1) | | |(2.5% - 100.0%) | | |100.0% (69/69) | | |(94.8% - 100.0%) | 3+|0 |100.0% |100.0%
+
+| |6 |2.2% |365 | |100.0% (8/8) | | |(63.1% - 100.0%) | | |100.0% (357/357) | | |(99.0% - 100.0%) | 3+|3 |100.0% |100.0%
+
+| |7 |2.9% |70 | |100.0% (2/2) | | |(15.8% - 100.0%) | | |100.0% (68/68) | | |(94.7% - 100.0%) | 3+|0 |100.0% |100.0%
+
+|FV^2^ |1 |8.4% |155 | |100.0% (13/13) | | |(75.3% - 100.0%) | | |99.3% (141/142) | | |(96.1% - 100.0%) | 3+|5 |92.9% |100.0%
+
+| |2 |10.3% |155 | |100.0% (16/16) | | |(79.4% - 100.0%) | | |97.1% (135/139) | | |(92.8% - 99.2%) | 3+|6 |80.0% |100.0%
+
+| |3 |6.8% |73 | |100.0% (5/5) | | |(47.8% - 100.0%) | | |100.0% (68/68) | | |(94.7% - 100.0%) | 3+|2 |100.0% |100.0%
+
+| |4 |19.0% |105 | |100.0% (20/20) | | |(83.2% - 100.0%) | | |97.6% (83/85) | | |(91.8% - 99.7%) | 3+|6 |90.9% |100.0%
+
+| |5 |1.4% |70 | |100.0% (1/1) | | |(2.5% - 100.0%) | | |100.0% (69/69) | | |(94.8% - 100.0%) | 3+|0 |100.0% |100.0%
+
+| |6 |2.2% |365 | |100.0% (8/8) | | |(63.1% - 100.0%) | | |99.7% (356/357) | | |(98.4% - 100.0%) | 3+|3 |88.9% |100.0%
+
+| |7 |2.9% |70 | |100.0% (2/2) | | |(15.8% - 100.0%) | | |100.0% (68/68) | | |(94.7% - 100.0%) | 3+|0 |100.0% |100.0%
+
+|FNU^3^ |1 |8.4% |155 | |100.0% (13/13) | | |(75.3% - 100.0%) | | |98.6% (140/142) | | |(95.0% - 99.8%) | 3+|5 |86.7% |100.0%
+
+| |2 |10.3% |155 | |93.8% (15/16) | | |(69.8% - 99.8%) | | |97.8% (136/139) | | |(93.8% - 99.6%) | 3+|6 |83.3% |99.3%
+
+| |3 |6.8% |73 | |100.0% (5/5) | | |(47.8% - 100.0%) | | |100.0% (68/68) | | |(94.7% - 100.0%) | 3+|2 |100.0% |100.0%
+
+| |4 |19.2% |104 | |100.0% (20/20) | | |(83.2% - 100.0%) | | |100.0% (84/84) | | |(95.7% - 100.0%) | 3+|6 |100.0% |100.0%
+
+| |5 |1.4% |70 | |100.0% (1/1) | | |(2.5% - 100.0%) | | |100.0% (69/69) | | |(94.8% - 100.0%) | 3+|0 |100.0% |100.0%
+|===
+
+^1^ 22 of the 65 FS PIS positive subjects were co-infected with CT.
+BD ProbeTec GC Q^x^ Amplified DNA Assay sensitivity was 100% (22/22).
+
+^2^ 22 of the 65 FV PIS positive subjects were co-infected with CT.
+BD ProbeTec GC Q^x^ Amplified DNA Assay sensitivity was 100% (22/22).
+
+^3^ 22 of the 65 FNU PIS positive subjects were co-infected with CT.
+BD ProbeTec GC Q^x^ Amplified DNA Assay sensitivity was 95.5% (21/22).
+
+[cols="<11,<6,<11,<5,<1,<9,<1,<1,<8,<1,<1,<10,<1,<1,<8,<1,<1,<6,<1,<9,<9",width=100%,options=noheader]
+|===
+|Specimen Type |Site |Prevalence |n 3+|Sensitivity 3+|95% C.I. 3+|Specificity 3+|95% C.I. | |++#++ CT ({plus}) and GC ({plus}) | |PPV% |NPV%
+
+| |6 |2.2% |366 | |100.0% (8/8) | | |(63.1% - 100.0%) | | |100.0% (358/358) | | |(99.0% - 100.0%) | 3+|3 |100.0% |100.0%
+
+| |7 |2.9% |70 | |50.0% (1/2) | | |(1.3% - 98.7%) | | |100.0% (68/68) | | |(94.7% - 100.0%) | 3+|0 |100.0% |98.6%
+
+|FUPT^4^ |1 |8.4% |155 | |100.0% (13/13) | | |(75.3% - 100.0%) | | |99.3% (141/142) | | |(96.1% - 100.0%) | 3+|5 |92.9% |100.0%
+
+| |2 |10.3% |155 | |93.8% (15/16) | | |(69.8% - 99.8%) | | |99.3% (138/139) | | |(96.1% - 100.0%) | 3+|6 |93.8% |99.3%
+
+| |3 |6.8% |73 | |100.0% (5/5) | | |(47.8% - 100.0%) | | |100.0% (68/68) | | |(94.7% - 100.0%) | 3+|2 |100.0% |100.0%
+
+| |4 |19.2% |104 | |100.0% (20/20) | | |(83.2% - 100.0%) | | |98.8% (83/84) | | |(93.5% - 100.0%) | 3+|6 |95.2% |100.0%
+
+| |5 |1.4% |70 | |100.0% (1/1) | | |(2.5% - 100.0%) | | |100.0% (69/69) | | |(94.8% - 100.0%) | 3+|0 |100.0% |100.0%
+
+| |6 |2.2% |366 | |100.0% (8/8) | | |(63.1% - 100.0%) | | |100.0% (358/358) | | |(99.0% - 100.0%) | 3+|3 |100.0% |100.0%
+
+| |7 |2.9% |70 | |100.0% (2/2) | | |(15.8% - 100.0%) | | |100.0% (68/68) | | |(94.7% - 100.0%) | 3+|0 |100.0% |100.0%
+
+|MS^5^ |1 |15.3% |203 | |100.0% (31/31) | | |(88.8% - 100.0%) | | |100.0% (172/172) | | |(97.9% - 100.0%) | 3+|9 |100.0% |100.0%
+
+| |2 |42.1% |76 | |100.0% (32/32) | | |(89.1% - 100.0%) | | |95.5% (42/44) | | |(84.5% - 99.4%) | 3+|10 |94.1% |100.0%
+
+| |4 |33.7% |101 | |100.0% (34/34) | | |(89.7% - 100.0%) | | |100.0% (67/67) | | |(94.6% - 100.0%) | 3+|11 |100.0% |100.0%
+
+| |5 |12.7% |71 | |100.0% (9/9) | | |(66.4% - 100.0%) | | |100.0% (62/62) | | |(94.2% - 100.0%) | 3+|3 |100.0% |100.0%
+
+| |7 |4.8% |21 | |100.0% (1/1) | | |(2.5% - 100.0%) | | |100.0% (20/20) | | |(83.2% - 100.0%) | 3+|0 |100.0% |100.0%
+
+|MNU^6^ |1 |15.3% |203 | |100.0% (31/31) | | |(88.8% - 100.0%) | | |100.0% (172/172) | | |(97.9% - 100.0%) | 3+|9 |100.0% |100.0%
+
+| |2 |42.1% |76 | |100.0% (32/32) | | |(89.1% - 100.0%) | | |95.5% (42/44) | | |(84.5% - 99.4%) | 3+|10 |94.1% |100.0%
+
+| |4 |33.7% |101 | |100.0% (34/34) | | |(89.7% - 100.0%) | | |98.5% (66/67) | | |(92.0% - 100.0%) | 3+|11 |97.1% |100.0%
+
+| |5 |12.7% |71 | |100.0% (9/9) | | |(66.4% - 100.0%) | | |100.0% (62/62) | | |(94.2% - 100.0%) | 3+|3 |100.0% |100.0%
+
+| |7 |4.8% |21 | |100.0% (1/1) | | |(2.5% - 100.0%) | | |100.0% (20/20) | | |(83.2% - 100.0%) | 3+|0 |100.0% |100.0%
+|===
+
+^4^ 22 of the 65 FUPT PIS positive subjects were co-infected with CT.
+BD ProbeTec GC Q^x^ Amplified DNA Assay sensitivity was 95.5% (21/22).
+
+^5^ 33 of the 107 MS PIS positive subjects were co-infected with CT.
+BD ProbeTec GC Q^x^ Amplified DNA Assay sensitivity was 100% (33/33).
+
+^6^ 33 of the 107 MNU PIS positive subjects were co-infected with CT.
+BD ProbeTec GC Q^x^ Amplified DNA Assay sensitivity was 100% (33/33).
+
+[cols="<11,<6,<11,<5,<1,<9,<1,<1,<8,<1,<1,<10,<1,<1,<8,<1,<1,<6,<1,<9,<9",width=100%,options=noheader]
+|===
+|Specimen Type |Site |Prevalence |n 3+|Sensitivity 3+|95% C.I. 3+|Specificity 3+|95% C.I. | |++#++ CT ({plus}) and GC ({plus}) | |PPV% |NPV%
+
+|MUPT^7^ |1 |15.3% |203 | |100.0% (31/31) | | |(88.8% - 100.0%) | | |99.4% (171/172) | | |(96.8% - 100.0%) | 3+|9 |96.9% |100.0%
+
+| |2 |42.1% |76 | |100.0% (32/32) | | |(89.1% - 100.0%) | | |97.7% (43/44) | | |(88.0% - 99.9%) | 3+|10 |97.0% |100.0%
+
+| |4 |33.7% |101 | |100.0% (34/34) | | |(89.7% - 100.0%) | | |100.0% (67/67) | | |(94.6% - 100.0%) | 3+|11 |100.0% |100.0%
+
+| |5 |12.7% |71 | |100.0% (9/9) | | |(66.4% - 100.0%) | | |98.4% (61/62) | | |(91.3% - 100.0%) | 3+|3 |90.0% |100.0%
+
+| |7 |4.8% |21 | |100.0% (1/1) | | |(2.5% - 100.0%) | | |100.0% (20/20) | | |(83.2% - 100.0%) | 3+|0 |100.0% |100.0%
+|===
+
+^1^ 22 of the 65 FS PIS positive subjects were co-infected with CT.
+BD ProbeTec GC Q^x^ Amplified DNA Assay sensitivity was 100% (22/22).
+
+^2^ 22 of the 65 FV PIS positive subjects were co-infected with CT.
+BD ProbeTec GC Q^x^ Amplified DNA Assay sensitivity was 100% (22/22).
+
+^3^ 22 of the 65 FNU PIS positive subjects were co-infected with CT.
+BD ProbeTec GC Q^x^ Amplified DNA Assay sensitivity was 95.5% (21/22).
+
+^4^ 22 of the 65 FUPT PIS positive subjects were co-infected with CT.
+BD ProbeTec GC Q^x^ Amplified DNA Assay sensitivity was 95.5% (21/22).
+
+^5^33 of the 107 MS PIS positive subjects were co-infected with CT.
+BD ProbeTec GC Q^x^ Amplified DNA Assay sensitivity was 100% (33/33).
+
+^6^ 33 of the 107 MNU PIS positive subjects were co-infected with CT.
+BD ProbeTec GC Q^x^ Amplified DNA Assay sensitivity was 100% (33/33).
+
+^7^ 33 of the 107 MUPT PIS positive subjects were co-infected with CT.
+BD ProbeTec GC Q^x^ Amplified DNA Assay sensitivity was 100% (33/33).
+
+^7^ 33 of the 107 MUPT PIS positive subjects were co-infected with CT.
+BD ProbeTec GC Q^x^ Amplified DNA Assay sensitivity was 100% (33/33).
+
+*Analysis of GC Positive/Negative Specimens from Female
+Subjects Based on Patient Infected Status*
+
+[cols="<7,<12,<8,<12,<8,<12,<8,<8,<8,<6,<6,<8",width=99%,options=noheader]
+|===
+| 2+|NAAT 1 2+|NAAT 2 4+|BD ProbeTec GC Q^x^ Amplified DNA Assay 3+|
+
+.2+|PIS GC .2+|Endocervi cal Swab .2+|Urine .2+|Endocervi cal Swab .2+|Urine .2+|Q^x^ Endocervi cal Swab .2+|Q^x^ Vagin al Swab .2+|Neat Urine .2+|Q^x^ UPT Urine 3+|Symptomatic Status
+
+|A |S |Total
+
+.7+|{plus} |- |{plus} |{plus} |{plus} |- |{plus} |{plus} |{plus} |1 |0 |1
+
+|{plus} |- |{plus} |- |{plus} |{plus} |- |- |0 |1 |1
+
+|{plus} |- |{plus} |- |{plus} |{plus} |{plus} |{plus} |3 |0 |3
+
+|{plus} |- |{plus} |{plus} |{plus} |{plus} |{plus} |{plus} |1 |1 |2
+
+|{plus} |{plus} |{plus} |- |{plus} |{plus} |{plus} |{plus} |2 |1 |3
+
+|{plus} |{plus} |{plus} |{plus} |{plus} |{plus} |- |{plus} |1 |0 |1
+
+|{plus} |{plus} |{plus} |{plus} |{plus} |{plus} |{plus} |{plus} |19 |35 |54
+
+9+|Total PIS Positive |27 |38 |65
+
+.21+|- |NA |- |- |- |- |- |- |- |12 |2 |14
+
+|- |NA |E |- |- |- |NA |NA |0 |1 |1
+
+|- |NA |- |- |- |- |- |- |1 |1 |2
+
+|- |I |- |- |- |- |- |- |5 |1 |6
+
+|- |- |NA |- |- |- |- |- |1 |2 |3
+
+|- |- |E |- |- |- |- |- |1 |0 |1
+
+|- |- |- |- |ET |- |- |- |0 |1 |1
+
+|- |- |- |- |LE |- |- |- |0 |1 |1
+
+|- |- |- |- |- |NA |- |- |1 |0 |1
+
+|- |- |- |- |- |- |- |- |390 |484 |874
+
+|- |- |- |- |- |- |- |{plus} |0 |1 |1
+
+|- |- |- |- |- |- |{plus} |- |1 |1 |2
+
+|- |- |- |- |- |{plus} |- |- |4 |1 |5
+
+|- |- |- |- |- |{plus} |{plus} |- |0 |1 |1
+
+|- |- |- |- |- |{plus} |{plus} |{plus} |1 |0 |1
+
+|- |- |- |- |{plus} |- |- |- |0 |1 |1
+
+|- |- |{plus} |- |- |- |- |- |1 |3 |4
+
+|- |- |{plus} |- |{plus} |- |- |- |1 |0 |1
+
+|- |{plus} |- |- |- |- |- |- |1 |2 |3
+
+|{plus} |- |- |- |- |- |- |- |2 |3 |5
+
+|{plus} |{plus} |- |- |{plus} |{plus} |{plus} |{plus} |1 |0 |1
+
+9+|Total PIS Negative |423 |506 |929
+|===
+
+I Indeterminate E Error LE Liquid Level Error ET Extraction Transfer Error
+
+*Analysis of GC Positive/Negative Specimens from Male Subjects
+Based on Patient Infected Status*
+
+[cols="<8,<12,<12,<9,<8,<8,<9,<9,<9,<9,<9",width=100%,options=noheader]
+|===
+| 2+|NAAT 1 2+|NAAT 2 3+|BD ProbeTec GC Q^x^ Amplified DNA Assay 3.2+|Symptomatic Status
+
+.2+|PIS GC .2+|Urethral Swab .2+|Urine .2+|Urethra l Swab .2+|Urine .2+|Q^x^ Ureth ral Swab .2+|Neat Urine .2+|Q^x^ UPT Urine
+
+|A |S |Total
+
+.3+|{plus} |NA |{plus} |{plus} |{plus} |{plus} |{plus} |{plus} |0 |6 |6
+
+|{plus} |{plus} |NA |{plus} |{plus} |{plus} |{plus} |0 |13 |13
+
+|{plus} |{plus} |{plus} |{plus} |{plus} |{plus} |{plus} |7 |81 |88
+
+3+|Total PIS Positive | | | | | |7 |100 |107
+
+.17+|- |NA |- |- |- |- |- |- |3 |11 |14
+
+|NA |- |{plus} |- |- |- |- |1 |0 |1
+
+|NA |- |{plus} |{plus} |{plus} |{plus} |{plus} |0 |1 |1
+
+|NA |{plus} |- |- |- |- |- |0 |1 |1
+
+|- |I |NA |- |- |- |- |1 |0 |1
+
+|- |I |- |- |- |- |- |4 |1 |5
+
+|- |- |NA |- |- |- |- |13 |11 |24
+
+|- |- |E |- |- |- |- |2 |0 |2
+
+|- |- |- |E |- |- |- |0 |1 |1
+
+|- |- |- |- |- |- |- |180 |124 |304
+
+|- |- |- |- |- |- |{plus} |1 |1 |2
+
+|- |- |- |- |- |{plus} |- |0 |1 |1
+
+|- |- |- |{plus} |- |- |- |2 |1 |3
+
+|- |- |{plus} |- |- |- |- |1 |1 |2
+
+|- |- |{plus} |{plus} |{plus} |{plus} |- |0 |1 |1
+
+|{plus} |- |- |- |- |- |- |0 |1 |1
+
+|{plus} |{plus} |NA |- |- |- |- |0 |1 |1
+
+8+|Total PIS Negative |208 |157 |365
+|===
+
+[start=4]
+. [.underline]##Clinical cut-off##[.underline]##*:*## Clinical cut-off was estimated by evaluating GCQ assay results obtained from a total of 696 unique subjects for a total of 4878 assay results**.** This dataset included both the initial and repeat assay results: specimens were tested and then retested, and both results were included in the analysis in order to generate a larger data pool for use in training the algorithm. The optimal cutoff for the GCQ Assay was located between 50 and 250 MaxRFU based on the analysis of this dataset. When evaluating assay sensitivity and specificity over this range of values across all specimen types, the assay sensitivity and specificity were relatively constant at approximately 92 and 99%, respectively. In order to guard against false positive results (protect specificity), the preliminary cutoff was set at 125 MaxRFU. These preliminary cutoff values were incorporated into the version of algorithm software that was utilized in the Cutoff Trial by the BD Viper System operating in extracted mode.
+. [.underline]##Expected values/Reference range:##
+
+[upperalpha]
+.. Prevalence: The prevalence of positive _N. gonorrhoeae_ specimens in patient populations depends upon: clinic type, age, risk factors, gender, and test method. The prevalence observed with the GC Q^x^ Amplified DNA Assay during a multi-center clinical trial ranged from 1.4% to 19.1% for female specimens and 4.8% to 42.1% for male specimens.
+.. Positive and Negative Predictive Value: Hypothetical positive and negative predictive values (PPV & NPV) for the GC Q^x^ Assay are shown in the following table. These calculations are based on hypothetical prevalence and overall sensitivity and specificity (compared to the patient infected status) of 99.3% and 99.4%, respectively. In addition, PPV and NPV based on actual prevalence, sensitivity and specificity are shown in the tables under performance characteristics section (See “GC Q^x^ Assay Performance Compared to Patient Infected Status (by specimen type and symptomatic status)” and “GC Q^x^ Assay Performance Compared to Patient Infected Status (by clinical site).” PPV was calculated using: (Sensitivity ++*++ Prevalence) / (Sensitivity++*++Prevalence {plus} (1 - Specificity) ++*++ (1 - Prevalence)). NPV was calculated using: (Specificity ++*++ (1 - Prevalence)/ (1-Sensitivity) ++*++ Prevalence {plus} Specificity ++*++ (1-Prevalence)).
+
+*GC Hypothetical Positive and Negative Predictive Values
+Compared to Patient Infected Status*
+
+[cols="<1,<19,<1,<1,<23,<1,<1,<20,<1,<1,<14,<1,<1,<13,<1",width=60%,options=header]
+|===
+| |Prevalence (%) | | |Sensitivity (%) | | |Specificity (%) | | |PPV (%) | | |NPV (%) |
+
+| |2 | | |99.3 | | |99.4 | | |78.3 | | |100.0 |
+
+| |5 | | |99.3 | | |99.4 | | |90.3 | | |100.0 |
+
+| |10 | | |99.3 | | |99.4 | | |95.2 | | |99.9 |
+
+| |20 | | |99.3 | | |99.4 | | |97.8 | | |99.8 |
+
+| |30 | | |99.3 | | |99.4 | | |98.7 | | |99.7 |
+
+| |40 | | |99.3 | | |99.4 | | |99.2 | | |99.5 |
+
+| |50 | | |99.3 | | |99.4 | | |99.4 | | |99.3 |
+|===
+
+== N. Instrument:
+
+BD Viper™ System in extracted mode with the addition of the CTQ
+and GCQ Assays:
+The BD Viper System with the capability of automated nucleic
+acid extraction is the third generation of the BD Viper robotic
+platform for amplified DNA analysis.
+The system builds upon its predecessors,
+the BD Viper Instrument (K023955) and the BD Viper System (K052481).
+
+== O. System Descriptions:
+
+Viewing the BD Viper System from the perspective of assay workflow,
+the level of automation added to enable automated nucleic acid
+extraction on the existing BD Viper System includes the following:
+
+. chemical lysis of organisms in clinical specimens,
+. chemical extraction and purification of DNA using paramagnetic particles facilitated by employment of an extractor block containing a movable magnet assembly;
+. elution of extracted DNA into SDA-compatible buffer; and
+. transfer of the eluate from the extraction tube to the assay priming microwells.
++
+Beyond these additions to the existing BD Viper System’s workflow,
+the following processing functions are common to both systems
+(extracted and non-extracted):
+
+. priming microwell heat spike;
+. transfer of sample from priming microwells to prewarmed amplification microwells located directly on the reader stage/heater;
+. amplification microwell plate sealing and movement of the sealed amplification microwells into the fluorescent reader;
+. amplification temperature control and fluorescent photodetection; and
+. calculation and result interpretation.
+. Software: The FDA has reviewed applicant’s Hazard Analysis and Software development processes for the device
+
+== P. Other Supportive Device and Instrument Information: NA
+
+== Q. Proposed Labeling:
+
+The labeling is sufficient and it satisfies the requirements of
+21 CFR Part 809.10.
+
+[upperalpha]
+[start=18]
+. *Conclusion:* The submitted information in this premarket notification is complete and supports a substantial equivalence decision.
