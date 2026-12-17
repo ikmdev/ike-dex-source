@@ -1,0 +1,227 @@
+// gudid-30014613330875
+// Topic: GUDIDRecord_30014613330875
+// Type: reference
+// Status: review
+:topic-id: gudid-30014613330875
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 48243, D3 Fastpoint, Diagnostic Hybrids, 01-123504, K091171, K093415, GNY, OMG, GQS, LKT, GNS, L-DFA reagent, parainfluenza virus, adenovirus, kit, single-use, prescription use, in commercial distribution
+:topic-summary: Describes the AccessGUDID device record for DI 30014613330875: the D3 Fastpoint (version or model and catalog number 01-123504, L-DFA Parainfluenza Virus/Adenovirus Reagent) from DIAGNOSTIC HYBRIDS, INC., a single-use prescription kit under GMDN term 48243, with premarket submissions K091171 and K093415, in commercial distribution.
+:topic-notes: GUDID record: whole document, as converted from the PDF except the two hand changes listed below, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 452d734f87c6756d5e95dd1757f95bd5777acbb410ac4bd7a893c6eaad6535ba (file date December 15, 2026; 3 pages; printed from a web browser, HeadlessChrome with Skia/PDF, created 2026-12-15, with a real text layer, not a scan). The record lists two premarket submissions, K091171 and K093415 (both supplement 000), and FDA product codes GNY, OMG, GQS, LKT and GNS; the device module is assigned to K093415, and K091171 is a second premarket set ingested for the same device. The record describes the reagent (Device Description: L-DFA Parainfluenza Virus/Adenovirus Reagent, catalog number 01-123504, Kit: Yes) while K093415 and K091171 clear kits (K091171 the full eight-virus kit), and its GMDN term covers multiple virus genera. The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (moved to images/gudid/30014613330875/). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The PDF carries no URL; the URL is the source tracker's download address and was not opened. Hand change after conversion, approved (board item d3-gudid-01): in the GMDN table row (converter output line 69) the Term Name ended 'kit,' and the Term Definition ended 'using a fluorescent immunoassay'; the Term Name was completed with 'fluorescent immunoassay' and the definition with ' method. Viruses intended to be detected may include respiratory syncytial virus (RSV), influenza viruses, parainfluenza viruses, human metapneumovirus, coronaviruses, enteroviruses, rhinoviruses and/or adenoviruses.', both read from the PDF text layer (the automated fidelity check does not report them), so re-running the converter does not reproduce those two cells. Converter issues left as converted by decision (item d3-gudid-02, PDF page 1, converter output lines 3 to 42): the converter still wraps the banner, logo, title, Notice, both Device Identifier columns (read in the right order) and the GMDN notice in one invented single-column table; the GMDN notice (line 41) comes before the MRI-safety table although it follows it in the PDF; 'DEVICE IDENTIFIER (DI) INFORMATION' and 'DEVICE CHARACTERISTICS' are plain text, not headings; the heading 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' repeats a word; the PDF's fi and fl ligatures are kept (for example in 'Definition'). Experimental converter fixes, checked on this file: 0 lines ending in ' +', 0 [.text-center] blocks, 0 [start=N] lists (0 of 0 wrong); no underlined comparators; the Device Description is one line (L-DFA Parainfluenza Virus/Adenovirus Reagent), checked against the PDF; the page-3 Package DI, Secondary DI and Unit of Use DI tables say none exist, so no split numbers; no typed signatures. The automated fidelity check reports 100% content recall and 94.6% in-order recall, 3 PDF pictures against 2 in the AsciiDoc and no data findings. Edits that the standards require, not changes to the text: the converter's title line was replaced by the topic title, the header, anchor and index terms were added, the two pictures were moved. Seven index terms.
+:topic-related: dex-k093415, dex-k091171, ext-fda-k093415-510k-summary, ext-fda-k091171-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 30014613330875: D3 Fastpoint, DIAGNOSTIC HYBRIDS, INC. Public Version Number 4, Public Version Date February 06, 2026, DI Record Publish Date March 07, 2019. Accessed December 15, 2026. https://accessgudid.nlm.nih.gov/devices/30014613330875
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-30014613330875]]
+= GUDIDRecord_30014613330875
+
+indexterm:[primary DI, 30014613330875]
+indexterm:[GMDN term, multiple-genus respiratory virus antigen IVD kit fluorescent immunoassay]
+indexterm:[labeler, Diagnostic Hybrids, Inc.]
+indexterm:[D3 Fastpoint]
+indexterm:[FDA product codes GNY OMG GQS LKT GNS]
+indexterm:[premarket submission number, K093415]
+indexterm:[premarket submission number, K091171]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/30014613330875/30014613330875-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: D3 Fastpoint (30014613330875) *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/30014613330875/30014613330875-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## D3 Fastpoint
+
+[.underline]##Version or Model:## 01-123504
+
+[.underline]##Commercial Distribution Status:## In Commercial Distribution
+
+Catalog Number: 01-123504
+
+Company Name: DIAGNOSTIC HYBRIDS, INC.
+
+[.underline]##Primary DI Number:## 30014613330875
+
+[.underline]##Issuing Agency:## GS1
+
+Commercial Distribution End Date:
+
+[.underline]##Device Count:## 1
+
+[.underline]##Labeler D-U-N-S® Number++*++:## 117359612 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use]
+
+Device Description: L-DFA Parainﬂuenza Virus/Adenovirus Reagent
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |Yes
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|48243 |Multiple-genus respiratory virus antigen IVD, kit, fluorescent immunoassay |A collection of reagents and other associated materials intended to be used for the qualitative and/or quantitative detection of antigens from multiple virus genera associated with respiratory diseases in a clinical specimen, using a ﬂuorescent immunoassay method. Viruses intended to be detected may include respiratory syncytial virus (RSV), influenza viruses, parainfluenza viruses, human metapneumovirus, coronaviruses, enteroviruses, rhinoviruses and/or adenoviruses. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<16,<84",width=79%,options=header]
+|===
+|Product Code |Product Code Name
+
+|GNY |ANTISERA, FLUORESCENT, ADENOVIRUS 1-33
+
+|OMG |Antisera, ﬂuorescent, human metapneumovirus
+
+|GQS |ANTIGENS, CF (INCLUDING CF CONTROL), PARAINFLUENZA VIRUS 1-4
+
+|LKT |RESPIRATORY SYNCYTIAL VIRUS, ANTIGEN, ANTIBODY, IFA
+
+|GNS |ANTISERA, HAI, INFLUENZA VIRUS A, B, C
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K091171 |000
+
+|K093415 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|No storage/handling found
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+545618cb-56b6-43a0-afd1-31d70fb744a1
+
+[.underline]##Public Version Date:## February 06,
+2026
+
+[.underline]##Public Version Number:## 4
+
+[.underline]##DI Record Publish Date:## March 07,
+2019
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: +1(858)552-1100
+
+Email: technicalsupport@quidel.com

@@ -1,0 +1,1920 @@
+// dex-k093415
+// Topic: 510kDecisionSum_K093415
+// Type: reference
+// Status: review
+:topic-id: dex-k093415
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K093415, GQS, GNY, D3 FastPoint, Diagnostic Hybrids, DFA, direct fluorescent antibody, adenovirus, parainfluenza virus, monoclonal antibodies, K061101, K081928, D3 Ultra, D3 Duet, substantial equivalence
+:topic-summary: Whole-document DeX record of K093415: the D3 FastPoint L-DFA Parainfluenza Virus/Adenovirus Identification Kit of Diagnostic Hybrids, a direct fluorescent antibody kit for adenovirus and parainfluenza virus types 1 to 3, compared with the D3 Ultra (K061101) and D3 Duet (K081928) kits, with its performance studies and the substantial equivalence conclusion.
+:topic-notes: DeX record: whole document, as converted, no hand changes, exempt from size bounds per IKE-DEX-INGEST. Classified by its first page: 510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION, DECISION SUMMARY, and section A. 510(k) Number K093415, so this is a DeX record under topics/dex and not a regulatory memo. Source PDF SHA-256 7ff959cc1914718a64a3c24ddcbc04325a8e7681b7fadb509cfd712bb53c0484 (file date December 15, 2026; 28 pages; not a scan, the text layer is real text; PDF created December 29, 2009 with Acrobat PDFMaker 8.1 for Word and Acrobat Distiller 8.1.0, properties Author CDRH and Company FDA/CDRH, document-properties title 'INSTRUCTIONS FOR COMPLETING'). Applicant: Diagnostic Hybrids Incorporated (section E). The PDF asserts no copyright, trademark-ownership or license terms and no reuse terms are stated. No date, revision or template number is printed; the page numbers 1 to 28 at the foot of each page are not in the topic. The PDF carries no URL; the URL is the source tracker's download address and was not opened. This is the second 510(k) of the device's GUDID record, which lists K091171 and K093415; the sibling topics are dex-k091171, ext-fda-k093415-510k-summary and ext-fda-k091171-510k-summary. Converter issues left as converted by decision (items d3-k093415-dec-01 and d3-k093415-dec-02): in section I the kit-components item '4. D3 FastPoint L-DFA ... Antigen Control Slides,' became the level-3 heading '=== 4. ...' (converter output line 78) and the list restarts with [start=5]; the fidelity check finds 20 of 30 tables split at page breaks (the continuation starts a new table with an empty first cell and the header row is not repeated; for example the comparison table of J.3 on PDF pages 4 and 5, converter output lines 128 to 145) and 21 tables with more columns than the PDF (for example page 4: 3 in the PDF, 5 in the AsciiDoc); all cell text is present (cell recall 100%). Experimental converter fixes, checked on this file: 0 lines ending in ' +'; 1 [.text-center] block (the title block of page 1, which is centred in the PDF: 1 checked, 0 wrong); 8 [start=N] lists (single items of lettered and numbered lists in M.1 and M.2 and the numbered kit item 5), whose numbering matches the PDF except the heading case above; no underlined comparators; no running headers or footers inside sentences (the page numbers were left out); no Form FDA 3881 in this document. The converter's title '= INSTRUCTIONS FOR COMPLETING' came from the PDF properties and was replaced by the topic title as the standards require. Lone '+' list-continuation lines between tables, which render as a visible '+', were not counted for this file. The automated fidelity check reported 99.8% content recall and 99.5% in-order recall; its missing words '2', '3', '4', '5' are item numbers of auto-numbered lists. Twelve index terms, within the 5-15 range for DeX.
+:topic-related: gudid-30014613330875, dex-k091171, ext-fda-k093415-510k-summary, ext-fda-k091171-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary: K093415, D3 FastPoint L-DFA Parainfluenza Virus/Adenovirus Identification Kit. Applicant: Diagnostic Hybrids Incorporated. Document K093415, 28 PDF pages. Accessed December 15, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K093415.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k093415]]
+= 510kDecisionSum_K093415
+
+indexterm:[510(k) number, K093415]
+indexterm:[D3 FastPoint L-DFA Parainfluenza Virus/Adenovirus Identification Kit]
+indexterm:[FDA product codes GQS and GNY]
+indexterm:[Class I device, 21 CFR 866.3400]
+indexterm:[predicate device, D3 Ultra DFA Respiratory Virus Screening & ID Kit, K061101]
+indexterm:[predicate device, D3 Duet DFA RSV/Respiratory Virus Screening Kit, K081928]
+indexterm:[direct fluorescent antibody (DFA) test]
+indexterm:[adenovirus identification]
+indexterm:[parainfluenza virus types 1, 2 and 3 screening]
+indexterm:[R-phycoerythrin and fluorescein labeled monoclonal antibodies]
+indexterm:[reproducibility study, four sites]
+indexterm:[applicant, Diagnostic Hybrids, Inc.]
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION DECISION SUMMARY*
+
+== A. 510(k) Number:
+
+K093415
+
+== B. Purpose for Submission:
+
+A new 510(k) application for the Diagnostic Hybrids,
+Inc. device,
+D^3^ FastPoint L-DFA Parainfluenza Virus/Adenovirus
+Identification Kit,
+which is intended for the qualitative identification of
+adenovirus and to screen for the presence of parainfluenza virus types 1,
+2, and 3 in nasal and nasopharyngeal swabs and aspirates/washes
+specimens from patients with signs and symptoms of respiratory
+infection by direct detection of immunofluorescence using
+monoclonal antibodies (MAbs).
+
+== C. Measurand:
+
+Respiratory viral antigens (Adenovirus,
+Parainfluenza virus types 1,
+2 and 3)
+
+== D. Type of Test:
+
+Direct Fluorescence Antibody (DFA) test using direct specimens
+
+== E. Applicant:
+
+Diagnostic Hybrids Incorporated
+
+== F. Proprietary and Established Names:
+
+D^3^ FastPoint L-DFA Parainfluenza Virus/Adenovirus
+Identification Kit
+
+== G. Regulatory Information:
+
+. [.underline]##Regulation section:##
++
+866.3400
+
+. [.underline]##Classification:##
++
+Class I
+
+. [.underline]##Product codes:##
++
+GQS, GNY
+
+. [.underline]##Panel:##
++
+Microbiology (83)
+
+== H. Intended Use:
+
+. [.underline]##Intended use(s):##
++
+The Diagnostic Hybrids,
+Inc. device,
+D^3^ FastPoint L-DFA Parainfluenza Virus/Adenovirus
+Identification Kit is intended for the qualitative
+identification of adenovirus and to screen for the presence of
+parainfluenza virus types 1,
+2, and 3 in nasal and nasopharyngeal swabs and aspirates/washes
+specimens from patients with signs and symptoms of respiratory
+infection by direct detection of immunofluorescence using
+monoclonal antibodies (MAbs).
++
+It is recommended that specimens found to be negative for
+parainfluenza virus and adenovirus after examination of the
+direct specimen result be confirmed by cell culture.
+Negative results do not preclude parainfluenza virus and
+adenovirus infection and should not be used as the sole basis for diagnosis,
+treatment or other management decisions.
+
+. [.underline]##Indication(s) for use:##
++
+Same as Intended Use
+
+. [.underline]##Special conditions for use statement(s):##
++
+For prescription use only.
+
+. [.underline]##Special instrument requirements:##
++
+Fluorescence microscope with the appropriate filter combination
+for FITC (excitation peak = 490 nm,
+emission peak = 520 nm) and for R-PE;
+magnification 200-400X.
+
+== I. Device Description:
+
+The D^3^ FastPoint L-DFA Parainfluenza Virus/Adenovirus
+Identification Kit uses a blend (called a “L-DFA Reagent”) of
+viral antigen-specific murine monoclonal antibodies that are
+directly labeled with either R-PE (parainfluenza virus) or
+fluorescein isothiocyanate (FITC) (adenovirus) for the rapid
+identification of parainfluenza virus and adenovirus in nasal
+and nasopharyngeal swabs and aspirates/washes from patients
+with signs and symptoms of respiratory infection.
+
+Kit Components:
+
+. **D**^3^ *FastPoint L-DFA Parainfluenza Virus/Adenovirus Reagent*, 4.0-mL. One dropper bottle containing a mixture of PE-labeled murine monoclonal antibodies directed against parainfluenza virus types 1, 2, or 3 antigens and FITC-labeled murine monoclonal antibodies directed against adenovirus antigens. The buffered, stabilized, aqueous solution contains Evans Blue and propidium iodide as counter-stains and 0.1% sodium azide as preservative.
+. *40X PBS Concentrate*, 25-mL. One bottle of 40X PBS concentrate containing 4% sodium azide (0.1% sodium azide after dilution to 1X using de-mineralized water).
+. *Re-suspension Buffer*, 6.0-mL. One bottle of a buffered glycerol solution and 0.1% sodium azide.
+
+=== 4. D^3^ FastPoint L-DFA Parainfluenza Virus/Adenovirus Antigen Control Slides,
+
+5-slides. Five individually packaged control slides containing 2 wells
+with cell culture derived positive and negative control cells.
+Each positive well contains cells infected with either
+parainfluenza virus type 3 or adenovirus.
+The negative wells contain non-infected cells.
+Each slide is intended to be stained only one time.
+
+[start=5]
+. **D**^3^ *FastPoint L-DFA Specimen Slides and Coverslips,* 50-slides with coverslips. Fifty pack of 3-well specimen slides.
+
+An overview of the procedure is as follows:
+
+The cells to be tested are derived from respiratory specimens
+from patients with signs and symptoms of respiratory infection.
+The cells are permeablized and stained concurrently in a liquid
+suspension format with the L-DFA Reagent.
+After incubating at 35ºC to 37ºC for 5 minutes,
+the stained cell suspensions are rinsed with PBS.
+The rinsed cells are pelleted by centrifugation and then
+re-suspended with the re-suspension buffer and loaded onto a
+specimen slide well.
+The cells are examined using a fluorescence microscope.
+Cells infected with parainfluenza virus types 1,
+2 and 3 will exhibit golden yellow fluorescence due to the PE.
+Cells infected with adenovirus will exhibit apple-green
+fluorescence due to the FITC.
+Non-infected cells will exhibit red fluorescence due to the
+Evans Blue counter-stain.
+Nuclei of intact cells will exhibit orange-red fluorescence due
+to the propidium iodide.
+
+Materials Provided:
+
+. D^3^ FastPoint L-DFA Parainfluenza Virus/Adenovirus Reagent
+. Re-suspension Buffer
+. D^3^ FastPoint L-DFA Parainfluenza Virus/Adenovirus Antigen Control Slides
+. 40X PBS Concentrate
+. D^3^ FastPoint L-DFA Specimen Slides and Coverslips
+
+Materials Required But Not Provided:
+
+. Fluorescence microscope with the correct filter combination for FITC (excitation peak = 490 nm, emission peak = 520nm) and for R-PE; magnification 200 to 400X.
+. Fine-tip, disposable transfer pipettes.
+. Cover slips (22 x 50mm) for Antigen Control Slides.
+. Adjustable pipettes (20 to 200 and 200 to1000-μL).
+. Pipette tips (20 to 200 and 200 to1000-μL)
+. 200-mL wash bottle.
+. 1.7-mL centrifuge vials.
+. 15-mL conical centrifuge tube.
+. Sodium hypochlorite solution (1:10 final dilution of household bleach).
+. Humidified chamber (e.g., covered Petri dish with a damp paper towel placed in the bottom) or humidified incubator.
+. Incubator, 35° to 37°C (CO2 or non-CO2, depending on the cell culture format used).
+. Centrifuge with free-swinging bucket rotor.
+. De-mineralized water for dilution of 40X PBS Concentrate.
+. Stat-Spin Centrifuge (or bench top centrifuge capable of 2-minutes at 2000xg).
+
+== J. Substantial Equivalence Information:
+
+. [.underline]##Predicate device name(s):##
++
+Diagnostic Hybrids,
+Inc. D^3^ _Ultra_ DFA Respiratory Virus Screening & ID Kit
+Diagnostic Hybrids,
+Inc. D^3^ _Duet_ DFA RSV/Respiratory Virus Screening Kit
+
+. [.underline]##Predicate k number(s):##
++
+(k061101),
+(k081928)
+
+. [.underline]##Comparison with predicates:##
++
+The intended use of the D^3^ FastPoint L-DFA Parainfluenza
+Virus/Adenovirus Identification Kit is similar to the predicate
+devices (D^3^ _Ultra_ DFA Respiratory Virus Screening & ID Kit,
+and D^3^ _Duet_ DFA RSV/Respiratory Virus Screening Kit.
+Characteristics of the D^3^ FastPoint L-DFA Parainfluenza
+Virus/Adenovirus Identification Kit are compared to those of
+the predicate devices,
+in the Table below:
++
+[cols="<2,<33,<33,<31,<1",width=76%,options=header]
+|===
+| 3+|Technological Characteristics Comparison of Devices |
+
+2+|D^3^ FastPoint L-DFA Parainfluenza Virus/Adenovirus Identification Kit (Subject) |D^3^ _Ultra_ DFA Respiratory Virus Screening & ID Kit (Predicate) 2+|D^3^ _Duet_ DFA RSV/Respiratory Virus Screening Kit (Predicate)
+
+5+h|Target Viruses
+
+2+|Adenovirus, HPIV-1,2,3 |Flu A, Flu B, RSV, Adenovirus, HPIV-1,2,3 2+|Flu A, Flu B, RSV, Adenovirus, HPIV-1,2,3
+
+5+h|Monoclonal antibodies (MAbs)
+
+2+|3 MAbs to Adenovirus and 6 MAbs to HPIV-1,2,3) |15 MAbs to7 different respiratory viruses 2+|15 MAbs to7 different respiratory viruses
+|===
++
+[cols="<34,<33,<33",width=76%,options=noheader]
+|===
+| |(Flu A, Flu B, RSV, Adenovirus, HPIV-1,2,3) |(Flu A, Flu B, RSV, Adenovirus, HPIV-1,2,3)
+
+3+h|Labeling method
+
+|Direct labeling using R-Phycoerythrin (R-PE) to label the MAbs to HPIV-1,2,3 using fluorescein isothiocyanate (FITC) to label Adenovirus MAbs with fluorescein |Direct labeling using fluorescein isothiocyanate (FITC) to label Flu A, Flu B, RSV, Adenovirus, HPIV 1,2,3 MAbs with fluorescein |Direct labeling using R-Phycoerythrin (R-PE) to label the MAbs to RSV using fluorescein isothiocyanate (FITC) to label Flu A, Flu B, Adenovirus, and HPIV-1,2,3 MAbs with fluorescein
+
+3+h|R-Phycoerythrin-labeled MAbs
+
+|HPIV-1,2,3 |None |RSV
+
+3+h|Fluorescein-labeled MAbs
+
+|Adenovirus |Flu A, Flu B, RSV, Adenovirus and HPIV 1,2,3 |Flu A, Flu B, Adenovirus, and HPIV-1,2,3
+
+3+h|Cell Fixative
+
+|Sapogenin |Acetone |Acetone
+
+3+h|Cell Counter-stain
+
+|Propidium Iodide and Evans Blue |Evans Blue |Evans Blue
+|===
+
+== K. Standard/Guidance Document Referenced (if applicable):
+
+* Guidance on Informed Consent for In Vitro Diagnostic Device Studies Leftover Human Specimens that are Not Individually Identifiable (April 2006)
+* Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests; Guidance for Industry and FDA Reviewers (March 2007)
+* Format for Traditional and Abbreviated 510(k)s - Guidance for Industry and FDA Staff
+* Draft Guidance for Industry and FDA Staff: Establishing the Performance Characteristics of In Vitro Diagnostic Devices for the Detection or Detection and Differentiation of Influenza Viruses (Feb 2008)
+
+== L. Test Principle:
+
+The D^3^ FastPoint L-DFA Parainfluenza Virus/Adenovirus
+Identification Kit uses a blend (called a “L-DFA Reagent”) of
+viral antigen-specific murine monoclonal antibodies that are
+directly labeled with either R-PE (parainfluenza virus) or
+fluorescein (adenovirus) for the rapid identification of
+parainfluenza virus and adenovirus in nasal and nasopharyngeal
+swabs and aspirates/washes from patients with signs and
+symptoms of respiratory infection.
+
+The cells to be tested are derived from respiratory specimens
+from patients with signs and symptoms of respiratory infection.
+The cells are permeablized and stained concurrently in a liquid
+suspension format with the L-DFA Reagent.
+After incubating at 35ºC to 37ºC for 5 minutes,
+the stained cell suspensions are rinsed with PBS.
+The rinsed cells are pelleted by centrifugation and then
+re-suspended with the re-suspension buffer and loaded onto a
+specimen slide well.
+The cells are examined using a fluorescence microscope.
+Cells infected with parainfluenza virus types 1,
+2 and 3 will exhibit golden yellow fluorescence due to the PE.
+Cells infected with adenovirus will exhibit apple-green
+fluorescence due to the FITC.
+Non-infected cells will exhibit red fluorescence due to the
+Evans Blue counter-stain.
+Nuclei of intact cells will exhibit orange-red fluorescence due
+to the propidium iodide.
+
+It is recommended that results for specimens found to contain
+no fluorescent cells after examination of the direct specimen
+result be confirmed by cell culture.
+
+== M. Performance Characteristics (if/when applicable):
+
+. [.underline]##Analytical performance:##
+
+[loweralpha]
+.. _Precision/Reproducibility:_
++
+Assay precision,
+intra-assay variability and inter assay variability were
+assessed with a reproducibility panel of proficiency-level
+antigen control slides.
+Each of the reproducibility panel consisted of 5 randomized panel members.
++
+The HPIV/Adenovirus panel consisted of the following:
+
+[loweralpha]
+... Low level Para 1 (C-35 strain) infected cells.
+... Low level Adenovirus (ATCC type 1) infected cells.
+... Low level Para 1 (C-35 strain) infected cells mixed with mid level Adenovirus (ATCC type 1) infected cells.
+... Low Adenovirus (ATCC type 1) infected cells mixed with mid level Para 1 (C-35 strain) infected cells.
+... Mid level non-infected (negative) cells.
++
+The low level is estimated to contain between 4 to 10% infected
+cells in the sample.
+The mid level is estimated to contain between 20 to 25%
+infected cells in the sample.
+Each sample contains 2.5 x10^5^ to 3.5 x10^5^ total cells.
++
+Each panel was tested daily in two separate runs for 5-days by
+four different laboratories (40 total runs).
+The following results were recorded:
+
+[loweralpha]
+... Presence or absence of golden-yellow fluorescence.
+... Percent of cells exhibiting golden-yellow fluorescence.
+... Presence or absence of apple-green fluorescence.
+... Percent of cells exhibiting apple-green fluorescence.
++
+NOTE: “Processing of specimen”, although a source of variability, was done according to each laboratory’s established practices. The product insert for this device instructs the laboratory to process a specimen according to Clinical Microbiology Handbook (H.D. Isenberg, 2004, publ. by ASM; sections 10.7.1-10.7.10). As such, testing reproducibility of “processing of specimen” is beyond the scope of this reproducibility study. This study accessed reproducibility of the test alone, i.e., “chemistry of assay” (DFA staining) and “interpretation of result”. “Interpretation of result” is considered to be the largest source for variability for this test. Interpretation of test is subjective, according to potential variability in an individual technician’s competence, experience, and/or diligence in microscopic evaluations of stained cells.
++
+A total of 280 data points were included in the reproducibility
+study data analysis (1 panel X 7 members/run X 2 runs/day X 5
+days X 4 sites = 280).
++
+For the D^3^ FastPoint L-DFA HPIV/Adenovirus Reagent,
+the combined data from the four Study Sites demonstrated
+reproducible detection of HPIV-1 by the R-PE labeled MAbs and
+reproducible detection of Adenovirus by the FITC-labeled MAbs.
+The presence of HPIV-1 infected cells was reported in 100%
+(120/120) of the wells in which the infected cells were expected.
+The presence of Adenovirus infected cells was reported in 100%
+(120/120) of the wells in which the infected cells were expected.
+The absence of infected cells was reported in 100% (40/40) of
+the wells in which infected cells were not present.
+The total percent agreement for the D^3^ FastPoint L-DFA
+HPIV/Adenovirus Reagent was 100% (280/280):
+
+HPIV/Adenovirus D^3^ FastPoint L-DFA Reagent
+
+[cols="^6,^13,^10,^10,^10,^9,^11,^10,^11,^11",width=100%,options=noheader]
+|===
+.3+<| .2+|Panel Member .2+|Negative .2+|HPIV-1 Low Level .2+|Adenovirus Low Level 2+|Mixed Infection 2+|Mixed Infection .3+|Total % Agreement
+
+|HPIV-1 Mid Level |Adenovirus Low Level |HPIV-1 Low Level |Adenovirus Mid Level
+
+|Concentration |No infected cells |4 to 10% infected cells |4 to 10% infected cells |20 to 30% infected cells |4 to 10% infected cells |4 to 10% infected cells |20 to 30% infected cells
+
+|Site 1 |Agreement with Expected result |10/10 (100%) |10/10 (100%) |10/10 (100%) |10/10 (100%) |10/10 (100%) |10/10 (100%) |10/10 (100%) h|70/70 (100%)
+
+|Site 2 |Agreement with Expected result |10/10 (100%) |10/10 (100%) |10/10 (100%) |10/10 (100%) |10/10 (100%) |10/10 (100%) |10/10 (100%) h|70/70 (100%)
+
+|Site 3 |Agreement with Expected result |10/10 (100%) |10/10 (100%) |10/10 (100%) |10/10 (100%) |10/10 (100%) |10/10 (100%) |10/10 (100%) h|70/70 (100%)
+
+|Site 4 |Agreement with Expected result |10/10 (100%) |10/10 (100%) |10/10 (100%) |10/10 (100%) |10/10 (100%) |10/10 (100%) |10/10 (100%) h|70/70 (100%)
+
+<| |Total Agreement with Expected result |40/40 (100%) |40/40 (100%) |40/40 (100%) |40/40 (100%) |40/40 (100%) |40/40 (100%) |40/40 (100%) h|280/280 (100%)
+
+<| |95% CI |91.2 – 100% |91.2 – 100% |91.2 – 100% |91.2 – 100% |91.2 – 100% |91.2 – 100% |91.2 – 100% h|98.7 – 100%
+|===
+
+[loweralpha]
+[start=2]
+. _Linearity/assay reportable range:_
++
+Not applicable.
+
+. _Traceability, Stability, Expected values (controls, calibrators, or methods):_
+
+== Development and Characterization of Reagents
+
+== Development and Characterization of MAbs
+
+Development and characterization of each MAb includes immunogen preparation,
+immunization,
+hybridoma preparation,
+clone selection,
+MAb purification,
+determination of relative binding affinities,
+Western blot testing and isotype identification.
+All of the monoclonal antibodies (MAbs) included in the D^3^
+FastPoint L-DFA HPIV/Adenovirus Identification Kit have also
+been used in one the following DHI devices:
+
+. D^3^ _Ultra_ DFA Respiratory Virus Screening & ID Kit that was cleared for marketing via section 510(k) k061101 on November 20, 2006.
+. D^3^ _Duet_ DFA RSV/Respiratory Virus Screening Kit that was cleared for marketing via section 510(k) k081928 on December 23, 2008.
+
+*Performance Evaluation of PE-labeled MAbs*
+
+*Reactivity of PE-labeled MAbs with Acetone-Fixed Infected Model Cells*
+
+(Model Cells are A549 cell cultures infected with known
+isolates of parainfluenza virus types 1,
+2 and 3 or adenovirus at a high (0.1) MOI.
+These cultures are incubated for 20 to 22 hours at 35°C to 37°C,
+and then processed by scraping the monolayers and resuspending
+the cells in a viral transport medium.)
+
+An antibody may exhibit high affinity for its target antigen
+until labeled with a reporter moiety such as PE due to blocking
+or modification of the antigen-binding site.
+Each of the six parainfluenza virus (2 for each parainfluenza virus types 1,
+2 and 3) MAbs were labeled with PE.
+The individual PE-labeled MAbs were used to stain acetone-fixed
+parainfluenza virus types 1,
+2, and 3 model cells (respectively) in order to verify that each
+of the MAbs remains reactive with its target after labeling with PE.
+The same model cells were stained concurrently with
+FITC-labeled MAbs for comparison.
+This comparison of the reactivity is summarized in the
+following table:
+
+[cols="<1,<26,<26,<23,<22,<1",width=90%,options=noheader]
+|===
+| 4+h|PE-labeled MAb versus FITC-labeled MAb Reactivity Comparison in Acetone-fixed Cells |
+
+2+h|D^3^ FastPoint L-DFA HPIV/Adenovirus Reagent Kit MAb ++#++ h|Target Virus h|R-PE 2+h|FITC
+
+2+|1D8E10 |parainfluenza 1 |Reactive 2+|Reactive
+
+2+|9F61C9 |parainfluenza 1 |Reactive 2+|Reactive
+
+2+|2E4D7 |parainfluenza 2 |Reactive 2+|Reactive
+
+2+|5E4E11 |parainfluenza 2 |Reactive 2+|Reactive
+
+2+|1F6C8 |parainfluenza 3 |Reactive 2+|Reactive
+
+2+|4G5(1)E2H9 |parainfluenza 3 |Reactive 2+|Reactive
+|===
+
+*Reactivity of PE-labeled MAbs with Permeablized Infected Model Cells*
+
+(Model Cells are A549 cell cultures infected with known
+isolates of parainfluenza virus types 1,
+2 and 3 or adenovirus at a high (0.1) MOI.
+These cultures are incubated for 20 to 22 hours at 35°C to 37°C,
+and then processed by scraping the monolayers and resuspending
+the cells in a viral transport medium.)
+
+Studies were conducted to demonstrate that the PE-labeled MAbs
+would stain infected cells in liquid suspension that have been permeablized.
+The individual PE-labeled MAbs were used to stain parainfluenza virus types 1,
+2, and 3 model cells (respectively) that had been permeablized in
+order to verify that each of the PE-labeled MAbs remains
+reactive with its target.
+The same cells were stained with FITC-labeled MAbs.
+This comparison of the reactivity is summarized in the
+following table:
+
+[cols="<1,<26,<26,<23,<22,<1",width=90%,options=noheader]
+|===
+| 4+h|PE-labeled MAb versus FITC-labeled MAb Reactivity Comparison in Permeablized Cells |
+
+2+h|D^3^ FastPoint L-DFA HPIV/Adenovirus Kit MAb ++#++ h|Target Virus h|R-PE 2+h|FITC
+
+2+|1D8E10 |parainfluenza 1 |Reactive 2+|Reactive
+
+2+|9F61C9 |parainfluenza 1 |Reactive 2+|Reactive
+
+2+|2E4D7 |parainfluenza 2 |Reactive 2+|Reactive
+
+2+|5E4E11 |parainfluenza 2 |Reactive 2+|Reactive
+
+2+|1F6C8 |parainfluenza 3 |Reactive 2+|Reactive
+
+2+|4G5(1)E2H9 |parainfluenza 3 |Reactive 2+|Reactive
+|===
+
+*Concentration of PE-labeled MAbs*
+
+Final blended solutions of the 6 parainfluenza virus MAbs were
+formulated to yield optimal fluorescence intensity and lowest
+background on their respectively infected cells,
+permeablized and stained in suspension.
+
+*Performance Evaluation of FITC-labeled MAbs*
+
+*Reactivity of FITC-labeled MAbs with Acetone-Fixed Infected Model Cells*
+
+(Model Cells are A549 cell cultures infected with known
+isolates of parainfluenza virus types 1,
+2 and 3 or adenovirus at a high (0.1) MOI.
+These cultures are incubated for 20 to 22 hours at 35°C to 37°C,
+and then processed by scraping the monolayers and resuspending
+the cells in a viral transport medium.) The 3 adenovirus
+FITC-labeled MAbs used in the D^3^ FastPoint L-DFA
+Parainfluenza Virus/Adenovirus Identification Kit have all
+previously been FDA cleared for use with acetone-fixed cells.
+No additional testing was performed.
+
+*Reactivity of FITC-labeled MAbs with Permeablized Infected Model Cells*
+
+(Model Cells are A549 cell cultures infected with known
+isolates of parainfluenza virus types 1,
+2 and 3 or adenovirus at a high (0.1) MOI.
+These cultures are incubated for 20 to 22 hours at 35°C to 37°C,
+and then processed by scraping the monolayers and resuspending
+the cells in a viral transport medium.)
+
+Studies were conducted to demonstrate that the FITC-labeled
+MAbs would stain infected cells in solution that have been permeablized.
+The individual FITC-labeled MAbs were used to stain adenovirus
+model cells that had been permeablized in order to verify that
+each of the FITC-labeled MAbs remains reactive with its target.
+All FITC-labeled MAbs reacted with the appropriate permeablized
+model cells as expected,
+and similar to acetone-fixed cells.
+
+*Concentration of FITC-labeled MAbs*
+
+Final blended solutions of the 3 adenovirus MAbs were
+formulated to yield optimal fluorescence intensity and lowest
+background on their respectively infected cells,
+permeablized and stained in suspension.
+
+== Cell Permeablization and Counterstaining
+
+*Selection of Permeablization Reagent*
+
+The D^3^ FastPoint L-DFA Parainfluenza Virus/Adenovirus
+Identification Kit uses Sapogenin to permeablize the cell
+membrane instead of acetone to allow the MAbs to react with
+their respective antigens.
+Permeablization involves treatment of cells with a mild surfactant.
+This treatment will dissolve portions of the cell membranes and
+allow larger dye molecules and antibodies access to the cell's interior.
+This allows the cells to maintain their three dimensional
+structure while being stained with labeled antibodies and counter-stain.
+By doing this,
+cells can remain in liquid suspension.
+Studies were conducted to compare performance using acetone
+with that using another permeablizing reagent,
+Sapogenin.
+
+Sapogenins are the aglycones,
+or non-saccharide portions of the family of natural products
+known as saponins.
+The amphipathic nature of saponins gives them activity as
+surfactants that can be used to enhance penetration of
+macromolecules such as proteins through cell membranes.
+Using influenza A virus,
+influenza B virus and respiratory syncytial virus model cells,
+acetone and Sapogenin were tested at various concentrations.
+Acetone was tested at concentrations from 20% to 100%.
+Sapogenin was used at 0.1% based on what has been published in
+the literature.
+Data generated from the study indicated that at all acetone
+concentrations Sapogenin had greater numbers of infected cells
+in the liquid format.
+Based on these studies,
+Sapogenin was chosen as the Permeablization reagent in the D^3^
+FastPoint L-DFA Parainfluenza Virus/Adenovirus Reagent.
+
+*Determination of Sapogenin Concentration*
+
+Experiments were conducted to optimize the concentration of
+Sapogenin in the D^3^ FastPoint L-DFA Parainfluenza
+Virus/Adenovirus Identification Kit__.__ Non-infected model
+cells were treated with different concentrations of Sapogenin
+and counter-stain for 5-minutes.
+The cells were then counted,
+and the values compared.
+Data generated from the study indicated that there was no
+difference in numbers of cells when Sapogenin concentrations at
+0.1% to 0.025% were used.
+When 0.2% Sapogenin was used,
+reduced numbers of cells were noted,
+which was an indication that Sapogenin at that concentration
+may cause cell disruption.
+The 0.1% level was chosen to be used in the D^3^ FastPoint
+L-DFA Parainfluenza Virus/Adenovirus Reagent to better ensure
+adequate Permeablization of clinical nasal pharyngeal cells.
+
+*Propidium Iodide Counter-stain*
+
+To assist the end user in the use of the D^3^ FastPoint L-DFA
+HPIV/Adenovirus kit,
+improvement to the counter-staining of cells was developed.
+Propidium Iodide was added to the D^3^ FastPoint L-DFA
+HPIV/Adenovirus kit.
+The stained cell’s nuclei fluoresce red.
+This improves the ability to assess specimen quality compared
+to standard acetone fixation,
+Evans Blue stained DSFA specimens.
+Subjective studies were conducted to determine the optimal
+concentration of Propidium Iodide.
+Higher concentrations of Propidium Iodide (16-μg/mL or higher)
+began interfering with the ability to see low level
+fluorescence generated by either the PE- or FITC-stained cells.
+Lower levels of Propidium Iodide (4-μg/mL or lower) made it
+difficult to see the stained nuclei. 8-μg/mL was the optimal
+concentration to allow easy identification of cells with no
+quenching of PE or FITC fluorescence.
+A low level of Evans Blue (25-μg/mL compared to 250-μg/mL in
+each of the predicate respiratory devices) is also included to
+help reduce background of non-specific antibody staining
+sometimes seen in clinical specimens.
+
+== Reagent Interference Studies of MAbs
+
+Studies were conducted to demonstrate that the final blend of
+PE- and FITC-labeled MAbs in each D^3^ FastPoint L-DFA
+HPIV/Adenovirus Reagent did not affect the ability to detect
+low level positive infected cells that are stained by one fluor
+when they are in the same sample,
+with a high level of positive infected cells which are stained
+by the other fluor in the same well.
+The following cell preparations were permeablized and stained
+with the appropriate reagent.
+
+For the HPIV/Adenovirus Reagent:
+
+[loweralpha]
+. Low level (++~++25 or lower infected cells) parainfluenza virus type model cells were spiked into non-infected cells.
+. Low level parainfluenza viruses model cells were spiked into high level (4 +) adenovirus model cells.
+. Low level (++~++25 or lower infected cells) adenovirus model cells were spiked into non-infected cells.
+. Low level adenovirus model cells were spiked into high level (4+) parainfluenza virus model cells.
+
+The following table summarizes the study data for the three DFA Reagents:
+
+[cols="<1,<58,<19,<20,<1",width=99%,options=noheader]
+|===
+| 3+h|Staining Interference of High Level Infected Model Cells |
+
+2+h|Test Condition h|Infected Cell Counts of Low Level Model Cells 2+h|Average Infected Cell Counts of Low Level Model Cells
+
+2+|Low HPIV-1 model cells in non-infected cells |7, 4, 7 2+|6.0
+
+2+|Low HPIV-1 model cells in High Adenovirus model cells |7, 3, 5 2+|5.0
+
+2+| | 2+|
+
+2+|Low HPIV-2 model cells in non-infected cells |3, 3, 7 2+|4.4
+
+2+|Low HPIV-2 model cells in High Adenovirus model cells |8, 4, 4 2+|5.3
+
+2+| | 2+|
+
+2+|Low HPIV-3 model cells in non-infected cells |3, 7, 5 2+|5.0
+
+2+|Low HPIV-3 model cells in High Adenovirus model cells |3, 5, 6 2+|4.6
+
+2+| | 2+|
+
+2+|Low Adenovirus model cells in non-infected cells |13, 15, 9 2+|12.3
+
+2+|Low Adenovirus model cells in High HPIV-1 model cells |7, 9, 8 2+|8.0
+
+2+|Low Adenovirus model cells in High HPIV-2 model cells |17, 13, 12 2+|14.0
+
+2+|Low Adenovirus model cells in High HPIV-3 model cells |9, 18, 23 2+|16.6
+|===
+
+For each combination of low level infected cells spiked into
+high level of infected cells,
+there was not a significant difference in detection compared to
+the low level positive cells spiked into non-infected cells (control).
+
+== Binding Competition Studies of MAbs
+
+The three D^3^ FastPoint L-DFA HPIV/Adenovirus Reagent contains
+2 parainfluenza virus type 1 MAbs,
+2 parainfluenza virus type 2 MAbs,
+2 parainfluenza virus type 3 MAbs and 3 adenovirus MAbs.
+The purpose of combining either two or three MAbs specific per
+virus is to ensure that all strains will be detected.
+Studies were conducted to determine if the individual MAbs
+compete with one another for the same binding sites since originally,
+the clones were selected for their individual and highest level
+of staining intensity of the respective virus antigens.
+
+Model cells of adenovirus parainfluenza virus types 1,
+2, and 3 were permeablized.
+Cells were stained with each unlabeled clone of the appropriate virus.
+The cells were then stained with the PE- or FITC-labeled MAbs for each pair.
+Labeled MAbs were used individually,
+each at their standard concentrations used in the assay.
+
+Results of the study indicated that there was no evidence of
+self or cross epitope blocking for all the pairs of MAbs.
+
+== Stability Studies
+
+*Shelf life for the complete kit*
+
+Kits were tested at time intervals during storage according to
+the study plan.
+Characteristics monitored were performance,
+as well as pH,
+color and clarity.
+Among the acceptance criteria was fluorescence (as opposed to
+no fluorescence) observed in processed,
+infected model cells at a high level of infection (2{plus} to
+4{plus}) for each of the D^3^ FastPoint L-DFA HPIV/Adenovirus
+Reagent at 1:16 dilution.
+This dilution was what was used for the D^3^ _Ultra_ Reagents.
+Stability studies have been conducted in two phases:
+(1) using kits produced during the development phase according
+to draft written procedures,
+and (2) using kits produced according to established procedures
+by manufacturing staff (both phases are on-going).
+To establish the final shelf life of the device,
+real-time testing (under labeled storage conditions of 2°C to
+8°C) is also being conducted.
+As of September 2009,
+stability has been demonstrated to 10 months.
+Additional real-time stability studies are currently being
+conducted to establish a 20°C to 25°C storage shelf-life claim
+for all L-DFA Reagents.
+As of September 2009,
+stability has also been demonstrated to 10 months for the 20°C
+to 25°C storage shelf-life claim.
+
+**Shelf life for the D**^3^ *FastPoint L-DFA Respiratory Virus
+Identification Kit antigen control slides*
+
+The D^3^ FastPoint L-DFA HPIV/Adenovirus Identification Kit
+Antigen Control Slides are prepared by combining infected cells
+(parainfluenza virus and adenovirus in one well).
+Non-infected cells are spotted onto an additional well for a
+negative control for each reagent.
+Stability studies are currently being conducted for the D^3^
+FastPoint L-DFA HPIV/Adenovirus Identification Kit Antigen
+Control Slides;
+however, since they are prepared using the same procedure and same
+infected cell cultures as the control slides in the D^3^ _Ultra_ Kit,
+a shelf life of 18 months is anticipated.
+Stability studies have been conducted in two phases:
+(1) using slides produced during the development phase
+according to draft written procedures,
+and (2) using slides produced according to established
+procedures by manufacturing staff (both phases are on-going).
+To establish shelf life of the device,
+real-time testing (under labeled storage conditions of 2°C to
+8°C) is also being conducted.
+As of September 2009,
+stability has been demonstrated to 10 months.
+Additional real-time stability studies are currently being
+conducted to establish a 20°C to 25°C storage shelf-life claim
+for all L-DFA Reagents.
+As of September 2009,
+stability has also been demonstrated to 10 months for the 20°C
+to 25°C storage shelf-life claim.
+
+[loweralpha]
+[start=4]
+. _Analytical Sensitivity (Detection limit):_
++
+Analytical Limit of Detections of the D^3^ FastPoint L-DFA
+HPIV/Adenovirus Kit were addressed using dilution series of
+infected model cells.
+Model cells for adenovirus (ATCC type 1) and parainfluenza virus types 1,
+2, and 3 (ATCC strains C-35,
+Greer, and C243 respectively) were diluted with non-infected cells to
+produce a suspension equivalent to 1,000 infected cells per milliliter.
+This level theoretically yields approximately 25 infected cells
+per 25-μL of suspension.
+This suspension was then serially diluted to a theoretical
+level of less than 1 cell per milliliter.
+[.underline]##(NOTE:## This level was the target to begin with
+a low positive level.
+Actual starting levels vary,
+however, and are within 1 dilution of the 25 infected cell target
+level). 25-µL aliquots from each dilution level were spotted
+onto 10 replicate microscope slides,
+and then stained according to the instructions for use
+described in this product insert.
+Each cell spot was examined at 200x magnification.
+Results were reported as numbers of positive replicates for
+each set of 10. Analytical detection limits for each of the 4
+analytes were defined as the lowest dilutions at which at least
+9 out of 10 replicates were detected.
+Results are summarized in the table below:
+
+[cols="<1,<25,^19,^33,<21,<1",width=100%,options=noheader]
+|===
+| 4+h|Limit of Detections of the D^3^ FastPoint L-DFA Parainfluenza Virus/Adenovirus Identification Kit |
+
+2+^|Virus Strain |Infected cells/mL |Number of replicates with positive cells 2+^|LOD determination
+
+2.10+^|Adenovirus (ATCC type 1) |1000 |10/10 2.10+^|100 infected cells/mL
+
+^|200 ^|10/10
+
+^|100 ^|9/10
+
+^|50 ^|5/10
+
+^|25 ^|1/10
+
+^|12.5 ^|0/10
+
+^|6 ^|0/10
+
+^|3 ^|0/10
+
+^|1.5 ^|0/10
+
+^|0.8 ^|0/10
+
+2.10+^|HPIV-1 (ATCC strain C-35) |500 |10/10 2.10+^|100 infected cells/mL
+
+^|100 ^|10/10
+
+^|50 ^|6/10
+
+^|25 ^|2/10
+
+^|12.5 ^|1/10
+
+^|6 ^|0/10
+
+^|3 ^|0/10
+
+^|1.5 ^|0/10
+
+^|0.8 ^|0/10
+
+^|0.4 ^|0/10
+
+2.9+^|HPIV-2 (ATCC strain Greer) |500 |10/10 2.9+^|25 infected cells/mL
+
+^|100 ^|10/10
+
+^|50 ^|10/10
+
+^|25 ^|9/10
+
+^|12.5 ^|6/10
+
+^|6 ^|5/10
+
+^|3 ^|3/10
+
+^|1.5 ^|1/10
+
+^|0.8 ^|0/10
+|===
+
+[cols="^26,^19,^33,^22",width=100%,options=noheader]
+|===
+<| |0.4 |0/10 <|
+
+.10+|HPIV-3 (ATCC strain C243) |1000 |10/10 .10+|50 infected cells/mL
+
+|200 |10/10
+
+|100 |10/10
+
+|50 |9/10
+
+|25 |6/10
+
+|12.5 |2/10
+
+|6 |0/10
+
+|3 |0/10
+
+|1.5 |0/10
+
+|0.8 |0/10
+|===
+
+[loweralpha]
+[start=5]
+. _Analytical Reactivity (Inclusivity):_
++
+Analytical reactivity (inclusivity) of the D^3^ FastPoint L-DFA
+HPIV/Adenovirus Reagent was evaluated using 3 HPIV virus and 10
+Adenovirus strains.
+Low concentration infected cell suspensions (approximately 4%
+cells infected,
+25-50 infected cells) were prepared for each viral strain.
+The suspensions were stained with the HPIV/Adenovirus D^3^
+FastPoint L-DFA Reagent.
+The following table summarizes the data:
+
+[cols="<1,<30,^30,<38,<1",width=100%,options=noheader]
+|===
+| 3+h|Analytical Reactivity (inclusivity) of the D^3^ FastPoint L-DFA HPIV/Adenovirus Reagent on various parainfluenza virus and adenovirus strains |
+
+2+^h|HPIV and Adenovirus Strains h|Infected Cell Concentration (as multiples of the respective established LoD concentration 2+^h|D^3^ FastPoint L-DFA HPIV/Adenovirus Kit Results
+
+2+|Parainfluenza 1 C-35 |10x LoD 2+^|9 Golden-yellow fluorescent cells
+
+2+|Parainfluenza 2 Greer |10x LoD 2+^|11 Golden-yellow fluorescent cells
+
+2+|Parainfluenza 3 C-243 |10x LoD 2+^|22 Golden-yellow fluorescent cells
+
+2+| <| 2+|
+
+2+|Adenovirus 1 VR-1 |10x LoD 2+^|26 Apple-green fluorescent cells
+
+2+|Adenovirus 3 VR-3 |10x LoD 2+^|17 Apple-green fluorescent cells
+
+2+|Adenovirus 5 VR-5 |10x LoD 2+^|15 Apple-green fluorescent cells
+
+2+|Adenovirus 6 VR-6 |10x LoD 2+^|22 Apple-green fluorescent cells
+
+2+|Adenovirus 7 VR-7 |10x LoD 2+^|16 Apple-green fluorescent cells
+
+2+|Adenovirus 8 VR-1366 |10x LoD 2+^|29 Apple-green fluorescent cells
+
+2+|Adenovirus 10 VR-1087 |10x LoD 2+^|34 Apple-green fluorescent cells
+
+2+|Adenovirus VR-14 |10x LoD 2+^|37 Apple-green fluorescent cells
+
+2+|Adenovirus Dewitt ATCC Strain |10x LoD 2+^|15 Apple-green fluorescent cells
+
+2+|Adenovirus 31 VR-1109 |10x LoD 2+^|42 Apple-green fluorescent cells
+|===
+
+[loweralpha]
+[start=6]
+. _Analytical Specificity:_
++
+D^3^ FastPoint L-DFA HPIV/Adenovirus Identification Kit was
+tested for cross-reactivity against a variety of microorganisms.
+Stringent conditions for cross-reactivity testing were achieved
+by using both the 1.5 X concentration of MAbs and relatively
+high titers of microorganisms.
+No cross-reactivity was observed for 59 virus strains.
+Twenty-two (22) bacterial strains,
+one yeast,
+and one _Chlamydia sp._ were also evaluated for
+cross-reactivity,
+including _Staphylococcus aureus,_ a protein-A-producing bacterium.
+Except for _Staphylococcus aureus_,
+which was cross reactive with the D^3^ FastPoint L-DFA
+HPIV/Adenovirus Identification Kit,
+all other microorganisms tested negative.
++
+Staining of _S. aureus_ appeared as small points of fluorescence.
+The Protein A produced by the bacterium,
+_Staphylococcus aureus_,
+may bind the Fc portion of some fluorescein-labeled monoclonal antibodies.
+Such binding can be distinguished from viral antigen binding on
+the basis of morphology,
+i.e., _S. aureus_-bound fluorescence appears as small (++~++1-micron diameter),
+bright dots.
+Results from testing direct respiratory specimens with
+bacterial contamination must be interpreted with caution.
+The following language was added to the “Limitations of
+Procedure” section of the product insert to address this issue:
++
+*“Light background staining may occur with specimens
+contaminated with* *_Staphylococcus aureus_* *strains
+containing large amounts of protein A. Protein A will bind to
+the Fc portions of conjugated antibodies.
+Such binding can be distinguished from viral antigen binding on
+the basis of morphology,
+for example,* *_S. aureus_**-bound fluorescence appears as
+small (++~++1 micron diameter),
+bright dots.
+Therefore,
+results from testing direct respiratory specimens with
+bacterial contamination must be interpreted with caution.”*
+
+* Fifty-nine (59) virus strains were tested for cross reactivity.
++
+Depending on the particular virus,
+1.4 x 10^4^ to 1.4 x 10^5^ TCID50 viruses were inoculated into
+multi-well plate cultures and incubated for 24 to 72 hours to
+yield a 1{plus} to 4{plus} cytopathic effect.
+For each virus,
+a confirmation stain was done with the appropriate MAb to
+ensure the desired titer was achieved.
+These cells were then prepared as Model Cells (scraped and
+resuspended in UTM).
+Each cell suspension of infected Model Cells was processed
+according to the D^3^ FastPoint L-DFA HPIV/Adenovirus
+Identification Kit protocol,
+using 2X MAb and was examined at 200X magnification.
+No cross reactivity was observed for the viruses listed below:
+
+[cols="<27,^28,^19,^26",width=93%,options=header]
+|===
+4+|Virus Strains Tested for Cross Reactivity with the D^3^ FastPoint L-DFA HPIV/Adenovirus Identification Kit
+
+^|Organism |Strain or Type |D^3^ FastPoint L-DFA HPIV/Adenovirus Reagent Results |Inoculum (TCID50)
+
+^|Adenovirus |Type 1 |Apple-Green Fluor. |1.4 x 10^4^
+
+| |Type 3 |Apple-Green Fluor. |1.4 x 10^4^
+
+| |Type 5 |Apple-Green Fluor. |1.4 x 10^4^
+
+| |Type 7 |Apple-Green Fluor. |1.4 x 10^4^
+
+| |Type 10 |Apple-Green Fluor. |1.4 x 10^4^
+
+| |Type 16 |Apple-Green Fluor. |1.4 x 10^4^
+
+| |Type 17 |[.underline]##Apple-Green Fluor.## |1.4 x 10^4^
+
+^|Organism |Strain or Type |D^3^ FastPoint L-DFA HPIV/Adenovirus Reagent Results |Inoculum (TCID50)
+
+|Metapneumovirus (hMPV) |Subtype A1 |Negative |1.4 x 10^4^
+
+| |Subtype A2 |Negative |1.4 x 10^4^
+
+| |Subtype B1 |Negative |1.4 x 10^4^
+
+| |Subtype B2 |Negative |1.4 x 10^4^
+
+^|Influenza A |Aichi (H3N2) |Negative |1.4 x 10^4^
+
+| |Mal (H1N1) |Negative |1.4 x 10^4^
+
+| |Hong Kong (H3N2) |Negative |1.4 x 10^4^
+
+| |Denver (H1N1) |Negative |1.4 x 10^4^
+
+| |Port Chalmers (H3N2) |Negative |1.4 x 10^4^
+
+| |Victoria (H3N2) |Negative |1.4 x 10^4^
+
+| |New Jersey (HSWN1) |Negative |1.4 x 10^4^
+
+| |WS (H1N1) |Negative |1.4 x 10^4^
+
+| |PR (H1N1) |Negative |1.4 x 10^4^
+
+| |Wisconsin (H3N2) |Negative |1.4 x 10^4^
+
+| |A/NWS/33 (H1N1) |Negative |1.4 x 10^4^
+
+| |A Mexico/4108/2009 (H1N1) |Negative |1.4 x 10^4^
+
+| |A California/07/2009 (H1N1) |Negative |1.4 x 10^4^
+
+^|Influenza B |Hong Kong |Negative |1.4 x 10^4^
+
+| |Maryland |Negative |1.4 x 10^4^
+
+| |Mass |Negative |1.4 x 10^4^
+
+| |GL |Negative |1.4 x 10^4^
+
+| |Taiwan |Negative |1.4 x 10^4^
+
+| |B/Lee/40 |Negative |1.4 x 10^4^
+
+| |Russia |Negative |1.4 x 10^4^
+
+^|RSV |Long |Negative |1.4 x 10^4^
+
+| |Wash |Negative |1.4 x 10^4^
+
+| |9320 |Negative |1.4 x 10^4^
+
+^|Parainfluenza 1 |C-35 |Golden-Yellow Fluor. |1.4 x 10^4^
+
+^|Parainfluenza 2 |Greer |Golden-Yellow Fluor. |1.4 x 10^4^
+
+^|Parainfluenza 3 |C-243 |Golden-Yellow Fluor. |1.4 x 10^4^
+
+^|Parainfluenza 4 |M-25 |Negative |1.4 x 10^5^
+
+^|Parainfluenza 4b |CH-19503 |Negative |1.4 x 10^5^
+
+^|HSV-1 |1(f) |Negative |1.4 x 10^5^
+
+| |MacIntyre |Negative |1.4 x 10^5^
+
+^|HSV-2 |Clinical Isolate CWOH-0011 |Negative |1.4 x 10^5^
+
+| |Strain G |Negative |1.4 x 10^5^
+
+^|CMV |Towne |Negative |1.4 x 10^5^
+
+| |AD169 |Negative |1.4 x 10^5^
+
+^|Varicella-zoster |AV92-3 |Negative |1.4 x 10^5^
+
+^|Echovirus |4 |Negative |1.4 x 10^5^
+
+| |6 |Negative |1.4 x 10^5^
+
+| |7 |Negative |1.4 x 10^5^
+
+| |22 |Negative |1.4 x 10^5^
+
+^|Coxsackievirus |A9 |Negative |1.4 x 10^5^
+
+^|Organism |Strain or Type |D^3^ FastPoint L-DFA HPIV/Adenovirus Reagent Results |Inoculum (TCID50)
+
+| |B1 |Negative |1.4 x 10^5^
+
+| |B3 |Negative |1.4 x 10^5^
+
+| |B4 |Negative |1.4 x 10^5^
+
+^|Coronavirus |229E |Negative |1.4 x 10^5^
+
+| |OC43 |Negative |1.4 x 10^5^
+
+^|Rhinovirus |209 Picornavirus |Negative |1.4 x 10^5^
+
+^|Enterovirus 70 |VR-836 |Negative |1.4 x 10^5^
+
+^|Enterovirus 71 |VR-1432 |Negative |1.4 x 10^5^
+|===
+
+* Twenty four (24) microorganisms, including 22 bacterial, 1 yeast, and 1 _Chlamydia sp._ were tested for cross-reactivity. Bacteria were cultured, processed as suspensions, then spiked into non-infected Model Cells suspensions at levels (as CFUs, colony-forming units) ranging from 1.6 x 10^9^ to 3.5 x 10^10^ CFUs depending on the bacterium. These suspensions of Model Cells with bacteria were then processed according to the D^3^ FastPoint L-DFA HPIV/Adenovirus Identification Kit protocol, using 2X MAb reagents. Except for _Staphylococcus aureus_, which was cross reactive with the D^3^ FastPoint L-DFA HPIV/Adenovirus Identification Kit, all other microorganisms tested negative. Reactivity with _Staphylococcus aureus_ is more than likely due to binding the protein A produced by _Staphylococcus aureus_. Microorganisms tested are listed in the table below:
+
+[cols="<45,^24,^31",width=76%,options=header]
+|===
+3+|Microorganisms Tested for Cross Reactivity with D^3^ FastPoint L-DFA HPIV/Adenovirus Identification Kit
+
+^|Organism |D^3^ FastPoint L-DFA HPIV/Adenovirus Kit Results |CFU tested
+
+3+|Bacteria
+
+|_Acholeplasma laidlawii_ |Negative |Control Slide
+
+|_Acinetobacter calcoaceticus_ |Negative |3.6 x 10^9^
+
+|_Bordetella bronchiseptica_ |Negative |1.1 x 10^10^
+
+|_Bordetella pertussis_ |Negative |4.3 x 10^9^
+
+|_Chlamydia trachomatis_ (Apache-2) |Negative |LGV-II/Control Slide
+
+|_Corynebacterium diphtheriae_ |Negative |5.7 x 10^7^
+
+|_Escherichia coli_ |Negative |7.5 x 10^8^
+
+|_Gardnerella vaginalis_ |Negative <|Control Slide
+
+|_Haemophilis influenzae type A_ |Negative |4.1 x 10^9^
+
+|_Klebsiella pneumoniae_ |Negative |1.2 x 10^9^
+
+|_Moraxella cartarrhalis_ |Negative |1.2 x 10^10^
+
+|_Mycoplasma hominis_ |Negative |3.5 x 10^10^
+
+|_Mycoplasma orale_ |Negative |6.6 x 10^9^
+
+|_Mycoplasma pneumoniae_ |Negative |7.9 x 10^9^
+
+|_Mycoplasma salivarium_ |Negative |7.7 x 10^8^
+
+|_Proteus mirabilis_ |Negative |3.6 x 10^9^
+
+|_Pseudomonas aeruginosa_ |Negative |1.0 x 10^8^
+
+|_Salmonella enteriditis_ |Negative |8.7 x 10^9^
+
+|_Salmonella typhimurium_ |Negative |7.5 x 10^9^
+
+|_Staphylococcus aureus++*++_ |Positive |6.3 x 10^9^
+
+|_Streptococcus agalactiae_ |Negative |5.5 x 10^8^
+
+|_Streptococcus pneumoniae_ |Negative |6.7 x 10^9^
+
+|_Streptococcus pyogenes_ |Negative |6.9 x 10^9^
+
+3+|Yeast
+
+|_Candida glabrata_ |Negative <|1.6 x 10^6^
+|===
+
+*++*++* Reactivity with _Staphylococcus aureus_ is more than
+likely due to binding the protein A produced by _Staphylococcus aureus_.
+
+[loweralpha]
+[start=7]
+. _Assay cut-off:_
++
+Not applicable.
+
+. _Interfering Substances:_
++
+Not applicable.
+
+[start=2]
+. [.underline]##Comparison studies:##
+
+[loweralpha]
+.. _Method comparison with predicate device:_
++
+Not applicable.
+
+.. _Matrix Description and Comparison:_
++
+Not applicable.
+
+. [.underline]##Clinical studies:##
+
+[loweralpha]
+.. _Prospective Clinical Studies Testing Direct Respiratory Specimens_
++
+Performance of the D^3^ FastPoint L-DFA HPIV/Adenovirus
+Identification Kit testing direct respiratory specimens were
+established during prospective studies at 4 geographically
+diverse U.S. clinical laboratories during the 2009 respiratory
+virus season (January 2009 – March 2009).
+All specimens used in the studies meeting the inclusion and
+exclusion criteria represented excess,
+remnants of respiratory specimens that were prospectively
+collected from symptomatic individuals suspected of respiratory infection,
+and were submitted for routine care or analysis by each site,
+and that otherwise would have been discarded.
+Individual specimens were delinked from all patient identifiers
+and given a study sample code.
+All clinical sites were granted waivers of informed consent by
+their IRBs for this study.
++
+Performance of the D^3^ FastPoint L-DFA HPIV/Adenovirus
+Identification Kit detecting parainfluenza virus and adenovirus
+from direct specimens was assessed and compared to DSFA testing
+using FDA cleared comparator DSFA devices (D^3^ _Ultra_ DFA
+Respiratory Virus Screening & ID Kit or D^3^ _Duet_ DFA
+RSV/Respiratory Virus Screening Kit),
+followed by viral culture confirmation of all negative
+specimens (as determined by the FDA cleared DSFA comparator devices),
+using FDA cleared DFA reagents. “True” parainfluenza virus or
+adenovirus positive was defined as any sample that either
+tested positive by the comparator DSFA device or viral culture.
+“True” parainfluenza virus or adenovirus negative was defined
+as any sample that tested negative by both the comparator DSFA
+test and viral culture.
++
+*Study Site 1* evaluated a total of 323 fresh respiratory
+specimens submitted,
+January 2009 through March 2009,
+to the laboratory for respiratory virus testing.
+Slides were prepared from Phosphate Buffered Saline
+(PBS)-washed cells from the fresh specimens and processed
+according to the prescribed protocol.
+The slides were stained in accordance with the procedure in the
+product insert.
++
+The following table shows the age and gender distribution for
+individuals studied at site 1:
++
+[cols="<1,<31,<1,<1,<29,<1,<1,<31,<1",width=82%,options=noheader]
+|===
+| 7+h|Site 1 – Age and Gender Distribution |
+
+3+^|Sex 3+^|F 3+^|M
+
+3+^|Total 3+^|150 3+^|173
+
+| | | | | | | | |
+
+9+|Age
+
+3+^|0 – 1 month 3+^|13 3+^|7
+
+3+^|++>++ 1 month to 2 years 3+^|100 3+^|131
+
+3+^|++>++ 2 years to 12 years 3+^|35 3+^|35
+
+3+^|++>++ 12 years to 21 years 3+^|2 3+^|0
+
+3+^|22 years to 30 years 3+^|0 3+^|0
+
+3+^|31 years to 40 years 3+^|0 3+^|0
+
+3+^|41 years to 50 years 3+^|0 3+^|0
+
+3+^|51 years to 60 years 3+^|0 3+^|0
+
+3+^|61 years to 70 years 3+^|0 3+^|0
+
+3+^|71 years to 80 years 3+^|0 3+^|0
+
+3+^|81 years and above 3+^|0 3+^|0
+
+3+^|Age Not Reported 3+^|0 3+^|0
+
+3+^|Total 3+^|150 3+^|173
+|===
++
+Of the 323 fresh respiratory specimens tested,
+all were nasal wash/nasopharyngeal aspirate specimens.
+Of the 323 fresh nasal wash/nasopharyngeal aspirate specimens tested,
+2 nasal wash/nasopharyngeal aspirate specimens were excluded
+from the performance analysis due to insufficient sample volume
+for the investigational device testing.
+Seventy-five (75) specimens for adenovirus and 79 specimens for
+HPIV were excluded from the respective performance analysis due
+to insufficient sample volume for the comparator methods,
+resulting in a total of 246 fresh nasal wash/nasopharyngeal
+aspirate specimens for adenovirus and 242 fresh nasal
+wash/nasopharyngeal aspirate specimens for HPIV to be included
+in the respective performance analysis.
+The tables below summarized the study results of the claimed
+specimen type at *study site 1*:
++
+[cols="<2,<37,^24,^17,<18,<2",width=62%,options=noheader]
+|===
+| 4+^h|Adenovirus |
+
+2+^h|Fresh nasal/nasopharyngeal wash/aspirate 4+h|Comparator DSFA (negatives followed by culture with DFA)
+
+2+^h|DHI DSFA h|Positive h|Negative 2+^h|Total
+
+2+^h|Positive |8 |0 2+^|8
+
+2+^h|Negative |0 |238 2+^|238
+
+2+^h|Total |8 |238 2+^|246
+
+2+| <| <| 2+^h|95% CI
+
+2+^h|Sensitivity |8/8 |100.0% 2+|63.1-100%
+
+2+^h|Specificity |238/238 |100.0% 2+|98.5-100%
+|===
++
+[cols="<2,<37,^24,^17,<18,<2",width=62%,options=noheader]
+|===
+| 4+^h|HPIV |
+
+2+^h|Fresh nasal/nasopharyngeal wash/aspirate 4+h|Comparator DSFA (negatives followed by culture with DFA)
+
+2+^h|DHI DSFA h|Positive h|Negative 2+^h|Total
+
+2+^h|Positive |6 |4 2+^|10
+
+2+^h|Negative |0 |232 2+^|232
+
+2+^h|Total |6 |236 2+^|242
+
+2+| <| <| 2+^h|95% CI
+
+2+^h|Sensitivity |6/6 |100.0% 2+|54.1-100%
+
+2+^h|Specificity |232/236 |98.3% 2+|95.7-99.5%
+|===
++
+*Study Site 2* evaluated a total of 105 fresh respiratory
+specimens submitted,
+February 2009 through March 2009,
+to the laboratory for respiratory virus testing.
+Slides were prepared from Phosphate Buffered Saline
+(PBS)-washed cells from the fresh specimens and processed
+according to the prescribed protocol.
+The slides were stained in accordance with the procedure in the
+product insert.
++
+The following table shows the age and gender distribution for
+individuals studied at site 2:
++
+[cols="<1,<31,<1,<1,<29,<1,<1,<31,<1",width=82%,options=noheader]
+|===
+| 7+h|Site 2 – Age and Gender Distribution |
+
+3+^|Sex 3+^|F 3+^|M
+
+3+^|Total 3+^|48 3+^|57
+
+| | | | | | | | |
+
+9+|Age
+
+3+^|0 – 1 month 3+^|2 3+^|4
+
+3+^|++>++ 1 month to 2 years 3+^|15 3+^|17
+
+3+^|++>++ 2 years to 12 years 3+^|6 3+^|5
+
+3+^|++>++ 12 years to 21 years 3+^|4 3+^|6
+
+3+^|22 years to 30 years 3+^|2 3+^|2
+
+3+^|31 years to 40 years 3+^|4 3+^|6
+
+3+^|41 years to 50 years 3+^|1 3+^|4
+
+3+^|51 years to 60 years 3+^|6 3+^|5
+
+3+^|61 years to 70 years 3+^|3 3+^|6
+
+3+^|71 years to 80 years 3+^|3 3+^|2
+|===
++
+[cols="^34,^32,^34",width=82%,options=noheader]
+|===
+|81 years and above |2 |0
+
+|Age Not Reported |0 |0
+
+|Total |48 |57
+|===
++
+Of the 105 fresh respiratory specimens tested,
+86 were nasal wash/nasopharyngeal aspirate specimens.
+Due to insufficient sample numbers to establish performance of
+the D^3^ FastPoint L-DFA HPIV/Adenovirus Identification Kit,
+19 other types of respiratory specimens were removed from
+performance analysis.
+None of the nasal wash/nasopharyngeal aspirate samples for
+Adenovirus and HPIV were excluded from the respective
+performance analysis due to insufficient sample volume for the
+comparator methods,
+resulting in a total of 86 fresh nasal wash/nasopharyngeal
+aspirate specimens for Adenovirus and HPIV to be included in
+the respective performance analysis.
+The tables below summarized the study results of the claimed
+specimen type at *study site 2*:
++
+[cols="<2,<37,^24,^17,<18,<2",width=62%,options=noheader]
+|===
+| 4+^h|Adenovirus |
+
+2+^h|Fresh nasal/nasopharyngeal wash/aspirate 4+h|Comparator DSFA (negatives followed by culture with DFA)
+
+2+^h|DHI DSFA h|Positive h|Negative 2+^h|Total
+
+2+^h|Positive |0 |0 2+^|0
+
+2+^h|Negative |0 |86 2+^|86
+
+2+^h|Total |0 |86 2+^|86
+
+2+| <| <| 2+^h|95% CI
+
+2+^h|Sensitivity |0/0 |NA 2+^|NA
+
+2+^h|Specificity |86/86 |100.00% 2+|95.8-100%
+|===
++
+[cols="<2,<37,^24,^17,<18,<2",width=62%,options=noheader]
+|===
+| 4+^h|HPIV |
+
+2+^h|Fresh nasal/nasopharyngeal wash/aspirate 4+h|Comparator DSFA (negatives followed by culture with DFA)
+
+2+^h|DHI DSFA h|Positive h|Negative 2+^h|Total
+
+2+^h|Positive |1 |0 2+^|1
+
+2+^h|Negative |0 |85 2+^|85
+
+2+^h|Total |1 |85 2+^|86
+
+2+| <| <| 2+^h|95% CI
+
+2+^h|Sensitivity |1/1 |100.0% 2+^|NA
+
+2+^h|Specificity |85/85 |100.0% 2+|95.8-100%
+|===
++
+*Study Site 3* evaluated a total of 443 fresh respiratory
+specimens submitted,
+February 2009 through March 2009,
+to the laboratory for respiratory virus testing.
+Slides were prepared from Phosphate Buffered Saline
+(PBS)-washed cells from the fresh specimens and processed
+according to the prescribed protocol.
+The slides were stained in accordance with the procedure in the
+product insert.
++
+The following table shows the age and gender distribution for
+individuals studied at site 3:
++
+[cols="<1,<31,<1,<1,<22,<1,<1,<19,<19,<1",width=82%,options=noheader]
+|===
+| 8+h|Site 3 – Age and Gender Distribution |
+
+3+^|Sex 3+^|F 2+^|M 2+^|Sex Not Reported
+
+3+^|Total 3+^|231 2+^|209 2+^|3
+
+| | | | | | | 2+| |
+
+10+|Age
+
+3+^|0 – 1 month 3+^|17 2+^|10 2+^|1
+
+3+^|++>++ 1 month to 2 years 3+^|116 2+^|132 2+^|2
+
+3+^|++>++ 2 years to 12 years 3+^|48 2+^|39 2+^|0
+
+3+^|++>++ 12 years to 21 years 3+^|8 2+^|15 2+^|0
+
+3+^|22 years to 30 years 3+^|5 2+^|2 2+^|0
+
+3+^|31 years to 40 years 3+^|9 2+^|4 2+^|0
+
+3+^|41 years to 50 years 3+^|8 2+^|4 2+^|0
+
+3+^|51 years to 60 years 3+^|5 2+^|1 2+^|0
+
+3+^|61 years to 70 years 3+^|6 2+^|1 2+^|0
+
+3+^|71 years to 80 years 3+^|6 2+^|0 2+^|0
+
+3+^|81 years and above 3+^|2 2+^|0 2+^|0
+
+3+^|Age Not Reported 3+^|1 2+^|1 2+^|0
+
+3+^|Total 3+^|231 2+^|209 2+^|3
+|===
++
+Of the 443 fresh respiratory specimens tested,
+301 were nasal wash/nasopharyngeal aspirate specimens,
+and 140 were nasal/nasopharyngeal swab specimens.
+One (1) nasal wash/nasopharyngeal aspirate specimen was
+excluded from the performance analysis due to the fact that the
+sample was tested by the investigational device greater than 48
+hours post sample collection.
+Due to insufficient sample numbers to establish performance of
+the D^3^ FastPoint L-DFA HPIV/Adenovirus Identification Kit,
+2 other types of respiratory specimens were further removed
+from performance analysis.
+None of the remaining nasal wash/nasopharyngeal aspirate
+samples for Adenovirus and HPIV were excluded from the
+respective performance analysis due to insufficient sample
+volume for the comparator methods,
+resulting in a total of 300 fresh nasal wash/nasopharyngeal
+aspirate specimens for Adenovirus and HPIV to be included in
+the respective performance analysis.
+None of the nasal/nasopharyngeal swab specimens for Adenovirus
+and HPIV were excluded from the respective performance analysis
+due to insufficient sample volume for the comparator methods,
+resulting in a total of 140 nasal/nasopharyngeal swab specimens
+for Adenovirus and HPIV to be included in the respective
+performance analysis.
+The tables below summarized the study results of the claimed
+specimen types at *study site 3*:
++
+[cols="<2,<36,^24,^17,<19,<2",width=62%,options=noheader]
+|===
+| 4+^h|Adenovirus |
+
+2+^h|Fresh nasal/nasopharyngeal wash/aspirate 4+h|Predicate DSFA (negatives followed by culture with DFA)
+
+2+^h|DHI DSFA h|Positive h|Negative 2+^h|Total
+
+2+^h|Positive |4 |0 2+^|4
+
+2+^h|Negative |1 |295 2+^|296
+
+2+^h|Total |5 |295 2+^|300
+
+2+| <| <| 2+^h|95% CI
+
+2+^h|Sensitivity |4/5 |80.0% 2+|28.4-99.5%
+
+2+^h|Specificity |295/295 |100.0% 2+|98.8-100%
+
+| 4+^h|HPIV |
+
+2+^h|Fresh nasal/nasopharyngeal wash/aspirate 4+h|Predicate DSFA (negatives followed by culture with DFA)
+
+2+^h|DHI DSFA h|Positive h|Negative 2+^h|Total
+
+2+^h|Positive |16 |0 2+^|16
+
+2+^h|Negative |2 |282 2+^|284
+
+2+^h|Total |18 |282 2+^|300
+
+2+| <| <| 2+^h|95% CI
+
+2+^h|Sensitivity |16/18 |88.9% 2+|65.3-98.6%
+
+2+^h|Specificity |282/282 |100.0% 2+|98.7-100%
+|===
++
+[cols="<2,<43,^17,^17,<20,<2",width=62%,options=noheader]
+|===
+| 4+^h|Adenovirus |
+
+2+^h|Fresh nasal/nasopharyngeal swab 4+h|Predicate DSFA (negatives followed by culture with DFA)
+
+2+^h|DHI DSFA h|Positive h|Negative 2+^h|Total
+
+2+^h|Positive |0 |0 2+^|0
+
+2+^h|Negative |0 |140 2+^|140
+
+2+^h|Total |0 |140 2+^|140
+
+2+| <| <| 2+^h|95% CI
+
+2+^h|Sensitivity |0/0 |NA 2+^|NA
+
+2+^h|Specificity <|140/140 <|100.0% 2+^|97.4-100%
+|===
++
+[cols="<2,<43,^17,^17,<20,<2",width=62%,options=noheader]
+|===
+| 4+^h|HPIV |
+
+2+^h|Fresh nasal/nasopharyngeal swab 4+h|Predicate DSFA (negatives followed by culture with DFA)
+
+2+^h|DHI DSFA <h|Positive h|Negative 2+^h|Total
+
+2+^h|Positive |7 |0 2+^|7
+
+2+^h|Negative |0 |133 2+^|133
+
+2+^h|Total |7 |133 2+^|140
+
+2+| <| <| 2+^h|95% CI
+
+2+^h|Sensitivity |7/7 <|100.0% 2+^|59.0-100%
+
+2+^h|Specificity <|133/133 <|100.0% 2+^|97.3-100%
+|===
++
+*Study Site 4* evaluated a total of 648 fresh respiratory
+specimens submitted,
+February 2009 through March 2009,
+to the laboratory for respiratory virus testing.
+Slides were prepared from Phosphate Buffered Saline
+(PBS)-washed cells from the fresh specimens and processed
+according to the prescribed protocol.
+The slides were stained in accordance with the procedure in the
+product insert.
++
+The following table shows the age and gender distribution for
+individuals studied at site 4:
++
+[cols="<1,<31,<1,<1,<22,<1,<1,<19,<19,<1",width=82%,options=noheader]
+|===
+| 8+h|Site 4 – Age and Gender Distribution |
+
+3+^|Sex 3+^|F 2+^|M 2+^|Sex Not Reported
+
+3+^|Total 3+^|331 2+^|279 2+^|38
+
+| | | | | | | 2+| |
+
+10+|Age
+
+3+^|0 – 1 month 3+^|0 2+^|1 2+^|0
+
+3+^|++>++ 1 month to 2 years 3+^|29 2+^|35 2+^|0
+
+3+^|++>++ 2 years to 12 years 3+^|109 2+^|114 2+^|0
+
+3+^|++>++ 12 years to 21 years 3+^|77 2+^|61 2+^|0
+
+3+^|22 years to 30 years 3+^|31 2+^|15 2+^|0
+
+3+^|31 years to 40 years 3+^|27 2+^|21 2+^|0
+
+3+^|41 years to 50 years 3+^|21 2+^|14 2+^|0
+
+3+^|51 years to 60 years 3+^|21 2+^|8 2+^|0
+
+3+^|61 years to 70 years 3+^|9 2+^|8 2+^|0
+
+3+^|71 years to 80 years 3+^|4 2+^|1 2+^|0
+
+3+^|81 years and above 3+^|2 2+^|1 2+^|0
+
+3+^|Age Not Reported 3+^|1 2+^|0 2+^|38
+
+3+^|Total 3+^|331 2+^|279 2+^|38
+|===
++
+Of the 648 fresh respiratory specimens tested,
+all were nasal/nasopharyngeal swab specimens.
+Three (3) nasal/nasopharyngeal swab specimens were excluded
+from the performance analysis due to insufficient sample volume
+for both the investigational device and the comparator DSFA
+device testing (0.46%).
+One (1) additional nasal/nasopharyngeal swab specimen was
+excluded from the performance analysis due to insufficient
+sample volume for the investigational device testing (0.15%).
+One (1) nasal/nasopharyngeal swab specimen was also excluded
+from the performance analysis due to un-interpretable result
+generated by the investigational device because of high background.
+One hundred and two (102) samples for adenovirus and 101
+samples for HPIV were excluded from the respective performance
+analysis due to insufficient sample volume for the comparator methods,
+resulting in a total of 541 fresh nasal wash/nasopharyngeal
+aspirate specimens for adenovirus and 542 fresh nasal
+wash/nasopharyngeal aspirate specimens for HPIV to be included
+in the respective performance analysis.
+The tables below summarized the study results of the claimed
+specimen type at *study site 4*:
++
+[cols="<2,<36,^24,^18,<18,<2",width=63%,options=noheader]
+|===
+| 4+^h|Adenovirus |
+
+2+^h|Fresh nasal/nasopharyngeal swab 4+h|Predicate DSFA (negatives followed by culture with DFA)
+
+2+^h|DHI DSFA h|Positive <h|Negative 2+^h|Total
+
+2+^h|Positive |1 |0 2+^|1
+
+2+^h|Negative |0 |540 2+^|540
+
+2+^h|Total |1 |540 2+^|541
+
+2+| <| <| 2+^h|95% CI
+
+2+^h|Sensitivity |1/1 |100.0% 2+^|NA
+
+2+^h|Specificity |540/540 |100.0% 2+|99.3-100%
+|===
++
+[cols="^38,^24,^18,^20",width=64%,options=header]
+|===
+4+|HPIV
+
+h|Fresh nasal/nasopharyngeal swab 3+<h|Predicate DSFA (negatives followed by culture with DFA)
+
+h|DHI DSFA h|Positive <h|Negative h|Total
+
+h|Positive |6 |0 |6
+
+h|Negative |1 |535 |536
+
+h|Total |7 |535 |542
+
+<| <| <| h|95% CI
+
+h|Sensitivity |6/7 |85.7% |42.1-99.6%
+
+h|Specificity |535/535 |100.0% <|99.3-100%
+|===
++
+The following tables summarized study results from *all
+clinical sites combined*,
+stratified by the claimed specimen types:
++
+[cols="^38,^24,^18,^20",width=64%,options=header]
+|===
+4+|Adenovirus
+
+h|Fresh nasal/nasopharyngeal wash/aspirate 3+h|Predicate DSFA (negatives followed by culture with DFA)
+
+h|DHI DSFA h|Positive h|Negative h|Total
+
+h|Positive |12 |0 |12
+
+h|Negative |1 |619 |620
+
+h|Total |13 |619 |632
+
+<| <| <| h|95% CI
+
+h|Sensitivity |12/13 |92.3% |64.0-99.8%
+
+h|Specificity |619/619 |100.0% |99.4-100%
+|===
++
+[cols="^41,^24,^15,^20",width=64%,options=header]
+|===
+4+|HPIV
+
+h|Fresh nasal/nasopharyngeal wash/aspirate 3+<h|Predicate DSFA (negatives followed by culture with DFA)
+
+h|DHI DSFA h|Positive h|Negative h|Total
+
+h|Positive |23 |4 |27
+
+h|Negative |2 |599 |601
+
+h|Total |25 |603 |628
+
+<| <| <| h|95% CI
+
+h|Sensitivity |23/25 |92.0% <|74.0-99.0%
+
+h|Specificity |599/603 |99.3% <|98.3-99.8%
+|===
++
+[cols="<2,<37,^17,^17,<24,<2",width=60%,options=noheader]
+|===
+| 4+^h|Adenovirus |
+
+2+^h|Fresh nasal/nasopharyngeal swab 4+h|Predicate DSFA (negatives followed by culture with DFA)
+
+2+^h|DHI DSFA h|Positive h|Negative 2+^h|Total
+
+2+^h|Positive |1 |0 2+^|1
+
+2+^h|Negative |0 |680 2+^|680
+
+2+^h|Total |1 |680 2+^|681
+
+2+| <| <| 2+^h|95% CI
+
+2+^h|Sensitivity |1/1 |100.0% 2+^|NA
+
+2+^h|Specificity |680/680 |100.0% 2+^|99.5-100%
+|===
++
+[cols="<2,<37,^17,^17,<24,<2",width=60%,options=noheader]
+|===
+| 4+^h|HPIV |
+
+2+^h|Fresh nasal/nasopharyngeal swab 4+h|Predicate DSFA (negatives followed by culture with DFA)
+
+2+^h|DHI DSFA h|Positive h|Negative 2+^h|Total
+
+2+^h|Positive |13 |0 2+^|13
+
+2+^h|Negative |1 |668 2+^|669
+
+2+^h|Total |14 |668 2+^|682
+
+2+| <| <| 2+^h|95% CI
+
+2+^h|Sensitivity |13/14 |92.9% 2+^|66.1-99.8%
+
+2+^h|Specificity |668/668 |100.0% 2+^|99.4-100%
+|===
+
+[loweralpha]
+[start=3]
+.. _Retrospective Clinical studies_
++
+Not applicable.
+
+.. _Other clinical supportive data (when a. and b. are not applicable_):
++
+Not applicable.
+
+. [.underline]##Clinical cut-off##[.underline]##*:*##
++
+Not applicable.
+
+. [.underline]##Expected values/Reference range:##
++
+In the D^3^ FastPoint L-DFA HPIV/Adenovirus Identification Kit
+multicenter prospective clinical study testing direct
+respiratory specimens,
+a total of 1519 eligible respiratory specimens were tested
+using the D^3^ FastPoint L-DFA HPIV/Adenovirus Identification
+Kit from four U.S. clinical laboratories across the United
+States during the 2009 respiratory virus season (January 2009 – March 2009).
+Prevalence for Adenovirus and HPIV as determined by the D^3^
+FastPoint L-DFA HPIV/Adenovirus Identification Kit direct
+specimen testing varied from varied from 0% to 2.5% by site and
+averaged 0.9% for Adenovirus;
+and varied from 0.9% to 5.2% by site and averaged 2.6% for HPIV.
+The number and percentage of positive cases determined by the
+D^3^ FastPoint L-DFA HPIV/Adenovirus Identification Kit direct
+specimen testing,
+calculated by age group,
+are presented in the following tables:
++
+*All Sites Combined*
++
+[cols="<37,^19,^22,^22",width=73%,options=header]
+|===
+|Age <|Total Specimens Evaluated <|Adenovirus <|HPIV
+
+| <| <h|++#++ positive (prevalence) <h|++#++ positive (prevalence)
+
+|0 – 1 month |55 |0 |1 (1.8%)
+
+|++>++ 1 month to 2 years |577 |11 (1.9%) |29 (5.0%)
+
+|++>++ 2 years to 12 years |391 |1 (0.3%) |6 (1.5%)
+
+|++>++ 12 years to 21 years |173 |0 |2 (1.2%)
+
+|22 years to 30 years |57 |0 |1 (1.8%)
+
+|31 years to 40 years |71 |0 |0
+
+|41 years to 50 years |52 |0 |0
+
+|51 years to 60 years |46 |0 |0
+
+|61 years to 70 years |33 |0 |0
+
+|71 years to 80 years |16 |0 |0
+
+|81 years and above |7 |0 |1 (14.3%)
+
+|Age Not Reported |41 |1 (2.4%) |0
+
+^|Total |1519 |13 (0.9%) |40 (2.6%)
+
+4+|++*++There were 2- adenovirus {plus} RSV, 2- influenza A {plus} hMPV, 1-RSV {plus} adenovirus and 1-RSV {plus} parainfluenza virus co-infections detected
+|===
+
+== N. Proposed Labeling:
+
+The labeling is sufficient and it satisfies the requirements of
+21 CFR Part 809.10.
+
+== O. Conclusion:
+
+The submitted information in this premarket notification is
+complete and supports a substantial equivalence decision.
