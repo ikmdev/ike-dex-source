@@ -1,0 +1,202 @@
+// gudid-08426950485605
+// Topic: GUDIDRecord_08426950485605
+// Type: reference
+// Status: review
+:topic-id: gudid-08426950485605
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 47346, D-dimer IVD kit agglutination, HemosIL D-Dimer HS 500, Instrumentation Laboratory, Werfen, DAP, K090264, K172903, fibrinogen and fibrin split products, Rx, kit, in commercial distribution
+:topic-summary: Describes the AccessGUDID device record for DI 08426950485605: the HemosIL D-Dimer HS 500 (version or model 00020500100) from INSTRUMENTATION LABORATORY COMPANY, a kit under GMDN term 47346 (D-dimer IVD, kit, agglutination) with FDA product code DAP, premarket submissions K090264 and K172903, in commercial distribution.
+:topic-notes: GUDID record: whole document, as converted from the PDF (3 pages, text layer present) except the one hand change listed below, exempt from size bounds as for the other GUDID records. Source file: verified folder, file dated December 1, 2026. The record lists premarket submissions K090264 and K172903 (both supplement 000). The converter's pictures on page 1 (no text layer) are kept as image placeholders and marked with REVIEW comments. Hand change after conversion: the Public Device Record Key in the converter output contained the ligature character U+FB00 (the PDF text layer holds it) instead of the two letters 'ff'; it is written as 'ff' here, so the key reads 1c777e49-55cb-40bb-8526-576ff6fab533. Re-running the converter does not reproduce it. The record states no copyright for itself; the GMDN trademark notice is quoted in :topic-license:. The record links Terms of Use for the GMDN terms and D-U-N-S numbers; their text is not in the document. Package DIs: none found. The PDF carries no URL; the URL below is the AccessGUDID address constructed from the DI and was not opened.
+:topic-related: dex-k090264, dex-k172903
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 08426950485605: HemosIL D-Dimer HS 500, INSTRUMENTATION LABORATORY COMPANY. Public Version Number 7, Public Version Date December 25, 2023, DI Record Publish Date September 23, 2016. Retrieved December 1, 2026. https://accessgudid.nlm.nih.gov/devices/08426950485605
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the GMDN terms and D-U-N-S numbers; their text is not in the document, and no other use terms are stated.
+
+[[gudid-08426950485605]]
+= GUDIDRecord_08426950485605
+
+indexterm:[primary DI, 08426950485605]
+indexterm:[GMDN term, D-dimer IVD kit agglutination]
+indexterm:[labeler, Instrumentation Laboratory Company]
+indexterm:[HemosIL D-Dimer HS 500]
+indexterm:[FDA product code DAP]
+indexterm:[premarket submission number, K090264]
+indexterm:[premarket submission number, K172903]
+
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/08426950485605/08426950485605-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: HemosIL D-Dimer HS 500 *Notice:* Any discrepancies with this record compared to the label? (08426950485605) If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/08426950485605/08426950485605-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## HemosIL D-Dimer HS 500 [.underline]##Primary DI Number:## 08426950485605 [.underline]##Version or Model:## 00020500100 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: 00020500100 [.underline]##Device Count:## 1 Company Name: INSTRUMENTATION LABORATORY COMPANY [.underline]##Labeler D-U-N-S® Number++*++:## 557223252 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: HemosIL D-Dimer HS 500
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|47346 |D-dimer IVD, kit, agglutination |A collection of reagents and other associated materials intended to be used for the qualitative and/or quantitative detection of D-dimer protein in a clinical specimen, using an agglutination method. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<15,<85",width=86%,options=header]
+|===
+|Product Code |Product Code Name
+
+|DAP |FIBRINOGEN AND FIBRIN SPLIT PRODUCTS, ANTIGEN, ANTISERUM, CONTROL
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K090264 |000
+
+|K172903 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=100%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 8 Degrees Celsius
+
+|Special Storage Condition, Specify: Unopened reagents and calibrator are stable until the expiration date shown on the vial when stored at 2-8°C.
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+1c777e49-55cb-40bb-8526-576ﬀ6fab533
+
+[.underline]##Public Version Date:## December 25,
+2023
+
+[.underline]##Public Version Number:## 7
+
+[.underline]##DI Record Publish Date:## September 23,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: 1-800-678-0710
+
+Email: techsupport.na@werfen.com
