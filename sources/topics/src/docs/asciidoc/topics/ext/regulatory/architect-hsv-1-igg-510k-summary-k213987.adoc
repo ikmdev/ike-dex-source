@@ -1,0 +1,832 @@
+// ext-fda-k213987-510k-summary
+// Topic: ARCHITECT HSV-1 IgG 510(k) Summary K213987
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k213987-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K213987, ARCHITECT HSV-1 IgG, herpes simplex virus type 1, HSV-1 IgG antibodies, Biokit S.A., ARCHITECT i2000SR, product code MXJ, predicate K000238, clearance letter, Indications for Use
+:topic-summary: Reproduces the FDA clearance letter dated September 20, 2023, the Indications for Use form and Biokit, S.A.'s 510(k) Summary (prepared 2023-Sep-20) for ARCHITECT HSV-1 IgG, Calibrator and Controls, compared with predicate K000238 (HSV-1 & HSV-2 Differentiation Immunoblot IgG), with precision, interference, cross-reactivity and clinical agreement data.
+:topic-related: gudid-00380740213879, dex-k213987
+:topic-notes: Whole-document topic, size bounds exempt as for the other 510(k) summaries: the 16-page PDF (FDA's clearance letter dated September 20, 2023, 2 pages; Form FDA 3881 Indications for Use, 1 page; Biokit's 510(k) Summary on Werfen letterhead, prepared 2023-Sep-20, 13 pages) is reproduced as converted, apart from the hand changes below. Whole-document handling is a project decision; the standard default for external sources is decomposition. Not a DeX record: it is the clearance letter, Form 3881 and the 510(k) Summary, not the DECISION SUMMARY template; the decision summary for the same 510(k) is the separate topic dex-k213987. The GUDID record gudid-00380740213879 prints K213987 as its premarket submission but names the device 'HSV-1 IgG Calibrator' under the brand name 'Alinity', while this document covers 'ARCHITECT HSV-1 IgG', its Calibrator and Controls on the ARCHITECT i System and never mentions Alinity; validation flagged the mismatch for human review and the user chose to ingest anyway (see that topic's :topic-notes:). The file name supplied was K213987_510k_summary.pdf; its metadata gives no title or author, the producer 'iText 7.1.17 (DHHS / FDA; licensed version)' and a creation date of September 21, 2023; the letter carries 'Doc ID# 04017.06.03'. The source URL is the pdf21 location built from FDA's pattern for K21-numbered clearances; it is not printed in the PDF, and the FDA 510(k) database page for K213987 was not among the collected files, so it could not be confirmed. No copyright notice, trademark ownership or license terms are stated in the document (text layer searched; the Werfen logo is the only branding). Converted with the layout engine (the PDF has no tags). Hand changes by user decision, each compared with the page images, so this topic is not reproducible by re-running the converter: (1) the submitter, contact, date, trade name, regulatory information, predicate, indications and device description boxes (items 1 to 8) and the Comparison Predicate table (pages 4 to 6 of the PDF) were rebuilt, one table per numbered item and one 3-column table (Item, Predicate, New Device) with Similarities and Differences banner rows, with the same words (the converter's version spanned every cell, dropped none but made the checker's Pandoc reader hang); the new device's Intended use text, which the PDF splits across two pages, is one cell. (2) The 20-day and 12-day precision tables came out as an empty header table with the data rows as loose lines; they were rebuilt as tables with two header rows and the same numbers. (3) The Reproducibility table was an 18-column table from which Asciidoctor dropped cells (errors at two lines); it was rebuilt with 13 columns and the same numbers. (4) The plasma tube-type bullet on p4 had the next paragraph run into it ('...lithium heparin separator) On average, the tube types evaluated...'); the paragraph was split from the bullet. (5) The converter's DATA-CHECK summary comments and title line were removed after the user decided each item. Left as converted, by user decision: the Doc ID printed '04017.06.03' (converted '04017.06 .0 3'); the digital-signature stamp, whose text the converter read as 'Ryan C', 'ed by Ryan C.' and '~-04'00'~ ^.^20 13:46:31' (the picture is kept, with its REVIEW comment); the letter's page-2 running header 'K213987 - Àngels Roma Page 2' and the Form's footer 'PSC Publishing Services (301) 443-6740 EF'; the letter's address blocks as run-on paragraphs; the DICE mail link written as mailto:%20DICE@fda.hhs.gov; the tube-type matrix, interference and cross-reactivity tables (the cross-reactivity table in two parts as the page break repeats its header) and the two clinical performance tables, which keep per-cell column spans. Two REVIEW comments (the page-1 letterhead picture and the signature picture) are kept. Fidelity gates on the placed topic (run through a wrapper that launches asciidoctor.bat, because the checker cannot start it on Windows): text content recall 99.8% passes and in-order recall 92.1% fails the 99% gate (page 9 reads 34%); tables fail (20 tagged in the PDF, 19 in the AsciiDoc, 2 differ); columns fail (8 tables with a different number of columns, among them the tube-type, interference, clinical performance and stability tables left as converted); rendering fails (106 words that Pandoc reads as cell-span markup); links fail (the DICE address is a mailto with a leading %20); structure, pictures, captions and callouts pass; data integrity: 468 data tokens, 10 to review, all from the left-as-converted items (the signature date stamp, the Doc ID decimal, the cell-span marker '4.2' and the comparator signs that the converter set apart in bold in the p7 and p8 tube-type headers) and 1 noted (Symbol-font characters on p7 and p8). Asciidoctor renders the topic with no warnings. Eight index terms.
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Biokit, S.A. FDA clearance letter, Indications for Use form (FORM FDA 3881) and 510(k) Summary: K213987, ARCHITECT HSV-1 IgG, ARCHITECT HSV-1 IgG Calibrator, ARCHITECT HSV-1 IgG Controls (predicate K000238, HSV-1 & HSV-2 Differentiation Immunoblot IgG). Applicant: Biokit, S.A. FDA letter dated September 20, 2023; 510(k) Summary prepared 2023-Sep-20; 16 pages. Retrieved December 1, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf21/K213987.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k213987-510k-summary]]
+= ARCHITECT HSV-1 IgG 510(k) Summary K213987
+
+indexterm:[510(k) summary, K213987]
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/architect-hsv-1-igg-510k-summary-k213987/k213987-510k-summary-image-01.jpg["Picture on page 1",width=256]
+
+indexterm:[clearance letter, K213987]
+Date: September 20,
+2023
+
+Biokit, S.A.
+
+Àngels Roma Regulatory Affairs & Design Quality Director Av.
+Can Montcau,
+7 Llica d’Amunt,
+Barcelona 08186 Spain
+
+Re: K213987 Trade/Device Name:
+ARCHITECT HSV-1 IgG,
+ARCHITECT HSV-1 IgG Calibrator,
+ARCHITECT HSV-1 IgG Controls Regulation Number:
+21 CFR 866.3305 Regulation Name:
+Herpes Simplex Virus Serological Assays Regulatory Class:
+Class II Product Code:
+MXJ Dated:
+April 5, 2023 Received:
+April 7, 2023
+
+Dear Àngels Roma:
+
+We have reviewed your Section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (Act) that do not require approval of a
+premarket approval application (PMA).
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+Although this letter refers to your product as a device,
+please be aware that some cleared products may instead be
+combination products.
+The 510(k) Premarket Notification Database located at
+link:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm[{empty}https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm]
+identifies combination product submissions.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+Please note:
+CDRH does not evaluate information related to contract
+liability warranties.
+We remind you,
+however, that device labeling must be truthful and not misleading.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to additional controls.
+Existing major regulations affecting your device can be found
+in the Code of Federal Regulations,
+Title 21, Parts 800 to 898. In addition,
+FDA may publish further announcements concerning your device in
+the Federal Register.
+
+Please be advised that FDA's issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies.
+You must comply with all the Act's
+
+U.S. Food & Drug Administration 10903 New Hampshire Avenue Doc
+ID++#++ 04017.06 .0 3 Silver Spring,
+MD 20993 link:http://www.fda.gov/[{empty}www.fda.gov]
+
+K213987 - Àngels Roma Page 2
+
+requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Part 801 and Part 809);
+medical device reporting (reporting of medical device-related
+adverse events) (21 CFR 803) for devices or postmarketing
+safety reporting (21 CFR 4,
+Subpart B) for combination products (see
+link:https://www.fda.gov/combination-products/guidance-regulatory-information/postmarketing-safety-reporting-combination-products[{empty}https://www.fda.gov/combination-products/guidance-regulatory-information/postmarketing-safety-reporting-combination-products)];
+good manufacturing practice requirements as set forth in the
+quality systems (QS) regulation (21 CFR Part 820) for devices
+or current good manufacturing practices (21 CFR 4,
+Subpart A) for combination products;
+and, if applicable,
+the electronic product radiation control provisions (Sections
+531-542 of the Act);
+21 CFR 1000-1050.
+
+Also, please note the regulation entitled,
+"Misbranding by reference to premarket notification" (21 CFR Part 807.97).
+For questions regarding the reporting of adverse events under
+the MDR regulation (21 CFR Part 803),
+please go to
+link:https://www.fda.gov/medical-devices/medical-device-safety/medical-device-reporting-mdr-how-report-medical-device-problems[{empty}https://www.fda.gov/medical-devices/medical-device-safety/medical-device-reporting-mdr-how-report-medical-device-problems.]
+
+For comprehensive regulatory information about medical devices
+and radiation-emitting products,
+including information about labeling regulations,
+please see Device Advice
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance)]
+and CDRH Learn
+link:https://www.fda.gov/training-and-continuing-education/cdrh-learn[{empty}(https://www.fda.gov/training-and-continuing-education/cdrh-learn)].
+Additionally,
+you may contact the Division of Industry and Consumer Education
+(DICE) to ask a question about a specific regulatory topic.
+See the DICE website
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice)]
+for more information or contact DICE by email
+mailto:%20DICE@fda.hhs.gov[{empty}(DICE@fda.hhs.gov)] or phone
+(1-800-638-2041 or 301-796-7100).
+
+[.text-center]
+Sincerely,
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/architect-hsv-1-igg-510k-summary-k213987/k213987-510k-summary-image-02.png["Picture on page 2. Text in the picture: Digitally sign . Karsner -S Date: 2023.09",width=189]
+
+Ryan C
+
+ed by Ryan C.
+
+Karsner -S
+
+~-04'00'~ ^.^20 13:46:31
+
+Ryan Karsner,
+MD.
+
+Deputy Assistant Director Hepatitis and General Viral
+Infections Branch Division of Microbiology Devices OHT7: Office
+of In Vitro Diagnostics Office of Product Evaluation and
+Quality Center for Devices and Radiological Health
+
+Enclosure
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES Form Approved:
+OMB No. 0910-0120 Food and Drug Administration Expiration Date:
+06/30/2023
+
+*Indications for Use*
+
+_See PRA Statement below._
+
+510(k) Number _(if known)_
+
+K213987
+
+Device Name
+
+ARCHITECT HSV-1 IgG
+
+indexterm:[Indications for Use, ARCHITECT HSV-1 IgG]
+Indications for Use _(Describe)_
+
+The ARCHITECT HSV-1 IgG assay is a chemiluminescent
+microparticle immunoassay (CMIA) used for the qualitative
+detection of specific IgG antibodies to herpes simplex virus
+type 1 (HSV-1) in human serum (collected in serum and serum
+separator tubes) and plasma (collected in dipotassium EDTA,
+lithium heparin,
+and lithium heparin plasma separator tubes) on the ARCHITECT i System.
+
+The ARCHITECT HSV-1 IgG assay is to be used for testing
+sexually active adults or expectant mothers to aid in the
+presumptive diagnosis of HSV-1 infection.
+The test results may not determine the state of active lesions
+or associated disease manifestations,
+particularly for primary infection.
+The predictive value of a reactive or nonreactive result
+depends on the prevalence of HSV-1 infection in the population
+and the pre-test likelihood of HSV-1 infection.
+
+NOTE: The performance of the ARCHITECT HSV-1 IgG assay has not been established for use in the pediatric population, for neonatal screening, or for testing immunocompromised or immunosuppressed patients. The assay has not been FDA cleared or approved for screening blood or plasma donors.
+
+Type of Use _(Select one or both,
+as applicable)_ Prescription Use (Part 21 CFR 801 Subpart D)
+Over-The-Counter Use (21 CFR 801 Subpart C)
+
+[.text-center]
+*CONTINUE ON A SEPARATE PAGE IF NEEDED.* +
+This section applies only to requirements of the Paperwork
+Reduction Act of 1995. +
+*++*++DO NOT SEND YOUR COMPLETED FORM TO THE PRA STAFF EMAIL
+ADDRESS BELOW.++*++*
+
+The burden time for this collection of information is estimated
+to average 79 hours per response,
+including the time to review instructions,
+search existing data sources,
+gather and maintain the data needed and complete and review the
+collection of information.
+Send comments regarding this burden estimate or any other
+aspect of this information collection,
+including suggestions for reducing this burden,
+to:
+
+Department of Health and Human Services Food and Drug
+Administration Office of Chief Information Officer Paperwork
+Reduction Act (PRA) Staff _PRAStaff@fda.hhs.gov_
+
+[.text-center]
+_“An agency may not conduct or sponsor,
+and a person is not required to respond to,
+a collection of information unless it displays a currently
+valid OMB number.”_
+
+indexterm:[Form FDA 3881, Indications for Use]
+*FORM FDA 3881 (6/20)*
+
+PSC Publishing Services (301) 443-6740 EF
+
+[.text-center]
+*510(k) SUMMARY*
+
+This 510(k) Summary of Safety and Effectiveness is being
+submitted in accordance with the requirements of the Safe
+Medical Device Act of 1990 and 21 CFR 807.92.
+
+[cols="<36,<64",width=94%,options=noheader]
+|===
+h|1. Submitter’s Information |indexterm:[applicant, Biokit S.A.]Biokit, S.A. Av. Can Montcau, 7 Lliçà d’Amunt 08186 Barcelona (Spain)
+|===
+
+[cols="<36,<64",width=94%,options=noheader]
+|===
+h|2. Contact Person |Àngels Roma, Regulatory Affairs and Design Quality Director Phone: +34 93 860 90 00 Email: aroma@werfen.com
+|===
+
+[cols="<36,<64",width=94%,options=noheader]
+|===
+h|3. Preparation Date |2023-Sep-20
+|===
+
+[cols="<36,<64",width=94%,options=noheader]
+|===
+h|4. Device Trade Name |ARCHITECT HSV-1 IgG
+|===
+
+[cols="<36,<31,<33",width=94%,options=noheader]
+|===
+.5+h|5. Regulatory Information |Regulation Number |21 CFR 866.3305
+
+|Regulation Description |Herpes simplex virus serological assays.
+
+|Classification |Class II Special Controls
+
+|Product Code |indexterm:[FDA product code, MXJ]MXJ
+
+|Classification Panel |Microbiology
+|===
+
+[cols="<36,<64",width=94%,options=noheader]
+|===
+h|6. Predicate Device |indexterm:[predicate device, K000238]K000238 (HSV-1 & HSV-2 Differentiation Immunoblot IgG)
+|===
+
+[cols="<36,<64",width=94%,options=noheader]
+|===
+h|7. Indications for Use / Intended Use |The ARCHITECT HSV-1 IgG assay is a chemiluminescent microparticle immunoassay (CMIA) used for the qualitative detection of specific IgG antibodies to herpes simplex virus type 1 (HSV-1) in human serum (collected in serum and serum separator tubes) and plasma (collected in dipotassium EDTA, lithium heparin, and lithium heparin plasma separator tubes) on the ARCHITECT i System.
+
+The ARCHITECT HSV-1 IgG assay is to be used for testing sexually active adults or expectant mothers to aid in the presumptive diagnosis of HSV-1 infection. The test results may not determine the state of active lesions or associated disease manifestations, particularly for primary infection. The predictive value of a reactive or nonreactive result depends on the prevalence of HSV-1 infection in the population and the pre-test likelihood of HSV-1 infection.
+
+NOTE: The performance of the ARCHITECT HSV-1 IgG assay has not been established for use in the pediatric population, for neonatal screening, or for testing immunocompromised or immunosuppressed patients. The assay has not been FDA cleared or approved for screening blood or plasma donors.
+|===
+
+[cols="<36,<64",width=94%,options=noheader]
+|===
+h|8. Device Description |This assay is an automated, two-step immunoassay for the qualitative detection of specific IgG antibodies to HSV-1 in human serum and plasma using chemiluminescent microparticle immunoassay (CMIA) technology.
+
+Sample, HSV-1 specific recombinant gG1 antigen coated paramagnetic microparticles, and assay diluent are combined and incubated. The IgG antibodies to HSV-1 (HSV-1 IgG) present in the sample bind to the HSV-1 specific recombinant gG1 antigen coated microparticles. The mixture is washed. Anti-human IgG acridinium-labeled conjugate is added to create a reaction mixture and incubated. Following a wash cycle, Pre-Trigger and Trigger Solutions are added.
+
+The resulting chemiluminescent reaction is measured as a relative light unit (RLU). There is a relationship between the amount of HSV-1 IgG in the sample and the RLU detected by the system optics.
+
+The presence or absence of HSV-1 IgG in the sample is determined by comparing the chemiluminescent RLU in the reaction to the cutoff RLU determined from an active calibration.
+|===
+
+[cols="<20,^40,^40",width=94%,options=noheader]
+|===
+3+^h|COMPARISON PREDICATE
+
+^h|Item ^h|Predicate ^h|New Device
+
+h|Trade Names |HSV-1 & HSV-2 Differentiation Immunoblot IgG |ARCHITECT HSV-1 IgG, ARCHITECT HSV-1 IgG Calibrator, ARCHITECT HSV-1 IgG Controls
+
+h|510K no. |K000238 |K213987
+
+h|Manufacturer |MLR Diagnostics Cypress, CA 90630 -USA |Abbott Ireland Diagnostics Division Finisklin Business Park, Sligo, Ireland
+
+3+^h|_Similarities_
+
+h|Intended use <|MLR Diagnostics' HSV-1 & HSV-2 Differentiation Immunoblot IgG test is intended for qualitatively detecting the presence or absence of human IgG class antibodies to HSV-1 and HSV-2 in human sera. The test is indicated for testing sexually active adults or expectant mothers for aiding in the presumptive diagnosis of HSV-1 and HSV-2 infection. The predictive value of a positive or negative result depends on the population’s prevalence and the pretest likelihood of HSV- 1 and HSV-2 infection. The performance of this assay has not been established for use in a pediatric population, for neonatal screening, for testing of immunocompromised patients, for use by a point of care facility or for use with automated equipment <|The ARCHITECT HSV-1 IgG assay is a chemiluminescent microparticle immunoassay (CMIA) used for the qualitative detection of specific IgG antibodies to herpes simplex virus type 1 (HSV-1) in human serum (collected in serum and serum separator tubes) and plasma (collected in dipotassium EDTA, lithium heparin, and lithium heparin plasma separator tubes) on the ARCHITECT i System. The ARCHITECT HSV-1 IgG assay is to be used for testing sexually active adults or expectant mothers to aid in the presumptive diagnosis of HSV-1 infection. The test results may not determine the state of active lesions or associated disease manifestations, particularly for primary infection. The predictive value of a reactive or nonreactive result depends on the prevalence of HSV-1 infection in the population and the pre-test likelihood of HSV-1 infection. NOTE: The performance of the ARCHITECT HSV-1 IgG assay has not been established for use in the pediatric population, for neonatal screening, or for testing immunocompromised or immunosuppressed patients. The assay has not been FDA cleared or approved for screening blood or plasma donors.
+
+h|Analyte |Human IgG class antibodies to HSV-1 and HSV-2 |IgG antibodies to HSV-1
+
+h|Regulation Section |21 CFR 866.3305 |Same
+
+h|Classification |Class II Special Controls |Same
+
+h|Assay Type |Qualitative |Same
+
+3+^h|_Differences_
+
+h|Product Code |LGC |MXJ
+
+h|Technology |Nitrocellulose immunoblot |Chemiluminescent immunoassay
+
+h|Sample type |Human serum |Human serum (collected in serum and serum separator tubes) and plasma (collected in dipotassium EDTA, lithium heparin, and lithium heparin separator tubes)
+
+h|Result Interpretation |Visually evaluate multiple bands |The cutoff is 1.00 S/CO. ++<++1.00 S/CO = Nonreactive ≥1.00 S/CO = Reactive
+|===
+
+== 9. Performance Summary
+
+[.underline]##Tube Type Matrix Comparison##
+
+A total of 62 sets of unique serum samples paired with samples
+collected in serum separator,
+dipotassium EDTA plasma,
+lithium heparin plasma,
+and lithium heparin plasma separator tubes were evaluated with
+the ARCHITECT HSV-1 IgG assay on the ARCHITECT i2000SR
+instrument to support equivalent performance using each of
+these specimen types.
+
+indexterm:[tube type matrix comparison, ARCHITECT HSV-1 IgG]
+A weighted Deming regression analysis was performed in the
+whole assay range and around the cut-off,
+separately.
+
+The following tube types are acceptable for use with the
+ARCHITECT HSV-1 IgG assay:
+
+* Serum (serum and serum separator)
+* Plasma (dipotassium EDTA, lithium heparin, and lithium heparin separator)
+
+On average,
+the tube types evaluated showed less than a 10% difference for
+reactive HSV-1 IgG samples and less than 0.1 S/CO absolute
+difference for nonreactive HSV-1 IgG samples when compared to
+the control tube type (serum).
+The distribution of the percent differences per tube type for
+reactive samples is listed in the following table.
+
+[.text-center]
+*Tube Types Matrix Comparison Results*
+
+[cols="<30,<1,^19,<1,<1,^22,<1,<1,^22,<1",width=94%,options=noheader]
+|===
+.2+^h|Tube Type | 7+h|Distribution of Absolute % Differences |
+
+| ^|≤ *10%* <| | ^|*++>++10% to* ≤*20%* <| | ^|*++>++20% to* ≤*30%* <|
+
+|Serum Separator 3+^|86.5% (32/37) 3+^|8.1% (3/37) 3+^|5.4% (2/37)
+
+|Dipotassium EDTA 3+^|75.7% (28/37) 3+^|16.2% (6/37) 3+^|8.1% (3/37)
+
+|Lithium heparin 3+^|83.8% (31/37) 3+^|5.4% (2/37) 3+^|10.8% (4/37)
+
+|Lithium heparin separator 3+^|67.6% (25/37) 3+^|21.6% (8/37) 3+^|10.8% (4/37)
+|===
+
+The distribution of the absolute differences (S/CO) per tube
+type for nonreactive samples is listed in the following table.
+
+[cols="<30,<1,^19,<1,<1,<22,<1,<1,<22,<1",width=94%,options=noheader]
+|===
+.2+^h|Tube Type | 7+h|Distrib[.underline]##ution of Absolute Differences## (S/CO) |
+
+| ^|≤ *0.1 S/CO* <| | |*++>++0.1 to* ≤*0.2 S/CO* | | |*++>++0.2 to* ≤*0.3 S/CO* |
+
+|Serum Separator 3+^|72.0% (18/25) 3+^|20.0% (5/25) 3+^|8.0% (2/25)
+
+|Dipotassium EDTA 3+^|80.0% (20/25) 3+^|8.0% (2/25) 3+^|12.0% (3/25)
+
+|Lithium heparin 3+^|72.0% (18/25) 3+^|20.0% (5/25) 3+^|8.0% (2/25)
+
+|Lithium heparin separator 3+^|76.0% (19/25) 3+^|8.0% (2/25) 3+^|16.0% (4/25)
+|===
+
+Study results support the use of the above-mentioned blood
+collection tubes with the ARCHITECT HSV-1 IgG assay for serum and plasma.
+
+[.underline]##Precision##
+
+[.underline]##Within-Laboratory Precision (20-Day)##
+
+A within-laboratory precision study was performed according to
+CLSI EP05-A3. Testing was conducted using 3 lots of the
+ARCHITECT HSV-1 IgG reagents,
+3 lots of the ARCHITECT HSV-1 IgG Calibrator,
+1 lot of the ARCHITECT HSV-1 IgG Controls,
+and 1 ARCHITECT i2000SR instrument.
+Two controls,
+3 human serum panel samples,
+and 3 human plasma panel samples were tested in a minimum of 2
+replicates at 2 separate times per day on 20 days on 3 reagent
+lot/calibrator lot combinations,
+where a unique reagent lot and a unique calibrator lot were paired.
+
+The precision of the ARCHITECT HSV-1 IgG assay was considered
+acceptable if the within-laboratory (total) imprecision (within-run,
+between-run,
+and between-day) was less than or equal to 0.07 S/CO for
+samples less than 1.00 S/CO and less than or equal to 7.5 %CV
+for samples greater than 1.00 S/CO.
+
+The performance of 1 representative lot of the ARCHITECT HSV-1
+IgG reagents is shown in the following table.
+
+[.text-center]
+*Precision Results*
+
+[cols="<26,^8,^14,^13,^13,^13,^13",width=94%,options=noheader]
+|===
+.2+h|Sample .2+^h|n .2+^h|Mean (S/CO) 2+^h|Within-Run (Repeatability) 2+^h|Within-Laboratory^a^
+
+^h|SD ^h|%CV ^h|SD ^h|%CV
+
+|Negative Control |80 |0.32 |0.008 |N/A |0.009 |N/A
+
+|Positive Control |80 |3.11 |0.082 |2.63 |0.082 |2.65
+
+|Serum Panel 1 |80 |1.12 |0.030 |2.69 |0.035 |3.08
+
+|Serum Panel 2 |80 |1.59 |0.043 |2.68 |0.047 |2.97
+
+|Serum Panel 3 |80 |2.54 |0.063 |2.48 |0.065 |2.58
+
+|Plasma Panel 1 |80 |1.14 |0.057 |5.00 |0.059 |5.23
+
+|Plasma Panel 2 |80 |1.58 |0.035 |2.19 |0.040 |2.54
+
+|Plasma Panel 3 |80 |2.92 |0.065 |2.23 |0.078 |2.68
+|===
+
+N/A = Not applicable
+
+^a^Includes within-run,
+between-run,
+and between-day variability.
+
+[.underline]##Within-Laboratory Precision (12-Day)##
+
+An additional within-laboratory precision study was conducted
+using samples with higher analyte levels,
+using 2 lots of the ARCHITECT HSV-1 IgG reagents,
+1 lot of the ARCHITECT HSV-1 IgG Calibrator,
+and 1 instrument.
+Two human serum panels and 2 human plasma panels were tested in
+replicates of 2 at 2 separate times per day on 12 different days.
+
+[cols="<20,^7,^11,^10,^10,^10,^10,^11,^11",width=94%,options=noheader]
+|===
+.2+h|Sample .2+^h|n .2+^h|Mean (S/CO) 2+^h|Within-Run (Repeatability) 2+^h|Between-Lot 2+^h|Within-Laboratory^a^
+
+^h|SD ^h|%CV ^h|SD ^h|%CV ^h|SD ^h|%CV
+
+|Serum Panel 4 |96 |7.99 |0.299 |3.7 |0.040 |0.5 |0.325 |4.1
+
+|Serum Panel 5 |96 |15.27 |0.606 |4.0 |0.169 |1.1 |0.754 |4.9
+
+|Plasma Panel 4 |96 |7.68 |0.333 |4.3 |0.220 |2.9 |0.406 |5.3
+
+|Plasma Panel 5 |96 |19.17 |0.758 |4.0 |0.109 |0.6 |0.913 |4.8
+|===
+
+^a^Includes within-run,
+between-run,
+between-day,
+and between-lot variability.
+
+[.underline]##Reproducibility##
+
+A reproducibility study was performed based on guidance from
+CLSI EP05-A3. Testing was conducted at each of 3 testing sites
+using 1 lot of the ARCHITECT HSV-1 IgG reagents,
+1 lot of the ARCHITECT HSV-1 IgG Calibrator,
+1 lot of the ARCHITECT HSV-1 IgG Controls,
+and 1 instrument.
+Two controls,
+3 human serum panel samples,
+and 3 human plasma panel samples were tested in 3 replicates at
+2 separate times per day on 5 different days.
+
+[.text-center]
+*Reproducibility Results*
+
+[cols="<17,^5,^8,^6,^6,^6,^6,^6,^6,^9,^9,^8,^8",width=94%,options=noheader]
+|===
+.2+h|Sample .2+^h|n .2+^h|Mean (S/CO) 2+^h|Repeatability 2+^h|Between-Run 2+^h|Between-Day 2+^h|Between-Site/Instrument 2+^h|Reproducibility^a^
+
+^h|SD ^h|%CV ^h|SD ^h|%CV ^h|SD ^h|%CV ^h|SD ^h|%CV ^h|SD ^h|%CV
+
+|Negative Control |90 |0.35 |0.01 |N/A |0.00 |N/A |0.00 |N/A |0.01 |N/A |0.02 |N/A
+
+|Positive Control |90 |3.28 |0.09 |2.8 |0.01 |0.2 |0.03 |0.8 |0.07 |2.1 |0.12 |3.7
+
+|Serum Panel 1 |90 |1.10 |0.04 |3.3 |0.01 |1.2 |0.00 |0.0 |0.04 |3.7 |0.06 |5.1
+
+|Serum Panel 2 |90 |1.63 |0.04 |2.6 |0.00 |0.0 |0.00 |0.0 |0.04 |2.4 |0.06 |3.6
+
+|Serum Panel 3 |90 |2.46 |0.07 |2.8 |0.00 |0.0 |0.00 |0.0 |0.07 |2.7 |0.10 |3.9
+
+|Plasma Panel 1 |90 |1.10 |0.03 |3.0 |0.01 |0.9 |0.00 |0.0 |0.03 |3.0 |0.05 |4.3
+
+|Plasma Panel 2 |90 |1.55 |0.06 |3.8 |0.00 |0.0 |0.00 |0.0 |0.00 |0.0 |0.06 |3.8
+
+|Plasma Panel 3 |90 |2.83 |0.08 |2.8 |0.03 |0.9 |0.00 |0.0 |0.11 |3.9 |0.14 |4.9
+|===
+
+^a^Includes repeatability (within-run),
+between-run,
+between-day,
+and between-instrument/site variability.
+
+[.underline]##*Analytical Specificity*##
+
+[.underline]##*Interference*##
+
+[.underline]##Potentially Interfering Endogenous Substances and
+Potentially Interfering Drugs##
+
+The ARCHITECT HSV-1 IgG assay was evaluated for potential
+interference of endogenous and exogenous (drugs) substances
+using HSV-1 IgG negative and low reactive samples.
+Studies were performed based on guidance from CLSI EP07,
+3rd ed. Each substance was tested at 2 levels of the analyte,
+nonreactive and reactive (target ranges:
+0.60 to 0.85 S/CO and 1.20 to 2.00 S/CO,
+respectively) using 12 replicates for each negative and low
+reactive HSV-1 IgG sample.
+
+Less than 10% absolute difference for reactive HSV-1 IgG
+samples and less than 0.10 S/CO absolute difference for
+negative HSV-1 IgG samples were observed at the following
+concentrations of potentially interfering substances.
+
+[.text-center]
+*Potentially Interfering Endogenous Substances*
+
+[cols="<45,<1,^26,<1,<1,^25,<1",width=94%,options=noheader]
+|===
+.2+^h|Potentially Interfering Endogenous Substance | 4+h|Potential Interferent Concentration |
+
+| ^h|Default Units <| | ^h|Alternate Units <|
+
+|Bilirubin (Conjugated) 3+|40 mg/dL 3+|475 μmol/L
+
+|Bilirubin (Unconjugated) 3+|40 mg/dL 3+|684 μmol/L
+
+|Hemoglobin 3+|1000 mg/dL 3+|10 g/L
+
+|Triglycerides 3+|1500 mg/dL 3+|16.94 mmol/L
+
+|Total Protein 3+|15 g/dL 3+|150 g/L
+
+|Serum Albumin 3+|6 g/dL 3+|60 g/L
+
+|Total Cholesterol 3+|400 mg/dL 3+|10.3 mmol/L
+|===
+
+[.text-center]
+*Potentially Interfering Drugs*
+
+[cols="<45,<1,^26,<1,<1,^25,<1",width=94%,options=noheader]
+|===
+.2+^h|Potentially Interfering Drug | 4+h|Potential Interferent Concentration |
+
+| ^h|Default Units <| | ^h|Alternate Units <|
+
+|Acetaminophen 3+|15.6 mg/dL 3+|1030 μmol/L
+
+|Acetylsalicylic acid 3+|3.00 mg/dL 3+|167 μmol/L
+
+|Acyclovir 3+|6.6 mg/dL 3+|293 μmol/L
+
+|Ampicillin 3+|7.5 mg/dL 3+|215 μmol/L
+
+|Ascorbic acid 3+|5.25 mg/dL 3+|298 μmol/L
+
+|Biotin 3+|4250 ng/mL 3+|17.3 μmol/L
+
+|Calcium dobesilate 3+|6.00 mg/dL 3+|144 μmol/L
+
+|Cefoxitin 3+|660 mg/dL 3+|15 500 μmol/L
+
+|Cyclosporine 3+|0.180 mg/dL 3+|1.50 μmol/L
+
+|Doxycycline 3+|1.80 mg/dL 3+|40.5 μmol/L
+
+|Famvir 3+|0.25 mg/L 3+|0.778 μmol/L
+
+|Ibuprofen 3+|21.9 mg/dL 3+|1060 μmol/L
+
+|Levodopa 3+|0.750 mg/dL 3+|38.0 μmol/L
+
+|Methyldopa 3+|2.25 mg/dL 3+|107 μmol/L
+
+|Metronidazole 3+|12.3 mg/dL 3+|719 μmol/L
+
+|N-Acetylcysteine 3+|15.0 mg/dL 3+|920 μmol/L
+
+|Phenylbutazone 3+|32.1 mg/dL 3+|1040 μmol/L
+
+|Rifampicin 3+|4.8 mg/dL 3+|58.3 μmol/L
+
+|Sodium heparin 3+|330 units/dL 3+|N/A
+
+|Theophylline 3+|6.00 mg/dL 3+|333 μmol/L
+
+|Valacyclovir 3+|3 mg/L 3+|8.314 μmol/L
+|===
+
+[.underline]##Potential Cross-Reactivity##
+
+The ARCHITECT HSV-1 IgG assay was evaluated for potential
+cross-reactivity using specimens from individuals containing
+antibodies to other microorganisms or with medical conditions
+unrelated to HSV-1 infection.
+Specimens confirmed negative for HSV-1 IgG by a comparator
+method (immunoblot) were evaluated with the ARCHITECT HSV-1 IgG assay.
+
+The data are summarized in the following table.
+
+[.text-center]
+*Cross Reactivity Study Performance Results*
+
+[cols="^29,^17,^16,^16,^21",width=94%,options=noheader]
+|===
+.2+h|Category .2+h|n 2+h|ARCHITECT HSV-1 IgG .2+h|False Positive Rate (%)
+
+h|Reactive h|Nonreactive
+
+h|Anti-dsDNA Autoantibodies |8 |2 |6 |25
+
+h|Antinuclear Antibody (ANA) |11 |0 |11 |0
+
+h|_Candida albicans_ |12 |0 |12 |0
+
+h|_Chlamydia trachomatis_ |12 |0 |12 |0
+
+h|Cytomegalovirus (CMV) IgG |13 |0 |13 |0
+
+h|Elevated IgG |10 |0 |10 |0
+
+h|Elevated IgM |8 |0 |8 |0
+
+h|Epstein-Barr virus (EBV) IgG |14 |0 |14 |0
+
+h|_Gardnerella vaginalis_ |10 |0 |10 |0
+
+h|HAMA |8 |0 |8 |00
+
+h|Hepatitis A virus (HAV) IgG |11 |0 |11 |0
+
+h|Hepatitis B virus (HBV) IgG |12 |0 |12 |0
+
+h|Hepatitis C virus (HCV) IgG |11 |0 |11 |0
+
+h|HSV-2 IgG |13 |0 |13 |0
+
+h|Human-Herpesvirus-6 IgG |14 |0 |14 |0
+
+h|Human-Herpesvirus-8 IgG |5 |1 |4 |20
+|===
+
+[cols="^29,^17,^16,^16,^21",width=94%,options=noheader]
+|===
+.2+h|Category .2+h|n 2+h|ARCHITECT HSV-1 IgG .2+h|False Positive Rate (%)
+
+h|Reactive h|Nonreactive
+
+h|Human immunodeficiency virus IgG |12 |0 |12 |0
+
+h|Human papillomavirus (HPV) IgG |10 |1 |9 |10
+
+h|Monoclonal hyperimmunoglobulinemia |12 |0 |12 |0
+
+h|_Mycoplasma pneumoniae_ |5 |0 |5 |0
+
+h|_Neisseria gonorrhea_ |8 |0 |8 |0
+
+h|Parvovirus B19 IgG |14 |0 |14 |0
+
+h|Rheumatoid Factor (RF) |10 |1 |9 |10
+
+h|Rubella virus IgG |11 |0 |11 |0
+
+h|Streptococcus |7 |1 |6 |14
+
+h|_Toxoplasma gondii_ |11 |0 |11 |0
+
+h|_Treponema pallidum_ |11 |0 |11 |0
+
+h|Varicella-zoster virus (VZV) IgG |11 |0 |11 |0
+|===
+
+[.underline]##CDC Panel Agreement##
+
+indexterm:[CDC panel agreement]
+The CDC Performance Panel was obtained from the Centers for
+Disease Control and Prevention (CDC) and tested using the
+ARCHITECT HSV-1 IgG assay.
+The panel consisted of 2 aliquots each of 50 serum samples with
+unknown HSV-1 status for a total of 100. The results were
+submitted to the CDC for data evaluation and do not imply
+endorsement of the assay by the CDC.
+
+The ARCHITECT HSV-1 IgG assay demonstrated 100% positive
+percent agreement (PPA) for reactive samples (46/46) and 100%
+negative percent agreement (NPA) for nonreactive samples
+(54/54) when evaluating the CDC panel.
+
+[.underline]##Clinical Agreement Study##
+
+A multi-center clinical study was conducted to evaluate the
+clinical performance of the ARCHITECT HSV-1 IgG assay.
+Sensitivity and specificity were estimated using PPA and NPA as
+determined by comparing the performance of the ARCHITECT HSV-1
+IgG assay to a composite comparator method comprised of a
+commercially available anti-HSV-1 IgG immunoblot method
+(comparator assay) and a Western Blot reference confirmatory
+test (University of Washington,
+Seattle).
+
+A total of 915 specimens,
+which included sexually active individuals and pregnant females,
+were collected prospectively within the US and tested at 3
+independent external laboratories.
+
+The PPA and NPA results are summarized in the following tables.
+
+*Clinical Performance of the ARCHITECT HSV-1 IgG Assay in the
+Sexually Active Population*
+
+[cols="^17,<1,^14,<1,<1,^20,<1,<1,^17,<1,<1,^23,<1",width=100%,options=noheader]
+|===
+4.2+<| | 7+h|Composite Comparator Assay |
+
+<| ^h|Positive <| | ^h|Equivocal <| | ^h|Negative <|
+
+.3+h|ARCHITECT HSV-1 IgG | h|Reactive | 3+^|426 3+^|0 3+^|6
+
+<| ^h|Nonreactive <| 3+^|25 3+^|0 3+^|161
+
+<| ^h|Total <| 3+^|451 3+^|0 3+^|167
+
+4+<| 3+^|*PPA*= 94.46% (426/451); *95% CI*= 91.95% to 96.22% 3+| 3+^|*NPA*= 96.41% (161/167); *95% CI*= 92.38% to 98.34%
+|===
+
+*Clinical Performance of the ARCHITECT HSV-1 IgG Assay in the
+Pregnant Population*
+
+[cols="^17,<1,^14,<1,<1,^20,<1,^19,<1,^23,<1",width=100%,options=noheader]
+|===
+4.2+<| 7+^h|Composite Comparator Assay
+
+<| ^h|Positive <| ^h|Equivocal | h|Negative |
+
+.3+h|ARCHITECT HSV-1 IgG | h|Reactive | 3+^|197 |0 3+^|0
+
+<| ^h|Nonreactive <| 3+^|8 ^|0 3+|92
+
+<| ^h|Total <| 3+^|205 ^|0 3+|92
+
+4+<| 3+^|*PPA*= 96.10% (197/205); *95% CI*= 92.49% to 98.01% <| 3+^|*NPA*= 100.00% (92/92); *95% CI*= 95.99% to 100.00%
+|===
+
+== 10. Stability
+
+The stability studies data support the following storage
+conditions for the ARCHITECT HSV-1 IgG assay:
+
+[cols="<2,<54,<2,<2,<38,<2",width=62%,options=noheader]
+|===
+| h|Stability Study | | h|Claims |
+
+3+|Reagent On-Board 3+|Up to 30 days
+
+3+|Reagent Unopened Shelf Life 3+|12 months at 2-8°C
+
+3+|Reagent In-Use/Opened 3+|12 months at 2-8ºC
+
+3+|Calibrator Unopened Shelf-Life 3+|12 months at 2-8°C
+
+3+|Calibrator In-Use/Opened 3+|12 months at 2-8ºC
+
+3+|Controls Unopened Shelf Life 3+|12 months at 2-8°C
+
+3+|Controls In-Use/Opened 3+|12 months at 2-8ºC
+|===
+
+== 11. Conclusion
+
+The analytical and clinical study results demonstrate that the
+ARCHITECT HSV-1 IgG is substantially equivalent to the
+predicate device,
+HSV-1 & HSV-2 Differentiation Immunoblot IgG (FDA cleared under K000238),
+and that the assay is safe and effective for its labeled intended use.
