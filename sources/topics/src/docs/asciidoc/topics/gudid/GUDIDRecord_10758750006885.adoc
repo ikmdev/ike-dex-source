@@ -1,0 +1,214 @@
+// gudid-10758750006885
+// Topic: GUDIDRecord_10758750006885
+// Type: reference
+// Status: review
+:topic-id: gudid-10758750006885
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, NQD, Ortho-Clinical Diagnostics, VITROS, hsCRP, C-reactive protein, reagent, kit, prescription use, catalog 6801739
+:topic-summary: Describes the AccessGUDID device record for DI 10758750006885: VITROS Chemistry Products hsCRP Reagent, catalog number 6801739, from ORTHO-CLINICAL DIAGNOSTICS, INC., a prescription kit with GMDN term 53707, FDA product code NQD and no premarket submission number listed, with its 36-unit case package DI 20758750006882.
+:topic-notes: GUDID record: whole document, as converted from the PDF except the hand change listed below, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 c4fac108e4420b1c23363cbcbf53786f22ef0334b012d270767d44868f43c962 (file date December 15, 2026; 3 pages; not a scan, the text layer is real text; the PDF is a browser print of the AccessGUDID web page). The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (the AccessGUDID logo and an information icon; no text layer). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record lists no FDA premarket submission ('Premarket Submission Number Not Available/Not Released'; device exempt from premarket submission: No), so K160712 is not printed on this record: the link to K160712 was assigned by the source tracker from a name match with the 510(k) documents (VITROS Chemistry Products hsCRP Reagent) and is less certain than the other items. The 510(k) documents give product code DCK where this record gives NQD (CARDIAC C-REACTIVE PROTEIN, ANTIGEN, ANTISERUM, AND CONTROL). K160712 is a modification clearance that covers the reagent only, not the calibrator kits; the original system clearance is K041799. The PDF carries no URL; the URL is the source tracker's download address and was not opened. The converter joined the package DI '2075875000688' and '2', split across two lines on page 3, into 20758750006882 (checked against the page). By decision one hand change was made after conversion and is not reproducible by re-running the converter: in the GMDN term table (page 2) the converter cut the definition off after 'in an'; the end as printed ('assay that is used for the qualitative and/or quantitative detection of C-reactive protein (CRP) in a clinical specimen [includes high-sensitivity CRP (hsCRP) types].') was added; the PDF text layer and three OCR engines (RapidOCR, Tesseract, EasyOCR) agree on those words, and the automated fidelity check did not flag the loss. Left as converted by decision (experimental converter fixes, checked against the page images): page 1 is still one single-column table that holds the NIH banner (its two bullets run into one paragraph), the title 'DEVICE: VITROS (10758750006885)' merged with the Notice in one paragraph, DEVICE IDENTIFIER and DEVICE CHARACTERISTICS as plain text, the Device Description field placed after the right-column fields, and the GMDN heading and notice; every field keeps its own label and value, none is missing, duplicated or swapped. Also left as converted: the 13 level-1 headings, the ligature characters (ﬁ), and 3 PDF pictures against 2 in the AsciiDoc. The converter's DATA-CHECK comment lines were removed. The automated fidelity check reported 99.6% content recall and 93.7% in-order recall. Six index terms.
+:topic-related: dex-k160712, ext-ortho-vitros-hscrp-510k-summary-k160712
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 10758750006885: VITROS, VITROS Chemistry Products hsCRP Reagent, ORTHO-CLINICAL DIAGNOSTICS, INC. Public Version Number 5, Public Version Date June 21, 2023, DI Record Publish Date August 26, 2016. Accessed December 15, 2026. https://accessgudid.nlm.nih.gov/devices/10758750006885
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-10758750006885]]
+= GUDIDRecord_10758750006885
+
+indexterm:[primary DI, 10758750006885]
+indexterm:[GMDN term, C-reactive protein (CRP) IVD, reagent]
+indexterm:[labeler, Ortho-Clinical Diagnostics]
+indexterm:[VITROS Chemistry Products hsCRP Reagent]
+indexterm:[FDA product code NQD]
+indexterm:[catalog number 6801739]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/10758750006885/10758750006885-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: VITROS (10758750006885) *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/10758750006885/10758750006885-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## VITROS
+
+[.underline]##Version or Model:## 6801739
+
+[.underline]##Commercial Distribution Status:## In Commercial Distribution
+
+Catalog Number: 6801739
+
+Company Name: ORTHO-CLINICAL DIAGNOSTICS, INC.
+
+[.underline]##Primary DI Number:## 10758750006885
+
+[.underline]##Issuing Agency:## GS1
+
+Commercial Distribution End Date:
+
+[.underline]##Device Count:## 1
+
+[.underline]##Labeler D-U-N-S® Number++*++:## 623873044 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use]
+
+Device Description: VITROS Chemistry Products hsCRP Reagent
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|53707 |C-reactive protein (CRP) IVD, reagent |A substance or reactant intended to be used together with other IVDs to perform a speciﬁc function in an assay that is used for the qualitative and/or quantitative detection of C-reactive protein (CRP) in a clinical specimen [includes high-sensitivity CRP (hsCRP) types]. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<16,<84",width=80%,options=header]
+|===
+|Product Code |Product Code Name
+
+|NQD |CARDIAC C-REACTIVE PROTEIN, ANTIGEN, ANTISERUM, AND CONTROL
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+2+|Premarket Submission Number Not Available/Not Released
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 8 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+0fbc6815-43f1-4d9c-81fc-52a0534c8aba
+
+[.underline]##Public Version Date:## June 21,
+2023
+
+[.underline]##Public Version Number:## 5
+
+[.underline]##DI Record Publish Date:## August 26,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<16,<17,<16,<19,<21,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+|20758750006882 |36 |10758750006885 | |In Commercial Distribution |Case
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently deﬁned

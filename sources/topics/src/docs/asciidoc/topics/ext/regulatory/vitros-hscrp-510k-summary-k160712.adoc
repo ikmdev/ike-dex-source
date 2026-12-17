@@ -1,0 +1,474 @@
+// ext-ortho-vitros-hscrp-510k-summary-k160712
+// Topic: VITROS hsCRP Reagent 510(k) Summary K160712
+// Type: reference
+// Status: review
+:topic-id: ext-ortho-vitros-hscrp-510k-summary-k160712
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K160712, clearance letter, hsCRP, C-reactive protein, VITROS, Ortho-Clinical Diagnostics, indications for use, traceability, ERM-DA474, K103557, DCK
+:topic-summary: Reproduces the FDA clearance letter of July 14, 2017, the Indications for Use form (FDA 3881) and the applicant's 510(k) Summary of July 13, 2017 for K160712, the modified VITROS Chemistry Products hsCRP Reagent (Ortho-Clinical Diagnostics; product code DCK; predicate K103557; traceability change to ERM-DA474).
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 8-page PDF (FDA clearance letter dated July 14, 2017, Indications for Use form FDA 3881 (8/14) and the applicant's 510(k) Summary, date prepared July 13, 2017) is reproduced. Whole-document handling is a project decision; the standard default for external sources is decomposition. Not a DeX record: the decision document is the separate topic dex-k160712. Source PDF SHA-256 f6519d84a619cac5e23c85c06c91bdfaf007a66d2a224a34ec30de48f423268a (file date December 15, 2026; not a scan, the text layer is real text, but six spots use a font without a glyph map). Applicant and submitter: Ortho-Clinical Diagnostics, Inc. (contact Marlene Hanna). No copyright notice is stated and no license or use terms are stated; the text carries only the mark ERM® (European Reference Material ERM®-DA474/IFCC and ERM®-DA472/IFCC), whose owner is not named; reuse beyond this repository needs the holder's permission. The PDF carries no URL; the URL is the source tracker's download address and was not opened. The letter is dated July 14, 2017; its 'Dated: June 9, 2017' and 'Received: June 12, 2017' are the submission dates. The summary names product code DCK; the GUDID record of the device gives NQD. K160712 modifies the assay's traceability (ERM-DA470 to ERM-DA474) and covers the reagent only, not the calibrator kits; the original system clearance is K041799. By decision four groups of changes were made by hand after conversion and are not reproducible by re-running the converter. (1) Six spots the converter left as '(cid:N)' glyph codes or garbled text were replaced by the text the page shows, read by three OCR engines (RapidOCR, Tesseract, EasyOCR) voting per word and per character and confirmed by the font's glyph codes (glyph id = ASCII code minus 31): page 1 'DEPARTMENT OF HEALTH & HUMAN SERVICES' (the converter dropped the D); page 1 the letter date, now 'July 14, 2017'; page 2 the quotation marks around 'Misbranding by reference to premarket notification' (written as straight quotation marks; the page prints slanted ones); page 2 the signature name, now 'Kellie B. Kelm -S' (the converter wrote 'Kel m -S' beside the signature picture); page 2 the word 'for' before 'Courtney H. Lias, Ph.D.'; page 3 the 510(k) number on the Indications for Use form, now K160712. (2) Page 3: the marked box on the Indications for Use form, lost by the converter, is written 'Prescription Use [X]' (the Over-The-Counter box is empty). (3) Page 4: the submitter table, which the converter built with 6 columns, spans and empty cells, was rebuilt as the 2 columns the page draws (label, value; 'Submitter Information' as a heading row) with the same words. (4) The second table captioned 'Table 1' (Precision study, page 7) had the same anchor as the first; its anchor is table-1-precision-study. Left as converted by decision: the letterhead address, the addressee block, the Re: block, the signature title lines Director to Center, the Form FDA 3881 header and the PRA staff address are each merged into one paragraph (all words present, line breaks lost); the running header 'Page 2 – k160712 – Marlene Hanna' kept as a paragraph; the page numbers are not in the topic; the superscripts of '2nd' and '3rd' are lost; the two pictures (the page-1 HHS seal and the page-2 signature) are kept. The converter's DATA-CHECK and REVIEW comment lines were removed. The automated fidelity check reported 99.7% content recall and 99.6% in-order recall before the hand changes. Eight index terms.
+:topic-related: gudid-10758750006885, dex-k160712
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Ortho-Clinical Diagnostics, Inc. 510(k) clearance letter, Indications for Use and 510(k) Summary: K160712, VITROS Chemistry Products hsCRP Reagent. FDA letter dated July 14, 2017 (submission dated June 9, 2017, received June 12, 2017); 510(k) Summary date prepared July 13, 2017; Indications for Use form FDA 3881 (8/14); 8 PDF pages. Accessed December 15, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf16/K160712.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-ortho-vitros-hscrp-510k-summary-k160712]]
+= VITROS hsCRP Reagent 510(k) Summary K160712
+
+indexterm:[510(k) number, K160712]
+indexterm:[clearance letter, FDA substantial equivalence]
+indexterm:[VITROS Chemistry Products hsCRP Reagent]
+indexterm:[C-reactive protein, high sensitivity]
+indexterm:[predicate 510(k) number, K103557]
+indexterm:[traceability, ERM-DA474]
+indexterm:[FDA product code DCK]
+indexterm:[Ortho-Clinical Diagnostics]
+
+image::ext/vitros-hscrp-510k-summary-k160712/k160712-510k-summary-image-01.png["Picture on page 1. Text in the picture: D",width=107]
+
+*DEPARTMENT OF HEALTH & HUMAN SERVICES*
+
+Public Health Service
+
+Food and Drug Administration 10903 New Hampshire Avenue
+Document Control Center – WO66-G609 Silver Spring,
+MD 20993-0002
+
+July 14, 2017
+
+ORTHO-CLINICAL DIAGNOSTICS,
+INC.
+
+MARLENE HANNA,
+SENIOR MANAGER,
+REGULATORY AFFAIRS 100 INDIGO CREEK DRIVE ROCHESTER,
+NY 14626
+
+Re: K160712 Trade/Device Name:
+VITROS Chemistry Products hsCRP Reagent Regulation Number:
+21 CFR 866.5270 Regulation Name:
+C-reactive protein immunological test system Regulatory Class:
+II Product Code:
+DCK Dated:
+June 9, 2017 Received:
+June 12, 2017
+
+Dear Marlene Hanna:
+
+We have reviewed your Section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (Act) that do not require approval of a
+premarket approval application (PMA).
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+Please note:
+CDRH does not evaluate information related to contract
+liability warranties.
+We remind you,
+however, that device labeling must be truthful and not misleading.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to additional controls.
+Existing major regulations affecting your device can be found
+in the Code of Federal Regulations,
+Title 21, Parts 800 to 898. In addition,
+FDA may publish further announcements concerning your device in
+the [.underline]##Federal Register.##
+
+Please be advised that FDA’s issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies.
+You must comply with all the Act’s requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Parts 801 and 809);
+medical device reporting (reporting of medical device-related
+adverse events) (21 CFR 803);
+good manufacturing practice requirements as set forth in the
+quality systems (QS) regulation (21 CFR Part 820);
+and if applicable,
+the electronic product radiation control provisions (Sections
+531-542 of the Act);
+21 CFR 1000-1050.
+
+Page 2 – k160712 – Marlene Hanna
+
+If you desire specific advice for your device on our labeling
+regulation (21 CFR Part 801),
+please contact the Division of Industry and Consumer Education
+at its toll-free number (800) 638-2041 or (301) 796-7100 or at
+its Internet address
+http://www.fda.gov/MedicalDevices/ResourcesforYou/Industry/default.htm.
+Also, please note the regulation entitled,
+"Misbranding by reference to premarket notification" (21CFR Part 807.97).
+For questions regarding the reporting of adverse events under
+the MDR regulation (21 CFR Part 803),
+please go to
+[.underline]##http://www.fda.gov/MedicalDevices/Safety/ReportaProblem/default.htm##
+for the CDRH’s Office of Surveillance and Biometrics/Division
+of Postmarket Surveillance.
+
+You may obtain other general information on your
+responsibilities under the Act from the Division of Industry
+and Consumer Education at its toll-free number (800) 638-2041
+or (301) 796-7100 or at its Internet address
+http://www.fda.gov/MedicalDevices/ResourcesforYou/Industry/default.htm.
+
+Sincerely yours,
+
+image::ext/vitros-hscrp-510k-summary-k160712/k160712-510k-summary-image-02.png["Picture on page 2. Text in the picture: lie B. Kel",width=156]
+
+Kellie B. Kelm -S
+
+for Courtney H. Lias,
+Ph.D.
+
+Director Division of Chemistry and Toxicology Devices Office of
+In Vitro Diagnostics and Radiological Health Center for Devices
+and Radiological Health
+
+Enclosure
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES Form Approved:
+OMB No. 0910-0120 Food and Drug Administration Expiration Date:
+January 31,
+2017
+
+== Indications for Use
+
+_See PRA Statement below._
+
+510(k) Number _(if known)_
+
+K160712
+
+Device Name
+
+VITROS Chemistry Products hsCRP Reagent
+
+Indications for Use _(Describe)_
+
+VITROS Chemistry Products hsCRP Reagent:
+
+For in vitro diagnostic use only.
+Rx Only.
+
+VITROS Chemistry Products hsCRP Reagent is used on the VITROS
+5,1 FS Chemistry System,
+the VITROS 4600 Chemistry System and the VITROS 5600 Integrated
+System to quantitatively measure C-reactive protein (CRP) in
+human serum and plasma.
+CRP is used to evaluate conditions thought to be associated
+with inflammation in otherwise healthy individuals.
+
+Type of Use _(Select one or both,
+as applicable)_
+
+Prescription Use [X] (Part 21 CFR 801 Subpart D)
+Over-The-Counter Use (21 CFR 801 Subpart C)
+
+[.text-center]
+*CONTINUE ON A SEPARATE PAGE IF NEEDED.* +
+This section applies only to requirements of the Paperwork
+Reduction Act of 1995. +
+*++*++DO NOT SEND YOUR COMPLETED FORM TO THE PRA STAFF EMAIL
+ADDRESS BELOW.++*++*
+
+The burden time for this collection of information is estimated
+to average 79 hours per response,
+including the time to review instructions,
+search existing data sources,
+gather and maintain the data needed and complete and review the
+collection of information.
+Send comments regarding this burden estimate or any other
+aspect of this information collection,
+including suggestions for reducing this burden,
+to:
+
+Department of Health and Human Services Food and Drug
+Administration Office of Chief Information Officer Paperwork
+Reduction Act (PRA) Staff _PRAStaff@fda.hhs.gov_
+
+[.text-center]
+_“An agency may not conduct or sponsor,
+and a person is not required to respond to,
+a collection of information unless it displays a currently
+valid OMB number.”_
+
+*FORM FDA 3881 (8/14)*
+
+[.text-center]
+Page 1 of 1
+
+PSC Publishing Services (301) 443-6740 EF
+
+*510(k) Summary:
+k160712*
+
+*VITROS Chemistry Products hsCRP Reagent:* A summary of 510(k)
+safety and effectiveness information in accordance with the
+requirements of 21 CFR 807.92.
+
+[cols="<30,<70",width=100%,options=noheader]
+|===
+2+h|Submitter Information
+
+h|Name |Ortho-Clinical Diagnostics, Inc.
+
+h|Address |100 Indigo Creek Drive Rochester, New York 14626
+
+h|Phone number |585-453-4041
+
+h|Fax number |585-453-3368
+
+h|Establishment Registration |1319681
+
+h|Name of contact person |Marlene Hanna
+
+h|Date prepared |July 13, 2017
+
+h|Trade or proprietary name |VITROS Chemistry Products hsCRP Reagent
+
+h|Common or usual name |C-reactive protein immunological test system
+
+h|Classification name |Cardiac c-reactive protein, antigen, antiserum
+
+h|Classification panel |Immunology
+
+h|Regulation |21 CFR 866.5270: C-Reactive Protein immunological test system Classification: Class II
+
+h|Product Code(s) |DCK
+
+h|Legally marketed device(s) to which equivalence is claimed |The Diazyme high sensitivity C-reactive protein (hsCRP) assay (k103557)
+
+h|Device description |The quantitative measurement of C-reactive protein (CRP) is performed using the VITROS Chemistry Products hsCRP Reagent in conjunction with the VITROS Chemistry Products Calibrator Kit 17 and VITROS Chemistry Products FS Calibrator 1 on the VITROS 5,1 FS/4600 Chemistry System and the VITROS 5600 Integrated System. The VITROS Chemistry Products hsCRP Reagent is a dual chambered package containing ready-to-use liquid reagents. Samples, calibrators and controls are mixed with Reagent 1 containing a buffer. Addition of anti-CRP antibodies coupled to latex microparticles (Reagent 2) produces an immunochemical reaction yielding CRP antigen/antibody complexes. The turbidity is measured spectrophotometrically at 660 nm. Once a calibration has been performed for each reagent lot, the CRP concentration in each unknown sample can be determined using the stored calibration curve and the measured absorbance obtained in the assay of the sample.
+|===
+
+[cols="<28,<72",width=100%,options=noheader]
+|===
+h|Intended Use
+|[.underline]##*VITROS hsCRP Reagent:*## For in vitro diagnostic use only. Rx ONLY.
+
+VITROS Chemistry Products hsCRP Reagent is used on the VITROS 5,1 FS Chemistry System, the VITROS 4600 Chemistry System and the VITROS 5600 Integrated System to quantitatively measure C-reactive protein (CRP) in human serum and plasma. CRP is used to evaluate conditions thought to be associated with inflammation in otherwise healthy individuals.
+|===
+
+[.underline]##*Comparison with Predicate Devices:*##
+
+[[table-1]]
+.Table 1: VITROS Chemistry Products hsCRP Reagent
+[cols="<23,<37,<39",width=100%,options=header]
+|===
+|Characteristic |Predicate (Diazyme high sensitivity C-Reactive Protein: k103557) |New Device (VITROS hsCRP Reagent (Modified))
+
+h|Intended Use |For in vitro diagnostic use only. Rx ONLY. The Diazyme high sensitivity C-reactive protein (hsCRP) assay is for the in vitro quantitative determination of C-reactive protein (CRP) in human serum and plasma on automated clinical chemistry analyzers. Measurement of CRP is of use for the detection and evaluation of inflammatory disorders and associated diseases, infection and tissue injury. |For in vitro diagnostic use only. Rx ONLY. VITROS Chemistry Products hsCRP Reagent is used to quantitatively measure C-reactive protein (CRP) in human serum and plasma. CRP is used to evaluate conditions thought to be associated with inflammation in otherwise healthy individuals.
+
+h|Basic Principle |Latex enhanced immunoturbidimetric assay |Two-point rate, 2mmune-turbidimetric assay
+
+h|Sample type |Serum, plasma |Serum, plasma
+
+h|Assay Range Serum, Plasma |0.20 to 20.0 mg/L |0.34 to 15.00 mg/L
+|===
+
+[.underline]##*Performance Summary:*##
+
+Substantial Equivalence was demonstrated by testing several
+performance characteristics including method comparison,
+precision,
+reference interval,
+linearity and detection limit.
+
+*Method Comparison:*
+
+Method Comparison testing followed CLSI Protocol EP09-A3,
+_Measurement Procedure Comparison and Bias Estimation Using
+Patient Samples.
+Approved Guideline - Third Edition._ A total of 119 human serum
+samples were tested.
+The 119 samples were measured with VITROS hsCRP assay on the VITROS 5600,
+4600, and 5,1 Systems and a predicate method,
+Diazyme hsCRP assay on the Hitachi 917 Systems.
+Of the 119 samples tested 113 were within the measuring range
+of both the VITROS hsCRP assay (0.34-15.0 mg/L) and the Diazyme
+hsCRP assay (0.20 – 20.0 mg/L).
+
+The relationship between the VITROS hsCRP method and the
+Predicate method (Diazyme hsCRP) based on data from 113 samples
+on the VITROS 5600 Chemistry System is as follows:
+
+VITROS 5600 Integrated System = 1.02 x Diazyme hsCRP Method + 0.26
+
+The relationship between the VITROS hsCRP method on the VITROS
+4600 System and the VITROS 5600 System based on data from 110
+samples is as follows;
+
+VITROS 4600 Integrated System = 1.02 x VITROS 5600 System + 0.01
+
+The relationship between the VITROS hsCRP method on the VITROS
+5,1 FS System and the VITROS 5600 System based on data from 109
+samples is as follows;
+
+VITROS 5,1 FS System = 1.07 x VITROS 5600 System + 0.11
+
+The data demonstrates acceptable correlation was obtained
+between the VITROS hsCRP assay (traceable to European Reference
+Material ERM®-DA474/IFCC) versus the predicate method
+(traceable to European Reference Material ERM®-DA472/IFCC) and
+between VITROS Systems.
+
+*Precision:*
+
+The method was based upon the Clinical and Laboratory Standards
+Institute (CLSI) Protocol EP05-A3,
+_Evaluation of Precision of Quantitative Measurement Procedures;
+Approved Guideline-Third Edition,
+October 2014_.
+Five replicates of three human serum sample pools were run once
+per day for five days using two hsCRP Reagent lots and two
+Calibrator Kit 17 lots across three VITROS Chemistry Systems.
+
+Testing was conducted using VITROS Chemistry Products hsCRP
+Reagent calibrated with VITROS Chemistry Products Calibrator
+Kit 17 and VITROS Chemistry Products FS Calibrator 1 traceable
+to ERM-DA474. Precision study results for the VITROS hsCRP
+assay are listed in table 1.
+
+[[table-1-precision-study]]
+.Table 1: Precision study
+[cols="^15,^14,^10,^11,^9,^11,^9,^11,^9",width=99%,options=noheader]
+|===
+.2+h|Analyzer .2+h|Reagent Lot .2+h|Mean Conc. 2+h|Within-run 2+h|Between-run 2+h|Total
+
+h|SD <h|%CV h|SD <h|%CV h|SD h|%CV
+
+.6+|5,1 FS PM675 .3+|35-5544 |0.96 |0.067 |6.96 |0.000 |0.00 |0.067 |6.96
+
+|9.65 |0.104 |1.08 |0.080 |0.83 |0.132 |1.37
+
+|13.41 |0.156 |1.16 |0.081 |0.60 |0.176 |1.31
+
+.3+|36-5726 |1.02 |0.060 |5.90 |0.024 |2.36 |0.065 |6.39
+
+|9.89 |0.151 |1.53 |0.124 |1.25 |0.196 |1.98
+
+|13.86 |0.266 |1.92 |0.134 |0.97 |0.298 |2.15
+
+.6+|4600 PM102 .3+|35-5544 |0.97 |0.063 |6.53 |0.000 |0.00 |0.063 |6.53
+
+|9.52 |0.188 |1.97 |0.000 |0.00 |0.188 |1.97
+
+|13.12 |0.269 |2.05 |0.067 |0.51 |0.277 |2.11
+
+.3+|36-5726 |1.01 |0.047 |4.66 |0.021 |2.08 |0.052 |5.16
+
+|9.79 |0.253 |2.58 |0.144 |1.47 |0.291 |2.97
+
+|13.64 |0.400 |2.93 |0.078 |0.57 |0.408 |2.99
+
+.6+|5600 PM109 .3+|35-5544 |0.92 |0.053 |5.77 |0.000 |0.00 |0.053 |5.77
+
+|9.34 |0.081 |0.87 |0.081 |0.87 |0.115 |1.23
+
+|12.78 |0.126 |0.99 |0.110 |0.86 |0.167 |1.31
+
+.3+|36-5726 |1.00 |0.054 |5.40 |0.000 |0.00 |0.054 |5.40
+
+|9.54 |0.113 |1.18 |0.121 |1.27 |0.165 |1.73
+
+|13.26 |0.278 |2.10 |0.148 |1.12 |0.315 |2.38
+|===
+
+*Expected values/Reference range:*
+
+The reference interval was verified according to CLSI EP28-A3 _Defining,
+Establishing,
+and Verifying Reference Intervals in the Clinical Laboratory;
+Approved Guideline – Third Edition_;
+a 50% male and 50% female population was utilized.
+Reference intervals may differ for each population studied and
+therefore each laboratory should confirm the validity of these
+intervals for the population it serves.
+Increases in CRP values are non-specific and should be
+interpreted together with a complete clinical history.
+Follow-up testing of patients with elevated CRP values should be performed.
+
+[cols="^100",width=41%,options=noheader]
+|===
+|Conventional and SI Units (mg/L)
+
+|++<++5.0
+|===
+
+*Linearity:*
+
+Linearity was determined following CLSI EP6-A:
+_Evaluation of the Linearity of Quantitative Measurement Procedures:
+a Statistical Approach:
+Approved Guideline_.
+A high CRP serum pool was intermixed with a low serum pool to
+generate 13 concentration levels each tested in three replicate
+determinations.
+Linear results were compared to 2nd and 3rd order polynomial
+fits against a pre-specified allowable error.
+The linearity range was found to extend across the measuring
+range of 0.34 to 15 mg/L.
+
+*Limits of blank,
+detection,
+and quantitation:*
+
+The Limit of Blank (LoB) for VITROS Chemistry Products hsCRP
+Reagent is 0.21 mg/L.
+The Limit of Detection (LOD) is 0.26 mg/L.
+The Limit of Quantitation (LOQ) is 0.34 mg/L.
+All results were determined according to the guidelines listed
+in CLSI EP17-A2 and the guidance for Industry and FDA Staff
+Review Criteria for Assessment of High Sensitivity C-Reactive
+Protein (hsCRP) issued September 22,
+2005.
+
+[cols="^33,^33,^33",width=69%,options=header]
+|===
+|LoB++*++ |LoD++*++++*++ |LoQ++*++++*++++*++
+
+|0.21 mg/L |0.26 mg/L |0.34 mg/L
+|===
+
+++*++ Limit of Blank:
+The highest result to be reported for a blank sample with a 95%
+level of confidence (α = 0.05).
+
+++*++++*++ Limit of Detection:
+The amount of analyte where 95% of measurement results (β =
+0.05) exceed the Limit of Blank.
+
+++*++++*++++*++ Limit of Quantitation:
+The minimum amount of analyte that can be quantitatively
+determined based on acceptable precision.
+
+[.underline]##*Conclusion:*##
+
+The conclusions drawn from the nonclinical tests (discussed
+above) demonstrate the modified VITROS Chemistry Products hsCRP
+Reagent is as safe,
+effective,
+and perform as well as the predicate device.
+The information submitted in the premarket notification is
+complete and supports a substantial equivalence decision.
