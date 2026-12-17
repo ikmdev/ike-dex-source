@@ -1,0 +1,196 @@
+// gudid-00875197006421
+// Topic: GUDIDRecord_00875197006421
+// Type: reference
+// Status: review
+// Omitted (per IKE-GUDID-INGEST): government banner, print header timestamp, label-discrepancy notice, AccessGUDID logo.
+:topic-id: gudid-00875197006421
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, cobas CMV, cytomegalovirus, PAB, prescription use, premarket submission, Roche Molecular Systems
+:topic-summary: Describes the AccessGUDID device record for DI 00875197006421: cobas® CMV from Roche Molecular Systems, Inc., \
+  version 09040897190, a prescription in-vitro test under GMDN term 30798 for cytomegalovirus nucleic acid detection, \
+  with product code PAB and no FDA premarket submission number recorded.
+:topic-notes: GUDID record, whole document, verbatim after source cleanup, exempt from size bounds per IKE-GUDID-INGEST. \
+  No premarket submission number is recorded; PMA P160041 is cited in the regulatory topics. Part 09040897190 is not in \
+  the PMA documents (open flag: GUDID premarket field and part history to be confirmed). The GMDN term name, definition and \
+  code are licensed from The GMDN Agency; its trademark notice is kept verbatim. Nothing asserted for the record by the \
+  document; the record's terms of use are linked from the PDF but not reproduced. Kept as converted: the ligature in \
+  "Definitions" (page 1) is the Unicode ligature form. The source URL is inferred and is not printed in the PDF.
+:topic-related: ext-fda-p160041-approval-order, ext-fda-p160041-ssed
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI \
+  00875197006421: cobas® CMV, Roche Molecular Systems, Inc. Version 09040897190; public version 1, December 22, 2021. \
+  Retrieved December 17, 2026. https://accessgudid.nlm.nih.gov/devices/00875197006421
+:topic-license: Nothing asserted for the record; GMDN term text used under licence from The GMDN Agency Ltd. Terms of use not in the PDF.
+
+[[gudid-00875197006421]]
+= GUDIDRecord_00875197006421
+
+indexterm:[GUDID record, cobas CMV]
+indexterm:[GMDN term, 30798 cytomegalovirus nucleic acid IVD]
+indexterm:[product code, PAB]
+indexterm:[premarket submission number, not recorded]
+indexterm:[cytomegalovirus, nucleic acid detection]
+
+[.text-center]
+*DEVICE: cobas® CMV (00875197006421)*
+
+[cols="<100",width=100%,options=header]
+|===
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## cobas® CMV [.underline]##Primary DI Number:## 00875197006421 [.underline]##Version or Model:## 09040897190 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: 09040897190 [.underline]##Device Count:## 1 Company Name: Roche Molecular Systems, Inc. [.underline]##Labeler D-U-N-S® Number++*++:## 071674100 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: No description.
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|30798 |Cytomegalovirus (CMV) nucleic acid IVD, kit, nucleic acid technique (NAT) |A collection of reagents and other associated materials intended to be used for the qualitative and/or quantitative detection of nucleic acid from cytomegalovirus (CMV) in a clinical specimen, using a nucleic acid technique (NAT). |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<24,<76",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|PAB |Cytomegalovirus (cmv) dna quantitative assay
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+2+|Premarket Submission Number Not Available/Not Released
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|No storage/handling found
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+e3b5c7ed-1358-4071-864f-56a0e73122e7
+
+[.underline]##Public Version Date:## December 22,
+2021
+
+[.underline]##Public Version Number:## 1
+
+[.underline]##DI Record Publish Date:## December 10,
+2021
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+No
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently deﬁned
