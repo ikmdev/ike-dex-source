@@ -1,0 +1,216 @@
+// gudid-03573026633523
+// Topic: GUDIDRecord_03573026633523
+// Type: reference
+// Status: review
+:topic-id: gudid-03573026633523
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 42660, JWY, BIOMERIEUX, ETEST, Imipenem Relebactam, IRPA, antimicrobial susceptibility test, K250274, prescription use
+:topic-summary: Describes the AccessGUDID device record for DI 03573026633523: ETEST® Imipenem Relebactam (IRPA) from BIOMERIEUX SA, a prescription single-use antimicrobial susceptibility test strip with a 15-dilution gradient for MIC determination, GMDN term 42660, FDA product code JWY and premarket submission K250274.
+:topic-notes: GUDID record: whole document, as converted from the PDF except the hand changes listed below, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 435a36312ab4002442ca39414edaece4385a639a5e49de52804400be5eefceee (file date December 15, 2026; 3 pages; not a scan, the text layer is real text; the PDF was printed from a web browser on December 15, 2026). The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (the AccessGUDID logo and an information icon; no text layer). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record names K250274 (supplement 000) as its FDA premarket submission, product code JWY, GMDN term 42660 (Antibacterial minimum inhibitory concentration (MIC) IVD). Names: the GUDID Brand Name and the Version or Model field both read 'ETEST® Imipenem Relebactam (IRPA)' (the Version or Model field repeats the brand name) and the Catalog Number field is blank; the FDA documents for K250274 name the cleared device 'ETEST Imipenem/Relebactam P. aeruginosa (IRPA) (0.008/4-128/4 µg/mL)', with a slash between the drugs and the organism and concentration range added; the device folder and assemblies use the GUDID name by decision. The PDF carries no URL; the URL is the source tracker's download address and was not opened. By decision two hand additions were made after conversion and are not reproducible by re-running the converter: the converter dropped two passages that the PDF's own text layer holds in full (read with pdfium and checked against the page images, not OCR), so they were added from that text layer: the second line of the Device Description, 'gradient of 15 doubling dilutions for MIC determination', and the rest of the GMDN Term Definition for term 42660, from 'specific antibiotic (i.e.,' to 'by culture.' (the added words use plain letters, while the converted text keeps the PDF's ﬁ ligatures). The converter corrected one item by itself, marked in its output and confirmed against the page image and the GS1 check digit: the Package DI 03573026633530, which the PDF wraps across two lines of its cell ('0357302663353' and '0'), was joined (the DATA-CHECK comment was removed). Left as converted by decision: the converter issue on PDF page 1, converted lines 11 to 52: the banner, logo, title with Notice, the Device Identifier fields and the GMDN notice are still wrapped in ONE single-cell table that the PDF does not have, although the fields are complete and in column order (left column, then right column) with none missing or duplicated; the PDF's ligature characters (Deﬁnitions, signiﬁcant) stay as in the text layer. Hard breaks and centring: 0 lines ending in ' +' and 0 [.text-center] blocks in the converted file (0 checked, 0 wrong); no numbered list. As converted, before the hand changes, the automated fidelity check reported 99.6% content recall and 93.7% in-order recall (page 1), and 3 pictures in the PDF against 2 in the AsciiDoc. Six index terms.
+:topic-related: dex-k250274, ext-fda-k250274-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 03573026633523: ETEST® Imipenem Relebactam (IRPA), BIOMERIEUX SA. Public Version Number 1, Public Version Date July 01, 2025, DI Record Publish Date June 23, 2025. Accessed December 15, 2026. https://accessgudid.nlm.nih.gov/devices/03573026633523
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-03573026633523]]
+= GUDIDRecord_03573026633523
+
+indexterm:[primary DI, 03573026633523]
+indexterm:[GMDN term, Antibacterial minimum inhibitory concentration (MIC) IVD]
+indexterm:[labeler, bioMérieux]
+indexterm:[ETEST Imipenem Relebactam (IRPA) strip]
+indexterm:[FDA product code JWY]
+indexterm:[premarket submission K250274]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/03573026633523/03573026633523-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: ETEST® Imipenem Relebactam (IRPA) (03573026633523)
+
+*Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/03573026633523/03573026633523-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## ETEST® Imipenem Relebactam (IRPA)
+
+[.underline]##Version or Model:## ETEST® Imipenem Relebactam (IRPA)
+
+[.underline]##Commercial Distribution Status:## In Commercial Distribution
+
+Catalog Number:
+
+Company Name: BIOMERIEUX SA
+
+[.underline]##Primary DI Number:## 03573026633523
+
+[.underline]##Issuing Agency:## GS1
+
+Commercial Distribution End Date:
+
+[.underline]##Device Count:## 1
+
+[.underline]##Labeler D-U-N-S® Number++*++:## 276816717 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use]
+
+Device Description: ETEST is a quantitative technique for determining susceptibility of clinically signiﬁcant bacteria. It provides a gradient of 15 doubling dilutions for MIC determination
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |Yes
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|42660 |Antibacterial minimum inhibitory concentration (MIC) IVD |A graduated test strip or collection of reagents containing a speciﬁed concentration gradient of a specific antibiotic (i.e., a drug intended for treatment and/or prevention of a bacterial infection, excluding mycobacterial infection) intended to be used to determine the minimum inhibitory concentration (MIC) for a particular microorganism, isolated from a clinical specimen by culture. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<23,<77",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|JWY |Manual antimicrobial susceptibility test systems
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K250274 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between -20 and 8 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+8a098b97-9c37-4edf-82c2-a68d09877677
+
+[.underline]##Public Version Date:## July 01,
+2025
+
+[.underline]##Public Version Number:## 1
+
+[.underline]##DI Record Publish Date:## June 23,
+2025
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<16,<17,<16,<19,<21,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+|03573026633530 |30 |03573026633523 | |In Commercial Distribution |
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently deﬁned

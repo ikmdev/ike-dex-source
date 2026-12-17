@@ -1,0 +1,583 @@
+// dex-k250274
+// Topic: 510kDecisionSum_K250274
+// Type: reference
+// Status: review
+:topic-id: dex-k250274
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K250274, JWY, ETEST, Imipenem/Relebactam, IRPA, bioMérieux, antimicrobial susceptibility test, Pseudomonas aeruginosa, MIC, essential agreement, category agreement, substantial equivalence, K183031
+:topic-summary: Whole-document DeX record of K250274: bioMérieux's ETEST Imipenem/Relebactam P. aeruginosa (IRPA) strip, a manual quantitative susceptibility test for Pseudomonas aeruginosa, compared with the ETEST Meropenem/Vaborbactam (MEV) predicate (K183031), with its performance data and the substantial equivalence conclusion.
+:topic-notes: DeX record: whole document, verbatim as converted except the hand changes listed below, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the 510(k) gate text (510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION, DECISION SUMMARY, ASSAY ONLY, and section I.A 510(k) Number K250274), so this is a DeX record and not a regulatory memo. Source PDF SHA-256 c1ba5b2ba6cd2f808e3ba495a0a149c8e45d8d66dc3a3936e948ac15ecc7ea14 (file date December 15, 2026; 10 pages; not a scan, the text layer is real text). The PDF asserts no copyright, trademark-ownership or license terms, and no reuse terms are stated. Applicant: bioMérieux, SA. The PDF carries no URL; the URL is the source tracker's download address (http, as the tracker has it) and was not opened. The PDF's document-properties title is 'K250274'; the page-1 title line 'ASSAY ONLY' names the form, no date, revision or template number is printed, and the page footer reads 'K250274 - Page N of 10'. The cleared name printed in section I.C is 'ETEST Imipenem/Relebactam P. aeruginosa (IRPA) (0.008/4-128/4 µg/mL)'; the GUDID record names the device 'ETEST® Imipenem Relebactam (IRPA)'. By decision three hand changes were made after conversion and are not reproducible by re-running the converter. (1) Page 8, 'Inoculator and ETEST Strip Applicator Options': the converter cut the paragraph after its first line ('...manually or with' and 'the RETRO C80 inoculator. ETEST strips ...' as two paragraphs); it was joined into one paragraph. (2) Page 10, section IX Conclusion: the FDA STIC URL, printed across two lines ('...ucm410971.' and 'htm).'), was converted with a space ('ucm410971. htm)'); the space was removed. (3) Page 7, under Table 3: the two-column abbreviation list (EA, CA, EVAL, S on the left and min, maj, vmj, R on the right), which the converter ran together two terms per line in four paragraphs, was put in a two-column borderless table with the same words ('manor discrepancies' is as the PDF prints it). Also changed as the standards require: the document title line and the :table-caption! attribute that the converter wrote were removed, and the REVIEW comment of the page-1 picture was removed. Left as converted by decision: Table 1, Predicate Comparison (pages 3 to 5), a 7-column table in which the header row the PDF repeats on pages 4 and 5 sits inside the Intended Use row and as its own row, the 'Indication for Use/Claimed Organisms' row is cut into the Intended Use row, the predicate's organisms run together in the Drug concentration Range row and the last two organisms form a 7-cell row (all words present; the converter's notes that cell spans could not be recovered stay before Tables 1, 3 and 5); the '[start=2]' restart before '2. Matrix Comparison' on page 9, which renders the number 2 as printed; all level-1 and level-2 headings (the converter turned section lines and some numbered items into headings) and the numbered items with plus-sign continuations; the page-1 FDA letterhead picture; and the page furniture ('K250274 - Page N of 10' and the FDA letterhead address on page 1), which is not in the topic. Hard breaks and centring: 2 lines ending in ' +' and 1 [.text-center] block (the page-1 title block), all 3 checked against the page image and correct; 1 '[start=N]' list restart (checked, renders as printed); 1 paragraph cut mid-sentence (page 8, fixed as above); no false lists from abbreviations. As converted, before the hand changes, the automated fidelity check reported 99.7% content recall and 99.4% in-order recall, flagged the comparison table as 7 columns against 3 on page 4 and counted 48 list items in the PDF against 18 in the AsciiDoc (all words are present; the checker's missing words are the page numbers of the footer). Eleven index terms, within the 5-15 range for DeX.
+:topic-related: gudid-03573026633523, ext-fda-k250274-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary, Assay Only: K250274, ETEST Imipenem/Relebactam P. aeruginosa (IRPA) (0.008/4-128/4 µg/mL). Applicant: bioMérieux, SA. Document K250274, 10 PDF pages. Accessed December 15, 2026. http://www.accessdata.fda.gov/cdrh_docs/reviews/K250274.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k250274]]
+= 510kDecisionSum_K250274
+
+indexterm:[510(k) number, K250274]
+indexterm:[ETEST Imipenem/Relebactam P. aeruginosa (IRPA) strip]
+indexterm:[antimicrobial susceptibility test, manual quantitative]
+indexterm:[FDA product code JWY]
+indexterm:[Class II device]
+indexterm:[predicate device, ETEST Meropenem/Vaborbactam (MEV)]
+indexterm:[predicate 510(k) number, K183031]
+indexterm:[Pseudomonas aeruginosa, MIC determination]
+indexterm:[essential agreement, category agreement]
+indexterm:[quality control, ATCC strains]
+indexterm:[breakpoint change protocol]
+
+image::dex/k250274/k250274-510k-decision-summary-image-01.jpg["Picture on page 1",width=255]
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY* +
+ASSAY ONLY
+
+== I Background Information:
+
+=== A 510(k) Number
+
+K250274
+
+=== B Applicant
+
+bioMérieux,
+SA
+
+=== C Proprietary and Established Names
+
+ETEST Imipenem/Relebactam _P. aeruginosa_ (IRPA) (0.008/4-128/4 µg/mL)
+
+=== D Regulatory Information
+
+[cols="^25,^25,^25,^25",width=100%,options=noheader]
+|===
+|*Product Code(s)* |*Classification* |*Regulation Section* |*Panel*
+
+|JWY |Class II |21 CFR 866.1640 - Antimicrobial Susceptibility Test Powder |MI - Microbiology
+|===
+
+== II Submission/Device Overview:
+
+=== A Purpose for Submission:
+
+To obtain a substantial equivalence determination for a special
+design and formulation of imipenem/relebactam at concentrations
+of 0.008/4-128/4 μg/mL for susceptibility testing of the
+following microorganisms:
+_Pseudomonas aeruginosa_.
+
+=== B Measurand:
+
+Imipenem/relebactam 0.008/4-128/4 μg/mL
+
+=== C Type of Test:
+
+Quantitative Antimicrobial Susceptibility Test growth-based detection
+
+== III Intended Use/Indications for Use:
+
+=== A Intended Use(s):
+
+See Indications for Use below.
+
+=== B Indication(s) for Use:
+
+ETEST is a manual,
+quantitative technique for the determination of antimicrobial
+susceptibility of non-fastidious gram-negative and
+gram-positive aerobic bacteria and fastidious bacteria.
+The system comprises a predefined antibiotic gradient which is
+used to determine the minimum inhibitory concentration (MIC,
+in μg/mL) of different antimicrobial agents against
+microorganisms tested on agar media after overnight incubation.
+
+Testing with ETEST Imipenem/Relebactam _P. aeruginosa_ (IRPA)
+(0.008/4-128/4 µg/mL) is indicated for _Pseudomonas aeruginosa_,
+as recognized by the FDA Susceptibility Test Interpretive
+Criteria (STIC).
+
+The ETEST Imipenem/Relebactam _P. aeruginosa_ (IRPA)
+(0.008/4-128/4 µg/mL) demonstrated acceptable performance with
+the following microorganism:
+
+_Pseudomonas aeruginosa_
+
+=== C Special Conditions for Use Statement(s):
+
+Rx - For Prescription Use Only
+
+=== D Special Instrument Requirements:
+
+Manual reading only
+
+== IV Device/System Characteristics:
+
+=== A Device Description:
+
+ETEST is a thin,
+inert and non-porous plastic strip carrying the MIC reading
+scale in μg/mL on one side and a predefined antibiotic gradient
+on the other side.
+
+The ETEST gradient technology is based on a combination of the
+concepts of dilution and diffusion principles for
+susceptibility testing.
+
+The ETEST is used to determine the antimicrobial susceptibility of bacteria.
+One side of the strip carries the minimum inhibitory
+concentration (MIC) reading scale expressed in μg/mL.
+The other side of the strip contains a predefined continuous
+exponential gradient of antibiotic concentrations.
+
+ETEST Imipenem/Relebactam _P. aeruginosa_ (IRPA) with a
+concentration range of 0.008/4-128/4 µg/mL is specially
+designed and formulated for testing _P. aeruginosa_.
+
+=== B Principle of Operation:
+
+When the ETEST strip is applied to an inoculated agar surface,
+the preformed antibiotic gradient immediately transfers into
+the agar matrix,
+then forming a stable,
+continuous and exponential gradient of antibiotic
+concentrations directly underneath the strip.
+Bacteria growth becomes visible during incubation,
+and a symmetrical inhibition ellipse centered along the strip appears.
+After incubation,
+the MIC value is read from the scale in terms of μg/mL at
+complete inhibition of bacterial growth,
+where the pointed end of the ellipse intersects the strip.
+Since ETEST generates MIC values which fall between two-fold
+dilutions for interpretation,
+the MIC value read must be recorded to the next two-fold dilution.
+
+== V Substantial Equivalence Information:
+
+=== A Predicate Device Name(s):
+
+ETEST Meropenem/Vaborbactam (MEV) (0.004/8-64/8 µg/mL)
+
+=== B Predicate 510(k) Number(s):
+
+K183031
+
+=== C Comparison with Predicate(s):
+
+// Cell spans could not be recovered from the page borders; row layout may differ.
+[[table-1]]
+.Table 1: Predicate Comparison
+[cols="<,<,<,<,<,<,<",options=noheader]
+|===
+|*Device & Predicate Device(s):* ^|[.underline]##*Device K250274*## 5+^|[.underline]##*Predicate K183031*##
+
+|Device Trade Name |ETEST Imipenem/Relebactam _P. aeruginosa_ (IRPA) (0.008/4-128/4 μg/mL) 5+|ETEST Meropenem/Vaborbactam (MEV) (0.004-64/8 μg/mL)
+
+|*General Device Characteristic Similarities* | 5+|
+
+|Intended Use |ETEST is a manual, quantitative technique for the determination of antimicrobial susceptibility of non-fastidious gram-negative and gram-positive aerobic bacteria and fastidious bacteria. The system comprises a predefined antibiotic gradient which is used to determine the minimum inhibitory concentration (MIC, in μg/mL) of different antimicrobial agents against [.underline]##*Device K250274*## microorganisms tested on agar media after overnight incubation. ^|Same |*Device & Predicate Device(s):* ^|[.underline]##*Predicate K183031*## |Indication for Use/Claimed Organisms |_Pseudomonas aeruginosa_
+
+|Test Design |Predefined exponential gradient of the dried and stabilized antibiotic covers a continuous concentration range across 15 two-fold dilutions of a conventional MIC method 5+^|Same
+
+|Inoculation |Isolated colonies from culture in a suspension equivalent to 0.5 McFarland. Inoculum is applied to agar with swab manually or with rotation plate for even distribution of inoculum. 5+^|Same
+
+|Incubation |35º±2º C for 16 ‒ 20 hours 5+^|Same
+
+|Reading |Manual; the point where the edge of inhibition ellipse intersects the MIC test strip. 5+^|Same
+
+|Results |MIC (µg/mL) 5+^|Same
+
+|*General Device Characteristic Differences* | 5+|
+
+|Antimicrobial Agent |Imipenem/relebactam 5+|Meropenem/ vaborbactam
+
+|Drug concentration Range |0.008/4-128/4 µg/mL 5+|0.004/8-64/8 µg/mL _Enterobacter cloacae_ complex _Escherichia coli Klebsiella pneumoniae Citrobacter freundii Citrobacter koseri Klebsiella aerogenes Klebsiella oxytoca Morganella morganii_
+
+|*Device & Predicate Device(s):* ^|[.underline]##*Device K250274*## 5+^|[.underline]##*Predicate K183031*##
+
+7+|_Providencia_ spp__. Serratia marcescens__
+|===
+
+== VI Standards/Guidance Documents Referenced:
+
+* Guidance for Industry and FDA - Class II Special Controls Guidance Document: Antimicrobial Susceptibility Test (AST) Systems – August 28, 2009.
+* CLSI M07 12th Edition, _Methods for Dilution Antimicrobial Susceptibility Tests for Bacteria That Grow Aerobically_ (March 2024)
+* CLSI M100 34^th^ ed. _Performance Standards for Antimicrobial Susceptibility Testing_ (February 2024)
+
+== VII Performance Characteristics (if/when applicable):
+
+=== A Analytical Performance:
+
+. [.underline]##Precision/Reproducibility:##
++
+Reproducibility testing was conducted at three sites using 10
+on-scale _P. aeruginosa_ isolates.
+Each isolate was tested in triplicate over three days for a
+total of 270 data points.
+The mode MIC value was determined for each isolate and the
+reproducibility was calculated based on the number of MIC
+values that fell within ±1 doubling dilution of the mode.
+All MIC results were on scale.
+The testing resulted in overall reproducibility of greater than 95%.
+The results are acceptable.
+
+. [.underline]##Linearity:##
++
+Not applicable.
+
+. [.underline]##Analytical Specificity/Interference:##
++
+Not applicable.
+
+. [.underline]##Assay Reportable Range:##
++
+Not applicable.
+
+. [.underline]##Traceability, Stability, Expected Values (Controls, Calibrators, or Methods):##
++
+*Inoculum Density Check:*
++
+Inoculums were prepared to achieve turbidity equivalent to a
+0.5 McFarland standard.
+Colony counts were performed periodically at each site for all QC replicates,
+from at least one replicate of each reproducibility isolate on
+each of the three days of testing,
+and from a minimum of 10% of the clinical strains tested.
+The inoculum densities were acceptable.
++
+*Purity Check:*
++
+Verification of isolate purity was conducted on all clinical,
+challenge,
+QC, and reproducibility organism suspensions for each ETEST and
+from each growth control well of the broth microdilution
+reference panel.
+All organism suspensions for both the broth microdilution
+reference panels and ETEST were pure.
++
+*Growth or Device Failure:*
++
+No device failures occurred in the ETEST Imipenem/Relebactam
+_P. aeruginosa_ (IRPA) (0.008/4-128/4 μg/mL) clinical study.
++
+*Quality Control Testing:*
++
+Even though IRPA is specially formulated for testing _P. aeruginosa_,
+other quality control (QC) strains were also tested.
+One CLSI recommended QC strain (_K. pneumoniae_ ATCC BAA-1705)
+and one CLSI QC strain (_P. aeruginosa_ ATCC 27853) were tested
+at least 20 times per site at four sites using both ETEST and
+broth microdilution (BMD) reference methods.
+One CLSI QC strain (_E. coli_ ATCC 25922) was tested at least
+20 times per site at four sites for verification broth
+microdilution (BMD) reference results only.
+The results are summarized in *Table 2*.
++
+The quality control results were within the recommended range
+++>++ 95% of the time which is acceptable.
++
+[[table-2]]
+.Table 2: Quality Control Test Results for ETEST Imipenem/Relebactam
+[cols="^19,^22,^20,^22,<18",width=92%,options=header]
+|===
+|QC Organism |Expected Range (µg/mL) |Concentration µg/mL |Reference BMD (All Sites) ^|ETEST (All Sites)
+
+.6+h|_Klebsiella pneumoniae_ ATCC BAA-1705 .6+|0.03/4 – 0.25/4 |++<++0.03 <| |
+
+|0.03 <| <|
+
+|0.06 |3 |38
+
+|0.125 |63 |45
+
+|0.25 |16 <|
+
+|++>++0.25 |1 <|
+
+.5+<h|_Pseudomonas aeruginosa_ ATCC 27853 .5+|0.25/4 – 1/4 |++<++0.25 <| |
+
+|0.25 |63 |58
+
+|0.5 |18 |25
+
+|1 |2 <|
+
+|++>++1 <| <|
+
+.6+<h|_Escherichia coli_ ATCC 25922 .6+|0.06/4 – 0.5/4 |++<++0.06 <| .6+^|N/A
+
+|0.06 |1
+
+|0.125 |65
+
+|0.25 |15
+
+|0.5 |2
+
+|++>++0.5 <|
+|===
+
+. [.underline]##Detection Limit:##
++
+Not applicable.
+
+. [.underline]##Assay Cut-Off:##
++
+Not applicable.
+
+=== B Comparison Studies:
+
+. [.underline]##Method Comparison with Predicate Device:##
++
+Results obtained with ETEST Imipenem/Relebactam _P. aeruginosa_
+(IRPA) (0.008/4-128/4 μg/mL) were compared to results obtained
+with the CLSI broth microdilution reference panel.
+The reference panel,
+prepared and interpreted according to recommendations outlined
+in CLSI M07 _Methods for Dilution Antimicrobial Susceptibility
+Tests for Bacteria That Grow Aerobically_ 11th ed.,
+contained two-fold serial dilutions of imipenem/relebactam with
+a concentration range of 0.008/4 – 128/4 μg/mL.
+At the end of incubation,
+the MIC value obtained from the ETEST (determined based on
+where the complete inhibition of growth intersects the strip)
+was compared to MIC results obtained with the reference method.
++
+The testing conditions for ETEST consisted of the following:
+
+* Inoculum: Direct colony suspension to achieve a suspension equivalent to a 0.5 McFarland standard suspension
+* Medium: Cation-adjusted Mueller Hinton agar
+* Incubation: 35º C ± 2º C for 16-20 hours in aerobic conditions
++
+Clinical testing was performed at three external sites (two US
+sites and one OUS site) with both ETEST imipenem/relebactam and
+the reference method with a total of 360 _P. aeruginosa_
+clinical isolates.
+The clinical testing included 48.9% contemporary (176/360;
+isolated no longer than 6 months prior to testing) and 51.1%
+stock (184/360;
+no time limit on time from isolation prior to testing) clinical isolates.
+A total of 77 _P. aeruginosa_ challenge isolates were also
+evaluated at one internal site using ETEST imipenem/relebactam
+and the reference method.
++
+In total, the comparative study included 437 _P. aeruginosa_ clinical and
+challenge isolates.
++
+The performance of the 437 clinical and challenge isolates is
+summarized in *Table 3*.
+
+// Cell spans could not be recovered from the page borders; row layout may differ.
+[[table-3]]
+.Table 3: Performance of ETEST Imipenem/Relebactam with Clinical and Challenge Isolates
+[cols="^14,<6,<6,<7,<7,<7,<7,<6,<7,<6,<6,<6,<7,<7",width=100%,options=header]
+|===
+<| ^|Tot ^|No. EA ^|EA % ^|Eval Tot ^|No. Eval EA ^|Eval EA % ^|No. CA ^|CA % ^|No. R ^|No. S ^|min ^|maj ^|vmj
+
+14+|[.underline]##*_Pseudomonas aeruginosa_*## *(Breakpoints (μg/mL):* [.underline]##*S≤2/4, I*## *4/4, R≥8/4)*
+
+|*Clinical* ^|360 ^|351 ^|97.5 ^|355 ^|346 ^|97.5 ^|327 ^|90.8 ^|27 ^|296 ^|30 ^|3 ^|0
+
+|*Challenge* ^|77 ^|76 ^|98.7 ^|52 ^|51 ^|98.1 ^|71 ^|92.2 ^|36 ^|33 ^|6 ^|0 ^|0
+
+|*Total* ^|437 ^|427 ^|*97.7* ^|407 ^|397 ^|97.5 ^|398 ^|*91.1* ^|63 ^|329 ^|36 ^|3 ^|0
+|===
+
+[cols="<50,<50",width=100%,frame=none,grid=none,options=noheader]
+|===
+|*EA* – Essential Agreement |*min* – minor discrepancies
+
+|*CA* – Category Agreement |*maj* – manor discrepancies
+
+|*EVAL* – Evaluable MIC results |*vmj* – very major discrepancies
+
+|*S* – Susceptible |*R* – resistant
+|===
+
+Essential Agreement (EA) is when the ETEST Imipenem/Relebactam
+results agree exactly or within one doubling dilution of the
+reference broth microdilution results.
+Category Agreement (CA) is when the ETEST Imipenem/Relebactam
+result interpretation agrees exactly with the reference broth
+microdilution result interpretation.
+
+ETEST Imipenem/Relebactam _P. aeruginosa_ (IRPA) (0.008/4-128/4
+μg/mL) performance for all _P. aeruginosa_ isolates (clinical
+and challenge) is acceptable with an EA of 97.7% and CA of 91.1%.
+There were three major errors among 329 susceptible isolates
+(3/329 = 0.9%) which is acceptable.
+There were no very major errors.
+
+*Testing/Reporting Non-Indicated Species*
+
+For this review,
+the interpretative criteria are applied to the
+organisms/organism groups according to the FDA STIC website.
+As required under 511A(2)(2)(B) of the Federal Food,
+Drug and Cosmetic Act,
+the following statement is added in the precautions section of labeling:
+
+_Per the FDA-Recognized Susceptibility Test Interpretive
+Criteria website,
+the safety and efficacy of antimicrobial drugs for which
+antimicrobial susceptibility is tested by this AST device,
+may or may not have been established in adequate and
+well-controlled clinical trials for treating clinical
+infections due to microorganisms outside of those found in the
+indications and usage in the drug label.
+The clinical significance of susceptibility information in
+those instances is unknown.
+The approved labelling for specific antimicrobial drugs
+provides the uses for which the antimicrobial drug is approved._
+
+*Inoculator and ETEST Strip Applicator Options*
+
+Culture media plates for ETEST can be inoculated and streaked
+by swabs manually or with the RETRO C80 inoculator.
+ETEST strips can be applied onto inoculated media using forceps,
+the NEMA C88 vacuum pen or the automatic Applicator SIMPLEX C76.
+
+The ETEST studies for imipenem/relebactam used manual
+inoculation with swabs and applied ETEST strips with forceps at
+all test sites.
+The following statement is included as a footnote to the
+performance table in the device labeling:
+
+_In the ETEST Imipenem/Relebactam clinical studies,
+swabs were used for plate inoculation/streaking and forceps
+were used for ETEST strip application.
+Testing with the optional Inoculator RETRO C80,
+Vacuum Pen NEMA C88,
+and Applicator SIMPLEX C76 was not evaluated during the
+clinical studies._
+
+*MIC Trending Analysis*
+
+Using the combined clinical and challenge data,
+an analysis of trending was conducted for _P. aeruginosa_ isolates.
+Results are to determine if species-related trends were
+observed (*Table 4*).
+This trending calculation considers MIC values that are
+determined to be one or more doubling dilutions lower or higher
+compared to the reference method irrespective of whether the
+device MIC values are on-scale or not.
+Results that are not clearly at least one dilution lower,
+at least one dilution higher or in exact agreement with the
+CLSI reference method are not considered in the trending analysis.
+
+Species for which the difference between the percentage of
+isolates with higher vs. lower readings was ≥ 30% and for which
+the confidence interval was determined to be statistically
+significant were considered to show evidence of trending.
+Trending that provides higher or lower MIC values compared to
+the reference is addressed in labeling.
+
+No significant trending was observed for _P. aeruginosa_
+overall with ETEST imipenem/relebactam when compared to the
+reference method (*Table 4*).
+
+[[table-4]]
+.Table 4. Trending Observed with ETEST Imipenem/Relebactam
+[cols="^16,^15,^15,^7,^17,^19,^11",width=100%,options=header]
+|===
+|Organism Name |Total Evaluable for Trending |≥ 1 Dilution lower No. (%) |Exact No. |≥ 1 Dilution Higher No. (%) |Percent Difference (CI) |Trending Noted
+
+h|_P. aeruginosa_ |407 |99, (24.3) |245 |63, (15.5) |-9%, (-14%, -3%) |No
+|===
+
+*Resistant Isolates:*
+
+A total of 437 clinical and challenge isolates were tested for
+_P. aeruginosa_ and 63 (14.4%) resistant isolates were
+available for testing which is acceptable.
+
+*Resistance Mechanism Characterization*
+
+Challenge isolates of _P. aeruginosa_ harboring various
+molecular mechanisms of resistance were evaluated with ETEST
+Imipenem/Relebactam _P. aeruginosa_ (IRPA) (0.008/4-128/4 μg/mL).
+The following mechanisms were evaluated:
+CARB, FOX,
+GES, GIM,
+IMP, KPC,
+NDM, OXA,
+PDC, PER,
+PME, SHV,
+SPM, TEM,
+VEB, and VIM alleles.
+
+[start=2]
+. [.underline]##Matrix Comparison:##
++
+Not applicable.
+
+=== C Clinical Studies:
+
+. [.underline]##Clinical Sensitivity:##
++
+Not applicable.
+
+. [.underline]##Clinical Specificity:##
++
+Not applicable.
+
+. [.underline]##Other Clinical Supportive Data (When 1. and 2. Are Not Applicable):##
++
+Not applicable.
+
+=== D Clinical Cut-Off:
+
+Not applicable.
+
+=== E Expected Values/Reference Range:
+
+The FDA recognized susceptibility interpretive criteria for
+imipenem/relebactam are listed in *Table 5*.
+
+// Cell spans could not be recovered from the page borders; row layout may differ.
+[[table-5]]
+.Table 5. FDA Identified Interpretive Criteria for Imipenem/Relebactam
+[cols="^41,<19,<22,<19",width=71%,options=header]
+|===
+<| 3+^|Minimum Inhibitory Concentration (µg/mL)^a^
+
+<h|Organism ^|*S* ^|*I* ^|*R*
+
+h|_Pseudomonas aeruginosa_ ^|≤2/4 ^|4/4 ^|≥8/4
+|===
+
+^a^ link:https://www.fda.gov/Drugs/DevelopmentApprovalProcess/DevelopmentResources/ucm410971.htm[FDA STIC Webpage]
+
+== VIII Proposed Labeling:
+
+The labeling supports the finding of substantial equivalence
+for this device.
+
+== IX Conclusion:
+
+The submitted information in this premarket notification is
+complete and supports a substantial equivalence decision.
+
+To support the implementation of changes to FDA-recognized
+susceptibility test interpretive criteria (i.e.,
+breakpoints),
+this submission included a breakpoint change protocol that was
+reviewed and accepted by FDA.
+This protocol addresses future revisions to device labeling in
+response to breakpoint changes that are recognized on the FDA
+STIC webpage
+(https://www.fda.gov/Drugs/DevelopmentApprovalProcess/DevelopmentResources/ucm410971.htm).
+The protocol outlined the specific procedures and acceptance
+criteria that bioMérieux intends to use to evaluate the
+bioMérieux ETEST Imipenem/Relebactam _P. aeruginosa_ (IRPA)
+(0.008/4-128/4 µg/mL) when revised breakpoints for
+imipenem/relebactam are published on the FDA STIC webpage.
+The breakpoint change protocol included with the submission
+indicated that if specific criteria are met,
+bioMérieux will update the ETEST imipenem/relebactam device
+label to include (1) the new breakpoints,
+(2) an updated performance section after re-evaluation of data
+in this premarket notification with the new breakpoints,
+and (3) any new limitations as determined by their evaluation.
