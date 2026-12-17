@@ -1,0 +1,1380 @@
+// ext-fda-k130255-510k-summary
+// Topic: Hemoglobin A1c 510(k) Summary K130255
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k130255-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K130255, Hemoglobin A1c, Hemoglobin A1c Calibrators, Hemoglobin A1c Controls, glycated hemoglobin, HbA1c, ARCHITECT c 8000 System, COBAS INTEGRA 800 Tina-quant HbA1c, predicate, Abbott Laboratories Diagnostics Division, safety and effectiveness
+:topic-summary: The 510(k) Summary (safety and effectiveness) from Abbott Laboratories Diagnostics Division for K130255, Hemoglobin A1c, Calibrators and Controls on the ARCHITECT c 8000 System, prepared January 31, 2013 and revised February 25, 2014, with the FDA cover letter dated February 20, 2014, predicate devices and performance data.
+:topic-related: dex-k130255, gudid-00380740135591, gudid-00380740208639
+:topic-notes: Whole-document topic, size bounds exempt as for the other 510(k) summaries. The 23-page PDF is a scanned document with a partial text layer: 22 pages are pictures with no text layer, the converter used the layout engine, and the table text in the picture on page 6 and others is OCR output (rapidocr, tesseract, easyocr votes listed as converter '// Check' comments). Known conversion problems, left as converted (review board item a1c-sum-01): OCR garbles table cells (example: row 1, column 1 reads 'SSimilaricelid iiece'; tesseract reads 'Similarities oo Differences'). The text layer shows about 5.6% more words than the PDF text layer, from OCR noise; in-order recall is 98.5% against a 99.0% gate. Pictures are kept with alt text from the converter. NAME MISMATCH with the GUDID records: the summary covers the ARCHITECT c 8000 System; the Alinity c kit on the GUDID records is not named here (see dex-k130255). The IFU for the Alinity device was not supplied and is still to be included. The URL in citation is an unverified FDA path. Five index terms.
+:topic-provenance: external
+:topic-citation: Abbott Laboratories Diagnostics Division. 510(k) Summary (Summary of Safety and Effectiveness): K130255, Hemoglobin A1c, Hemoglobin A1c Calibrators, Hemoglobin A1c Controls. Prepared January 31, 2013, revised February 25, 2014, with FDA cover letter dated February 20, 2014. Retrieved December 17, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf13/K130255.pdf (unverified path)
+:topic-license: No copyright notice or license is stated in the document, and no use terms are stated.
+
+[[ext-fda-k130255-510k-summary]]
+= Hemoglobin A1c 510(k) Summary K130255
+
+indexterm:[510(k) summary, K130255]
+indexterm:[applicant, Abbott Laboratories Diagnostics Division]
+indexterm:[ARCHITECT c 8000 System]
+indexterm:[predicate, COBAS INTEGRA 800 Tina-quant HbA1c]
+indexterm:[performance, reproducibility, HbA1c]
+
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-01.png["Picture on page 1",width=829]
+
+F**E B 28** 2014
+
+[.text-center]
+*510(k) Summary (Summary of Safety and Effectiveness)*
+
+This summary of the *5 10O(k)* safety and effectiveness
+information is being submitted in
+
+accordance with the requirements of *SMDA 1990* and 21 CFR *807.92.*
+
+. Applicant Name
++
+Judith Wallach,
+*ADD,* Regulatory Affairs Project Manager
++
+Abbott Laboratories Diagnostics Division
++
+Dept. *9V6,
+AP8*
++
+*100* Abbott Park Road Abbott Park,
+IL 60064 Telephone Number:
+*(847) 937-1132* Fax Number:
+*(847) 937-4836* E-Mail:
+iudith.r.wallach++~++aabbott.com Date Summary prepared:
+January *31,
+2013* Revised February *25,* 2014
++
+Grace LeMieux,
+*ADD,* Regulatory Affairs Director Phone *(847) 935-0409* Fax
+*(847) 937-4836* E-mail grace. lem ieuxThaabbott.com
+
+. Device Name
++
+Hemoglobin *A,,* Hemoglobin *A,,* Calibrators Hemoglobin *A,,* Controls
++
+Reagents Classification Name:
+Assay, Glycosylated Hemoglobin Regulation Description:
+Glycosylated hemoglobin assay Trade Name:
+Hemoglobin *A,,* Common Name:
+*HbAI,* Governing Regulation:
+*862.1373* Device Classification:
+Class *11* Product Code:
+*PDJ,* LCP Panel Classification:
+Chemistry
++
+*5 10(k)* Sumnmary Page *I* of *26*
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-02.png["Picture on page 2",width=829]
+
+Calibrators Classification Name:
+Calibrator,
+Secondary Regulation Description:
+Calibrator Trade Name:
+Hemoglobin *A,.* Calibrators *(I* and 2) Common Name:
+Calibrator Governing Regulation:
+*862.1150* Device Classification:
+Class *11* Product Code:
+*lIT* Panel Classification:
+Clinical Chemistry
+
+Controls Classification Name:
+Single (Specified) Analyte Controls (assayed and unassayed)
+Regulation Description:
+Quality control material (assayed and unassayed) Trade Name:
+Hemoglobin *A,,* Controls (Low and High) Common Name:
+Control Governing Regulation:
+*862.1660* Device Classification:
+Class *11* Product Code:
+*JJX* Panel Classification:
+Clinical Chemistry
+
+[start=3]
+. Predicate Device
++
+Reagents *COBAS INTEGRA 800* Tina-quant HbAlcDx Gen.2 assay *(k121291)*
++
+Calibrators Roche C.f.a.s. (Calibrator for Automated Systems)
+HbAlc *(k052101)*
++
+Controls Roche PreciControl HbAlc norm and PreciControl HbAlc
+path *(k103099)*
+
+. Description of Device
++
+Reagents The Hemoglobin A1c Reagent Kit contains:
++
+Component Number of Bottles x Volume Reagent *I* (RI) *I* x
+*52* mL Reagent 2 (R12) I x20 mL Diluent *(A* IcDIL) 2 x *35*
+mL Estimated tests per kit:
+*300* Calculation is based on the minimum *fill* volume per kit.
++
+*51 0(k)* Summar Paae 2 oJ 20
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-03.png["Picture on page 3",width=829]
+
+Reagent Reactive Ingredients Concentration Reagent **I I**0
+-(carboxymethylaminocarbonyl)-
+
+*0.000817%*
+
+3,7-bis(dimethylamino) phenothiazine sodium salt Protease
+(Bacterial) *++<++ I* mU/dL
+
+Reagent 2 Peroxidase (Horseradish)
+
+*_5_* to *15 kU/dL*
+
+++________Fructosyl-peptidle-oxidlase++
+
+*_(E._* _colt,_ recombinant) *300* to *900 U/dL*
+
+Diluent Sodium nitrite *++>++ 0.05* to *++<++ 0.3%* Inactive Ingredients:
+Reagent *I* contains sodium azide as a stabilizer and preservative.
+Reagent *I* and Diluent contain ProClin *300* as a preservative.
+Reagent 2 contains ofloxacin as a preservative.
+
+Calibrators The Hemoglobin *A I,* Calibrator Kit contains:
+
+++~++Component
+
+[.text-center]
+INumber of Bottles xVolume
+
+Calibrator *I* (Cal *1) 1* x *1.6* mL++*++ Calibrator 2 (Cal 2)
+*1* x *1.6* mL++*++
+
+^++*++Volume^ after reconstitution
+
+++*++ Aic Calibrators (lyophilized) contain hemoglobin and
+glycated hemoglobin from human whole blood.
+Prior to lyophilization,
+the calibrator matrix is an **MES-**buffered solution.
+Preservative:
+Ofloxacin.
+
+++*++ The value-assigned *AlI* c Calibrator values are within
+the following hemoglobin *A I* ranges:
+
+++_Calibrator++ *I* Calibrator 2
+
+Hemoglobin *A,,* Ranges 14.59% to *6.02%* HbAj,
+*110.52%* to *13.37% HbAj,*
+
+++*++ Actual analyte concentrations for each lot of calibrators
+are listed in the Hemoglobin *A1I,* Calibrator Value Sheet,
+packaged with the calibrator.
+
+++*++Each lot of calibrators is value-assigned.
+The concentration of glycated hemoglobin (HbA,) and total
+hemoglobin *(THb)* is provided for each lot.
+Calibrators are prepared grav imetrically,
+lyophilized,
+and then value assigned using secondary calibrators that are
+traceable to the International Federation of Clinical Chemistry
+and Laboratory Medicine *(IFCC)* reference method.
+
+*_5_* *10(k)* Sum mary Page *3 or 20*
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-04.png["Picture on page 4",width=829]
+
+Controls The Hemoglobin *A,.* Control Kit contains:
+
+Component
+
+jNumber of Bottles x Volume
+
+Low Control (Control L) *I* x *I* mL++*++ High Control (Control
+H) *I* x *I* mL++*++ ++*++Volume after reconstitution ++*++ Alc
+Controls (lyophilized) contain hemoglobin and glycated
+hemoglobin from human whole blood.
+Prior to lyophilization,
+the control matrix is an MES-buffered solution.
+Preservative:
+Ofloxacin.
+
+++*++ The value-assigned *Ale* Control values are within the
+following hemoglobin *A,,* ranges:
+
+[.text-center]
+Low *Control*
+
+*High Control*
+
+Hemoglobin *A,,* Ranges _14.59%_ to *6.02% HbAj,* 19.42% to *11.07% HbAj,*
+
+++*++ Actual analyte concentration ranges for each lot of
+controls is listed in the Hemoglobin A1c Control Value Sheet,
+packaged with the controls.
+
+++*++Each lot of controls is value-assigned.
+The glycated hemoglobin value in National Glycohemoglobin
+Standardization Program *(NGSP)* units (%HbA~1~ c) and in
+International Federation of Clinical Chemistry and Laboratory
+Medicine *(IFCC)* units (mmol/mol *HbA++]++,)* are provided for each lot.
+Controls are prepared grav imetrically,
+lyophilized,
+and then value assigned using secondary calibrators that are
+traceable to the *IFCC* reference method.
+
+Principles of the Procedure The Hemoglobin *A,,* assay consists
+of two separate concentration measurements:
+glycated hemoglobin (HbA1 c) and total hemoglobin *(THb).* The
+two concentrations are
+
+used to determine the percent HbAjc *(NGSP* units) or the
+hemoglobin fraction in
+
+mmol/mol *(IFCC* units).
+
+The individual concentration values of *HbAj,* and *THb*
+generated *by* the Hemoglobin *A,,* assay are used only for
+calculating the percent hemoglobin A~1~. or *HbA1,* fraction,
+and must not be used individually for diagnostic purposes.
+
+The anticoagulated whole blood specimen is lysed automatically
+on the system for the Whole Blood application or may be lysed
+manually using the Hemoglobin *Al,* Diluent *(A I* DIL) for the
+Hemolysate application.
+
+510(k) Summary Page _4 of_ 20
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-05.png["Picture on page 5",width=829]
+
+_Glycated Hemoglobin_ _(IlIbA id)_
+
+The Hemoglobin *Ale* assay utilizes an enzymatic method that
+specifically measures
+
+N-terminal fructosyl dipeptides of the fl-chain of HbAjc.
+
+++*++In the pretreatment process,
+the erythrocytes are lysed and the hemoglobin is transformned
+to methemoglobin *by* reaction with sodium nitrite.
+
+++*++With the addition of Reagent *I* (RI) to the sample,
+the glycosylated N-terminal dipeptide (fructosyl-VH) of the
+fl-chain of hemoglobin is cleaved *by* the action of protease.
+The hemoglobin is transformed to stable methemoglobin azide
+*by* the action of sodium azide and the concentration of the
+hemoglobin is determined *by* measuring absorbance.
+
+++*++Addition of Reagent 2 (R2) starts a reaction and fructosyl
+peptide oxidase (EPOX) is allowed to react with fructosyl-VH.
+The *HbAj,* concentration is measured *by* determining the
+resultant hydrogen peroxide.
+
+_Total Hemoglobin_ *_(THb)_* The hemoglobin is oxidized to
+stable methemoglobin azide *by* the action of sodium
+
+nitrite and sodium azide and the concentration of the
+hemoglobin is determined *by*
+
+measuring absorbance (sample *{plus}* R I).
+
+_Hemoglobin_ *_A,,_* _Calculations_
+
+The final result is expressed as %HbA~10~ *(NGSP)* or mmol/mol
+HbA~10~ *(IFCC)* and is
+
+automatically calculated *by* the system from the HbAjc/THb
+ratio as follows:
+
+*mnmol/tnol HMAI,
+IFCC:*
+
+HbA1, (mmol/mol) *=* (HbA~1~J/THb) x *1000*
+
+*%HbA1, DCCTINCSP:*
+
+HbAjc(% *IFCC* x 0.09148 *+ 2.152*
+
+_Methodology:_ Enzymatic
+
+[start=5]
+. Intended Use of Device
++
+The Hemoglobin *A,,* assay is used in clinical laboratories for
+the quantitative
++
+_in vitro_ measurement of percent hemoglobin *A,,
+(NGSP)* or HbA~10~ fraction mmol/mol
++
+*(IFCC)* in human whole blood and hemolysate on the ARCHITECT
+*_c_* *8000* System.
++
+*5 10(k)* Sumnmary Page *5 of 20*
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-06.png["Picture on page 6",width=829]
+
+Hemoglobin *A1.* measurements are used as an aid in the
+diagnosis of diabetes mellitus,
+as an aid to identify patients who may be at risk for
+developing diabetes mellitus,
+and for the monitoring of long-term blood glucose control in
+individuals with diabetes mellitus.
+
+The Hemoglobin *A,,* Calibrators are for use in the calibration
+of the Hemoglobin Ale assay on the ARCHITECT _c_ *8000* System.
+
+The Hemoglobin *A1.* Controls are used for the estimation of
+test precision and the detection of systematic analytical
+deviations of the Hemoglobin Ale assay on the ARCHITECT _c_
+*8000* System.++~++
+
+WARNING: The Hemoglobin *A1.* assay has significant interference with the fetal hemoglobin *(HbF).* Hemoglobin *A++]++,* results are invalid for patients with abnormal amounts of *HbF,* including those with known Hereditary Persistence of Fetal Hemoglobin.
+
+[start=6]
+. Comparison of Technological Characteristics The Hemoglobin *A,,* assay (candidate assay) utilizes an enzymatic methodology for the quantitative _in vitro_ measurement of percent hemoglobin *A,,* or HbA,c fraction and is intended for use on the ARCHITECT _c_ *8000* System. The *COBAS INTEGRA 800* Tina-quant *HbA* IcDx Gen.2 assay is an _in vitro_ diagnostics reagent system intended for quantitative determination of mmollmol hemoglobin Ale *(IFCC)* and *%* hemoglobin Ale *(DCCT/NGSP)* in hemolysate or whole blood on the Roche *COBAS INTEGRA 800* clinical chemistry analyzer.
++
+The following table provides the similarities and differences
+between the candidate assay and the predicate assay.
++
+*51 0(k)* Sumirnary Page *6* ,1'26
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-07.png["Picture on page 7",width=829]
+
+[.text-center]
+*Reagent*
+
+Similarities and Differences Predicate Device
+
+Submission Device *COBAS INTEGRA 800* Tina-quant HbAlcDx
+
+Characteristics Hemoglobin *A,,* Gen.2 *(k++]++21291)* For the
+quantitative _in vitro_ measurement of This test is to be used
+as an aid in diagnosis of
+
+percent hemoglobin *A,++~++( NGSP)* or *HbAJ,* diabetes and as
+an aid in identifying patients who fraction mmol/mol *(IFCC)*
+in human whole may be at risk for developing diabetes.
+The blood and hemolysate on the ARCHITECT _c_ *COBAS INTEGRA
+800* Tina-quant *HbA I* cDx
+
+Intended Use *8000* System.
+
+Gen.2 assay is an in vitro diagnostics reagent
+
+and Indications Hemoglobin *A,++~++* measurements are used as
+system intended for quantitative determination for Use
+
+an aid in the diagnosis of diabetes mellitus,
+of mmol/mol hemoglobin A Ic *(IFCC)* _and_ *_%_*
+
+as an aid to identify' patients who may be at hemoglobin
+*A++]++ic (DCCTINGSP)* in hemolysate risk for developing
+diabetes mellitus,
+and for or whole blood on the Roche *COBAS* the monitoring of
+long-term blood glucose *INTEGRA 800* clinical chemistry
+analyzer. control in individuals with diabetes mellitus.
+
+PltomARCHITECT _c_ *8000* System Roche *COBAS INTEGRA 800*
+Platorm(clinical chemistry analyzer) (clinical chemistry
+analyzer) Methodology Enzymatic Immunoassay
+
+Whole blood and Hemolysate:
+
+Whole blood and Hemolysate:
+
+Li-Heparin
+
+Dipotassium *EDTA* K2-EDTA
+
+SeieTye Lithium Heparin K3-EDTA SpcienTye Sodium Heparin
+KF/Nar-EDTA Sodium Fluoridle/Di sodium *FDTA* Na-Heparin
+Tripotassium *EDTA* NaF/K-oxalate
+
+++_______________++ ++___________________NaF/Na++
+
+~2~-EDTA
+
+*51 0(k)* Summfary 'age *7* ,Q2
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-08.png["Picture on page 8",width=829]
+
+[.text-center]
+*Reagent* +
+*Similarities and Differences*
+
+*Predicate Device*
+
+Submission Device *COHAS INTEGRA 800* Tina-quant fHbAlcDx
+
+Characteristics Hemoglobin *A,,* Gen.2 *(k++]++++[++21291)* For
+monitoring diabetic patients, it is Protocol *I* (acc. to
+*IFCC):* 20-42 mmol/mol recommended that glycemic goals are **lbA I**c
+
+individualized following current professional Protocol 2 (acc.
+to *DCCT/NGSP):* 4.0-6.0 *%*
+
+society recommendations.
+The American H-bAlc Diabetes Association *(ADA)*
+recommendations are summarized in the *HfbAlIc* levels higher
+than the upper end of this following table.
+
+reference range are an indication of
+
+**llbA**~1~ *,
+Value*
+
+*Glycemic Coal* hyperglycemnia during the preceding 2 to *3*
+
+**++<++ 8 %HbA**~1~*,,*
+
+Less Stritngent months or longer.
+According to the
+
+(64 mmol/mol) recommendations of the American Diabetes
+
+**++<++ 7 %HfbA**~10~
+
+General (Non-Association values above 48 mmol/mol H-bA Ic
+
+*(53* mmol/mol) Pregnant Adults) *(IFCC)* or *6.5 %* HbAlc
+*(DCCT/NGSP)* are
+
+**++<++ 6.5 %I-bA**~10~
+
+More stringent suitable for the diagnosis of diabetes mellitus.
+
+(48 mmol/mol) Patients with *HbAl c* values in the range of *39-*
+
+Expected ^H^~m~^b^~m~^A^~o~^1^~l~^,^/ m^v^~o~^a^~l~^l^~)~u
+e~a~^s^r ea b~a~^o^~n~^v^ ~i~^e^n d^6^~i~^.5^c at^%^~io~^H^~n~b A~of~,
+(48 4~H~^6^b A^m^~l~^m^~c~ o~(~^l^~D~^/^m~C~^o^~C~^l^
+~T~^H^~I~^b^~N~^A^~G~^l^I~S~^c^*P )*^(^ **IF**~m~^C^~a~^C^~y~
+**)**~b~ o~e~ ra t^5^ **.**~a~^7^ **-**~r~^6^~is~^.^~k~^4^ **%**~of~
+
+Values hyperglycemnia during the preceding 2 to *3* developing diabetes.
+
+months or longer.
+According to the recommendations of the **ADA,' HbA**~1~
+*HbAlIc* levels may reach *195* mmol/mol *(IFCC)*
+
+values above *6.5 %HbA,* (48 mmol/mol) or 20 *% (DCCT/NGSP)* or
+higher in poorly
+
+are suitable for the diagnosis of diabetes controlled diabetes.
+Therapeutic action is mellitus.
+Patients with **HbA**~1~*,* values in the suggested at levels
+above 64 mmol/mol HbAlIc range of **5.7 -**6.4 *%HbA,,
+(39 -46 (IFCC)* or *8 % HbAlc (DCCT/NGSP).* Diabetes mmol/mol)
+may be at a risk of developing patients with *HbA I* c levels
+below *53* mmol/mol diabetes.
+
+HbAlc *(IFCC)* or *7 %* HbAlc *(DCCT/NGSP)* meet the goal of
+the American Diabetes Association.
+
+*HbAl* c levels below the established reference range may
+indicate recent episodes of hypoglycemnia,
+the presence of *Hb* variants,
+or Ishortened lifetime of erythrocytes.
+
+Measuring 4.0 to 14.0 *%HbA,,
+(DCCT/NGSP)* 4.2 to '20. *1% ElbA Ic (DCCT/NGSP)* Interval
+20.22 to *129.51* mmol/moI *HbA,
+(lFCC) 23* to *196* mmol/mol HbAlc *(IFCC)*
+
+*_5_* *10(k)* Summiary Page *8* of'2O
+
+// OCR transcription of ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-09.png (picture on page 9); engines: rapidocr, tesseract, easyocr.
+// The picture is not in the text layer, so the checker cannot verify this table: compare it with the picture.
+// image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-09.png[Picture on page 9]
+// Check row 1, column 1: kept 'SSimilaricelid iiece' (rapidocr: 'SSimilaricelid iiece'; tesseract: 'Similarities oo Differences'; easyocr: '1 Similaritiealiba Differences')
+// Check row 2, column 2: kept 'Shmisioninevice' (rapidocr: 'Shmisioninevice'; tesseract: '| Hemoslobin A'; easyocr: '1 SuemogiobiDevice')
+// Check row 3, column 2: kept '' (rapidocr: ''; tesseract: 'i asa on he ARCHITECT 8000'; easyocr: '=7753"')
+// Check row 4, column 2: kept '2 levels (Calibrator 1 and 2) Each lot of calibrators is value-assigned and values are reported in both NGSP and IFCC units. Actual analyte concentrations for each Ah the calibrator. The concentration of glycated hemoglobin (HbAc) and total hemoglobin (THb) is provided for each lot.' (rapidocr: '2 levels (Calibrator 1 and 2) Each lot of calibrators is value-assigned and values are reported in both NGSP and IFCC units. Actual analyte concentrations for each Ah the calibrator. The concentration of glycated hemoglobin (HbAc) and total hemoglobin (THb) is provided for each lot.'; tesseract: '* 2 levels (Calibrator 1 and 2) Each lot of calibrators is value-assigned and values are reported in both NGSP and IFCC units. Actual analyte concentrations for each Av Carson value Sheet, packaged with the calibrator. The concentration of glycated hemoglobin (HbA) and total hemoglobin (THb) is provided for each lot.'; easyocr: "'2 levels (Calibrator 1 and 2) Each lot of calibrators is value-assigned and values are reported in both NGSP and IFCC units. Actual analyte concentrations for each kt oCaibibrooValue Sied  patk agedoxlobin the calibrator: The concentration of glycated hemoglobin (HbA,) and total hemoglobin (THb) is provided for each lot")
+// Check row 4, column 4: kept '1 level T cly' (rapidocr: '1 level T cly'; tesseract: '1 level diluted by ihe vse calibrator is automatically'; easyocr: '1 level dieted t thbAtercalibrator is automatically')
+// Check row 8, column 2: kept 'Submission Device Hemoglobin A..' (rapidocr: 'Submission Device Hemoglobin A..'; tesseract: 'Submission Device Hemoglobin A,.'; easyocr: "Submission Device' Hemoglobin At")
+// Check row 8, column 3: kept 'Predicate Device Roche PreciControl HbA1c norm and PreciControl HbA1c nath (k103099)' (rapidocr: 'Predicate Device Roche PreciControl HbA1c norm and PreciControl HbA1c nath (k103099)'; tesseract: 'Predicate Device oo Roche PreciControl HbAl¢ norm and PreciControl HhA 1c nath (k103099)'; easyocr: 'Predicate Device`` Roche PreciControl HbAlc norm and PreciControl HhA Ic nath (k103099)')
+// Check row 9, column 2: kept 'For the estimation of test precision and the detection of systematic analytical deviations of the Hemoglobin A assay on the ARCHITECT c 8000 System.' (rapidocr: 'For the estimation of test precision and the detection of systematic analytical deviations of the Hemoglobin A assay on the ARCHITECT c 8000 System.'; tesseract: 'For the estimation of test precision and the detection of systematic analytical deviations of the Hemoglobin A. assay on the ARCHITECT c¢ 8000 System.'; easyocr: 'For the estimation of test precision and the detection of systematic analytical deviations of the Hemoglobin Aic assay ~on the ARCHITECT c 8000 System')
+// Check row 10, column 3: kept 'PreciControl HbA lc norm: 1 level PreciControl HbAlc path:1 level Assignment of values is snecific for each lot.' (rapidocr: 'PreciControl HbA lc norm: 1 level PreciControl HbAlc path:1 level Assignment of values is snecific for each lot.'; tesseract: 'PreciControl HbA Ic norm: | level PreciControl HbA lc path:1 level Assignment of values is snecific for each lot.'; easyocr: 'PreciControl HbA lc norm: | level PreciControl HbAIc path: ] level Assignment of values is snecific for each lot.')
+// Check row 11, column 1: kept 'Material' (rapidocr: 'Material'; tesseract: 'Material -'; easyocr: 'Material . |')
+// Check row 11, column 3: kept 'hyd range or at the normal/pathological threshold.' (rapidocr: 'hyd range or at the normal/pathological threshold.'; tesseract: 'eh Te ed range or at the normal/pathological threshold. En AREER we'; easyocr: 'EZZZZZ range or at the normal/pathological threshold. EZZZ|')
+[cols="<16,^36,<5,<43",width=100%,options=noheader]
+|===
+4+|SSimilaricelid iiece
+
+|\| Characteristics 2+|Shmisioninevice |Predicate Device Roche C.f.a.s. HbA1c (k052101)
+
+|1 Intended use 2+| |C.f.a.s. (Calibrator for automated systems) HbAIc is for use in the calibration of quantitative Roche methods on Roche clinical chemistry analyzers as specified in the enclosed value sheets.
+
+|Levels 2+|2 levels (Calibrator 1 and 2) Each lot of calibrators is value-assigned and values are reported in both NGSP and IFCC units. Actual analyte concentrations for each Ah the calibrator. The concentration of glycated hemoglobin (HbAc) and total hemoglobin (THb) is provided for each lot. |1 level T cly
+
+^|Standardization/ Traceability 2+|Calibrators are prepared gravimetrically, lyophilized, and then value assigned using secondary calibrators that are traceable to the International Federation of Clinical Chemistry and Laboratory Medicine (IFCC) reference method. |This method has been standardized against the approved IFCC reference method for the measurement of HbA1c in human blood and can be transferred to results traceable to DCCT/NGSP by calculation.
+
+| | | |
+
+4+>|Control Similarities and Differences
+
+^|Characteristics |Submission Device Hemoglobin A.. 2+>|Predicate Device Roche PreciControl HbA1c norm and PreciControl HbA1c nath (k103099)
+
+|Intended use |For the estimation of test precision and the detection of systematic analytical deviations of the Hemoglobin A assay on the ARCHITECT c 8000 System. 2+|r
+
+|Levels |2 levels (Low and High Control) Lyophilized Assignment of values is specific for each lot. 2+|PreciControl HbA lc norm: 1 level PreciControl HbAlc path:1 level Assignment of values is snecific for each lot.
+
+|Material |Controls are prepared using hemoglobin and glycated hemoglobin from human whole blood. Prior to lyophilization, the matrix used is MES buffered solution. 2+|hyd range or at the normal/pathological threshold.
+|===
+
+510(k) Summary Page 9 of 20
+
+[.text-center]
+*Calibrator* +
+*Similarities and Differences*
+
+*Submission Device Predicate Device*
+
+*Characteristics Hlemoglobin Air Roche C.f.a.s. ilbAic (k052101)*
+
+*For* use in the calibration of the Hemoglobin C.fa.s.
+(Calibrator for automated systems)
+
+*A,++~++ assay on the ARCHITECT* _c_ *_8000_*
+
+*HbAlIc is for use in the calibration of*
+
+*Intended use System.*
+
+*quantitative Roche methods on Roche clinical*
+
+chemistry analyzers as specified in the enclosed value sheets.
+
+*2 levels (Calibrator I and 2) 1 level*
+
+Each lot of calibrators is value-assigned and The C.fa.s.
+HbAlc calibrator is automatically values *are* reported in both
+*NGSP* and *IFCC* diluted *by* the system.
+
+Levels units.
+Actual analyte concentrations for each lot of calibrators are
+listed in the Hemoglobin **A,++~++**C alibrator Value Sheet,
+packaged with the calibrator.
+The concentration of glycated hemoglobin *(HbA,,)* and total
+hemoglobin *(THb)* is provided for each lot.
+
+Calibrators are prepared gravimetrically,
+This method has been standardized against the lyophilized,
+and then value assigned using approved *I FCC* reference method for the
+
+Standardization/ secondary calibrators that are traceable to
+the measurement of *HbAl* c in human blood and can Traceability
+International Federation of Clinical Chemistry be transferred
+to results traceable to *DCCT/NGSP* and Laboratory Medicine
+*(IFCC)* reference *by* calculation.
+
+method.
+
+[.text-center]
+*Control* +
+*Similarities and Differences*
+
+*Predicate Device*
+
+*Submission Device Roche PreciControl ilbAIc norm and*
+
+*Characteristics Hemoglobin A,,
+PreciControl HbAlc path (k103099)*
+
+For the estimation of test precision and For use in quality
+control *by* monitoring accuracy and the detection of
+systematic analytical precision for the qualitative methods as specified in
+
+Intended use deviations of the Hemoglobin **A,++~++**a ssay the value sheets.
+
+on the ARCHITECT _c_ *8000* System.
+
+2 levels (Low and High Control) PreciControl *HbA Ic* norm:
+*I* level
+
+Levels Lyophilized Assignment of values is specific for
+PreciControl *HbAlIc* path:1I level each lot.
+
+++_____________________________Assignment++
+
+of values is specific for each lot.
+
+Controls are prepared using PreciControl *HbAlIc* norm is a
+liquid control based on hemoglobin and glycated hemoglobin
+hemnolyzed human blood.
+The adjusted concentrations from human whole blood.
+Prior to of the control components are usually in the normal
+lyophilization,
+the matrix used is *MES* range or at the normal/pathological threshold.
+
+Material buffered solution.
+
+PreciControl HbAlc path is a lyophilized control based on
+hemolyzed sheep blood.
+The adjusted concentrations of the control components are usually
+
+++_____________________________in++
+
+the pathological range.
+
+S5tJ(k)Surnrtary Page *9* of 20
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-10.png["Picture on page 10",width=829]
+
+== 7. Summary of Nonclinicall Performance
+
+Within-Laboratory Precision (20-Day) *A* 20-day precision study
+was conducted to evaluate the precision performance of the
+Hemoglobin *A,,* assay based on guidance from the Clinical and
+Laboratory Standards Institute *(CLSI)* document *EP5-A2.*
+
+Testing was performed using *3* lots of Hemoglobin Aic Reagents,
+*3* lots of Hemoglobin ArIc Calibrators,
+*I* lot of Hemoglobin *A,,* Controls (Low and High),
+and *I* lot of commercially available controls (Control Levels *1,* 2,
+and *3)* on *3* ARCHITECT c *8000* instruments.
+The calibration curve generated for each reagent lot was stored
+on each instrument for the duration of the study.
+Three levels each of human whole blood controls and human whole
+blood panels were tested a minimum of 2 replicates,
+twice per day (separated *by* a minimum of 2 hours),
+for a total of 20 testing days.
+The results for all replicates were reported in both *NGSP* and *IFCC* units.
+
+*NGSP:*
+
+The total imprecision (within-run,
+between-run,
+and between-day) *by* instrument system and reagent lot was as
+follows for each application:
+
+_Whole Blood_ ++*++0.02 to *0.03 SID* for Control Level *I*
+++*++ *0.3* to *0.5 %CV* for Control Level 2 ++*++ 0.4 to *0.6
+%CV* for Control Level *3* ++*++0.02 *SD* for the panel
+targeted near 4.0 *%HbA* ~1~*,
+++*++ 0.3* to *0.5 %CV* for the panel with a target range of
+*6.0 -7.0 %HbAj,
+++*++ 0.3* to *0.5 %CV* for the panel with a target range of
+**8.0 - 10.0 %HbA**~1~ _Hemolys ate_ *++*++0.01* to 0.02 *SID*
+for the Hemoglobin *A++]++,* Low Control *++*++ 0.3* to *0.5
+%CV* for the Hemoglobin *A,.* High Control *++*++ 0.3* to *0.8
+%CV* for Control Level *3* ++*++0.02 to *0.03 SID* for the
+panel targeted near 4.0 *%HbAj,
+++*++ 0.3* to *0.5 %CV* for the panel with a target range of
+*6.0 -7.0 %HbA++]++,
+++*++ 0.3* to *0.5 %CV* for the panel with a target range of
+**8.0 - 10.0 %HbA**~1~
+
+*51 0(k)* Summary _Page_ *_10_* ofllO
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-11.png["Picture on page 11",width=829]
+
+Limit of Blank (LoB) and Detection (LoD) *A* Limit of Blank
+(LoB)/Limit of Detection (LoD) study was performed based on
+guidance from the *CLSI* document EP *I7-A.*
+
+The zero-level samples were tested in a minimum of *3*
+replicates and the low-level samples were tested in a minimum
+of 2 replicates.
+Five separate runs were performed over a minimum of three days
+using 2 lots of Hemoglobin *A I,* Reagents,
+2 lots of Hemoglobin *A,.* Calibrators,
+and *I* lot of commercially available controls on 2 ARCHITECT c
+*8000* instruments.
+Each reagent and calibrator lot was tested on each instrument.
+
+The Hemoglobin *A,,* LoB result is **2.51 %HbA**~10~ *(3.89*
+mmol/mol) and LoD result is *2.52 %HbA,* (4.05 mmol/mol).
+
+Interferences:
+Endlogenous Substances *A* study was performed based on
+guidance Ifom the *CLSI* document *EP7-A2.*
+
+Interference effects were assessed *by* comparing test samples
+containing potentially interfering endlogenous substances to
+reference samples.
+
+The test and reference samples were tested in a minimum of 12
+replicates using *I* lot of Hemoglobin A i0 Reagents and
+Calibrators and *I* lot of commercially available controls on
+*I* ARCHITECT _c_ *8000* instrument.
+The results were reported in both *NGSP* and *IFCC* units.
+
+The Hemoglobin *A,,* assay had a difference within **±1***_5
+%_* for samples *_!5.7_* **%HbA**~10~*.* The Hemoglobin Ale
+assay is not susceptible to interference effects from the
+following endogenous substances and high test levels:
+
+*5I1O(k)* Sumr nary Page *I I* off 0
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-12.png["Picture on page 12",width=829]
+
+Highest Test Level At Which No Significant
+
+Endogenous Substance Name Interference Was Observed Ascorbic
+Acid *3.0* mg/dL Conjugated Bilirubin *15.0* mg/dL
+
+Glucose
+
+*1000* mg/dL
+
+Triglycerides *3000* mg/dL Total Protein++*++ 22 *g/dL*
+Unconjugated Bilirubin *10.0* mg/dL Urea *667* mg/dL Vitain
+
+*E8.6*
+
+mg/dL
+
+^++*++The^ total protein concentration of 22 *g/dL* includes
+serum protein as well as hemoglobin.
+
+Interferences:
+Hemoglobin Variants *A* study was performed based on guidance
+from the *CLSI* document *EP7-A2.*
+
+The samples were tested using *I* lot of Hemoglobin *A,,*
+Reagents and Calibrators,
+*I* lot of Hemoglobin *A I* Controls (for the hemolysate application),
+and *I* lot of commercially available controls (for the whole
+blood application) on *I* ARCHITECT
+
+_c_ *8000* instrument.
+Interference effects were assessed *by* comparing the
+
+Hemoglobin *A,,* values to reference/expected values for
+samples containing potentially interfering hemoglobin variants.
+The results were reported in both *NGSP* and *IFCC* units.
+
+No significant interference was observed for the *HbC,
+HbD, HbE,
+HbS,* and *HbA2* variants at the levels summarized in the
+tables below *(NGSP* units).
+
+Range in *%* Abnormal Range in *%HbAC*
+
+Hemoglobin Variant n Variant Concentration
+
+*HbC*
+
+21 33% -42%
+
+*5.2-9.3*
+
+*H-bD*
+
+20 35% -41%
+
+*5.2- 10.7*
+
+*HbE*
+
+20
+
+*27% -32%* *_5.0- 10.1_*
+
+*HbS*
+
+20 33%-44%
+
+=== 5.1 -9.9
+
+*HbA2 26 4.7% -8.5% 4.7-13.3 HbF 19 3%-27.8% 5.2-9.0*
+
+*51 0(k)* SUMmlary
+
+Page *12.++[++r26*
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-13.png["Picture on page 13",width=829]
+
+Relative *%* Bias from Reference/Expected Concentration
+
+Hemoglobin Variant
+
+*-6.0 %HbA,
+-9.0 %HbAC*
+
+*HbC -1.6 -1.9 HbD -0.8 1.8 H5E 0.0*
+
+4.3
+
+*HbS -1.4*
+
+4.7
+
+*HbA2 -0.6* *_-0.5_* *HbF*
+
+Bias exceeds *-5%* when the amount *of HbF* in the sample exceeds
+
+*5%/a*
+
+^aA^ negative bias with *HbF* is directly proportional in
+magnitude to the *% HbF* present in the sample. *NOTE:* The
+presence of multiple variants in a sample may impact the *%* bias.
+
+For *HbiF* interference,
+the device has the following prominent boxed warning:
+
+The Hemoglobin *A,,* assay has significant interference with
+the fetal hemoglobin *(HbF).* Hemoglobin *A,.* results are
+invalid for patients with abnormal amounts of *HbF,* including
+those with known Hereditary Persistence of Fetal Hemoglobin.
+
+Interferences:
+Drugs *A* study was performed based on guidance from the *CLS
+I* document *EP7-A2.*
+
+Interference effects were assessed *by* comparing test samples
+containing potentially interfering drugs to reference samples.
+
+The test and reference samples were tested in a minimum of 12
+replicates using *I* lot of Hemoglobin *A,,* Reagents and
+Calibrators and *I* lot of commercially available controls
+
+on *I* ARCHITECT _c_ *8000* instrument.
+The results were reported in both *NGSP* and
+
+*IFCC* units.
+
+The Hemoglobin Alc assay had a difference within *± 5%* for
+samples *5.7 %HbAie.* The Hemoglobin Ac assay is not
+susceptible to interference effects from the following
+potentially interfering drugs and high test levels:
+
+51(3(k) Summary ac *13* of 20
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-14.png["Picture on page 14",width=829]
+
+Drug *Name*
+
+*Highest Drug Level Tested*
+
+Acarbose *++<++ 50* mg/dL Acetaminophen *++<++* 200 ptg/mL
+Acetylsalicylate *5 50.8* mg/dL Atorvastatin
+
+*600 pg Eq/L*
+
+Captopril *-0.5* mg/dL Chloropropamide *++<++ 74.7* mg/dL
+Cyanate *_++<++_* *50* mg/dL Furosemide *-6.0* mg/dL
+Gemfibrozil *-7.5* mg/dL Ibuprofen *0.5* mg/mL Insulin *++<++*
+450 micro units per mL Losartan
+
+*_++<++ 5_* mgldL
+
+Metforniin *++<++-5.1* mg/dL Nicotinic Acid *61* mg/dL
+Propranolol 0.2 mg/dL Repaglinide *-60* ng/mL
+
+Interferences:
+Rheumatoid Factor *A* study was performed based on guidance
+from the *CLSI* document *EP7-A2.* Interference effects were
+assessed *by* comparing test samples containing rheumatoid
+factor to reference samples.
+
+Each sample was tested in a minimum of 12 replicates using *I*
+lot of Hemoglobin A~1~.
+Reagents and Calibrators and *I* lot of commercially available
+controls on *I*
+
+ARCHITECT *_c_* *8000* instrument.
+The results were reported in both *NGSP* and *IFCC*
+
+units.
+
+The Hemoglobin *A,,* assay had a difference within *± 5%* for
+samples **++>++ 5.7 %HbA**~1~*,* The Hemoglobin *A,,* assay is
+not susceptible to interference effects from REF less than or
+equal to 200 IU/mL.
+
+*510(k)* Suninar"
+
+P'age 14 ,1'26
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-15.png["Picture on page 15",width=829]
+
+Interferences:
+Hemoglobin Derivates *A* study was performed based on guidance
+from the *CLSI* document *EP7-A2.*
+
+Interference effects were assessed *by* comparing test samples
+containing the following concentrations of potentially
+interfering hemoglobin derivatives to reference samples:
+
+++*++ Acetylated Hemoglobin with *++>++50* mg/dL of *ASA*
+(aspirin) ++*++ Carbamnlyated Hemoglobin with *++>++ 10* mmol/L of Cyanate
+
+++*++ Labile Hemoglobin with *++>++ 1000* mg/dL of Glucose
+
+The test and reference samples were tested in a minimum of 12
+replicates using *I* lot of Hemoglobin Alc Reagents and
+Calibrators and *I* lot of commercially available controls on
+*I* ARCHITECT _c_ *8000* instrument.
+The results were reported in both *NGSP* and *IFCC* units.
+
+The Hemoglobin Ag. assay had a difference within *±* *_5%_* for
+samples *!5.7 %HbAie.*
+
+The Hemoglobin *A++]++,* assay is not susceptible to
+interference effects from acetylated hemoglobin,
+carbamylated hemoglobin,
+or labile hemoglobin.
+
+Matrix Comparison *A* matrix comparison study was performed to
+evaluate the blood collection tube types that are suitable for
+use with the Hemoglobin A~1~. assay.
+Specimens with concentration values spanning the measuring
+interval of the assay were collected from a minimum of 43
+different donors in the control tube type (dipotassium *EDTA,*
+plastic) and the blood collection tubes under evaluation.
+The blood collection tubes collected from one individual
+constituted one sample set.
+
+Each sample was tested in a minimum of 2 replicates using *I*
+lot of Hemoglobin *A,.* Reagents and Calibrators and *I* lot of
+commercially available controls on *I* ARCHITECT _c_ *8000* instrument.
+
+*5 10(k)* Sum mary P'age *15* oF^2^0
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-16.png["Picture on page 16",width=829]
+
+The results support the use of the following blood collection
+tube types with the Hemoglobin *A,,* assay:
+
+++*++Dipotassiumn *EDTA,* plastic ++*++Lithium heparin,
+plastic ++*++Sodium heparin,
+plastic ++*++Sodium Fluoride/Disodiumn *EDTA,* plastic
+++*++Tripotassium *EDTA,* plastic Linearity *A* linearity study
+was performed based on guidance from the *CLSI* document
+
+*EP6-A.*
+
+Commercially available linearity sets,
+comprised of Levels *1,* 2,
+*3,* and 4,
+were obtained.
+Five additional samples were prepared *by* combining the 4
+levels of the commercially available linearity sets in specific ratios.
+The *9* samples were tested using the Hemoglobin *A,,* assay.
+The *9* samples were tested in a minimum of 2 replicates using
+*I* lot of Hemoglobin *A,,* Reagents and Calibrators and *I*
+lot of commercially
+
+available controls on *I* ARCHITECT _c_ *8000* instrument.
+*All* samples were tested as a
+
+set within a single run.
+The results were reported in both *NGSP* and *IFCC* units.
+
+*NGSP:*
+
+There was no deviation from linearity for samples ranging from
+*3.5* to **18.1 %HbA**~10~*.* The linearity regression analysis
+results in *NGSP* units are provided in the table below:
+
+*Correlation Intercept Slope r CoefficientIII 0.9996 -0.59 0.9782099*
+
+*IFCC:*
+
+There was no deviation from linearity for samples ranging from
+14.48 to *173.79* mmol/mol.
+The linearity regression analysis results in *IFCC* units are
+provided in the table below:
+
+*Correlation Intercept Slope*
+
+r
+
+*CoefficientIII 0.9997 -7.23 0.9847099*
+
+510(kj Summary 'lago *16* of2O
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-17.png["Picture on page 17",width=829]
+
+Method Comparison and Predicted Bias To demonstrate the assay
+effectiveness as an aid in the diagnosis of diabetes mellitus,
+to identify patients who may be at risk for developing diabetes mellitus,
+and for the monitoring of long-term blood glucose control in
+individuals with diabetes mellitus,
+a method comparison study was performned using an *NGSP*
+secondary reference laboratory method (Tosoh HPLC analyzer) as
+the comparator (reference) method.
+
+The study was performed based on guidance from the *CLS1*
+document EP9-A2-IR. *A* minimum of 120 human whole blood
+specimens were evaluated with the Hemoglobin *A,,* assay and
+the reference method.
+
+For the Hemoglobin *A++]++,* assay,
+the specimens were tested internally in replicates of 2 using 2
+lots each of Hemoglobin Ale Reagents and Calibrators,
+*I* lot of Hemoglobin Alc Controls (for the hemolysate application),
+and *I* lot of commercially available controls (for the whole
+blood application) on 2 ARCHITECT _c_ *8000* instruments.
+
+The specimens were also tested with an *NGSP* secondary
+reference laboratory method in replicates of 2. The specimens
+were tested over a minimum of *5* days.
+The results were reported in both *NGSP* and *IFCC* units.
+
+*NGSP:*
+
+_Method Comparison_ ++*++ For the Hemolysate application,
+the Deming regression slope was *0.99* and the correlation
+coefficient (r-value) was *0.995* for samples across the
+measuring interval when comparing the Hemoglobin *A,,* to the
+reference method.
+
+++*++ For the Whole Blood application,
+the Deming regression slope was *1.0 1* and the correlation
+coefficient (r-value) was *0.995* for samples across the
+measuring interval when comparing the Hemoglobin *A,,* to the
+reference method.
+
+_PredictedB ias_ The predicted bias from the regression ranged
+from *-2.5%* to *-2.7%* for the Hemolysate application and
+-2.4% to *-3.0%* for the Whole Blood application.
+
+*51 0(k)* Summary
+
+*Pae17 o.120*
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-18.png["Picture on page 18",width=829]
+
+*_A_* _TD_ *_Zone_* ++*++ For the Hemolysate application,
+the percentage of observations in the *AID* zone was
+
+*100.0 (128/128)* and the lower limit of the two-sided *95% CI* was *97.1 %.*
+
+++*++ For the Whole Blood application,
+the percentage of observations in the *AID* zone was *99.2
+(127/128)* and the lower limit of the two-sided *95% CI* was *95.7%.*
+
+*IFCC:*
+
+_Method Comparison_ ++*++ For the Hemolysate application,
+the regression slope was *0.98* and the correlation coefficient
+(r-value) was *0.996* for samples across the measuring interval
+when comparing the Hemoglobin Alc to the reference method.
+
+++*++ For the Whole Blood application,
+the regression slope was *0.99* and the correlation coefficient
+(r-value) was *0.995* for samples across the measuring interval
+when comparing the Hemoglobin A1 0 to the reference method.
+
+_PredictedB ias_ The predicted bias from the regression ranged
+from *-3.7%* to -4.0% for the Hemolysate application and
+*-3.7%* to -4.5% for the Whole Blood application.
+
+*_A TD_* _Zone_ ++*++ For the Hemolysate application,
+the percentage of observations in the *ATD* zone was *96.1%
+(123/128)* and the lower limit of the two-sided *95% CI* was *91.2%.*
+
+++*++ For the Whole Blood application,
+the percentage of observations in the *AID* zone was *95.3
+(122/128)* and the lower limit of the two-sided *95% CI* was *90.2%.*
+
+_Total ErrorN ear the Cutoff_ Using the results of bias
+estimation *(%* Bias) in the method comparison study and
+precision estimates in the reproducibility study,
+the Total Error *(TE)* at four **%HbA**~1~*,* levels
+(approximately *5.0%,
+6.5%, 8.0%,* and 12.0%) was calculated as follows:
+
+[.text-center]
+*%TE =* I%Biasl *+ 1.96* x *%CV*
+
+*510(k)* Suminary Page *I8 W'26*
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-19.png["Picture on page 19",width=829]
+
+The results are presented in the tables below.
+
+*% Total Error Summary -* Hemolysate *(NGSP)*
+
+*%HbA,, Level Average % Bias O/ CV % TE 5.0 -3.6 0.8 5.2 6.5 -2.8 0.9 4.6 8.0 -2.4*
+
+*1.0*
+
+4.4
+
+*12.0 -1.7 1.3 4.2*
+
+*% Total Error Summary - Whole Blood (NGSP)*
+
+*%HbA,, Level Average %* Bias
+
+*% CV % TE*
+
+*5.0 -3.9 0.6 5.1 6.5 -2.9 0.7*
+
+4.3
+
+*8.0 -2.3 0.7 3.7*
+
+12.0
+
+*1*
+
+-1.4
+
+*1.6*
+
+4.5
+
+Measuring Interval The measuring interval of the Hemoglobin
+*A,,* assay is 4.0 to 14.0 *%HbAj,* (20.22 to *129.51* mmol/mol
+*HbA1,).* The limits of the measuring interval were
+demonstrated through the results of the Within-Laboratory Precision,
+Tube Type,
+Linearity,
+and Method Comparison studies.
+
+*5I1(J(k)* Sunmar%' Page *19oF26*
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-20.png["Picture on page 20",width=829]
+
+Automated Lyse (Whole Blood Application) versus Manual Lvse
+Methods (Hemolysate Application) Whole blood specimens are
+lysed automatically on the ARCHITECT *_c_* *8000* instrument
+with the Whole Blood application or may *be* lysed manually
+using the Hemoglobin A ic Diluent with the Hemolysate application.
+The performance of the Hemoglobin *A,,* automated lyse method
+versus the manual lyse method was evaluated *by* testing whole
+blood specimens using both applications _(i.e.,_ Whole Blood
+and Hemolysate) in the Within-Laboratory Precision and the
+Method Comparison studies.
+The results from these studies met the study evaluation
+criteria and therefore demonstrated acceptable automated and
+manual lyse methods.
+
+== 8. Conclusion
+
+The data presented in this premarket notification demonstrates
+that the Hemoglobin *A++]++,* assay performs substantially
+equivalent to the predicate device,
+the *COBAS INTEGRA 800* Tina-quant *HbAlIcDx* Gen.2 assay *(k
+12129 1).* Correlation was demonstrated *by* comparison to a
+National Glycohemoglobin Standard Program *(NGSP)* secondary
+reference laboratory method.
+
+The data presented in the premarket notification provide
+reasonable assurance that the Hemoglobin *A,,* assay is safe
+and effective for the stated intended use.
+
+5**1 0(k)** Summaniry Page 20 **of**2
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-21.png["Picture on page 21",width=829]
+
+*DEPARTMENT OHELH&HUMAN SEVCSPublic Health Service*
+
+*Food and Drug Admninitration 10903 New Hamrpshire Avenue*
+
+ABBOTT LABORATORIESFeray2,
+01
+
+*JUDITH* WALLACH *100* ABBOTT PARK RD.
+
+ABBOTT PARK IL *60064-3502*
+
+Re: *K130255* Trade/Device Name:
+Hemoglobin *A Ic* Hemoglobin *Ale* Calibrators Hemoglobin *A
+Ic* Controls Regulation Number:
+21I CFR *862.1373* Regulation Name:
+Hemoglobin *A Ic* Test System Regulatory Class:
+*11* Product Code:
+*PDJ,* LCP,
+*JIT, JJX* Dated:
+February 20,
+2014 Received:
+February 21,
+2014
+
+Dear Ms. Wallach:
+
+We have reviewed your Section *5 10(k)* premarket notification
+of intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May *28,
+1976,* the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (Act) that do not require approval of a
+premarket approval application (PMA).
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+goad manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+Please note:
+CDRH does not evaluate information related to contract
+liability warranties.
+We remind you,
+however, that device labeling must be truthful and not misleading.
+
+*If* your device is classified (see above) into either class
+*II*( Special Controls) or class *III* (PMA),
+it may be subject to additional controls.
+Existing major regulations affecting your device can be found
+in the Code of Federal Regulations,
+Title 21, Parts *800* to *898.* In addition,
+*FDA* may publish further announcements concerning your device
+in the Federal Register.
+
+Please be advised that FDA's issuance of a substantial
+equivalence determination does not mean that *FDA* has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+*by* other Federal agencies.
+You must comply with all the Act's requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part *807);* labeling (21 CFR
+Parts *801* and *809);* medical device reporting (reporting of
+medical device-related adverse events) (21 CFR *803);* good
+manufacturing practice requirements as set forth in the quality
+systems *(QS)* regulation (21 CFR Part *820);* and if applicable,
+the electronic product radiation control provisions (Sections
+*53 1-542* of the Act);
+21 CFR *1000-*
+
+*_1050._*
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-22.png["Picture on page 22",width=829]
+
+Page 2-Ms.
+Wallach
+
+*If* you desire specific advice for your device on our labeling
+regulations (21 CER Parts *801* and *809),* please contact the
+Division of Small Manufacturers,
+International .andConsumer Assistance at its toll-free number
+*(800) 638* 2041 or *(301) 796-7100* or at its Internet address
+htto://wwwx.fda.Lov/M++~++edical
+Devices/ResourcesforYou/lndustrv/default.htm.
+Also, please note the regulation entitled,
+"Misbranding *by* reference to premarket notification" (21 CFR
+Pant *807.97).* For questions regarding the reporting of
+adverse events under the MDR regulation (21 CFR Part *803),*
+please go to
+httn://www.fda.qov/MedicaIfleviccs/Safetv/ReportaProblem/defaulthtm
+for the CDRH's Office of Surveillance and Biometrics/Division
+of Postmarket Surveillance.
+
+You may obtain other general information on your
+responsibilities under the Act from the Division of Small Manufacturers,
+International and Consumer Assistance at its toll-free number
+*(800) 638-2041* or *(301) 796-7 100* or at its Internet
+address littn://www.fda.izov/MedicalDevices/ResourcesforYow/lndustrv/defaulthtm
+
+Sincerely yours,
+
+== Cutey _H._ Li as -S
+
+Courtney H-.L ias,
+Ph.D.
+
+Director Division of Chemistry and Toxicology Devices Office
+of' In Vitro Diagnostics and Radiological Health Center for
+Devices and Radiological Health
+
+Enclosure
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/hemoglobin-a1c-510k-summary-k130255/k130255-510k-summary-image-23.png["Picture on page 23",width=829]
+
+*610(k)* Number *_Of_* _known)_
+
+*k130255*
+
+Device Name Hemoglobin *Al* c/IHemoglobin Aic Calibrators *I*
+Hemoglobin **A**I c Controls
+
+Indications for Use _(Describe)_ The H-emoglobin *A* Ic assay
+is used in clinical laboratories for the quantitative in vitro
+measurement of percent hemoglobin Ale
+
+*(NGSP)* or HbAlc fraction mmol/mol *(++]++FCC)* in human whole
+blood and hemolysate on the ARCHITECT c *8000* System.
+
+Hemoglobin **A I**c measurements are used as an aid in the
+diagnosis of diabetes mellitus,
+as an aid to identify patients who may be at risk for
+developing diabetes mellitus,
+and for the monitoring of long-term blood glucose control in
+individuals with diabetes mellitus.
+
+The Hemoglobin *Ale* Calibrators are for use in the calibration
+of the Hemoglobin *Ale* assay on the ARCHITECT c *8000* System.
+
+The Hemoglobin *Ale* Controls are used for the estimation of
+test precision and the detection of systematic analytical
+deviations of the
+
+ARCHITECT c *8000* System.
+
+Type of Use *_(Soledt_* _one or both,
+as_ *_appikablo)_*
+
+[.text-center]
+*++[++0* Prescription Use (Part 21 CFR *801* Subpart *D)
+++[++I* Over-The-Counter Use (21 CFR *801* Su++~++bpurt *C)*
+
+[.text-center]
+*PLEASE DO NOT WRITE BELOW THIS UINE - CONTINUE ON A SEPARATE
+PAGE IF NEEDED.* +
+*FOR FDA USE ONLY*
+
+*Concurrmnce of Center for Devices and Radiological Heath
+(CORN)* *_(Stnatu rn)_*
+
+Katherine Serrano *-S*
+
+*FORM FDA 3881 (W13) PageWp1++~++*
