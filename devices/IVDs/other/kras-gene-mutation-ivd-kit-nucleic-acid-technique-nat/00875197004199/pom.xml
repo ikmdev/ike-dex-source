@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Device module for DI 00875197004199, copied from devices/_template.
+  Its ingested source documents are assembled from the topic library; the DeX record
+  DeXRecord_00875197004199 is not authored yet, so this module is not listed in devices/pom.xml.
+-->
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00875197004199</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00875197004199: cobas® KRAS Mutation Test</name>
+    <description>Assembly of the ingested source documents for device 00875197004199.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00875197004199</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
