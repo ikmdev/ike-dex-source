@@ -1,0 +1,269 @@
+// dex-k070660
+// Topic: 510kDecisionSum_K070660
+// Type: reference
+// Status: review
+:topic-id: dex-k070660
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K070660, KHE, INSTANT-VIEW, fecal occult blood, FOB, rapid test, Alfa Scientific Designs, human hemoglobin, lateral flow immunoassay, over-the-counter, Hemoccult, K880499, substantial equivalence, 21 CFR 864.6550
+:topic-summary: Whole-document DeX record of K070660: Alfa Scientific Designs' INSTANT-VIEW Fecal Occult Blood (FOB) Rapid Test, a one-step lateral flow immunoassay cassette for qualitative detection of human hemoglobin in stool, compared with the Beckman Coulter Hemoccult predicate (K880499), with its performance data and the substantial equivalence conclusion.
+:topic-notes: DeX record: whole document, verbatim as converted except the hand changes listed below, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the 510(k) gate text (510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION, DECISION SUMMARY, DEVICE ONLY TEMPLATE, and section A, 510(k) Number K070660), so this is a DeX record and not a regulatory memo. Source PDF SHA-256 11b62f770a3dcffa2c178c52302d75b2a68d02c635925a37e059a10ade22fcdd (file date December 15, 2026; 5 PDF pages, page 5 holds only its 'Page 5 of 5' footer; not a scan, the text layer is real text; the PDF's document-properties title is 'Microsoft Word - k070660-txf.doc', created August 8, 2007). The PDF asserts no copyright, trademark-ownership or license terms, and no reuse terms are stated. Applicant: Alfa Scientific Designs, Inc. The PDF carries no URL; the URL is the source tracker's download address and was not opened. Content to note: section H.1 describes the INSTANT-VIEW Fecal Occult Blood (FOB) Rapid Test as a qualitative immunoassay for detection by 'non-professional, lay individuals as an over-the-counter product for home use', while the comparison table of section J.3 lists Users as 'Healthcare professionals and lay persons (OTC)' for the device and 'Healthcare professional use' for the predicate; the document does not name the 50-test mailer kit 05-7601-50 (GUDID DI 30796918001901) and states no professional-use claim of its own beyond that table row; its spiking series in sections M.1.a and M.2 ends at 500 ng/ml, where the 510(k) summary (ext-fda-k070660-510k-summary) says 2000 ng/ml. Product code KHE, regulation 21 CFR 864.6550, Class II, panel Hematology, predicate Hemoccult (Beckman Coulter, Inc., K880499). By decision these changes were made by hand after conversion and are not reproducible by re-running the converter. (1) Page 1: the three-line title block, which the converter wrote as one bold paragraph (the experimental fix for centred title blocks did not take effect), was restored as a centred block with line breaks; the two device names of section F, which the converter ran together on one line, are two paragraphs. (2) Sections G, H and J: the list items the converter merged into the end of the previous value ('864.6550 Occult blood test 2. Classification:', 'Class II 3. Product Code:', 'KHE 4. Panel:', 'N/A 3. Special condition for use statement(s):', 'N/A 4. Special instrument Requirements:', 'Beckman Coulter, Inc. Hemoccult Fecal Occult Blood Test 2. Predicate K number(s):', 'K880499 3. Comparison with predicate:') were split into separate list items, each value attached by a plus-sign continuation as the converter writes section H.1. (3) Section M: item c 'Traceability', which the converter ran into the 'N/A' of item b, and the 'Clinical sensitivity' label, which it ran into item 3 'Clinical studies', were split into their own list items; the Internal Control and External Control paragraphs, run together, are two paragraphs; the two list restarts the converter wrote ([start=4] and [start=2], so the experimental fix against [start=N] did not take effect) were removed; and the converter's list structure for sections M.1 to M.5 (a blank line and a [loweralpha] line between an item and its sub-list, which made AsciiDoc end the outer list, so that 'Comparison studies', 'Clinical studies', 'Clinical cut-off' and 'Expected values' were rendered as nested lists each numbered 1) was changed to sub-lists attached to their item with plus-sign continuations, so the numbering now renders as the page prints it: 1 to 5, with a to f under 1, a and b under 2 (and a to c under 2.a), and a to c under 3. (4) The converter's document title line and its DATA-CHECK comment (one finding, IDENTIFIER-SPLIT 'K880499 3', a false alarm caused by the merge of items J.2 and J.3 and resolved by the split) were removed. Left as converted by decision: the comparison table of section J.3 as one 9-column table with spans (the PDF has two 3-column tables, Item, Device, Predicate; the cell words are all present), the level-2 headings the converter made of the section lines A to N, and the footers 'Page N of 5', which are not in the topic. As converted, before the hand changes, the automated fidelity check reported 99.3% content recall and 99.1% in-order recall, flagged the comparison table as 3 columns against 9, and listed as missing only the list letters and numbers (b, e, f, 2, 3, 4, 5); an independent word comparison of the PDF text layer with the converted file found no other words missing, and RapidOCR, Tesseract and EasyOCR run over every page line found no wrong word in the text layer (their only differences were table borders). Eleven index terms, within the 5-15 range for DeX.
+:topic-related: gudid-30796918001901, ext-fda-k070660-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary, Device Only Template: K070660, INSTANT-VIEW Fecal Occult Blood (FOB) Rapid Test. Applicant: Alfa Scientific Designs, Inc. Document K070660, 5 PDF pages. Accessed December 15, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K070660.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k070660]]
+= 510kDecisionSum_K070660
+
+indexterm:[510(k) number, K070660]
+indexterm:[INSTANT-VIEW Fecal Occult Blood (FOB) Rapid Test]
+indexterm:[fecal occult blood, immunochromatographic assay]
+indexterm:[FDA product code KHE]
+indexterm:[Class II device]
+indexterm:[21 CFR 864.6550, occult blood test]
+indexterm:[predicate device, Hemoccult Fecal Occult Blood Test]
+indexterm:[predicate 510(k) number, K880499]
+indexterm:[human hemoglobin, detection limit 50 ng/ml]
+indexterm:[over-the-counter lay use]
+indexterm:[Alfa Scientific Designs, Inc., applicant]
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY* +
+*DEVICE ONLY TEMPLATE*
+
+== A. 510(k) Number:
+
+K070660
+
+== B. Purpose for Submission:
+
+Marketing in the U.S.
+
+== C. Analyte:
+
+Human Hemoglobin
+
+== D. Type of Test:
+
+Fecal Occult Blood
+
+== E. Applicant:
+
+Alfa Scientific Designs,
+Inc.
+
+== F. Proprietary and Established Names:
+
+INSTANT-VIEW® Fecal Occult Blood (FOB) Rapid Test
+
+Fecal Occult Blood (FOB) Rapid Test
+
+== G. Regulatory Information:
+
+. [.underline]##Regulation section:##
++
+864.6550 Occult blood test
+. [.underline]##Classification:##
++
+Class II
+. [.underline]##Product Code:##
++
+KHE
+. [.underline]##Panel:##
++
+Hematology
+
+== H. Intended Use:
+
+. [.underline]##Intended use(s):##
++
+The INSTANT-VIEW® Fecal Occult Blood (FOB) Rapid Test is a
+qualitative immunoassay for the detection of Fecal Occult Blood
+by non-professional,
+lay individuals as an over-the-counter product for home use.
+Measurement of FOB is a useful as an aid to detect blood in
+stool as found in a number of gastrointestinal disorders,
+e.g. diverticulitis,
+colitis, polyps,
+and colorectal cancer.
+It is intended for over-the-counter use.
++
+The Fecal Occult Blood (FOB) Rapid Test is a qualitative
+immunoassay for the detection of Fecal Occult Blood by
+non-professional,
+lay individuals as an over-the-counter product for home use.
+Measurement of FOB is a useful as an aid to detect blood in
+stool as found in a number of gastrointestinal disorders,
+e.g. diverticulitis,
+colitis, polyps,
+and colorectal cancer.
+It is intended for over-the-counter use.
+
+. [.underline]##Indication(s) for use:##
++
+N/A
+. [.underline]##Special condition for use statement(s):##
++
+N/A
+. [.underline]##Special instrument Requirements:##
++
+N/A
+
+== I. Device Description:
+
+The INSTANT-VIEW® Fecal Occult Blood (FOB) Rapid Test is a
+one-step lateral flow chromatographic immunoassay.
+The test strip is contained in a cassette and consists of a
+burgundy-colored conjugate pad containing colloidal gold
+coupled with mouse anti-human hemoglobin monoclonal antibodies
+and a nitrocellulose membrane containing a test line (T line)
+and a control line (C line).
+The T line is coated with anti-human hemoglobin antibodies,
+and the C line is coated with goat anti-mouse IgG antibodies.
+
+== J. Substantial Equivalence Information:
+
+. [.underline]##Predicate device name(s):##
++
+Beckman Coulter,
+Inc. Hemoccult® Fecal Occult Blood Test
+. [.underline]##Predicate K number(s):##
++
+K880499
+. [.underline]##Comparison with predicate:##
++
+[cols="<1,^23,<1,<1,^34,<1,<1,^34,<1",width=85%,options=header]
+|===
+9+^|Similarities
+
+| h|Item | | h|Device | | h|Predicate |
+
+3+|Intended use 3+|Qualitative detection of occult blood in feces 3+|Same
+
+3+|Sample Type 3+|Feces 3+|Same
+
+9+^h|Differences
+
+| h|Item | | h|Device | | h|Predicate |
+
+3+|Detection method 3+|Immunochromatographic assay 3+|Chemical guaiac based assay
+
+3+|Analyte 3+|Human hemoglobin 3+|Hemoglobin
+
+3+|Users 3+|Healthcare professionals and lay persons (OTC) 3+|Healthcare professional use
+|===
+
+== K. Standard/Guidance Document Referenced (if applicable):
+
+N/A
+
+== L. Test Principle:
+
+This test kit is one-step lateral flow chromatographic immunoassay.
+The test consists of three burgundy colored conjugate pads
+containing mouse anti-hHb antibodies conjugated with colloidal
+gold and a nitrocellulose membrane containing the test line.
+The human hemoglobin line appears as a visible burgundy line if
+the concentration of hHb in the specimen at or above 50 ng/ml.
+
+A fecal sample is collected and prepared for testing in a
+sample collection tube containing extraction buffer.
+The extracted sample is added directly to the test device and
+migrates by capillary action through the test strip.
+If the level of hemoglobin in the fecal specimen is at or above
+the cutoff concentration,
+the T line appears as a visible burgundy line.
+If the level of hemoglobin in the fecal specimen is below the cutoff,
+no T line develops.
+
+The control line is a internal procedural control.
+Goat anti-mouse IgG is used for the “Control Line” coating.
+When the gold conjugate reagent flows to the “Control Line” area,
+the goat anti-mouse IgG reacts to form a burgundy colored band
+regardless of the presence of hemoglobin.
+
+== M. Performance Characteristics (if/when applicable):
+
+. [.underline]##Analytical performance:##
+.. _Precision/Reproducibility:_
++
+Human stool extraction samples were spiked with hHb at the
+following concentrations:
+0, 37.5,
+50, 62.5,
+and 500 ng/ml. 4 samples were tested at each concentration with
+three lots of the Alfa-Scientific FOBT.
+Samples with concentrations below 50 ng/ml hHb tested negative
+with the candidate device while samples at and above 50 ng/ml
+tested positive.
+
+.. _Linearity/assay reportable range:_
++
+N/A
+
+.. _Traceability (controls, calibrators, or method):_
++
+[.underline]##Internal Control:## Procedural controls are
+included in the test device.
+A magenta line appearing the control region in considered as
+internal procedural control.
+It confirms sufficient specimen volume,
+adequate membrane wicking and correct procedural technique.
++
+[.underline]##External Control:## Controls are not provided with this kit.
+It is recommended that positive and negative controls be
+performed to verify proper test performance.
+
+.. _Detection limit:_
++
+The minimal detection limit is 50 ng/ml of hHb in buffer or 50
+μg hHb/g in stool.
+
+.. _Analytical specificity:_
++
+Positive and negative stool samples were spiked with the
+following substances:
+Beef, chicken,
+fish (meat extract),
+horse, goat,
+pig, rabbit,
+and sheep hemoglobin;
+horseradish peroxidase;
+red radish;
+raw turnip;
+cauliflower;
+broccoli; parsnip;
+cantaloupe;
+Vitamin C;
+and iron. Addition of these substances had no effect on the test results.
+
+.. _Assay cut-off:_
+
+. [.underline]##Comparison studies:##
+.. _Method comparison with predicate device:_
++
+[loweralpha]
+... Forty human stool extraction samples were spiked with hHb at the following concentrations: 0, 37.5, 50, 62.5, and 500 ng/ml. The candidate device was compared to the predicate at each of the concentrations and agreed 100% of the time with the predicate and the expected results.
+... The candidate device was evaluated at three physician office laboratories and one medical laboratory by personnel with diverse educational backgrounds and work experience. One hundred human stool extraction samples were spiked with hHb at the following concentrations: 0, 37.5, 50, 62.5, and 500 ng/ml. (20 at each concentration) Results obtained from three POL sites agreed 97.7% with the expected results and results from the medical laboratory agree 99% with the expected results. Overall agreement was 98%.
+... The candidate device was evaluated in a consumer study of 120 lay individuals with various educational levels. 120 hHB spiked phosphate buffer saline (PBS) samples at the following concentrations: 0, 37.5, 62.5 and 500 ng/ml, were tested.
++
+Consumer results agreed 95% with the expected results,
+while professional results agreed 100% with the expected results.
+
+.. _Matrix comparison:_
+
+. [.underline]##Clinical studies: N/A##
+.. _Clinical sensitivity:_
+.. _Clinical specificity:_
+.. _Other clinical supportive data (when a and b are not applicable):_
+. [.underline]##Clinical cut-off: N/A##
+. [.underline]##Expected values/Reference range:##
++
+[.underline]##Negative##
+
+== N. Conclusion:
+
+The submitted information in this premarket notification is
+complete and supports a substantial equivalence decision.
