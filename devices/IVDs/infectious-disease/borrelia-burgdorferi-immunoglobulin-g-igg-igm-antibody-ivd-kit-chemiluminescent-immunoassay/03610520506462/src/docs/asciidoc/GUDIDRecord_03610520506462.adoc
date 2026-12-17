@@ -1,0 +1,26 @@
+= GUDID Device Record: BioPlex 2200
+:doctype: article
+:toc: left
+:toclevels: 3
+:source-highlighter: rouge
+:icons: font
+:author: IKE Network
+:table-caption!:
+:figure-caption!:
+:device-primary-di: 03610520506462
+:device-name: BioPlex 2200
+:device-labeler: Bio-Rad Laboratories, Inc.
+:device-gmdn-term: Borrelia burgdorferi immunoglobulin G (IgG)/IgM antibody IVD, kit, chemiluminescent immunoassay
+:document-type: GUDID
+:source-topic: gudid-03610520506462
+:topics: {generated}/topics-asciidoc
+:imagesdir: {topics}/images
+
+// Reconstruction assembly of one ingested source document (IKE-ASSEMBLY).
+// The file name matches the name the DeX record uses in its :src-*: attributes, so the record's links resolve.
+// The topic carries its own numbering and lettering, so :sectnums: is deliberately not set.
+// The record asserts no copyright for itself; the GMDN trademark notice is quoted in the topic's :topic-license:.
+// The GUDID record describes the Lyme Total Assay Protocol File CD (SW4.3_v1.0), an associated device that shares K183446; the 510(k) documents never name it.
+// Not ingested: no package insert was found for this device (the file named IFU is FDA Form 3881, Indications for Use). The FDA clearance letter and Form 3881 are not ingested.
+
+include::{topics}/topics/gudid/GUDIDRecord_03610520506462.adoc[leveloffset=+1]
