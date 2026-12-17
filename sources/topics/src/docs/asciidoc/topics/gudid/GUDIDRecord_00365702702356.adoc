@@ -1,0 +1,216 @@
+// gudid-00365702702356
+// Topic: GUDIDRecord_00365702702356
+// Type: reference
+// Status: review
+:topic-id: gudid-00365702702356
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 62542, GJS, CoaguChek Vantus, Roche Diagnostics GmbH, 08238359001, K170960, coagulation analyser, point-of-care, battery-powered, prescription use, in commercial distribution
+:topic-summary: Describes the AccessGUDID device record for DI 00365702702356: the CoaguChek Vantus (version or model and catalog number 08238359001) from Roche Diagnostics GmbH, a prescription-use, battery-powered point-of-care coagulation analyser under GMDN term 62542 and FDA product code GJS, premarket submission K170960 (supplement 000), in commercial distribution.
+:topic-notes: GUDID record: whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 d52bc29c6e0b62df85b42d0427d695970879039bc13628e60f4523815043b0e8 (file date December 1, 2026; the PDF was printed from a web browser on that date and has a real text layer, not a scan). The record states premarket submission K170960 (supplement 000) and lists FDA product code GJS; the same K number is shared by device 00365702700499 (CoaguChek Vantus System), which is not part of this ingest. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The PDF carries no URL; the URL is the source tracker's download address and was not opened. The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (no text layer); the third PDF picture (the US flag) is not placed. No hand edits: the text is as converted. Converter issues left as converted by decision (PDF page 1, converter output lines 3 to 44 of the raw file): the converter still wraps the page-1 banner, logo, title, Notice, both Device Identifier columns and the GMDN notice in one invented single-column table (the left and right columns are read in the right order); 'Device Description: No description.' (the last line of the left column) follows the right-column fields; the GMDN notice comes before the MRI-safety table although it follows it in the PDF; 'DEVICE IDENTIFIER (DI) INFORMATION' and 'DEVICE CHARACTERISTICS' are plain text, not headings; the PDF's fi ligatures are kept (for example in 'Definition'); the heading 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' repeats a word as printed in the PDF. Known misses checked against the PDF text layer and found correct: the Device Description is the single line 'No description.', the GMDN Term Definition is complete (ends 'end point detection.'), there are no Package DI numbers (the record lists none) and no typed signatures. Values confirmed by the user against the page images: DI 00365702702356, Version or Model and Catalog Number 08238359001, Roche Diagnostics GmbH, D-U-N-S 315028860, GUDIDSupport@fda.hhs.gov, GMDN 62542, product code GJS, K170960 supplement 000, Public Version Date December 11, 2023, Public Device Record Key f9b0e2e8-eb59-4c85-a71e-8dc913721c54, Public Version Number 1, DI Record Publish Date December 01, 2023. Counts: lines ending in ' +' 0 (0 wrong), [.text-center] blocks 0 (0 wrong), [start=N] lists 0, invented table on page 1: 1, no Form FDA 3881, no underlined comparators, no tables split by a page break. The automated fidelity check reports 100% content recall and 94.6% in-order recall (page 1 order), 3 PDF pictures against 2 in the AsciiDoc and no data findings. Edits that the standards require, not changes to the text: the converter's title line was replaced by the topic title, the header, anchor and index terms were added, and the two pictures were moved to images/gudid/00365702702356/ with their paths adjusted. Six index terms.
+:topic-related: ext-fda-k170960-510k-summary, ext-fda-k170960-decision-memo
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00365702702356: CoaguChek Vantus, Roche Diagnostics GmbH. Public Version Number 1, Public Version Date December 11, 2023, DI Record Publish Date December 01, 2023. Accessed December 1, 2026. https://accessgudid.nlm.nih.gov/devices/00365702702356
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-00365702702356]]
+= GUDIDRecord_00365702702356
+
+indexterm:[primary DI, 00365702702356]
+indexterm:[GMDN term, coagulation analyser IVD, point-of-care, battery-powered]
+indexterm:[labeler, Roche Diagnostics GmbH]
+indexterm:[CoaguChek Vantus]
+indexterm:[FDA product code GJS]
+indexterm:[premarket submission number, K170960]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/00365702702356/00365702702356-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: CoaguChek Vantus (00365702702356)
+
+*Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/00365702702356/00365702702356-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## CoaguChek Vantus
+
+[.underline]##Version or Model:## 08238359001
+
+[.underline]##Commercial Distribution Status:## In Commercial Distribution
+
+Catalog Number: 08238359001
+
+Company Name: Roche Diagnostics GmbH
+
+[.underline]##Primary DI Number:## 00365702702356
+
+[.underline]##Issuing Agency:## GS1
+
+Commercial Distribution End Date:
+
+[.underline]##Device Count:## 1
+
+[.underline]##Labeler D-U-N-S® Number++*++:## 315028860 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use]
+
+Device Description: No description.
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|62542 |Coagulation analyser IVD, point-of-care, battery-powered |An exclusively battery-powered instrument intended to be used exclusively at the point-of-care by medical professionals for the qualitative and/or quantitative in vitro determination of one or multiple coagulation components involved in haemostasis in a clinical specimen ++[++e.g., performs tests such as whole blood prothrombin time (WBPT), whole blood partial thromboplastin time (WBPTT), heparin dose response, activated clotting time (ACT)++]++. It may incorporate spectrophotometry, turbidimetry, nephelometry, electrometry and/or mechanical means of clot formation or end point detection. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<32,<68",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|GJS |TEST, TIME, PROTHROMBIN
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K170960 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|No storage/handling found
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+f9b0e2e8-eb59-4c85-a71e-8dc913721c54
+
+[.underline]##Public Version Date:## December 11,
+2023
+
+[.underline]##Public Version Number:## 1
+
+[.underline]##DI Record Publish Date:## December 01,
+2023
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently deﬁned
