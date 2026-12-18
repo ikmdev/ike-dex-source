@@ -1,0 +1,197 @@
+// gudid-30816101025092
+// Topic: GUDIDRecord_30816101025092
+// Type: reference
+// Status: review
+:topic-id: gudid-30816101025092
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 61296, microplate IVD, OOI, Direct Amplification Disc Kit, DiaSorin Molecular, MOL1455, real-time PCR, 3M Integrated Cycler, K102314, prescription use, kit, in commercial distribution
+:topic-summary: Describes the AccessGUDID device record for DI 30816101025092: Direct Amplification Disc Kit, version and catalog number MOL1455, from DIASORIN MOLECULAR LLC, a prescription kit under GMDN term 61296 (Microplate IVD) and FDA product code OOI, in commercial distribution, listing premarket submission K102314 (supplement 000).
+:topic-notes: GUDID record: whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 f17adb131747f9d56f2965ed51957a82414077c10c4303c60ee68843832a4e06 (3 pages, real text layer, not a scan; a headless-browser print of the AccessGUDID web page; the PDF's own creation date is December 1, 2026; the file was copied into the repository on December 17, 2026; retrieval date December 1, 2026 as chosen by the user, which is the PDF's creation date). OPEN NAME FLAG, confirmed by the user on December 17, 2026 and not reconciled: this record names the device 'Direct Amplification Disc Kit' (Version or Model and Catalog Number MOL1455, GMDN term 61296 'Microplate IVD', Kit: Yes, labeler DIASORIN MOLECULAR LLC) and lists FDA premarket submission K102314 (supplement 000, product code OOI, 'Real Time Nucleic Acid Amplification System'), whereas the two K102314 documents (the decision summary dex-k102314 and the 510(k) summary with clearance letter ext-fda-k102314-510k-summary, both reused unchanged from the ingest of DI 10816101025029) name the '3M Integrated Cycler' of Focus Diagnostics, Inc., a real-time PCR thermocycler instrument; the decision summary says only that the instrument 'utilizes disc media to contain and to process samples' and neither 510(k) document names the Direct Amplification Disc Kit or MOL1455. The K102314 link to this DI is the record's own statement. The record is also internally odd in one place: 'For Single-Use: No' while the GMDN term definition says 'This is a single-use device'; both are kept as printed. The page-1 NIH banner text (including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The PDF carries no URL; the URL is built from the DI and was not opened. By decision nothing was changed by hand after conversion, so re-running the converter reproduces this topic (converter engine: tagged, OCR off). Converter issues left as converted by the user's decision, with the PDF text layer compared: on page 1 the converter wraps the banner, logo, title, notice and the Device Identifier information in one invented single-column table, splits the title 'DEVICE: Direct Amplification Disc Kit (30816101025092)' around the notice text and runs the Device Identifier fields together, so 'Device Description: No description.' follows the right-column fields; all headings are level 1; 'DEVICE IDENTIFIER (DI) INFORMATION' and 'DEVICE CHARACTERISTICS' are plain text; the PDF has 3 pictures against 2 in the AsciiDoc; 'Notice:' is not an admonition; the D-U-N-S asterisk comes out as stray ++*++ markup and the PDF's ligatures are kept. Automated fidelity check: content recall 100% and in-order recall 91.7% (gate 99.0%, so the text gate fails on page-1 reading order, as for the other GUDID records), 9 tagged tables against 10, 4 of 4 links, columns, rendering and data-integrity checks pass (19 data tokens, 0 to review). Edits that the standards require, not changes to the text: the converter's title line was replaced by the topic title, the header, anchor and index terms were added, and the two pictures were moved to images/gudid/30816101025092/. Seven index terms.
+:topic-related: dex-k102314, ext-fda-k102314-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 30816101025092: Direct Amplification Disc Kit, DIASORIN MOLECULAR LLC. Public Version Number 4, Public Version Date July 08, 2024, DI Record Publish Date October 14, 2016, Public Device Record Key 4c1e0b56-6fb0-4169-96bf-c0ace5709289. Accessed December 1, 2026. https://accessgudid.nlm.nih.gov/devices/30816101025092
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-30816101025092]]
+= GUDIDRecord_30816101025092
+
+indexterm:[primary DI, 30816101025092]
+indexterm:[GMDN term, Microplate IVD]
+indexterm:[labeler, DiaSorin Molecular]
+indexterm:[Direct Amplification Disc Kit]
+indexterm:[FDA product code OOI]
+indexterm:[premarket submission K102314]
+indexterm:[catalog number, MOL1455]
+
+[cols="<100",width=100%,options=noheader]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/30816101025092/30816101025092-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: Direct Ampliﬁcation Disc Kit *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/30816101025092/30816101025092-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## Direct Ampliﬁcation Disc Kit [.underline]##Primary DI Number:## 30816101025092 [.underline]##Version or Model:## MOL1455 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: MOL1455 [.underline]##Device Count:## 1 Company Name: DIASORIN MOLECULAR LLC [.underline]##Labeler D-U-N-S® Number++*++:## 080271715 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: No description.
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|61296 |Microplate IVD |A plate with multiple wells designed to contain small volumes of clinical specimens, reagents, or other materials for testing procedures performed by a laboratory analyser. It is typically made of sterilizable plastic material (e.g., polypropylene) and is used with manual or automated analysers. This is a single-use device. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<24,<76",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|OOI |Real Time Nucleic Acid Ampliﬁcation System
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K102314 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 15 and 30 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+4c1e0b56-6fb0-4169-96bf-c0ace5709289
+
+[.underline]##Public Version Date:## July 08,
+2024
+
+[.underline]##Public Version Number:## 4
+
+[.underline]##DI Record Publish Date:## October 14,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+No
+
+Manufacturing Date:
+Yes
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: 562-240-6500
+
+Email: TS.Molecular@DiaSorin.com
