@@ -1,0 +1,1478 @@
+// ext-fda-k192916-510k-summary
+// Topic: NOVA Lite DAPI dsDNA Crithidia luciliae Kit 510(k) Summary K192916
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k192916-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K192916, clearance letter, Inova Diagnostics Inc., NOVA Lite DAPI dsDNA Crithidia luciliae Kit, anti-dsDNA antibodies, NOVA View Automated Fluorescence Microscope, predicate K880742, systemic lupus erythematosus, substantial equivalence
+:topic-summary: Reproduces the FDA clearance letter of December 11, 2020, the Indications for Use form (FDA 3881) and Inova Diagnostics' 510(k) Summary for K192916, the NOVA Lite DAPI dsDNA Crithidia luciliae Kit, an indirect immunofluorescence assay for anti-dsDNA IgG read by manual microscopy or the NOVA View Automated Fluorescence Microscope: device description, comparison with the K880742 predicate, analytical and clinical performance studies, and the NOVA View system and software description.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 22-page PDF (FDA clearance letter on pages 1 and 2, FDA Form 3881 Indications for Use on page 3, and Inova Diagnostics' 19-page 510(k) Summary on pages 4 to 22) is reproduced as converted, with the hand corrections listed below. Whole-document handling is a project decision confirmed by the user; the standard default for external sources is decomposition. Not a DeX record: page 1 is a clearance letter, not a Decision Summary or a 510(k) Summary, so the file opens with the letter, not the summary (the 510(k) gate). The retrieval date, December 17, 2026, is the date chosen by the user. The PDF prints no source URL and has no metadata (no title, author or dates); the URL in :topic-citation: is the FDA 510(k) database page for K192916, whose reachability was confirmed on December 17, 2026. The summary part was written by Inova Diagnostics, Inc., so reuse beyond FDA's public release may need Inova's permission. No copyright notice is stated; the text uses the marks NOVA Lite® and NOVA View® without ownership statements. Form FDA 3881 prints 'Form Approved: OMB No. 0910-0120, Expiration Date: 06/30/2023' and the Paperwork Reduction Act statement; this is a regulatory notice, not a copyright or license statement. The converter used the layout engine. Data integrity decided by the user, left as converted, and the DATA-CHECK comment removed: (1) DECIMAL-SPLIT '04 .2' on page 1: the converter's reading of the footer text 'Doc ID# 04017.04.20' (printed 'D o c I D # 0 4 0 1 7 . 0 4 . 2 0' in the text layer; the text is not visible in the page image), kept as converted in the letter's page 1 footer paragraph, which interrupts the sentence 'You must comply with all the Act's requirements'; (2) DATA-TOKEN-MISMATCH '2.3' (0 in the PDF, 2 in the AsciiDoc): it is AsciiDoc cell-span syntax ('2.3+', a cell spanning 2 columns and 3 rows) in the header of the two qualitative agreement tables, not a data value; (3) information only: a symbol font (SymbolMT) with 19 bullet characters on PDF pages 6, 7, 8, 16 and 22, which the converter reports as not decoded; the bullets read correctly as list items. The fidelity gates failed and were left as converted by decision: text gates passed (content recall 100.0%, in-order 99.9%); tables 47 tagged in the PDF against 25 in the AsciiDoc (the per-page header tables 'NOVA Lite DAPI dsDNA Crithidia luciliae Kit | Page N of 19' were dropped by the converter; the 0% recall reported for the manual and digital qualitative agreement tables, the N=807 table and the 'Disease' table is the checker's span matching, and each was compared with its page image and found to match, with the same columns, spans and values); the link DICE@fda.hhs.gov is not linked as a separate target; italic words 178 in the PDF against 142; some inline underline markup artifacts in running text (for example 'clinically characterized serum samples') are kept as converted. Hand corrections by the user's decision, words and numbers unchanged: (a) Form FDA 3881 on PDF page 3 has no text layer (the converter left only four small pictures of its text); it was transcribed as text from the page image in the layout of the PAXgene record (ext-fda-k231469-510k-summary), the pictures were not kept, and the 'Over-The-Counter Use' check box, which is empty on the page, is an unchecked list item; the tiny footer 'PSC Publishing Services (301) 443-6740 EF' and 'Page 1 of 1' are included; nothing was illegible. (b) The letter's date block, address, 'Re:' block and signature block, and the summary's administrative-data blocks (submitter, contacts, device name, regulation and product code fields), were given hard line breaks (+), as the converter ran their lines together. (c) The converter's garbled link in 'Regulation Number: 866.5100- Antinuclear Antibody Immunological Test System' (link text '866.51' with '00' outside) was repaired to a link with the text '866.5100'. (d) The 'see https://www.fda.gov/combination-products/...' link in the letter has its closing parenthesis outside the link text. (e) The page 4 header table (Inova logo, '510(k) Summary', and the 'Page 1 of 19' header) was replaced by the heading '== 510(K) SUMMARY' and the logo picture was dropped as page furniture; the page 2 header 'K192916 - Carolina Auza Page 2' was removed. (f) The table of contents, converted with 600-character dot-leader lines and page numbers displaced by one entry, was rebuilt as a two-column table with the 21 entries and the page numbers printed on the page. (g) The precision table on page 6 of the summary (31 columns with spacer cells in the AsciiDoc, 11 on the page), the 'Overall Agreement between operators' table (6 columns against 4) and the three lot-to-lot summary tables (12 columns against 4) were rebuilt to the printed columns with their header spans; their cell values were compared with the page images, and the stray underline markup on '100%' in sample 6 and in the 'Overall Agreement' header was dropped with them. (h) The four grade lines '4+ ... 3+ ... 2+ ... 1+ ...' that the converter ran into one paragraph were given hard line breaks. Also left as converted: the clearance letter's signature is not reproduced (the PDF text layer has a hidden digital-signature string 'Ying Mao -S' that is not in the converted text and not visible on the page); the two qualitative agreement tables, the site 1 grade table and the three comparison-to-predicate tables continue across pages and are separate tables as the page shows them; the 'Manual Summary Table' and 'Digital Summary Table' print 'NOVA View' in their first header cell, as printed. Ten index terms.
+:topic-related: gudid-08426951056538, dex-k192916
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Inova Diagnostics, Inc. 510(k) clearance letter, Indications for Use and 510(k) Summary: K192916, NOVA Lite DAPI dsDNA Crithidia luciliae Kit. Applicant: Inova Diagnostics, Inc. FDA letter dated December 11, 2020; FDA Form 3881 (6/20); Inova Diagnostics 510(k) Summary, pages 1 to 19; 22 pages. Accessed December 17, 2026. https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K192916
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k192916-510k-summary]]
+= NOVA Lite DAPI dsDNA Crithidia luciliae Kit 510(k) Summary K192916
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/nova-lite-dapi-dsdna-crithidia-luciliae-510k-summary-k192916/k192916-510k-summary-image-01.jpg["Picture on page 1",width=256]
+
+indexterm:[regulatory decision, FDA clearance letter]
+
+December 11,
+2020
+
+Inova Diagnostics,
+Inc. +
+Carolina Auza +
+Supervisor,
+Research & Development +
+9900 Old Grove Rd +
+San Diego,
+California 92131
+
+Re: K192916 +
+Trade/Device Name:
+NOVA Lite DAPI dsDNA Crithidia luciliae Kit +
+Regulation Number:
+21 CFR 866.5100 +
+Regulation Name:
+Antinuclear Antibody Immunological Test System +
+Regulatory Class:
+Class II +
+Product Code:
+KTL, PIV +
+Dated: November 11,
+2020 +
+Received: November 12,
+2020
+
+Dear Carolina Auza:
+
+We have reviewed your Section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (Act) that do not require approval of a
+premarket approval application (PMA).
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+Although this letter refers to your product as a device,
+please be aware that some cleared products may instead be
+combination products.
+The 510(k) Premarket Notification Database located at
+link:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm[{empty}https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm]
+identifies combination product submissions.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+Please note:
+CDRH does not evaluate information related to contract
+liability warranties.
+We remind you,
+however, that device labeling must be truthful and not misleading.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to additional controls.
+Existing major regulations affecting your device can be found
+in the Code of Federal Regulations,
+Title 21, Parts 800 to 898. In addition,
+FDA may publish further announcements concerning your device in
+the Federal Register.
+
+Please be advised that FDA's issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies.
+You must comply with all the Act's
+
+U.S. Food & Drug Administration 10903 New Hampshire Avenue D o
+c I D ++#++ 0 4017 . 04 .2 0 Silver Spring,
+MD 20993 link:http://www.fda.gov/[{empty}www.fda.gov]
+
+requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Part 801 and Part 809);
+medical device reporting (reporting of medical device-related
+adverse events) (21 CFR 803) for devices or postmarketing
+safety reporting (21 CFR 4,
+Subpart B) for combination products (see
+link:https://www.fda.gov/combination-products/guidance-regulatory-information/postmarketing-safety-reporting-combination-products[{empty}https://www.fda.gov/combination-products/guidance-regulatory-information/postmarketing-safety-reporting-combination-products]);
+good manufacturing practice requirements as set forth in the
+quality systems (QS) regulation (21 CFR Part 820) for devices
+or current good manufacturing practices (21 CFR 4,
+Subpart A) for combination products;
+and, if applicable,
+the electronic product radiation control provisions (Sections
+531-542 of the Act);
+21 CFR 1000-1050.
+
+Also, please note the regulation entitled,
+"Misbranding by reference to premarket notification" (21 CFR Part 807.97).
+For questions regarding the reporting of adverse events under
+the MDR regulation (21 CFR Part 803),
+please go to
+link:https://www.fda.gov/medical-devices/medical-device-safety/medical-device-reporting-mdr-how-report-medical-device-problems[{empty}https://www.fda.gov/medical-devices/medical-device-safety/medical-device-reporting-mdr-how-report-medical-device-problems.]
+
+For comprehensive regulatory information about medical devices
+and radiation-emitting products,
+including information about labeling regulations,
+please see Device Advice
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance)]
+and CDRH Learn
+link:https://www.fda.gov/training-and-continuing-education/cdrh-learn[{empty}(https://www.fda.gov/training-and-continuing-education/cdrh-learn)].
+Additionally,
+you may contact the Division of Industry and Consumer Education
+(DICE) to ask a question about a specific regulatory topic.
+See the DICE website
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice)]
+for more information or contact DICE by email
+mailto:%20DICE@fda.hhs.gov[{empty}(DICE@fda.hhs.gov)] or phone
+(1-800-638-2041 or 301-796-7100).
+
+[.text-center]
+Sincerely,
+
+Ying (Katelin) Mao,
+Ph.D. +
+Acting Chief +
+Division of Immunology and Hematology Devices +
+OHT7: Office of In Vitro Diagnostics and Radiological Health +
+Office of Product Evaluation and Quality +
+Center for Devices and Radiological Health
+
+Enclosure
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES +
+Food and Drug Administration +
+Indications for Use
+
+Form Approved:
+OMB No. 0910-0120 +
+Expiration Date:
+06/30/2023 +
+indexterm:[indications for use, FDA Form 3881]
+_See PRA Statement below._
+
+510(k) Number _(if known)_ +
+K192916
+
+Device Name +
+NOVA Lite DAPI dsDNA Crithidia luciliae Kit
+
+Indications for Use _(Describe)_ +
+NOVA Lite® DAPI dsDNA Crithidia luciliae is an indirect
+immunofluorescent assay for the qualitative and/or
+semi-quantitative determination of anti-double stranded DNA
+(dsDNA) IgG antibodies in human serum by NOVA View Automated
+Fluorescence Microscope or manual fluorescence microscopy.
+The presence of anti-dsDNA can be used in conjunction with
+other serological and clinical findings to aid in the diagnosis
+of systemic lupus erythematosus (SLE).
+All results generated with NOVA View device must be confirmed
+by a trained operator.
+
+Type of Use _(Select one or both,
+as applicable)_
+
+* [x] Prescription Use (Part 21 CFR 801 Subpart D)
+* [ ] Over-The-Counter Use (21 CFR 801 Subpart C)
+
+[.text-center]
+*CONTINUE ON A SEPARATE PAGE IF NEEDED.* +
+This section applies only to requirements of the Paperwork
+Reduction Act of 1995. +
+*++*++DO NOT SEND YOUR COMPLETED FORM TO THE PRA STAFF EMAIL
+ADDRESS BELOW.++*++*
+
+The burden time for this collection of information is estimated
+to average 79 hours per response,
+including the time to review instructions,
+search existing data sources,
+gather and maintain the data needed and complete and review the
+collection of information.
+Send comments regarding this burden estimate or any other
+aspect of this information collection,
+including suggestions for reducing this burden,
+to:
+
+Department of Health and Human Services +
+Food and Drug Administration +
+Office of Chief Information Officer +
+Paperwork Reduction Act (PRA) Staff +
+_PRAStaff@fda.hhs.gov_
+
+[.text-center]
+_“An agency may not conduct or sponsor,
+and a person is not required to respond to,
+a collection of information unless it displays a currently
+valid OMB number.”_
+
+*FORM FDA 3881 (6/20)*
+
+Page 1 of 1
+
+PSC Publishing Services (301) 443-6740 EF
+
+== 510(K) SUMMARY
+
+indexterm:[510(k) summary, K192916]
+
+*Table of Contents*
+
+[cols="<88,>12",width=100%,options=noheader]
+|===
+|Administrative data |2
+
+|Predicate device |3
+
+|Device description |3
+
+|Intended use(s) |4
+
+|Indications for use |4
+
+|Substantial equivalence |4
+
+|Comparison to predicate device |4
+
+|Analytical performance characteristics |5
+
+|_Nomenclature used in the studies_ |5
+
+|_Precision_ |6
+
+|_Reproducibility Studies_ |6
+
+|_Linearity_ |10
+
+|_Interference_ |11
+
+|_Sample Stability and Handling_ |12
+
+|_Reagent Stability_ |12
+
+|_Cut-off, reference range_ |13
+
+|Clinical performance characteristics |14
+
+|_Clinical sensitivity, specificity_ |14
+
+|_Expected values_ |16
+
+|_Comparison with predicate device_ |17
+
+|System description |17
+|===
+
+This summary of the 510(k) safety and effectiveness information
+is being submitted in accordance with the requirements of SMDA
+1990 and 21 CFR 807.92.
+
+[.underline]##*Administrative data*##
+
+indexterm:[regulatory information, 21 CFR 866.5100]
+
+*Submitter:* +
+Inova Diagnostics,
+Inc. +
+9900 Old Grove Road, +
+San Diego,
+CA, 92131
+
+*Purpose of submission:* +
+New device(s)
+
+*Devices in the submission:* NOVA Lite® DAPI dsDNA _Crithidia luciliae_ Kit
+
+*Scientific contact:* +
+Carolina Auza,
+Supervisor,
+Research and Development +
+Inova Diagnostics,
+Inc. +
+9900 Old Grove Road,
+San Diego,
+CA, 92131 +
+Phone: 858-586-9900 x 1345 +
+Fax: 858-863-0025 +
+email: mailto:cauza@inovadx.com[{empty}cauza@inovadx.com]
+
+*Quality Systems contact:* +
+Ronda Elliott,
+VP, Quality Systems and RA +
+Inova Diagnostics,
+Inc. +
+9900 Old Grove Road,
+San Diego,
+CA, 92131 +
+Phone: 858-586-9900 x 1381 +
+Fax: 858-863-0025 +
+email: mailto:relliott@inovadx.com[{empty}relliott@inovadx.com]
+
+*Device name (assay kit):* +
+Proprietary name:
+NOVA Lite® DAPI dsDNA _Crithidia luciliae_ Kit +
+Common name:
+anti-double stranded DNA (dsDNA) kit +
+Classification name:
+test system,
+anti-double stranded DNA (dsDNA) antibodies
+
+*Regulation Description:* +
+Antinuclear antibody immunological test system
+
+*Regulation Medical Specialty:* Immunology
+
+*Review Panel:* +
+Immunology
+
+*Product Code:* +
+KTL +
+PIV
+
+*Classification Panel:* +
+82- Immunology
+
+*Regulation Number:* +
+link:http://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfcfr/cfrsearch.cfm?fr=866.5100[{empty}866.5100]-
+Antinuclear Antibody Immunological Test System
+
+*Device Class:* +
+2
+
+[.underline]##*Predicate device*##
+
+indexterm:[predicate device, K880742]
+
+NOVA Lite ™ DSDNA, +
+510(k) number:
+k880742
+
+[.underline]##*Device description*##
+
+indexterm:[device description, indirect immunofluorescence assay]
+
+The NOVA Lite DAPI dsDNA _Crithidia luciliae_ Kit is an
+indirect immunofluorescence assay for the qualitative detection
+and semi-quantitative determination of Anti-dsDNA Antibodies
+(IgG) in human serum.
+
+Samples are diluted 1:10 in PBS and incubated with the antigen
+substrate (dsDNA on glass microscope slides).
+After incubation,
+unbound antibodies are washed off.
+The substrate is then incubated with anti-human IgG-FITC conjugate.
+The conjugate contains a DNA-binding blue fluorescent dye,
+4',6-diamidino-2-phenylindole (DAPI) that is required for NOVA View use.
+The blue dye is not visible by traditional fluorescence
+microscope at the wavelength where FITC fluorescence is viewed.
+Unbound reagent is washed off.
+Stained slides are read by manual fluorescence microscope or
+scanned with the NOVA View Automated Fluorescence Microscope.
+The resulting digital images are reviewed and interpreted from
+the computer monitor. dsDNA positive samples exhibit an apple
+green fluorescence corresponding to areas of the substrate
+where autoantibody has bound.
+
+_Manual interpretation_ A sample is considered positive if
+specific kinetoplast staining or kinetoplast plus nuclear
+staining is observed to be greater than the negative control.
+
+_NOVA View interpretation_ When slides are analyzed by NOVA View,
+digital images of representative fields of view of the well are captured.
+These digital images must be reviewed and interpreted from the
+computer monitor by a trained operator.
+At the same time when digital images are taken,
+NOVA View measures the FITC light intensity of the cells that
+are included in the region.
+NOVA View reports the measured fluorescence intensity in units
+of Light Intensity Units (LIU).
+NOVA View provides the trained operator with the acquired
+digital images and the following supportive information:
+
+* LIU value
+* Negative/positive/indeterminate classification
+
+NOVA View Single Well Titer (SWT) The Single Well Titer (SWT)
+is a software application that estimates the endpoint titer
+(i.e. the highest dilution that produces positive result) for
+wells with a positive reaction,
+based on the obtained LIU.
+
+The NOVA Lite^®^ DAPI dsDNA _Crithidia luciliae_ Kit contains the following:
+
+* dsDNA _Crithidia luciliae_ Slides; 12 wells/slide, with desiccant
+* FITC IgG Conjugate with DAPI, containing 0.09% sodium azide; ready to use.
+* Positive Control: dsDNA; human serum with antibodies to dsDNA antigen, containing 0.09% sodium azide; pre-diluted, ready to use.
+* Negative Control: IFA System Negative Control, diluted human serum with no dsDNA antibodies present, containing 0.09% sodium azide; pre-diluted, ready to use.
+* PBS II (40x) Concentrate, sufficient for making 2000 mL of 1x PBS II.
+* Mounting Medium, containing 0.09% sodium azide
+* Coverslips
+
+[.underline]##*Intended use(s)*##
+
+NOVA Lite® DAPI dsDNA _Crithidia luciliae_ is an indirect
+immunofluorescent assay for the qualitative and/or
+semi-quantitative determination of anti-double stranded DNA
+(dsDNA) IgG antibodies in human serum by NOVA View Automated
+Fluorescence Microscope or manual fluorescence microscopy.
+The presence of anti-dsDNA can be used in conjunction with
+other serological and clinical findings to aid in the diagnosis
+of systemic lupus erythematosus (SLE).
+All results generated with NOVA View device must be confirmed
+by a trained operator.
+
+[.underline]##*Indications for use*##
+
+Same as Intended use.
+
+[.underline]##*Substantial equivalence*##
+
+indexterm:[substantial equivalence, comparison to predicate device]
+
+The NOVA Lite DAPI dsDNA _Crithidia luciliae_ reagents have the
+same intended use and assay principle as the predicate device
+NOVA Lite ™ DSDNA ++[++510(k) K880742++]++
+
+[.underline]##*Comparison to predicate device*##
+
+[cols="<22,<38,<40",width=99%,options=header]
+|===
+3+|_Similarities_
+
+h|Item h|NOVA Lite DAPI _Crithidia luciliae_ Kit h|Predicate Device
+
+|Intended use |NOVA Lite® DAPI dsDNA _Crithidia luciliae_ is an indirect immunofluorescent assay for the qualitative and/or semi-quantitative determination of anti-double stranded DNA (dsDNA) IgG antibodies in human serum by NOVA View Automated Fluorescence Microscope or manual fluorescence microscopy. The presence of anti-dsDNA can be used in conjunction with other serological and clinical findings to aid in the diagnosis of systemic lupus erythematosus (SLE). All results generated with NOVA View device must be confirmed by a trained operator. |NOVA Lite dsDNA Crithidia luciliae is an indirect immunofluorescent assay for the screening and semi-quantitative determination of anti-double stranded DNA (dsDNA) in human serum. The presence of anti-double stranded DNA can be used in conjunction with other serological tests and clinical findings to aid in the diagnosis of systemic lupus erythematosus (SLE).
+|===
+
+[cols="<22,<38,<40",width=99%,options=header]
+|===
+3+|_Similarities_
+
+h|Item h|NOVA Lite DAPI _Crithidia luciliae_ Kit h|Predicate Device
+
+|Analyte |Anti-dsDNA Antibodies (IgG) in human serum |Anti-dsDNA Antibodies (IgG) in human serum
+
+|Assay methodology |indirect immunofluorescence assay |indirect immunofluorescence assay
+
+|Antigen |_Crithidia luciliae_ cells |_Crithidia luciliae_ cells
+
+|Sample type |Serum |Serum
+
+|Sample dilution |1:10 |1:10
+
+|Controls |Two levels of controls: one negative, one positive (dsDNA Positive) |Two levels of controls: one negative, one positive (dsDNA Positive)
+
+|Storage |2-8 ^o^C |2-8 ^o^C
+
+|Shelf life |24 months |24 months
+|===
+
+[cols="<22,<38,<40",width=99%,options=header]
+|===
+3+|_Differences_
+
+h|Item h|NOVA Lite DAPI _Crithidia luciliae_ Kit h|Predicate Device
+
+|Interpretation |by manual fluorescence microscopy or with the NOVA View device |by manual fluorescence microscopy
+
+|Conjugate |FITC conjugated anti-human IgG (Fc specific) with added 4',6-diamidino-2-phenylindole (DAPI) |FITC conjugated anti-human IgG (Fc specific)
+
+|Additional dye in Conjugate |4',6-diamidino-2-phenylindole (DAPI) |None
+|===
+
+[.underline]##*Analytical performance characteristics*##
+
+indexterm:[performance testing, analytical]
+
+*_Nomenclature used in the studies_*
+
+All studies have been performed by interpreting the results
+with both manual microscopy and with the NOVA View system.
+
+* “Manual” and “Manual reading” refers to results obtained by reading the slides with traditional fluorescence microscope.
+* “NOVA View” refers to software reported results obtained with the NOVA View Automated Fluorescence Microscope, such as Light Intensity Units (LIU) and positive/negative/indeterminate classification information.
+* “Digital”, “Digital reading” and “Digital image” refers to results obtained by reading NOVA View generated images on the computer monitor.
+
+For statistical calculations,
+a positive result is presented as “1”,
+and a negative result is presented as “0”.
+Intensity of the staining is expressed in reactivity grades.
+Grade 0 is negative;
+grades 1-4 are weak to strong positive.
+
+4{plus} Brilliant apple green fluorescence +
+3{plus} Bright apple green fluorescence +
+2{plus} Clearly distinguishable positive fluorescence +
+1{plus} Lowest specific fluorescence that enables the nuclear
+and/or cytoplasmic staining to be clearly differentiated from
+the background fluorescence
+
+*_Precision_*
+
+To assess the precision performance of the NOVA Lite dsDNA
+_Crithidia luciliae_ Kit results,
+a study was performed by processing 2 negative,
+2 positive and 2 borderline samples with various intensities,
+in three replicates,
+in 14 runs (2 runs per day) for 7 days in triplicate resulting
+in 42 data points for each sample.
+The slides were read with NOVA view and digital images were
+interpreted by the operator as well as being read with manual microscope:
+i.e. three set of results were generated:
+NOVA view software interpretation,
+digital image reading results and manual reading results.
+Acceptance criteria:
+Difference between reactivity grades within one run (between
+replicates) are within ± one reactivity grade.
+Average reactivity grade difference between any runs is within
+± one reactivity grade.
+Results: For both digital images reading and manual reading,
+grades were within ± one reactivity grade within one run
+(within triplicates),
+and the average grade was no more than one reactivity grade
+different between runs.
+The results are summarized in the table below.
+
+[cols="<9,<5,<18,<7,<7,<9,<7,<7,<9,<7,<7",width=100%,options=noheader]
+|===
+2.2+| .2+h|Expected Result 8+h|Obtained Result
+
+2+h|NOVA View results 3+h|Manual results 3+h|Digital results
+
+h|Sample h|n h|Negative/ Positive (grade) h|% Negative h|% Positive h|Grade range (0-4+) h|% Negative h|% Positive h|Grade range (0-4+) h|% Negative h|% Positive
+
+h|Sample 1 |42 |Positive (3-4) |7% |93% |3-4 |0% |100% |4 |0% |100%
+
+h|Sample 2 |42 |Negative (0-1) |100% |0% |0-1 |98% |2% |0 |100% |0%
+
+h|Sample 3 |42 |Borderline (0-2) |45% |55% |0-2 |14% |86% |1-2 |10% |90%
+
+h|Sample 4 |42 |Borderline (0-2) |100% |0% |1-2 |0% |100% |0-2 |69% |31%
+
+h|Sample 5 |42 |Positive (1-3) |64% |36% |1-3 |0% |100% |1-2 |14% |86%
+
+h|Sample 6 |42 |Negative (0) |90% |10% |0 |100% |0% |0 |100% |0%
+|===
+
+
+*_Reproducibility Studies Between sites/instruments
+reproducibility_*
+
+Ten samples (3 negative,
+7 positive) were tested in three replicates,
+twice a day for 5 days at each site (30 data points per sample).
+Manual and digital reading was performed by two operators at each site,
+to assess between operator reproducibility.
+
+Acceptance criteria:
+90% agreement between operators and between sites
+
+Grades for site 1:
+
+[cols="^8,^8,^8,^8,^8,^8,^8,^8,^8,^8,^8,^8,^8",width=100%,options=noheader]
+|===
+<| 6+h|Digital Reactivity Grade 6+h|Manual Reactivity Grade
+
+<| 6+h|Sample 1 6+h|Sample 1
+
+h|Day 3+|Run 1 3+|Run 2 3+|Run 1 3+|Run 2
+
+|1 |4 |4 |4 |4 |4 |4 |3 |3 |3 |4 |4 |4
+
+|2 |4 |4 |4 |4 |4 |4 |3 |3 |3 |4 |4 |4
+
+|3 |4 |4 |4 |4 |4 |4 |3 |3 |3 |4 |4 |4
+
+|4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |3 |3 |3
+
+|5 |4 |4 |4 |4 |4 |4 |4 |3 |4 |4 |4 |4
+
+<| 6+h|Sample 2 6+h|Sample 2
+
+|1 |4 |4 |4 |4 |4 |4 |4 |3 |3 |4 |4 |4
+
+|2 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4
+
+|3 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4
+
+|4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4
+
+|5 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4
+
+<| 6+h|Sample 3 6+h|Sample 3
+
+|1 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4
+
+|2 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4
+
+|3 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4
+
+|4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4
+
+|5 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4 |4
+
+<| 6+h|Sample 4 6+h|Sample 4
+
+|1 |3 |2 |2 |2 |2 |2 |2 |2 |2 |2 |2 |2
+
+|2 |2 |3 |3 |2 |2 |2 |2 |2 |2 |2 |2 |2
+
+|3 |2 |3 |3 |2 |2 |2 |2 |2 |2 |2 |2 |2
+
+|4 |2 |3 |3 |2 |2 |2 |2 |2 |2 |2 |2 |2
+
+|5 |2 |3 |3 |2 |2 |2 |2 |2 |2 |2 |2 |2
+
+<| 6+h|Sample 5 6+h|Sample 5
+
+|1 |1 |1 |1 |2 |2 |2 |2 |2 |2 |2 |2 |2
+
+|2 |2 |2 |1 |1 |1 |1 |2 |2 |2 |2 |2 |2
+
+|3 |2 |2 |2 |2 |2 |2 |2 |2 |2 |2 |2 |2
+
+|4 |2 |2 |2 |2 |2 |2 |2 |2 |2 |2 |2 |2
+
+|5 |2 |2 |2 |1 |1 |1 |2 |2 |1 |2 |2 |1
+
+<| 6+h|Sample 6 6+h|Sample 6
+
+|1 |1 |1 |1 |1 |1 |1 |2 |2 |2 |2 |2 |2
+
+|2 |1 |1 |1 |1 |1 |1 |1 |1 |1 |2 |1 |1
+
+|3 |1 |1 |1 |1 |1 |1 |1 |1 |1 |1 |1 |1
+
+|4 |1 |1 |1 |1 |1 |1 |1 |1 |1 |1 |1 |1
+
+|5 |1 |1 |1 |1 |1 |1 |1 |1 |1 |1 |1 |1
+
+<| 6+h|Sample 7 6+h|Sample 7
+
+|1 |4 |4 |4 |4 |4 |4 |3 |3 |3 |3 |3 |3
+
+|2 |4 |4 |4 |4 |4 |4 |3 |3 |3 |4 |4 |4
+|===
+
+[cols="^8,^8,^8,^8,^8,^8,^8,^8,^8,^8,^8,^7,^8",width=100%,options=noheader]
+|===
+<| 6+h|Di[.underline]##gital Reactivity Grade## 6+h|Manual R[.underline]##eactivity Grade##
+
+|3 |4 |4 |4 |4 |4 |4 |3 |3 |3 |3 |3 |3
+
+|4 |4 |4 |4 |4 |4 |4 |3 |3 |3 |3 |3 |3
+
+|5 |4 |4 |4 |4 |4 |3 |3 |3 |3 |3 |3 |3
+
+<| 6+h|Sample 8 6+h|Sample 8
+
+|1 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0
+
+|2 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0
+
+|3 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0
+
+|4 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0
+
+|5 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0
+
+<| 6+h|Sample 9 6+h|Sample 9
+
+|1 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0
+
+|2 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0
+
+|3 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0
+
+|4 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0
+
+|5 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0
+
+<| 6+h|Sample 10 6+h|Sample 10
+
+|1 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0
+
+|2 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0
+
+|3 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0
+
+|4 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0
+
+|5 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0 |0
+|===
+
+Summary: Qualitative Agreement (manual reading):
+
+[cols="^8,<4,^9,^7,^6,^6,^7,^6,^6,^6,^6,^6,^7,^7,^6",width=100%,options=noheader]
+|===
+2.3+<| .3+h|Expected Results 12+h|Manual Reading
+
+4+h|Site1 4+h|Site 2 4+h|Site 3
+
+2+h|Reader 1 2+h|Reader 2 2+h|Reader 1 2+h|Reader 2 2+h|Reader 1 2+h|Reader 2
+
+h|Sample h|n h|pos/neg h|% neg h|% pos h|% neg h|% pos h|% neg h|% pos h|% neg h|% pos <h|% neg h|% pos h|% neg <h|% pos
+
+|1 |30 |pos |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100%
+
+|2 |30 |pos |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100%
+
+|3 |30 |pos |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100%
+
+|4 |30 |pos |7% <|93% |0% |100% |0% |100% |0% |100% |7% <|93% |7% <|93%
+
+|5 |30 |pos |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100%
+
+|6 |30 |pos |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100%
+
+|7 |30 |pos |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100%
+
+|8 |30 |neg |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0%
+
+|9 |30 |neg |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0%
+
+|10 |30 |neg |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0%
+|===
+
+Qualitative Agreement (digital reading):
+
+[cols="^8,<4,^9,^7,^6,^6,^7,^6,^6,^6,^6,^6,^6,^7,^6",width=100%,options=noheader]
+|===
+2.3+<| .3+h|Expected Results 12+h|Digital Reading
+
+4+h|Site1 4+h|Site 2 4+h|Site 3
+
+2+h|Reader 1 2+h|Reader 2 2+h|Reader 1 2+h|Reader 2 2+h|Reader 1 2+h|Reader 2
+
+h|Sample h|n h|pos/neg h|% neg h|% pos h|% neg h|% pos h|% neg h|% pos h|% neg h|% pos h|% neg h|% pos h|% neg h|% pos
+
+|1 |30 |pos |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100%
+
+|2 |30 |pos |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100%
+
+|3 |30 |pos |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100%
+
+|4 |30 |pos |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100%
+
+|5 |30 |pos |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100%
+
+|6 |30 |pos |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100%
+
+|7 |30 |pos |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100%
+
+|8 |30 |neg |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0%
+
+|9 |30 |neg |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0%
+
+|10 |30 |neg |100% |0% |100% |0% |100% |0% |100% |0% |100% |0% |100% |0%
+|===
+
+Agreement between reader 1 and reader 2 at each site:
+
+[cols="<28,^24,^24,^24",width=100%,options=noheader]
+|===
+4+^h|% Overall Agreement (Positive/Negative) between operators (per site)
+
+| h|Site 1 h|Site 2 h|Site 3
+
+h|Manual Reading |99.7% |100.0% |100.0%
+
+h|Digital Reading |100.0% |100.0% |100.0%
+|===
+
+
+*_Reproducibility between lots_*
+
+Lot to lot comparison study was performed on two reagent lots.
+Twenty clinically and/or analytically characterized samples
+were tested in duplicate.
+The following comparisons were made:
+
+* NOVA view output: qualitative agreement.
+* Digital image reading: qualitative agreement and grade agreement
+* Manual image reading: qualitative agreement and grade agreement comparison.
+Acceptance criteria:
+
+* Qualitative positive, negative and total agreement: ≥ 90%
+* Grade agreement: ≥ 90% within ± 1 reactivity grade
+
+_Qualitative Agreement_ Qualitative positive agreements in
+two-way comparisons ranged from 91.7% to 100.0% Qualitative
+negative agreements in two-way comparisons ranged from 96.4% to
+100.0% Qualitative total agreements in two-way comparisons
+ranged from 95.0%-100.0%
+
+*NOVA View Summary Table*
+
+[cols="<24,^26,^26,^24",width=100%,options=noheader]
+|===
+h|NOVA View h|Negative agreement (%) (95% CI) h|Positive agreement (%) (95% CI) h|Total agreement (%) (95% CI)
+
+|Lot 046700 vs Lot RP003 |96.4 (82.3-99.4) |91.7 (64.6-98.5) |95.0 (83.5-98.6)
+|===
+
+
+*Manual Summary Table*
+
+[cols="<24,^26,^26,^24",width=100%,options=noheader]
+|===
+h|NOVA View h|Negative agreement (%) (95% CI) h|Positive agreement (%) (95% CI) h|Total agreement (%) (95% CI)
+
+|Lot 046700 vs Lot RP003 |100.0 (86.2 – 100.0) |100.0 (80.6– 100.0) |100.0 (91.2 – 100.0)
+|===
+
+
+*Digital Summary Table*
+
+[cols="<24,^26,^26,^24",width=100%,options=noheader]
+|===
+h|NOVA View h|Negative agreement (%) (95% CI) h|Positive agreement (%) (95% CI) h|Total agreement (%) (95% CI)
+
+|Lot 046700 vs Lot RP003 |100.0 (87.1-100.0) |92.9 (68.5-98.7) |97.5 (87.1-99.6)
+|===
+
+
+_Grade agreement_
+
+All grades (100%) were within ±1 grade from each other for all
+samples in any pair-wise comparisons for manual and most grades
+were within ±1 grade from each other for all samples in any
+pair-wise comparison for digital reading,
+two comparisons were 100% and one comparison was 98%.
+
+*Manual – Agreement +/- 1 reactivity grade = 100%*
+
+[cols="^13,^16,^14,^14,^13,^16,^13",width=86%,options=noheader]
+|===
+<| 6+h|RP0003
+
+h|046700 h|0 h|1 h|2 h|3 h|4 h|Total
+
+h|0 |24 |0 |0 |0 |0 |24
+
+h|1 |0 |9 |0 |0 |0 |9
+
+h|2 |0 |0 |1 |0 |0 |1
+
+h|3 |0 |0 |0 |4 |0 |4
+
+h|4 |0 |0 |0 |0 |2 |2
+
+h|Total |24 |9 |1 |4 |2 |40
+|===
+
+*Digital - Agreement +/- 1 reactivity grade = 98%*
+
+[cols="^14,^14,^14,^15,^15,^14,^14",width=83%,options=noheader]
+|===
+<| 6+h|RP0003
+
+h|046700 h|0 h|1 h|2 h|3 h|4 h|Total
+
+h|0 |26 |0 |0 |0 |0 |26
+
+h|1 |1 |3 |0 |0 |0 |4
+
+h|2 |0 |0 |2 |0 |0 |2
+
+h|3 |0 |0 |0 |0 |0 |0
+
+h|4 |0 |0 |1 |1 |6 |8
+
+h|Total |27 |3 |3 |1 |6 |40
+|===
+
+*_Linearity_*
+
+The linearity study was performed by serially diluting 3
+positive samples (one high positive,
+one medium positive and one low positive) from 1:10 to 1:5120.
+These samples were assed with the NOVA Lite DAPI dsDNA
+_Crithidia luciliae_ Kit and read with the NOVA View,
+digital images were interpreted and confirmed.
+All slides were read with manual microscopy.
+Qualitative and semi-quantitative results (using a scale of 0
+(negative) to 4 (strong positive)) were captured for the manual
+and digital reading.
+
+Three samples used in the study:
+
+[cols="^23,^23,^24,^15,^15",width=91%,options=header]
+|===
+|Sample No. |Sample |NOVA View (SWT) |Manual |Digital
+
+h|1 |High Positive |++>++=320 |640 |640
+
+h|2 |Medium Positive |40 |20 |40
+
+h|3 |Low Positive |20 |20 |20
+|===
+
+The sample dilutions and associated intensity grade results are
+summarized in the table below for manual microscopy:
+
+[cols="^16,^7,^9,^8,^8,^8,^8,^8,^8,^9,^9",width=91%,options=header]
+|===
+|Sample No. |10 |20 |40 |80 |160 |320 |640 |1280 |2560 |5120
+
+h|1 |4 |4 |4 |4 |3 |2 |1 |0 |0 |0
+
+h|2 |2 |2 |0 |0 |0 |0 |0 |0 |0 |0
+
+h|3 |1 |1 |0 |0 |0 |0 |0 |0 |0 |0
+|===
+
+The sample dilutions and associated intensity grades are
+summarized in the table below for digital reading:
+
+[cols="^16,^7,^9,^8,^8,^8,^8,^8,^8,^9,^9",width=91%,options=header]
+|===
+|Sample No. |10 |20 |40 |80 |160 |320 |640 |1280 |2560 |5120
+
+h|1 |4 |4 |4 |4 |3 |2 |1 |0 |0 |0
+
+h|2 |2 |2 |1 |0 |0 |0 |0 |0 |0 |0
+
+h|3 |1 |1 |0 |0 |0 |0 |0 |0 |0 |0
+|===
+
+*_Interference_*
+
+The interference study was performed according to CLSI EP07-A2,
+Interference Testing in Clinical Chemistry;
+Approved Guideline - Second Edition.
+A set of three specimens were tested (one negative,
+one positive,
+one strong positive) using the following Interfering substances (hemoglobin,
+bilirubin,
+triglycerides,
+cholesterol,
+Rituximab,
+Methylprednisolone,
+Cyclophosphamide,
+Methotrexate,
+Azathioprine,
+Ibuprofen,
+Naproxen, Hydroxychloroquine,
+Mycophenolate).
+All interferents were spiked into every specimen at three
+different concentrations in 10% of total specimen volume,
+and the resulting samples were assessed in triplicates with the
+NOVA Lite DAPI dsDNA _Crithidia luciliae_ Kit.
+To assess interference with rheumatoid factor (RF),
+10%, 30% and 50% (volume) RF positive sample was added to the test samples.
+All samples were processed with NOVA Lite DAPI dsDNA _Crithidia
+luciliae_ kit and read with NOVA View.
+Digital images were interpreted and confirmed.
+Moreover, all slides were read by the same operator with manual microscopy.
+Acceptance criteria for the interference studies were grades
+obtained on samples with interfering substances are within ± 1
+reactivity grade of those obtained on the control samples,
+spiked with diluent.
+No interference was detected with hemoglobin up to 200 mg/dL,
+bilirubin up to 100 mg/dL,
+triglycerides up to 1,000 mg/dL,
+cholesterol up to 224.3 mg/dL,
+rheumatoid factor up to 28.02 IU/mL,
+azathioprine up to 0.03 mg/mL,
+cyclophosphamide up to 4.1 mg/mL,
+hydroxychloroquine up to 0.224 mg/mL,
+ibuprofen up to 5 mg/mL,
+methotrexate up to 0.1 mg/mL,
+methylprednisolone up to 0.85 mg/mL,
+mycophenolate up to 0.004 mg/mL,
+naproxen up to 5 mg/mL,
+rituximab up to 7.6 mg/mL,
+and belimumab up to 8 mg/mL.
+
+*_Sample Stability and Handling_*
+
+Three samples,
+encompassing negative,
+around the cut-off,
+and positive samples were tested in duplicates for up to 21
+days while stored at 2-8°C,
+up to 48 hours while stored at room temperature,
+and after repeated freeze/thaw cycles up to 3 cycles.
+Results were compared to those obtained on control samples (day zero,
+stored at 2-8°C).
+Acceptance criteria:
+
+* NOVA View results of positive or negative do not change category (positive to negative or negative to positive) and are not different than the control sample.
+* Manual reading reactivity grades are within ±1 grade of that of the control sample (stored at 2-8°C)
+* Digital image interpretation reactivity grades are within ±1 grade of that of the control sample (stored at 2-8°C).
+All samples fulfilled the acceptance criteria at each time
+point for each condition.
+Based on these results,
+we recommend that samples are stored up to 48 hours at room temperature,
+up to 7 days at 2-8°C and can be subjected to up to 3
+freeze/thaw cycles (when samples are stored at or below -20°C).
+
+*_Reagent Stability_*
+
+[.underline]##_Shelf life_## To establish the initial claim for shelf life,
+accelerated stability studies were performed for up to 4 weeks at 37°C ± 3°C,
+where one week is equal to six months at 5 ± 3°C.
+Accelerated stability testing was performed on all of the
+components of NOVA Lite DAPI dsDNA _Crithidia luciliae_ Kit to
+support stability claim.
+The components within the kit are as follows:
+Slides, conjugate,
+Negative control,
+positive control,
+PBSII and Mounting Medium.
+Each week a new sealed kit was placed in the incubator,
+and all components were tested at the end of the experiment
+together with the one that was stored at 5 ± 3°C.
+The reactivity of the kits was calculated for each time point
+(compared to those obtained with 5 ± 3°C stored kit).
+All calculations were performed by comparing results of the kit
+stored at 5 ± 3°C (control) to those stored at 37 ± 3°C (test) for 1,
+2, 3,
+and 4 weeks,
+where one week is equal to six months at 5 ± 3°C.
+Comparison of reactivity grades between incubated kits against
+the control kit within the same lot for manual and digital methods.
+
+Acceptance criteria for two-year preliminary expiration dating:
+Reactivity grades of all samples/reagent controls run must be
+within ±1 reactivity grade of the control condition (week 0)
+for both manual and digital image interpretation for all three lots.
+
+The acceptance criteria were successfully met with the
+accelerated lots tested.
+All samples tested against those run on the control kit (week
+0) were within ±1 reactivity grade of the control kit.
+
+[.underline]##_In-use stability_## Conjugate Stability Claim:
+stable for 8 weeks after opening when stored at 2-8⁰C given
+that they have not reached the expiration date found on the label.
+
+During assessing open vial stability,
+conjugate bottle was opened and then closed and placed in the refrigerator.
+It was tested each week for 8 weeks against a bottle that was
+left unopened each week using positive and negative controls on
+dsDNA _Crithidia luciliae_ kits.
+Conjugate is considered stable if the following criteria were met:
+
+* Appearance: Clear liquid, free from foreign matter
+* The grades from each reading are within ±1 grade from each other.
+* Fluorescence grading of ++>++3+ for undiluted positive control and grading of 0 for undiluted negative control.
+* Testing is comparable to control The acceptance criteria were successfully met with all 8 weeks tested.
+
+Controls Stability Claim:
+stable for 8 weeks after opening when stored at 2-8⁰C given
+that they have not reached the expiration date found on the label.
+During assessing open vial stability,
+control bottles was opened and then closed and placed in the refrigerator.
+It was tested each week for 8 weeks against a bottle that was
+left unopened each week using positive and negative controls on
+dsDNA _Crithidia luciliae_ kits.
+Conjugate is considered stable if the following criteria were met:
+
+* Appearance: Clear liquid, free from foreign matter
+* The grades from each reading are within ±1 grade from each other.
+* Fluorescence grading of ++>++3+ for undiluted positive control and grading of 0 for undiluted negative control.
+* Testing is comparable to control The acceptance criteria were successfully met with all 8 weeks tested.
+
+[.underline]##_Real time stability_## Real time stability
+testing has been scheduled to be performed each of the time
+points listed below on the NOVA Lite DAPI dsDNA _Crithidia luciliae_ Kit,
+to verify the 2-year expiration that was assigned based on
+accelerated stability studies.
+At the time of the submission,
+results were available up to 24 months for lot 1,
+15 months for lot 2 and 19 months for lot 3. Complete studies
+will be done by January 2020.
+Acceptance criteria:
+results should fall within their respective ranges.
+
+All results to date were within the acceptance limits.
+
+*_Cut-off,
+reference range_*
+
+The recommended starting dilution,
+above which the result is reported as positive and below which
+the result is reported as negative,
+is 1:10. The manufacturer suggests performing two-fold
+dilutions and also recommends that each laboratory establish
+its own titering protocol.
+
+[.underline]##*Clinical performance characteristics*##
+
+indexterm:[performance testing, clinical sensitivity and specificity]
+*_Clinical sensitivity,
+specificity_*
+
+To assess clinical performance,
+a clinical study was performed by Inova Diagnostics on 766
+clinically [.underline]##characterized serum samples.
+The distribution## of the cohorts is in the table below:
+
+[cols="<35,^9,^10,^10,^9,^9,^9,^10",width=99%,options=header]
+|===
+^|Diagnosis |N 2+|NOVA View pos 2+|Manual pos 2+|Digital pos
+
+h|Systemic Lupus Erythematosus (SLE) |391 |223 |57% |188 |48% |188 |48%
+
+h|Drug Induced Lupus |20 |1 |5% |1 |5% |1 |5%
+
+h|Infectious Disease |60 |8 |13% |9 |15% |8 |13%
+
+h|Vasculitis |30 |2 |7% |0 |0% |0 |0%
+
+h|Primary Antiphospholipid Syndrome |20 |5 |25% |5 |25% |5 |25%
+
+h|Sjogren’s Syndrome |30 |3 |10% |0 |0% |0 |0%
+
+h|Celiac Disease |20 |1 |5% |3 |15% |0 |0%
+
+h|Systemic Sclerosis |30 |2 |7% |3 |10% |3 |10%
+
+h|Idiopathic Inflammatory Myopathy |20 |4 |20% |3 |15% |2 |10%
+
+h|Mixed Connective Tissue Disease |20 |3 |15% |3 |15% |3 |15%
+
+h|Crohn’s Disease |20 |1 |5% |1 |5% |1 |5%
+
+h|Grave’s Disease |20 |0 |0% |0 |0% |0 |0%
+
+h|Hashimoto’s Disease |30 |6 |20% |0 |0% |3 |10%
+
+h|Rheumatoid Arthritis |35 |2 |6% |2 |6% |2 |6%
+
+h|Autoimmune Hepatitis (AIH) |20 |4 |20% |3 |15% |1 |5%
+
+h|Total |766 |265 |35% |221 |29% |217 |28%
+|===
+
+Sensitivity (on SLE) and specificity,
+calculated on the c[.underline]##ombined population,
+are shown below.##
+
+[cols="^19,^42,^39",width=89%,options=header]
+|===
+|N=766 |Sensitivity (%) (95% CI) <|Specificity (%) (95% CI)
+
+h|Manual |48.1 (43.2-53.0) |91.2 (87.9-93.7)
+
+h|Digital |48.1 (43.2-53.0) |92.3 (89.1-94.6)
+
+h|NOVA View |57.0 (52.1-61.8) |88.8 (85.2-91.6)
+|===
+
+*_Clinical studies 3 sites_*
+
+Clinical study was completed at three sites using 269
+(clinically characterized samples.
+All samples were tested on the NOVA Lite DAPI dsDNA (_Crithidia
+luciliae_) Kit according to its direction insert.
+
+[loweralpha]
+. Clinical Sensitivity/Specificity: +
+Sensitivity and specificity for all sites combined (269 x 3 sites= 807 total samples; 100 positive x 3 sites=300; 169 negative x 3 sites= 507) Correlation to clinical diagnosis for each mode at the three sites
++
+[cols="^32,^32,^37",width=77%,options=noheader]
+|===
+.2+|N=807 2+|Clinical Diagnosis
+
+|Positive/per total SLE |Negative/per total non SLE
+
+|NOVA View |120/300 |433/507
+
+|Manual Reading |98/300 |484/507
+
+|Digital Reading |102/300 |484/507
+|===
++
+Summary: clinical overall [.underline]##agreement for all three sites##
++
+[cols="^25,^25,^24,^25",width=97%,options=header]
+|===
+|Performance |NOVA View |Manual Reading |Digital Reading
+
+|Sensitivity % (95% CI) |120/300 40.0 (34.6-45.6) |98/300 32.7 (27.6-38.2) |102/300 34.0 (28.9-39.5)
+
+|Specificity % (95% CI) |433/507 85.4 (82.1-88.2) |484/507 95.5 (93.3-97.0) |484/507 95.5 (93.3-97.0)
+|===
++
+[.underline]##Correlation with SLE clinical## diagnosis
++
+[cols="^25,^25,^24,^25",width=97%,options=noheader]
+|===
+|Sensitivity (95% CI) N=100 |NOVA View |Manual Reading |Digital Reading
+
+|Site 1 |39/100 39.0 (30.0-48.8) |33/100 33.0 (24.6-42.7) |33/100 33.0 (24.6-42.7)
+
+|Site 2 |43/100 43.0 (33.7-52.8) |33/100 33.0 (24.6-42.7) |34/100 34.0 (25.5-43.7)
+
+|Site 3 |38/100 38.0 (29.1-47.8) |32/100 32.0 (23.7-41.7) |35/100 35.0 (26.4-44.7)
+|===
++
+[.underline]##Correlation with differential## diagnosis
++
+[cols="^25,^25,^24,^25",width=97%,options=noheader]
+|===
+|Specificity (95% CI) N=169 |NOVA View |Manual Reading |Digital Reading
+
+|Site 1 |143/169 84.6 (78.4-89.3) |164/169 97.0 (93.3-98.7) |165/169 97.6 (94.1-99.1)
+
+|Site 2 |143/169 84.6 (78.4-89.3) |159/169 94.1 (89.5-96.8) |161/169 95.3 (90.9-97.6)
+
+|Site 3 |147/169 87.0 (81.1-91.2) |161/169 95.3 (90.9-97.6) |158/169 93.5 (88.7-96.3)
+|===
++
+Summary: sensitivity/specificity,
+correlation with clinical diagnosis by disease
++
+[cols="^10,^8,^9,^9,^9,^9,^9,^9,^9,^9,^9",width=100%,options=noheader]
+|===
+.2+|Disease .2+|N 3+|Site 1 3+|Site 2 3+|Site 3
+
+|NOVA View |Manual Reading |Digital Reading |NOVA View |Manual Reading |Digital Reading |NOVA View |Manual Reading |Digital Reading
+
+h|SLE |100 |39% |33% |33% |43% |33% |34% |38% |32% |35%
+
+<| <| 9+|S[.underline]##pecificity Non-SLE##
+
+h|AIH |20 |80% |95% |95% |60% |85% |85% |80% |90% |85%
+
+h|APS |20 |85% |100% |100% |95% |100% |100% |90% |100% |100%
+
+h|AAV |19 |89% |100% |100% |79% |89% |95% |89% |95% |89%
+
+h|CD |8 |100% |100% |100% |88% |100% |100% |88% |100% |100%
+
+h|CKD |2 |100% |100% |100% |0% |100% |100% |100% |100% |100%
+
+h|COPD |9 |78% |89% |100% |89% |100% |100% |100% |100% |100%
+
+h|CrD |6 |100% |100% |100% |100% |100% |100% |100% |100% |100%
+
+h|HBV |2 |100% |100% |100% |50% |100% |100% |100% |100% |100%
+
+h|HCV |5 |100% |100% |100% |80% |100% |100% |100% |100% |100%
+
+h|HIV |12 |100% |100% |100% |100% |100% |100% |100% |100% |100%
+
+h|RA |20 |80% |100% |100% |100% |100% |100% |80% |100% |100%
+
+h|SjS |20 |90% |100% |100% |100% |100% |100% |85% |100% |100%
+
+h|SSc |20 |55% |85% |85% |65% |75% |80% |70% |75% |70%
+
+h|Syphilis |6 |100% |100% |100% |100% |100% |100% |100% |100% |100%
+|===
+
+SLE= Systemic Lupus Erytematosus;
+AIH= Autoimmune Hepatitis;
+APS= Antiphospholipid Syndrome;
+AAV= ANCA Associated Vasculitis;
+CD= Celiac Disease;
+CKD= Chronic Kidney Disease;
+COPD= Chronic Obstructive Pulmonary Disease;
+CrD= Chrohns Disease;
+HBV= Hepatitis B;
+HCV= Hepatitis C;
+HIV= Human Immunodeficiency Virus;
+RA= Rheumatoid Arthritis;
+SjS= Sjogren’s Syndrome;
+SSc= Systemic Sclerosis.
+
+*_Expected values_*
+
+Expected values were analyzed on 120 samples from apparently
+healthy subjects:
+60 females,
+60 males, with mean age of 41 years (range of 18-73).
+
+There were four (3.3%) positive results with manual
+interpretation and eleven (9.2%) positive results with NOVA
+View software interpretation and one (0.8%) positive results
+with digital interpretation with NOVA Lite DAPI dsDNA
+_Crithidia luciliae_ Kit testing.
+
+*_Comparison with predicate device_*
+
+Method comparison was performed with results obtained with the
+NOVA Lite DAPI dsDNA _Crithidia luciliae_ Kit by NOVA View
+software interpretation and with the predicate device was
+performed using the same 744 serum samples (comprising of 391
+serum samples from patients with SLE and 353 samples from
+patients with other diseases) tested in the clinical study (see table above).
+
+Method comparison results are shown below:
+
+[cols="^29,^28,^26,^17",width=98%,options=header]
+|===
+|n=744 |Positive agreement (%) 95% CI) |Negative agreement (%) 95% CI) |Total agreement (%)
+
+h|708205 manual vs 708215 manual |87.8 (82.7-91.5) |96.0 (94.0-97.4) |93.7
+
+h|708205 manual vs 708215 digital |88.0 (82.9-91.7) |94.6 (92.3-96.2) |92.7
+
+h|708205 manual vs 708215 NOVA View |87.0 (81.8-90.9) |85.3 (82.0-88.0) |85.7
+|===
+
+[cols="^25,^14,^12,^13,^12,^12,^11",width=86%,options=noheader]
+|===
+<| 6+h|708205 Manual Grade
+
+h|708215 Manual Grade h|0 h|1 h|2 h|3 h|4 h|Total
+
+h|0 |510 |24 |1 |0 |1 |536
+
+h|1 |19 |34 |22 |1 |0 |76
+
+h|2 |2 |13 |34 |4 |0 |53
+
+h|3 |0 |1 |6 |21 |6 |34
+
+h|4 |0 |2 |1 |8 |34 |45
+
+h|Total |531 |74 |64 |34 |41 |744
+|===
+
++/- 2 reactivity grade 99.6%
+
+[cols="^25,^14,^12,^13,^12,^12,^11",width=86%,options=noheader]
+|===
+<| 6+h|708205 Manual Grade
+
+h|708215 Digital Grade h|0 h|1 h|2 h|3 h|4 h|Total
+
+h|0 |507 |19 |5 |4 |1 |536
+
+h|1 |19 |15 |26 |10 |6 |76
+
+h|2 |5 |3 |12 |24 |9 |53
+
+h|3 |0 |1 |1 |4 |28 |34
+
+h|4 |1 |0 |1 |1 |42 |45
+
+h|Total |532 |38 |45 |43 |86 |744
+|===
+
++/- 2 reactivity grade 98.4%
+
+[.underline]##*System description*## *NOVA View Automated
+Fluorescence Microscope and Software*
+
+indexterm:[system description, NOVA View Automated Fluorescence Microscope]
+
+NOVA View Automated Fluorescence Microscope NOVA View®
+Automated Fluorescence Microscope is an automated system
+consisting of a fluorescence microscope and software that acquires,
+analyzes, stores and displays digital images of stained indirect
+immunofluorescent slides.
+It is intended as an aid in the detection and classification of
+certain antibodies
+by indirect immunofluorescence technology.
+The device can only be used with cleared or approved in vitro
+diagnostic assays that are indicated for use with the device.
+A trained operator must confirm results generated with the device.
+
+The NOVA View device has been cleared by the FDA in DEN140039. Subsequently,
+the use of NOVA View with ANCA modules has been cleared in
+k161258. Device description and Principle of Operation were
+described in DEN140039 and k161258 remained unchanged for this submission.
+
+*Software*
+
+Level of Concern:
+Moderate.
+
+The NOVA View software version in this submission contains the
+following changes compared to the version in k161258:
+Addition of CLIFT module and CLIFT SWT application.
+
+When CLIFT slides are analyzed by NOVA View,
+digital images of representative fields of view of the well are captured.
+At the same time when digital images are taken,
+NOVA View measures the FITC light intensity of the cells that
+are included in the region.
+NOVA View reports the measured fluorescence intensity in units
+of Light Intensity Units (LIU).
+NOVA View provides the trained operator with the acquired
+digital images and the following supportive information:
+
+* LIU value - Negative/positive classification
+
+NOVA View CLIFT Single Well Titer (SWT) This assay is
+compatible with NOVA View SWT.
+
+The SWT is a software application that estimates the endpoint titer (e.g.,
+the highest dilution that gives positive result) for wells with
+a positive reaction with CLIFT,
+based on the obtained fluorescence intensity.
+The highest titer that can be differentiated is 1:320. Above
+this value the NOVA View reports ≥ 320 titer.
+SWT validation was part of the between sites reproducibility study.
+
+The SWT function was established using 22 dsDNA positive
+samples that represent various levels of antibodies.
+Two-fold serial dilutions were made for each sample,
+starting from 1:10,
+up to 1:40960. Each dilution was processed on dsDNA _Crithidia
+luciliae_ slides,
+and the results were interpreted by NOVA View,
+digital and manual reading.
+Results were used to establish the intensity curves based on
+4-PL logistic curve fitting.
+NOVA View uses these built-in curves for the determination of the titer
+
+The validation of the SWT function was performed using 31
+positive samples.
+All samples were serially diluted and read using NOVA View and
+manual microscope (manual end-point titer).
+SWT was determined for all samples.
+Acceptance criteria:
+
+* SWT is within ± 2 dilution steps of that of the manual end-point titer and the digital titer.
+
+Based on 31 samples,
+80.6% of SWT results were within ± 1 dilution step of that of
+the manual titer,
+and 83.9% were within ±1 dilution step of that of the digital titer,
+and 93.3% of SWT results were within ± 2 dilution steps of that
+of the manual titer and 93.5% were within ± 2 dilution steps of
+that of the digital titer. 2 out of the 31 samples were outside of this range.
+
+[cols="^27,^36,^37",width=78%,options=header]
+|===
+|SWT, n=31 |within ± 1 dilution step |within ± 2 dilution steps
+
+h|Manual end-point |80.6% |93.5%
+
+h|Digital end-point |83.9% |93.5%
+|===
+
+Additionally,
+SWT validation was part of the between sites reproducibility study.
+
+Seven positive samples were assayed by all three testing sites
+(including Inova). 100% (14 out of 14) of SWT results at the
+two external sites were within ± 1 dilution step of that of the manual titer,
+and 92.9% (13 out of 14) were within ± 1 dilution step of that
+of the digital titer;
+100% of SWT results were within ± 2 dilution steps of that of
+both the manual titer and digital titer.
