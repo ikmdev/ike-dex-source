@@ -1,0 +1,681 @@
+// ext-fda-k123965-510k-summary
+// Topic: COBAS INTEGRA Bilirubin Direct Gen.2 510(k) Summary K123965
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k123965-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K123965, clearance letter, Roche Diagnostics, COBAS INTEGRA Bilirubin Direct Gen.2, direct bilirubin, diazo colorimetric method, predicate K063543, CIG, substantial equivalence
+:topic-summary: Reproduces Roche Diagnostics' 510(k) Summary for K123965, the COBAS INTEGRA Bilirubin Direct Gen.2 reagent (device description, comparison with the K063543 predicate, precision, linearity, detection limit, interference, method and matrix comparison, conclusion), the FDA clearance letter of February 28, 2013 and the Indications for Use form.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 14-page PDF (Roche Diagnostics' 11-page 510(k) Summary, the 2-page FDA clearance letter, and the Indications for Use form) is reproduced in full. Whole-document handling is a project decision confirmed by the user; the standard default for external sources is decomposition. Not a DeX record: page 1 is a 510(k) Summary, not a Decision Summary; the Decision Summary for the same number is dex-k123965. The summary part was written by Roche Diagnostics, so reuse beyond FDA's public release may need Roche's permission. No copyright notice is stated; the text uses marks such as COBAS INTEGRA, Precinorm, Precipath and PreciControl without ownership statements. The retrieval date, December 17, 2026, is the date chosen by the user. The PDF has no creation date in its metadata and prints no URL; the document dates are the FDA stamp 'FEB 28 2013' on page 1 and the letter of February 28, 2013; the URL in :topic-citation: is the FDA 510(k) Premarket Notification database page for K123965, which returned HTTP 400 when it was checked, so the page itself was not confirmed. Name gap with the GUDID record, confirmed by the user as the same device: this document names the device 'COBAS INTEGRA Bilirubin Direct Gen.2' (common name 'Bilirubin Direct Gen.2'), while the GUDID record (gudid-07613336121061) names it 'Bilirubin Direct Gen.2'; neither document prints a catalog number that links them. The PDF is a scan: its text is an invisible OCR layer (16,243 characters). The converter used the layout engine and ended with exit status 3, six DATA-CHECK comments and 13 fidelity check items, all consequences of the scan: the scan notice (every number, unit and identifier unverified), the decimals split by a space ('00 .100', '1 .0', '1 .3'), the letters inside numbers ('10O', 'I110'), the token mismatches on page 4 ('804000', and counts of 800, 400 and 700) and the missing comparator '<0.20' on page 10. By the user's decision ('Correct from page images'), all 14 pages were read against the page images and the converted text was corrected from them: the OCR misreadings (for example 'CODAS' for COBAS in 8 places, 'Dircct' and 'lBilirubin', the stamp 'FF8 28' for FEB 28, '5 10(k)' for 510(k), 'EPS-A2' and 'EPI 7-A2' for EP5-A2 and EP17-A2, 'HEOTA' for HEDTA, 'Doumnas' for Doumas, 'hemnatological', '2S' for 25, the garbled headings and the OCR junk lines such as 'Regulmatoy infrmaion21' and 'Pag 11of 11'), the decimals and letters in numbers (the scrambled precision rows on page 6 now read 0.01, 0.01, 0.01, 0.01, 0.04 for within-run SD; '10O' is 10-15 °C and 'I110' is 90 to 110%; the Max cell for PPU reads 2.0, not 12.0), the comparators and signs ('<0.20' in the median table on page 10, '≤ 0.20 mg/dL' for the expected values, the minus signs in the regression equations), and the superscripts and subscripts (r^2^, 3^rd^, K~2~-EDTA and K~3~-EDTA in the page 4 table and the page 10 text, and the footnote marks ^A^ on page 5). The scrambled tables were rebuilt as AsciiDoc tables from the page images: the similarities and differences tables (pages 3 to 5), the repeatability and intermediate precision tables (page 6), the linearity table (page 7), the endogenous interference table (page 8), the common drugs table (page 9) and the median anticoagulant values table (page 10); the random bold the OCR layer produced was removed, and the bold that is printed in the precision tables ('Values that appear in bold type also appear in the labeling') was kept. The page furniture was deleted ('510(k) Summary for COBAS INTEGRA Bilirubin Direct Gen.2, Continued', 'Continued on next page', 'Page n of 11', 'Page 2 - Susan Hollandbeck' and 'Page 1 of 1'). The FDA letter's address and Re: blocks, the signature block, the summary's label lines and the Indications for Use form were given hard line breaks (+), and the check box of the form follows the layout of the PAXgene record (ext-fda-k231469-510k-summary); the sheet is the older 'Indications for Use' form, on which no form number (FDA Form 3881) is printed. The six full-page scan pictures the converter extracted (pages 1, 7, 8, 10, 12 and 14) are not used, because their content is transcribed; three crops are kept: the Department of Health and Human Services seal (image-01, page 12) and the digital signature stamps on pages 13 and 14 (image-02 and image-03), with the names read from the stamps as alt text. Values the page images could not settle: none left unresolved. Oddities printed in the document are kept as printed: 'Methyldopa + 1.5' in row 10 of the drug table (page 9), 'NaCL', 'Acetylcystein', 'Doxycyclin', 'Ibubrofen' and 'BILD2', the zip code 20993-002 and 'WO66-G609' in the FDA address, and the '#' in '510(k) # k102016' on page 5. Dashes and hyphens in number ranges follow the OCR text layer, since the images do not distinguish them; degree signs were read from the images. The two digital signature readings ('Carol C. Benson -S' and 'Yung W. Chan -S') were made through the overlaid FDA logo and are the best reading of the stamps. The correction of every OCR error was confined to values that the page image shows; nothing was added that is not on the page. Nine index terms.
+:topic-related: gudid-07613336121061, dex-k123965
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Roche Diagnostics. 510(k) Summary, FDA clearance letter and Indications for Use: K123965, COBAS INTEGRA Bilirubin Direct Gen.2. Applicant: Roche Diagnostics. FDA letter dated February 28, 2013; FDA stamp FEB 28 2013; Indications for Use sheet; 510(k) Summary of 11 pages; 14 pages in all; scanned. Accessed December 17, 2026. https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K123965
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k123965-510k-summary]]
+= COBAS INTEGRA Bilirubin Direct Gen.2 510(k) Summary K123965
+
+indexterm:[510(k) summary, K123965]
+
+FEB 28 2013
+
+== 510(k) Summary for COBAS INTEGRA Bilirubin Direct Gen.2
+
+*510(k) number:* k123965
+
+*Purpose of submission*
+
+Roche Diagnostics hereby submits this 510(k) to provide FDA
+with notification of intent to market a new device named COBAS
+INTEGRA Bilirubin Direct Gen.2 reagent.
+
+This candidate device is a new reagent that was developed by
+Roche Diagnostics.
+The previous generation of reagent,
+COBAS INTEGRA Bilirubin Direct,
+was cleared in 510(k) k063543 and serves as the predicate device.
+The candidate and predicate devices use the same calibrator and controls.
+Only the reagents differ.
+This submission presents data to support clearance of this new reagent.
+
+*Measurand:* Direct Bilirubin
+
+*Type of test:* Quantitative diazo colorimetric method
+
+*Applicant:* Roche Diagnostics
+
+*Candidate device names* +
+Proprietary name:
+COBAS INTEGRA Bilirubin Direct Gen.2 +
+Common name:
+Bilirubin Direct Gen.2
+
+indexterm:[regulatory information, 21 CFR 862.1110]
+
+*Regulatory information*
+
+[cols="<20,<20,<40,<20",width=100%,options=header]
+|===
+|Product Code |Classification |Regulation |Panel
+
+|CIG |Class II |21 CFR 862.1110 (Bilirubin (total or direct) test system) |Clinical Chemistry (75)
+|===
+
+*Intended use:* In vitro test for the quantitative
+determination of direct bilirubin in human serum and plasma on
+COBAS INTEGRA systems.
+
+*Indications for use*
+
+COBAS INTEGRA Bilirubin Direct Gen.2 is an in vitro test for
+the quantitative determination of direct bilirubin in human
+serum and plasma on COBAS INTEGRA systems.
+Measurement of the levels of bilirubin,
+an organic compound formed during the normal and abnormal
+destruction of red blood cells,
+is used in the diagnosis and treatment of liver,
+hemolytic,
+hematological,
+and metabolic disorders,
+including hepatitis and gall bladder block.
+
+*Special conditions for use:* For prescription use only
+
+*Special instrument requirements:* For use on the COBAS INTEGRA
+clinical chemistry analyzer
+
+*Candidate device description*
+
+indexterm:[device description, direct bilirubin reagent cassette]
+
+COBAS INTEGRA Bilirubin Direct Gen.2 reagent provides
+quantitative measurement of the direct bilirubin that is
+present in a human serum or human plasma sample.
+
+Reagents are packaged in a cassette with two bottles labeled
+with their instrument positioning,
+R1 and SR.
+R1, or Reagent 1,
+contains Phosphoric acid 85 mmol/L,
+NaCL 50 mmol/L,
+and HEDTA 4.0 mmol/L at pH 1.9. SR,
+or Start Reagent,
+is a 3,5-dichlorophenyl diazonium salt at 1.5 mmol/L in acid buffer,
+pH 1.3.
+
+*Predicate device*
+
+indexterm:[predicate device, K063543]
+
+Roche Diagnostics claims substantial equivalence to the COBAS
+INTEGRA Bilirubin Direct reagent that was cleared with the
+Special 510(k) k063543.
+
+*Substantial equivalence - similarities*
+
+The following table compares the identical features of the
+candidate device to the predicate device that was cleared in
+510(k) k063543.
+
+[cols="<24,<46,<30",width=100%,options=header]
+|===
+|Feature |Predicate Device: Bilirubin Direct |Candidate Device: Bilirubin Direct Gen.2
+
+|Sample Types |Serum and plasma |Same
+
+|Reference Method |Diazo colorimetric method |Same
+
+|Calibrator |Calibrator for automated systems (C.f.a.s.) and deionized water as the zero calibrator |Same
+
+|Calibration Stability |Recalibrate with each lot as and required following quality control procedures |Same
+
+|Calibration Mode |Linear regression |Same
+
+|Traceability |Standardized against the Doumas manual reference method |Same
+|===
+
+*Substantial equivalence - differences*
+
+The following table compares the different features of the
+candidate device to the predicate device that was cleared in
+510(k) k063543.
+
+[cols="<24,<38,<38",width=100%,options=header]
+|===
+|Feature |Predicate Device: Bilirubin Direct |Candidate Device: Bilirubin Direct Gen.2
+
+|Intended Use |COBAS INTEGRA Bilirubin Direct (BIL-D) contains an in vitro diagnostic reagent system intended for use on COBAS INTEGRA systems for the quantitative determination of the direct (conjugated) bilirubin concentration in serum and plasma. |In vitro test for the quantitative determination of direct bilirubin in human serum and plasma on COBAS INTEGRA systems.
+
+|Indications for Use |The cassette COBAS INTEGRA Bilirubin Direct (BIL-D) contains an in vitro diagnostic reagent system intended for use on COBAS INTEGRA systems for the quantitative determination of the direct (conjugated) bilirubin concentration in serum and plasma (test BIL-D, 0-049).
+
+Measurement of the levels of bilirubin, an organic compound formed during the normal and abnormal destruction of red blood cells, is used in the diagnosis of liver, hemolytic, hematological, and metabolic disorders, including hepatitis and gall bladder block. |COBAS INTEGRA Bilirubin Direct Gen.2 is an in vitro test for the quantitative determination of direct bilirubin in human serum and plasma on COBAS INTEGRA systems.
+
+Measurement of the levels of bilirubin, an organic compound formed during the normal and abnormal destruction of red blood cells, is used in the diagnosis and treatment of liver, hemolytic, hematological, and metabolic disorders, including hepatitis and gall bladder block.
+
+|Permissible Anticoagulants |Li-heparin |Li-heparin +
+K~2~-EDTA +
+K~3~-EDTA
+
+|Instrument Platform |COBAS INTEGRA 400, 400 Plus, 700, and 800 |COBAS INTEGRA 800
+
+|Reagent Composition |R1: +
+Sulfanilic acid 35 mmol/L, +
+Oxalic acid 40 mmol/L, +
+HEDTA 4.0 mmol/L, and +
+pH 1.2
+
+R2: +
+Sodium nitrite 3.9 mmol/L and +
+pH 6.0
+
+Sulfanilic acid reacts with sodium nitrite to form diazotized sulfanilic acid. |R1: +
+Phosphoric acid 85 mmol/L, +
+NaCL 50 mmol/L, +
+HEDTA 4.0 mmol/L, and +
+pH 1.9
+
+SR: +
+3,5-DPD 1.5 mmol/L and +
+pH 1.3
+
+|Reagent Shelf Life Stability |15-25 °C until expiration date |2-8 °C until expiration date
+
+|Reagent On-Board Stability |COBAS INTEGRA 700/800: +
+8 °C for 12 weeks
+
+COBAS INTEGRA 400/400 plus: +
+10-15 °C for 8 weeks |COBAS INTEGRA 800: +
+8 °C for 6 weeks
+
+|Controls |Precinorm U plus, +
+Precipath U plus, +
+Precinorm U, +
+Precipath U |Precinorm U plus, +
+Precipath U plus, +
+PreciControl ClinChem Multi 1A^A^, +
+PreciControl ClinChem Multi 2A^A^
+
+^A^These two new controls were cleared for use with bilirubin direct with 510(k) # k102016.
+
+|Measuring Range |0.10 - 25 mg/dL |0.07 - 13.8 mg/dL
+
+|Expected Values |0 to 0.2 mg/dL |≤ 0.20 mg/dL
+
+|Lower Limits of Measure |LDL = 0.10 mg/dL |LoB = 0.05 mg/dL +
+LoD = 0.07 mg/dL +
+LoQ = 0.07 mg/dL
+|===
+
+*Test principle*
+
+indexterm:[test principle, diazo colorimetric method]
+
+COBAS INTEGRA Bilirubin Direct Gen.2 measures direct bilirubin
+by employing the diazo colorimetric method.
+Conjugated bilirubin and δ-bilirubin (direct bilirubin) react
+directly with 3,5-dichlorophenyl diazonium salt in acid buffer
+to form the red-colored azobilirubin.
+The color intensity of the red azobilirubin formed is directly
+proportional to the direct bilirubin concentration.
+The color intensity is measured photometrically by a COBAS
+INTEGRA clinical chemistry analyzer.
+
+*Precision/reproducibility*
+
+indexterm:[performance characteristics, precision]
+
+Precision was determined according to CLSI EP5-A2. The study
+included human sera samples (0.12,
+3.76, and 13.2 mg/dL) and two serum-based control samples in two
+aliquots per run and two runs per day for 21 days.
+
+Here are summaries of the repeatability and intermediate
+precision data.
+
+Repeatability Summary
+
+[cols="<30,^14,^14,^14,^14,^14",width=100%,options=header]
+|===
+|Specimen |PNU |PPU |Human Serum 1 |Human Serum 2 |Human Serum 3
+
+|Total Mean (mg/dL) |*0.75* |*1.9* |*0.12* |*3.8* |*13.2*
+
+|Within Run Imprecision SD (mg/dL) |0.01 |0.01 |0.01 |0.01 |0.04
+
+|Within Run Imprecision CV% |*1.2* |*0.6* |*7.4* |*0.4* |*0.3*
+
+|Min (mg/dL) |0.72 |1.9 |0.09 |3.7 |13.1
+
+|Max (mg/dL) |0.78 |2.0 |0.13 |3.8 |13.3
+|===
+
+Intermediate Precision
+
+[cols="<30,^14,^14,^14,^14,^14",width=100%,options=header]
+|===
+|Specimen |PNU |PPU |Human Serum 1 |Human Serum 2 |Human Serum 3
+
+|Total Mean (mg/dL) |*0.75* |*1.9* |*0.12* |*3.8* |*13.2*
+
+|Total Imprecision SD (mg/dL) |0.01 |0.02 |0.01 |0.04 |0.05
+
+|Total Imprecision CV% |*1.6* |*1.0* |*7.7* |*1.0* |*0.4*
+
+|Min (mg/dL) |0.72 |1.9 |0.09 |3.7 |13.1
+
+|Max (mg/dL) |0.78 |2.0 |0.13 |3.8 |13.3
+|===
+
+Values that appear in bold type also appear in the labeling.
+
+*Linearity/assay reportable range*
+
+Linearity was assessed according to CLSI EP6-A with one batch of reagent,
+in one run,
+and with samples measured in triplicate.
+Two separate dilution series differing by sample type (serum
+and plasma) were prepared with thirteen levels each.
+Lithium-heparin was used to prepare the plasma sample series.
+The highest concentration samples exceed the desired measuring range.
+The highest concentration samples were created by taking low
+analyte native samples and spiking them with ditaurobilirubin.
+
+Measuring Ranges that are Supported by the Linearity Data
+
+[cols="<50,^25,^25",width=80%,options=header]
+|===
+| |Plasma |Serum
+
+|Range tested (mg/dL) |0.01 - 19.5 |0.02 - 19.4
+
+|Range found (mg/dL) |0.01 - 19.5 |0.02 - 17.4
+
+|Recommended measuring range (mg/dL) |0.07 - 13.8 |0.07 - 13.8
+|===
+
+The quadratic model is significant for both sample types.
+
+Linear Regression Equation for Serum +
+y = 1.0000x - 0.0000 r^2^ = 0.9944
+
+Linear Regression Equation for Plasma +
+y = 1.0000x - 0.0000 r^2^ = 0.9977
+
+*Traceability,
+stability,
+and expected values*
+
+This method has been standardized against the manual test
+performance using the Doumas method.
+
+The reagent has been evaluated for transport,
+shelf-life,
+open on-board,
+and calibration stability.
+
+*Detection limit*
+
+LoB, LoD,
+and LoQ studies were performed based upon CLSI EP17-A2.
+
+LoB Protocol:
+One blank sample was tested in n=5 with two analyzers with
+three reagent batches for two runs per day across three days.
+
+LoD Protocol:
+Five low-analyte samples were measured in singlicate on two
+analyzers with three reagent batches for two runs per day
+across three days.
+
+LoQ Protocol:
+A low-level sample set of nine was measured in singlicate,
+using three reagent batches on two analyzers for two runs per
+day across three days.
+The LoQ is determined based on precision at 20% CV.
+
+The LoB, LoD,
+and LoQ claims represent the specifications for each.
+
+LoB claim = 0.05 mg/dL +
+LoD claim = 0.07 mg/dL +
+LoQ claim = 0.07 mg/dL
+
+*Analytical specificity - interference from endogenous substances*
+
+indexterm:[analytical specificity, interference]
+
+The reagent was evaluated with two endogenous substances,
+hemoglobin and lipids,
+for potential interference with the measurement of direct bilirubin.
+
+One pool of human serum was spiked with the interferent.
+A second pool of human serum contained none.
+The two pools were mixed in different ratios to yield a
+dilution series with varying concentrations of the interferent
+(from 0 to 10).
+
+The endogenous interference data are summarized in the table.
+The labeling claims the specification,
+"No significant interference up to an H index of 25," and "No
+significant interference up to an L index of 750."
+
+Endogenous Interference Summary Data
+
+[cols="<50,^50",width=80%,options=header]
+|===
+| |no interference up to this concentration (mg/dl)
+
+|Lipemia low analyte |1098
+
+|Lipemia high analyte |1100
+
+|Hemolysis low analyte |35
+
+|Hemolysis high analyte |25
+|===
+
+The lowest L index for which there is no significant
+interference is 1098. +
+The lowest H index for which there is no significant
+interference is 25.
+
+*Analytical specificity - interference from common drugs*
+
+Eighteen commonly used drugs were added to native patient
+samples and examined for potential interference on measurement
+with COBAS INTEGRA Bilirubin Direct reagent.
+
+Drug interference testing was performed with serum sample pools
+at two target concentrations of direct bilirubin,
+one at a low concentration of ~ 1.8 mg/dL and the second one at
+a high concentration of ~ 4.9 mg/dL.
+
+Direct bilirubin concentration in all aliquots is measured in
+triplicate on the COBAS INTEGRA analyzer.
+The mean value among the triplicates for each aliquot is determined.
+From the mean values,
+the percent recovery to the initial value is calculated.
+
+"Phenylbutazone causes falsely low bilirubin results."
+This statement appears in the labeling.
+The remaining 17 commonly used drugs produce no interference
+with BILD2 measurement.
+
+[cols="<8,<48,<44",width=70%,options=header]
+|===
+| |Drug |Highest Concentration Shown Not to Interfere with BILD2 (mg/L, except Heparin)
+
+|1 |Acetylcystein |150
+
+|2 |Ampicillin - Na |1000
+
+|3 |Ascorbic acid |300
+
+|4 |Ca - Dobesilate |200
+
+|5 |Cyclosporine A |5
+
+|6 |Cefoxitin |2500
+
+|7 |Heparin - Na |5000 U
+
+|8 |Intralipid |10000
+
+|9 |Levodopa |20
+
+|10 |Methyldopa + 1.5 |20
+
+|11 |Metronidazole |200
+
+|12 |Doxycyclin |50
+
+|13 |Acetylsalicylic acid |1000
+
+|14 |Rifampicin |60
+
+|15 |Acetaminophen |200
+
+|16 |Ibubrofen |500
+
+|17 |Theophylline |100
+|===
+
+*Method comparison with predicate device*
+
+Direct bilirubin values for n=71 human sera samples were
+obtained using the candidate reagent (y-axis) to the predicate
+reagent (x-axis) on the COBAS INTEGRA 800 clinical chemistry analyzer.
+Samples ranged from 0.083 to 13.762 mg/dL and were tested in singlicate.
+The values were regressed using the Passing/Bablok model to
+produce the following equation.
+R^2^ = 0.9979
+
+y = 1.0490x + 0.0699 mg/dL
+
+*Matrix comparison*
+
+Lithium-heparin,
+K~2~-EDTA,
+and K~3~-EDTA are permissible anticoagulants for use with this
+reagent because they do not interfere with recovery of direct
+bilirubin. 32 tubes were collected per anticoagulant.
+Plasma results were compared to serum results and percent
+recovery was determined.
+
+Median Values for Anticoagulant Comparisons
+
+[cols="<40,^25,^35",width=75%,options=header]
+|===
+|anticoagulants |median recovery |median absolute deviation(mg/dL)
+
+|Li-Heparin (full) .2+|102% |+0.02
+
+|Li-Heparin (half) |-0.05
+
+|K2-EDTA (full) .2+|101% |+0.00
+
+|K2-EDTA (half) |-0.02
+
+|K3-EDTA (full) .2+|100% |-0.00
+
+|K3-EDTA (half) |-0.03
+
+|Gel Separation Tube |104% |+0.02
+
+|Criteria |90 to 110% |<0.20
+|===
+
+Comparisons were also regressed.
+
+Serum vs. Li-heparin P/B:
+y = 0.01 + 1.0179x,
+r = 0.9988 +
+Serum vs. K2-EDTA P/B:
+y = -0.01 + 1.0120x,
+r = 0.9988 +
+Serum vs. K3-EDTA P/B:
+y = -0.03 + 1.0095x,
+r = 0.9988
+
+*Expected values/reference range*
+
+Direct bilirubin ≤ 0.20 mg/dL
+
+Balisteri WF,
+Shaw LM. Liver function.
+In: Tietz NW,
+ed. Fundamentals of Clinical Chemistry. 3^rd^ ed.
+Philadelphia:
+WB Saunders 1987;
+729-761.
+
+*Conclusion*
+
+The submitted information in this premarket notification
+supports a substantial equivalence decision.
+
+image::ext/cobas-integra-bilirubin-direct-gen2-510k-summary-k123965/k123965-510k-summary-image-01.png["Department of Health and Human Services seal on page 12",width=120]
+
+indexterm:[regulatory decision, FDA clearance letter]
+
+DEPARTMENT OF HEALTH & HUMAN SERVICES +
+Public Health Service
+
+Food and Drug Administration +
+10903 New Hampshire Avenue +
+Document Control Center - WO66-G609 +
+Silver Spring,
+MD 20993-002
+
+February 28,
+2013
+
+Roche Diagnostics +
+c/o Susan Hollandbeck +
+Regulatory Affairs Consultant +
+9115 South Hague Road +
+Indianapolis,
+IN 46250
+
+Re: k123965 +
+Trade/Device Name:
+COBAS INTEGRA Bilirubin Direct Gen. 2 Reagent +
+Regulation Number:
+21 CFR 862.1110 +
+Regulation Name:
+Bilirubin (total or direct) test system +
+Regulatory Class:
+Class II +
+Product Code:
+CIG +
+Dated: December 21,
+2012 +
+Received: December 26,
+2012
+
+Dear Ms. Hollandbeck:
+
+We have reviewed your Section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (Act) that do not require approval of a
+premarket approval application (PMA).
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to additional controls.
+Existing major regulations affecting your device can be found
+in the Code of Federal Regulations,
+Title 21, Parts 800 to 898. In addition,
+FDA may publish further announcements concerning your device in
+the [.underline]##Federal Register.##
+
+Please be advised that FDA's issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies.
+You must comply with all the Act's requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Part 801);
+medical device reporting (reporting of medical device-related
+adverse events) (21 CFR 803);
+good manufacturing practice requirements as set forth in the
+quality systems (QS) regulation (21 CFR Part 820);
+and if applicable,
+the electronic product radiation control provisions (Sections
+531-542 of the Act);
+21 CFR 1000-1050.
+
+If you desire specific advice for your device on our labeling
+regulation (21 CFR Parts 801 and 809),
+please contact the Office of _In Vitro_ Diagnostics and
+Radiological Health at (301) 796-5450. Also,
+please note the regulation entitled,
+"Misbranding by reference to premarket notification" (21 CFR Part 807.97).
+For questions regarding the reporting of adverse events under
+the MDR regulation (21 CFR Part 803),
+please go to
+link:http://www.fda.gov/MedicalDevices/Safety/ReportaProblem/default.htm[{empty}http://www.fda.gov/MedicalDevices/Safety/ReportaProblem/default.htm]
+for the CDRH's Office of Surveillance and Biometrics/Division
+of Postmarket Surveillance.
+
+You may obtain other general information on your
+responsibilities under the Act from the Division of Small Manufacturers,
+International and Consumer Assistance at its toll-free number
+(800) 638-2041 or (301) 796-7100 or at its Internet address
+link:http://www.fda.gov/cdrh/industry/support/index.html[{empty}http://www.fda.gov/cdrh/industry/support/index.html].
+
+Sincerely yours,
+
+image::ext/cobas-integra-bilirubin-direct-gen2-510k-summary-k123965/k123965-510k-summary-image-02.png["Digital signature stamp on page 13: Carol C. Benson -S",width=186]
+
+for
+
+Courtney H. Lias,
+Ph.D. +
+Director +
+Division of Chemistry and Toxicology +
+Office of _In Vitro_ Diagnostics and Radiological Health +
+Center for Devices and Radiological Health
+
+Enclosure
+
+[.text-center]
+*Indications for Use*
+
+indexterm:[indications for use, FDA Indications for Use form]
+
+510(k) Number (if known): +
+k123965
+
+Device Name: +
+COBAS INTEGRA Bilirubin Direct Gen.2
+
+Indications for Use: +
+COBAS INTEGRA Bilirubin Direct Gen.2 is an _in vitro_ test for
+the quantitative determination of direct bilirubin in human
+serum and plasma on COBAS INTEGRA systems.
+Measurement of the levels of bilirubin,
+an organic compound formed during the normal and abnormal
+destruction of red blood cells,
+is used in the diagnosis and treatment of liver,
+hemolytic,
+hematological,
+and metabolic disorders,
+including hepatitis and gall bladder block.
+
+* [x] Prescription Use (21 CFR Part 801 Subpart D) +
+And/Or +
+Over the Counter Use (21 CFR Part 801 Subpart C)
+
+(PLEASE DO NOT WRITE BELOW THIS LINE;
+CONTINUE ON ANOTHER PAGE IF NEEDED)
+
+Concurrence of CDRH,
+Office of In Vitro Diagnostics and Radiological Health (OIR)
+
+image::ext/cobas-integra-bilirubin-direct-gen2-510k-summary-k123965/k123965-510k-summary-image-03.png["Digital signature stamp on page 14: Yung W. Chan -S",width=263]
+
+Division Sign-Off +
+Office of In Vitro Diagnostic Device +
+Evaluation and Safety
+
+510(k) k123965
