@@ -1,0 +1,197 @@
+// gudid-00380740135164
+// Topic: GUDIDRecord_00380740135164
+// Type: reference
+// Status: review
+:topic-id: gudid-00380740135164
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, Abbott GmbH, Alinity, Alinity c Alkaline Phosphatase Reagent Kit, total alkaline phosphatase (ALP) IVD reagent, IVD, product code CJE, catalog 08P2020, 4000 tests
+:topic-summary: Describes the AccessGUDID device record for DI 00380740135164: Alinity c Alkaline Phosphatase Reagent Kit 4000 Tests from Abbott GmbH, version/model and catalog 08P2020, an in-commercial-distribution total alkaline phosphatase (ALP) IVD reagent kit (GMDN term 52929), product code CJE, premarket submission number not available, stored at 2 to 8 degrees Celsius.
+:topic-related: ext-fda-k023807-510k-summary
+:topic-notes: GUDID record, whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. NAME FLAG, kept open for human confirmation: this record names the device 'Alinity c Alkaline Phosphatase Reagent Kit 4000 Tests' (brand name 'Alinity', labeler Abbott GmbH, version/model and catalog 08P2020), while the only 510(k) document supplied, K023807 (ext-fda-k023807-510k-summary), covers an 'AlkP' alkaline phosphatase assay run on the AEROSET System and the ARCHITECT c8000 System, cleared in December 2002, and the word 'Alinity' appears nowhere in it. This record prints no premarket submission number ('Premarket Submission Number Not Available/Not Released'; Device Exempt from Premarket Submission: No), so K023807 is not named here. The two agree on the analyte (alkaline phosphatase), the product code (CJE, NITROPHENYLPHOSPHATE, ALKALINE PHOSPHATASE OR ISOENZYMES) and the manufacturer (Abbott), and the Alinity c kit is probably the successor of the ARCHITECT c assay, but nothing in the supplied documents says so, so the link rests on the pairing made when the documents were collected and needs human confirmation. No 510(k) decision summary (DeX record source) and no IFU exist for this device in the supplied documents. The topic id is lowercase because the registry requires lowercase ids; the DI is 00380740135164 as issued (GS1). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:, and its 'Terms of Use' link (D-U-N-S number, GMDN terms) is not reproduced in the PDF. The NIH banner text above the record (including the Executive Order 14434 'Super Intelligence' notice), the page-1 banner picture (AccessGUDID logo), the label-discrepancy notice and the placeholder customer email xx@xx.xx are kept as converted. The PDF was created on December 1, 2026 (browser print of the AccessGUDID page; metadata title 'AccessGUDID - DEVICE: Alinity (00380740135164)'). Converted with the tagged engine; OCR was unavailable, so the two page-1 pictures stay pictures (the checker counts a third drawing, the banner's close icon, that the AsciiDoc does not carry). Hand correction by user decision (review board item alp-gudid-01): the GMDN Term Definition of term 52929 was cut off by the converter after 'in an'; the missing words 'assay that is used for the quantitative measurement of total alkaline phosphatase (ALP) in a clinical specimen.' were added from the PDF text layer, so a re-conversion will lose them. Fidelity gates on the converted file (run through a wrapper that launches asciidoctor.bat, because the checker cannot start it on Windows): text content recall 100.0% passes and in-order recall 91.5% fails the 99% gate because of the page-1 banner reading order (left as converted); tables pass (9 tagged, 10 in the AsciiDoc, 0 differ); links, columns, rendering and data integrity pass (19 data tokens, 0 to review); structure, pictures and callouts give warnings (all headings level 1; 3 drawings in the PDF, 2 pictures in the AsciiDoc; the bold Notice label is not an admonition). Five index terms.
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00380740135164: Alinity, Abbott GmbH. Public Version Number 3, Public Version Date December 21, 2020, DI Record Publish Date June 06, 2018, Public Device Record Key 04568be4-b99a-4bd9-a2f8-3f16083fc7fe. Accessed December 1, 2026. https://accessgudid.nlm.nih.gov/devices/00380740135164
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-00380740135164]]
+= GUDIDRecord_00380740135164
+
+indexterm:[primary DI, 00380740135164]
+indexterm:[labeler, Abbott GmbH]
+indexterm:[GMDN term, 52929]
+indexterm:[product code, CJE]
+indexterm:[alkaline phosphatase, reagent kit]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/00380740135164/00380740135164-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: Alinity (00380740135164) *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/00380740135164/00380740135164-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## Alinity [.underline]##Primary DI Number:## 00380740135164 [.underline]##Version or Model:## 08P2020 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: 08P2020 [.underline]##Device Count:## 1 Company Name: Abbott GmbH [.underline]##Labeler D-U-N-S® Number++*++:## 315786293 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: Alinity c Alkaline Phosphatase Reagent Kit 4000 Tests
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|52929 |Total alkaline phosphatase (ALP) IVD, reagent |A substance or reactant intended to be used together with a parent IVD to perform a speciﬁc function in an assay that is used for the quantitative measurement of total alkaline phosphatase (ALP) in a clinical specimen. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<16,<84",width=80%,options=header]
+|===
+|Product Code |Product Code Name
+
+|CJE |NITROPHENYLPHOSPHATE, ALKALINE PHOSPHATASE OR ISOENZYMES
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+2+|Premarket Submission Number Not Available/Not Released
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 8 Degrees Celsius
+
+|Handling Environment Temperature: less than 30 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+04568be4-b99a-4bd9-a2f8-3f16083fc7fe
+
+[.underline]##Public Version Date:## December 21,
+2020
+
+[.underline]##Public Version Number:## 3
+
+[.underline]##DI Record Publish Date:## June 06,
+2018
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: +1(877)422-2688
+
+Email: xx@xx.xx

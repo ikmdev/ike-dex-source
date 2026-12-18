@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00380740135164</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00380740135164: Alinity c Alkaline Phosphatase Reagent Kit 4000 Tests</name>
+    <description>Source documents for Abbott Alinity c Alkaline Phosphatase Reagent Kit 4000 Tests (AccessGUDID record for DI 00380740135164 and 510(k) Summary K023807, for the AlkP assay on the AEROSET and ARCHITECT c8000 Systems). Rebuilt from the topic library. The 510(k) names the AEROSET and ARCHITECT c8000 Systems and the GUDID record names the Alinity c kit and prints no premarket submission number, a mismatch flagged for confirmation. No 510(k) decision summary and no IFU were supplied.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00380740135164</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
