@@ -1,0 +1,373 @@
+// ext-fda-k200279-510k-summary
+// Topic: ImmunoCAP Allergen o215 alpha-Gal 510(k) Summary K200279
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k200279-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K200279, clearance letter, Phadia AB, ImmunoCAP Allergen o215, alpha-Gal, allergen-specific IgE, predicate K051218, substantial equivalence
+:topic-summary: Reproduces the FDA clearance letter of May 1, 2020, the Indications for Use form (FDA 3881) and Phadia AB's 510(k) Summary for K200279, the ImmunoCAP Allergen o215 (alpha-Gal) assay: intended use as an aid in diagnosing IgE mediated mammalian meat hypersensitivity, comparison with the K051218 predicate system, performance studies and the substantial equivalence conclusion.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 6-page PDF (FDA clearance letter, FDA Form 3881 Indications for Use, and Phadia AB's 510(k) Summary) is reproduced as converted. Whole-document handling is a project decision confirmed by the user; the standard default for external sources is decomposition. Not a DeX record: page 1 is a clearance letter, not a Decision Summary. The retrieval date, December 10, 2026, is the date chosen by the user. URL pattern-derived; not verified. The summary part was written by Phadia AB, so reuse beyond FDA's public release may need Phadia AB's permission. No copyright notice is stated; the text uses the mark Phadia™ and the product name ImmunoCAP without ownership statements. The PDF carries no metadata (no title, creator or creation date). The converter used the layout engine (the PDF has no usable tags). Data integrity: 'o215' is the allergen code for alpha-Gal, flagged LETTER-IN-NUMBER (x11), left as converted by decision and the DATA-CHECK comment removed. Fidelity gates failed and were left as converted by decision: in-order text recall 97.0% against 99% (weakest pages 1 and 3; content recall 99.8% passes); the address DICE@fda.hhs.gov is not matched as linked (its mailto target carries an encoded space). Also left as converted: the check boxes of Form 3881 are written as list items with [x] and [ ] markers set from the page image (Prescription Use is checked); the FDA logo is kept as a picture (the REVIEW comment is kept). Oddities printed in the PDF are left as printed. The converter's own title line was replaced by the topic title. Seven index terms. Hard line breaks (+) were added to the addressee block, the 'Re:' block, the signature block, the Form 3881 PRA address block, and the Manufacturer, Distributor address, Company Contact Person and Classification blocks of the 510(k) Summary (the Manufacturer and Company Contact Person labels were joined to their values, which the PDF prints on one line), and the running page furniture of the clearance letter was removed, by the user's decision, with the words otherwise unchanged: the FDA footer of page 1 ('U.S. Food & Drug Administration 10903 New Hampshire Avenue Doc ID# 04017.04.15 Silver Spring, MD 20993 www.fda.gov', which also removes the only body occurrence of the Doc ID, spaced out as converted) and the page 2 header 'K200279 - Sheryl Skinner Page 2' (one occurrence of K200279 less in the body); the page headers and footers of the 510(k) Summary pages were already absent from the conversion; left as converted: the 'Phadia US Inc.' line under 'Distributor' (centred as converted), and the 'Page 1 1' form line. The Indications for Use form was restructured by the user's decision to follow the structure of the PAXgene K231469 summary (title block with hard line breaks, no separate heading, checkbox item); the form's 'Page 1 1' line was left as printed; the Form 3881 header was restored to the PDF's field order from the page image.
+:topic-related: gudid-07333066017518, dex-k200279
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Phadia AB. 510(k) clearance letter, Indications for Use and 510(k) Summary: K200279, ImmunoCAP Allergen o215, Component nGal-alpha-1,3-Gal (alpha-Gal) Thyroglobulin, bovine. Applicant: Phadia AB. FDA letter dated May 1, 2020 (Doc ID 04017.04.15); FDA Form 3881 (7/17); Phadia AB 510(k) Summary, Date of Summary Preparation April 30, 2020; 6 pages. Accessed December 10, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf20/K200279.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k200279-510k-summary]]
+= ImmunoCAP Allergen o215 alpha-Gal 510(k) Summary K200279
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/immunocap-o215-alpha-gal-510k-summary-k200279/k200279-510k-summary-image-01.jpg["Picture on page 1",width=256]
+
+indexterm:[regulatory decision, FDA clearance letter]
+
+May 1, 2020
+
+Phadia AB +
+℅ Sheryl Skinner +
+Associate Director Regulatory and Quality +
+Phadia US Inc. +
+4169 Commercial Ave +
+Portage, Michigan 49002
+
+Re: K200279 +
+Trade/Device Name: ImmunoCAP Allergen o215, Component nGal-alpha-1,3-Gal(alpha-Gal) +
+Thyroglobulin, bovine +
+Regulation Number: 21 CFR 866.5750 +
+Regulation Name: Radioallergosorbent (Rast) Immunological Test System +
+Regulatory Class: Class II +
+Product Code: DHB +
+Dated: January 31, 2020 +
+Received: February 4, 2020
+
+Dear Sheryl Skinner:
+
+We have reviewed your Section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (Act) that do not require approval of a
+premarket approval application (PMA).
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+Although this letter refers to your product as a device,
+please be aware that some cleared products may instead be
+combination products.
+The 510(k) Premarket Notification Database located at
+link:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm[{empty}https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm]
+identifies combination product submissions.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+Please note:
+CDRH does not evaluate information related to contract
+liability warranties.
+We remind you,
+however, that device labeling must be truthful and not misleading.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to additional controls.
+Existing major regulations affecting your device can be found
+in the Code of Federal Regulations,
+Title 21, Parts 800 to 898. In addition,
+FDA may publish further announcements concerning your device in
+the Federal Register.
+
+Please be advised that FDA's issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal
+statutes and regulations administered by other Federal agencies.
+You must comply with all the Act's requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Part 801 and Part 809);
+medical device reporting (reporting of medical device-related
+adverse events) (21 CFR 803) for devices or postmarketing
+safety reporting (21 CFR 4,
+Subpart B) for combination products (see
+link:https://www.fda.gov/combination-products/guidance-regulatory-information/postmarketing-safety-reporting-combination-products[{empty}https://www.fda.gov/combination-products/guidance-regulatory-information/postmarketing-safety-reporting-combination-products)];
+good manufacturing practice requirements as set forth in the
+quality systems (QS) regulation (21 CFR Part 820) for devices
+or current good manufacturing practices (21 CFR 4,
+Subpart A) for combination products;
+and, if applicable,
+the electronic product radiation control provisions (Sections
+531-542 of the Act);
+21 CFR 1000-1050.
+
+Also, please note the regulation entitled,
+"Misbranding by reference to premarket notification" (21 CFR Part 807.97).
+For questions regarding the reporting of adverse events under
+the MDR regulation (21 CFR Part 803),
+please go to
+link:https://www.fda.gov/medical-devices/medical-device-safety/medical-device-reporting-mdr-how-report-medical-device-problems[{empty}https://www.fda.gov/medical-devices/medical-device-safety/medical-device-reporting-mdr-how-report-medical-device-problems.]
+
+For comprehensive regulatory information about medical devices
+and radiation-emitting products,
+including information about labeling regulations,
+please see Device Advice
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance)]
+and CDRH Learn
+link:https://www.fda.gov/training-and-continuing-education/cdrh-learn[{empty}(https://www.fda.gov/training-and-continuing-education/cdrh-learn)].
+Additionally,
+you may contact the Division of Industry and Consumer Education
+(DICE) to ask a question about a specific regulatory topic.
+See the DICE website
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice)]
+for more information or contact DICE by email
+mailto:%20DICE@fda.hhs.gov[{empty}(DICE@fda.hhs.gov)] or phone
+(1-800-638-2041 or 301-796-7100).
+
+[.text-center]
+Sincerely,
+
+Carolina Kagan +
+Acting Chief +
+Division of Immunology +
+and Hematology Devices +
+OHT7: Office of In Vitro Diagnostics +
+and Radiological Health +
+Office of Product Evaluation and Quality +
+Center for Devices and Radiological Health
+
+Enclosure
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES +
+Food and Drug Administration +
+Indications for Use +
+
+Form Approved: OMB No. 0910-0120 +
+ Expiration Date:
+06/30/2020 +
+indexterm:[indications for use, mammalian meat hypersensitivity]
+_See PRA Statement below._
+
+510(k) Number _(if known)_ +
+K200279
+
+Device Name +
+ImmunoCAP Allergen o215,
+Component nGal-alpha-1,3-Gal (alpha-Gal) Thyroglobulin,
+bovine
+
+Indications for Use _(Describe)_ +
+ImmunoCAP Allergen o215,
+Component nGal-alpha-1,3-Gal (alpha-Gal) Thyroglobulin,
+bovine, is intended for in vitro diagnostic use,
+in human serum or EDTA plasma,
+as an aid in the diagnosis of IgE mediated mammalian (red) meat
+hypersensitivity,
+due to alpha-Gal sensitization,
+and to be used in conjunction with other clinical findings.
+This test is not to be the sole criterion for diagnosing
+allergy to alpha-Gal.
+It is a quantitative test to be used in clinical laboratories.
+ImmunoCAP Allergen o215,
+alpha-Gal is to be used with the ImmunoCAP Specific IgE assay
+on the instrument Phadia™ 250.
+
+Type of Use _(Select one or both,
+as applicable)_
+
+* [x] Prescription Use (Part 21 CFR 801 Subpart D) +
+Over-The-Counter
+Use (21 CFR 801 Subpart C)
+
+[.text-center]
+*CONTINUE ON A SEPARATE PAGE IF NEEDED.* +
+This section applies only to requirements of the Paperwork
+Reduction Act of 1995. +
+*++*++DO NOT SEND YOUR COMPLETED FORM TO THE PRA STAFF EMAIL
+ADDRESS BELOW.++*++*
+
+The burden time for this collection of information is estimated
+to average 79 hours per response,
+including the time to review instructions,
+search existing data sources,
+gather and maintain the data needed and complete and review the
+collection of information.
+Send comments regarding this burden estimate or any other
+aspect of this information collection,
+including suggestions for reducing this burden,
+to:
+
+Department of Health and Human Services +
+Food and Drug Administration +
+Office of Chief Information Officer +
+Paperwork Reduction Act (PRA) Staff +
+_PRAStaff@fda.hhs.gov_
+
+[.text-center]
+_“An agency may not conduct or sponsor,
+and a person is not required to respond to,
+a collection of information unless it displays a currently
+valid OMB number.”_
+
+*FORM FDA 3881 (7/17)*
+
+Page 1 1
+
+PSC Publishing Services (301) 443-6740
+
+*510(k) Decision Summary*
+
+indexterm:[510(k) summary, Phadia AB]
+
+This 510(k) Summary is prepared in accordance with the
+requirements of 21 CFR Part 807.92.
+
+*Premarket Notification 510(k) No*:
+K200279
+
+*Date of Summary Preparation*:
+April 30, 2020
+
+*Manufacturer*: Phadia AB +
+Rapsgatan 7P +
+P.O. Box 6460 +
+751 37 Uppsala, Sweden
+
+*Distributor*:
+Phadia US Inc. +
+4169 Commercial Avenue +
+Portage, MI 49002
+
+*Company Contact Person*: Sheryl Skinner +
+Associate Director Quality and Regulatory +
+Phadia US Inc. +
+4169 Commercial Avenue +
+(269) 568-3603 +
+[.underline]##sheryl.skinner@thermofisher.com##
+
+*Device Name*:
+
+ImmunoCAP Specific IgE *-* ImmunoCAP Allergen o215,
+Component nGal-alpha-1,3-Gal (alpha-Gal) Thyroglobulin,
+bovine (14-5997-02)
+
+*Common Name*:
+
+Automated in vitro quantitative assay for the measurement of
+allergen specific IgE antibodies.
+
+*Classification*:
+
+[.underline]##Product Code## DHB +
+[.underline]##Class## II +
+[.underline]##CFR## 866.5750 - Radioallergosorbent (RAST) +
+immunological test system
+
+*Substantial Equivalence to:*
+
+K051218, ImmunoCAP Specific IgE
+
+indexterm:[predicate device, K051218]
+
+*Indications For Use Statement*
+
+ImmunoCAP Allergen o215,
+Component nGal-alpha-1,3-Gal (alpha-Gal) Thyroglobulin,
+bovine, is intended for in vitro diagnostic use,
+in human serum or EDTA plasma,
+as an aid in the diagnosis of IgE mediated mammalian (red) meat
+hypersensitivity,
+due to alpha-Gal sensitization,
+and to be used in conjunction with other clinical findings.
+This test is not to be the sole criterion for diagnosing
+allergy to alpha-Gal.
+It is a quantitative test to be used in clinical laboratories.
+
+ImmunoCAP Allergen o215,
+alpha-Gal is to be used with the ImmunoCAP Specific IgE assay
+on the instrument Phadia™ 250.
+
+*Device Description Reagents*
+
+ImmunoCAP Allergen o215,
+Component nGal-alpha-1,3-Gal (alpha-Gal) Thyroglobulin,
+bovine, is a component of,
+and is designed to be used with,
+the ImmunoCAP Specific IgE assay,
+previously cleared under K051218. The test has the same overall
+design as all other ImmunoCAP Allergen components and uses
+identical assay and system specific reagents,
+instruments and software.
+
+*Instrument System*
+
+indexterm:[instrument system, Phadia 250]
+
+The ImmunoCAP Specific IgE assay runs on the Phadia Instrument
+Systems using the Phadia Information Data Manager (IDM) or
+Phadia Prime software.
+No modifications to any of the reagents,
+instruments or software have been made to enable the use of
+ImmunoCAP Allergen o215,
+alpha-Gal.
+Analytical and clinical validation of this assay was performed on Phadia 250.
+
+*ImmunoCAP Specific IgE,
+Test Principle*
+
+The allergen of interest,
+covalently coupled to ImmunoCAP,
+reacts with the specific IgE in the patient sample.
+After washing away non-specific IgE,
+enzyme labeled antibodies against IgE are added to form a complex.
+After incubation,
+unbound enzyme-anti-IgE is washed away and the bound complex is
+then incubated with a developing agent.
+After stopping the reaction,
+the fluorescence of the eluate is measured.
+The higher the response value,
+the more specific IgE is present in the specimen.
+To evaluate the test results,
+the responses for the patient samples are transformed to
+concentrations with the use of a calibration curve.
+
+*Reason for Submission*
+
+This submission is for the clearance of the more specific,
+clinical, Intended Use of ImmunoCAP Allergen o215,
+alpha-Gal to be used together with the previously cleared
+ImmunoCAP Allergen Specific IgE assay system.
+
+*Performance Characteristics*
+
+indexterm:[performance characteristics, analytical and clinical]
+
+Analytical performance characteristics for the new ImmunoCAP
+Allergen Components were established by studies of Precision,
+Lot-to-Lot Reproducibility,
+Linearity,
+Limit of Quantitation,
+Sample Matrix equivalency,
+Interference,
+Inhibition and Stability.
+Clinical performance was evaluated in a retrospective study
+including samples from 200 subjects with a case history of
+mammalian meat hypersensitivity and 110 control subjects.
+
+*Conclusion*
+
+indexterm:[substantial equivalence, ImmunoCAP Specific IgE]
+
+The safety and effectiveness of the cleared device ImmunoCAP
+Specific IgE system for the determination of specific IgE
+antibodies have been established in previous 510(k) submissions.
+The data in this submission supports that the new device
+ImmunoCAP Allergen o215,
+Component nGal-alpha-1,3-Gal (alpha-Gal) Thyroglobulin,
+bovine, is substantially equivalent to the predicate device.
