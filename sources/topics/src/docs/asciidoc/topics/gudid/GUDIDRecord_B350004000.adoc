@@ -1,0 +1,198 @@
+// gudid-b350004000
+// Topic: GUDIDRecord_B350004000
+// Type: reference
+// Status: review
+:topic-id: gudid-b350004000
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, HIBCC, GMDN, 51819, 64179, AIX1000 Analyzer, RPR analyzer, Gold Standard Diagnostics Corporation, agglutination assay digital imaging reader analyser, rapid plasma reagin, syphilis, GMQ, Rx, K150358, K250249
+:topic-summary: Describes the AccessGUDID device record for DI B350004000: AIX1000 Analyzer (AIX1000 Rapid Plasma Reagin (RPR) Analyzer), model 00400, from Gold Standard Diagnostics Corporation, a prescription device under GMDN terms 51819 and 64179, product code GMQ, premarket submissions K150358 and K250249.
+:topic-notes: GUDID record: whole document, as converted from the PDF (3 pages, text layer present, tagged engine, OCR off so the two page-1 pictures stay pictures); exempt from size bounds as for the other GUDID records. Nothing hand-corrected. Left as converted pending a decision: the converter cut the GMDN Term Definition cell of term 51819 after 'detection of non-specific reagin' (printed 'non-speciﬁc' with a ligature); the rest of the definition (antibodies produced in response to infection with Treponema pallidum, an agglutination method such as the RPR or VDRL test, and the syphilis sentence) is printed on page 2 and is in the PDF text layer. The same truncation was hand-corrected for DI 10758750004461 by decision; a re-conversion reproduces it. Also left as converted (the default; no fix was requested): the page-1 banner, notice and device identifier fields converted as one table with the fields running together in one cell, the NIH banner text (including its Executive Order 14434 sentence) as printed, ligature characters (ﬁ) in 'Deﬁnition', all headings at level 1, the Notice box as plain text, the two small page-1 pictures (AccessGUDID logo and close icon) as pictures. Source file: GUDID PDF created December 15, 2026 (file metadata), SHA-256 d13afc2e74f46127a6232a2fea5a5843451f8629aada37229403f224709d9392. NAME AND NUMBER CHECK: brand name 'AIX1000 Analyzer' and device description 'AIX1000 Rapid Plasma Reagin (RPR) Analyzer' match the AIX1000 Analyzer of both 510(k)s (K150358: Gold Standard Diagnostics AIX1000 Rapid Plasma Reagin (RPR) Automated Test System, reagents plus AIX1000 Analyzer; K250249: a new version of the AIX1000 Analyzer with high titer function). The FDA Premarket Submission section lists both K150358 and K250249 (supplement 000 each), so both numbers are printed in this record and the product code GMQ (Antigens, Nontreponemal, All) agrees with the product code in both 510(k) documents. Items to note: the 510(k)s clear the AIX1000 RPR Automated Test System (RPR reagents plus analyzer) while this record describes the analyzer alone (Kit: No), and lists two GMDN terms, 51819 (the RPR reagin antibody kit) and 64179 (the analyzer); K250249 names K150358 as its predicate (K150358 in turn names K111356, the ASI RPR Card Test on the ASiManager-AT Analyzer); the record gives the labeler as 'Gold Standard Diagnostics Corporation' while K150358 names 'Gold Standard Diagnostics (GSD)' and K250249 names 'Gold Standard Diagnostics, LLC.'; the model 00400 and the label are not stated in either 510(k) document; the FDA letter for K250249 prints the trade name without 'AIX1000' ('Gold Standard Diagnostics (GSD) Rapid Plasma Reagin (RPR) Automated Test System'), while its Decision Summary prints it with 'AIX1000'. The 510(k) topics dex-k150358, ext-fda-k150358-510k-summary, dex-k250249 and ext-fda-k250249-510k-summary are new with this device. No IFU is ingested (the analyzer IFU is deferred; a third-party RPR system IFU is out of scope). The record states no copyright for itself; the GMDN trademark notice is quoted in :topic-license:. The record links Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document. Package DIs: none found. The PDF carries no URL; the URL below is the AccessGUDID address constructed from the DI and was not opened. Seven index terms.
+:topic-related: dex-k150358, dex-k250249, ext-fda-k150358-510k-summary, ext-fda-k250249-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI B350004000: AIX1000 Analyzer, Gold Standard Diagnostics Corporation. Public Version Number 6, Public Version Date November 20, 2025, DI Record Publish Date November 29, 2016, Version or Model 00400, Public Device Record Key 8dc581b9-91f9-484d-9731-e4bdc3ab8a8e. Retrieved December 15, 2026. https://accessgudid.nlm.nih.gov/devices/B350004000
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-b350004000]]
+= GUDIDRecord_B350004000
+indexterm:[primary DI, B350004000]
+indexterm:[GMDN term, Treponema pallidum reagin antibody IVD kit agglutination]
+indexterm:[GMDN term, agglutination assay digital imaging reader analyser IVD]
+indexterm:[labeler, Gold Standard Diagnostics]
+indexterm:[AIX1000 Analyzer]
+indexterm:[FDA product code GMQ]
+indexterm:[premarket submission, K150358 and K250249]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/b350004000/b350004000-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: AIX1000 Analyzer (B350004000) *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/b350004000/b350004000-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## AIX1000 Analyzer [.underline]##Primary DI Number:## B350004000 [.underline]##Version or Model:## 00400 [.underline]##Issuing Agency:## HIBCC [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: [.underline]##Device Count:## 1 Company Name: Gold Standard Diagnostics Corporation [.underline]##Labeler D-U-N-S® Number++*++:## 790524891 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: AIX1000 Rapid Plasma Reagin (RPR) Analyzer
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|51819 |Treponema pallidum reagin antibody IVD, kit, agglutination |A collection of reagents and other associated materials intended to be used for the qualitative and/or quantitative detection of non-speciﬁc reagin |Active |false
+
+|64179 |Agglutination assay digital imaging reader/analyser IVD |An electrically-powered laboratory instrument designed to be used to capture digital images of a clinical specimen from a dedicated specimen slide/cartridge/card and provide image analysis of an agglutination or haemagglutination assay. It is a benchtop instrument that includes a tray, slot or drawer, where the specimen is placed for optical image acquisition, and dedicated software for analysis, visualization and storage of the acquired images. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<32,<68",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|GMQ |Antigens, Nontreponemal, All
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K150358 |000
+
+|K250249 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|No storage/handling found
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+8dc581b9-91f9-484d-9731-e4bdc3ab8a8e
+
+[.underline]##Public Version Date:## November 20,
+2025
+
+[.underline]##Public Version Number:## 6
+
+[.underline]##DI Record Publish Date:## November 29,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+No
+
+Serial Number:
+Yes
+
+Expiration Date:
+No
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently deﬁned

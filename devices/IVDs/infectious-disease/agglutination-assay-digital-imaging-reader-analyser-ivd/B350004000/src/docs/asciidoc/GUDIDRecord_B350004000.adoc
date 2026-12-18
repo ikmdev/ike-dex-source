@@ -1,0 +1,23 @@
+= GUDID Device Record: AIX1000 Analyzer (B350004000)
+:doctype: article
+:toc: left
+:toclevels: 3
+:source-highlighter: rouge
+:icons: font
+:author: IKE Network
+:device-primary-di: B350004000
+:device-name: AIX1000 Analyzer
+:device-labeler: Gold Standard Diagnostics Corporation
+:device-gmdn-term: Agglutination assay digital imaging reader/analyser IVD
+:document-type: GUDID
+:source-topic: gudid-b350004000
+:topics: {generated}/topics-asciidoc
+:imagesdir: {topics}/images
+
+// Reconstruction assembly of one ingested source document (IKE-ASSEMBLY).
+// Name the DeX record's :src-*: attribute for this document to match this file name.
+// The topic carries its own numbering, so :sectnums: is deliberately not set.
+// The record asserts no copyright for itself; the GMDN trademark notice is quoted in the topic's :topic-license:.
+// The record lists two GMDN terms (51819 reagent kit, 64179 analyzer) and both premarket numbers (K150358, K250249); the device folder uses the analyzer term 64179.
+
+include::{topics}/topics/gudid/GUDIDRecord_B350004000.adoc[leveloffset=+1]
