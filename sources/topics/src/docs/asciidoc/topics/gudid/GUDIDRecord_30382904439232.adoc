@@ -1,0 +1,200 @@
+// gudid-30382904439232
+// Topic: GUDIDRecord_30382904439232
+// Type: reference
+// Status: review
+:topic-id: gudid-30382904439232
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, MKZ, OUY, LSL, BD Molecular LBC Sample Buffer Tubes, STI testing specimen collection kit, Becton Dickinson and Company, 443923, prescription use, in commercial distribution, K182692
+:topic-summary: Describes the AccessGUDID device record for DI 30382904439232: the BD Molecular LBC Sample Buffer Tubes (version or model and catalog number 443923, device count 48) from BECTON, DICKINSON AND COMPANY, a prescription STI testing specimen collection kit IVD under GMDN term 61144 and FDA product codes MKZ, OUY and LSL, premarket submission K182692, in commercial distribution.
+:topic-notes: GUDID record: whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 b1d5e618b0c18cd1de71564c3cc5b3fe46af8cac913191a2b16a9e0ffd1e67a8 (3 pages, real text layer, not a scan; copied into the repository on December 17, 2026; retrieval date December 15, 2026 as given by the user). OPEN NAME FLAG, held for human review: the record names the device 'BD Molecular LBC Sample Buffer Tubes' (model and catalog number 443923, device count 48, description 'Molecular LBC Sample Buffer Tubes 48EA'), while the K182692 decision summary and 510(k) summary name 'BD MAX LBC Sample Buffer Tube(s)' (the 1.5 mL LBC Sample Buffer Tube, an ancillary collection and transport accessory of the BD MAX CTGCTV2 assay). They are probably the same device (same company, same words 'LBC Sample Buffer Tubes', premarket number K182692 and product codes MKZ, OUY and LSL match), but neither document says that 'Molecular' replaced 'MAX' and the 510(k) gives no catalog number that ties it to 443923. Ingested on the user's instruction ('Ingest anyway') with the flag still open; confirm from the product label or the manufacturer's catalog entry for 443923. The record states premarket submission K182692 (supplement 000). That 510(k) is already ingested as dex-k182692 and ext-fda-k182692-510k-summary under DI 00382904439040; the PDFs supplied with this record are byte-identical to those (same SHA-256), so those topics are reused and not ingested again. The page-1 NIH banner text (NIH Websites Are Changing, including its Super Intelligence wording) and the label-discrepancy notice are part of the printed web page and are kept as converted, with the two small page-1 pictures (no text layer). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a Terms of Use for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The PDF carries no URL; the URL is built from the DI and was not opened. By decision nothing was changed by hand after conversion, so re-running the converter reproduces this topic (converter engine: tagged). Converter issues left as converted by the user's decision, with PDF page images compared: (1) the GMDN Term Definition on PDF page 2 is cut off after 'It consists of one or' (about 55 words are missing, from 'multiple transport containers' to 'This is a single-use device.'; the fidelity check does not see this because it trusts the PDF tags); (2) on page 1 the converter cuts the title cell to 'DEVICE: BD Molecular LBC Sample Buffer' (the full title is the converter title line, replaced here by the topic title), runs the two Device Identifier columns together with Device Description last, wraps the banner, logo, title, notice and both columns in one invented single-column table, and puts the GMDN notice before the MRI-safety table although it follows it; (3) 'DEVICE IDENTIFIER (DI) INFORMATION' and 'DEVICE CHARACTERISTICS' are plain text, all headings are level 1, the heading 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' repeats a word, the PDF has 3 pictures against 2 in the AsciiDoc, 'Notice:' is not an admonition and the PDF's ligatures are kept. Automated fidelity check: content recall 100% and in-order recall 92.0% (gate 99.0%, so the text gate fails on page-1 reading order, as for the other GUDID records), 9 tagged tables all matched, 4 of 4 links, rendering and data-integrity checks pass. Edits that the standards require, not changes to the text: the converter's title line was replaced by the topic title, the header, anchor and index terms were added, and the two pictures were moved to images/gudid/30382904439232/. Six index terms.
+:topic-related: dex-k182692, ext-fda-k182692-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 30382904439232: BD Molecular LBC Sample Buffer Tubes, BECTON, DICKINSON AND COMPANY. Public Version Number 2, Public Version Date May 17, 2024, DI Record Publish Date February 23, 2024. Accessed December 15, 2026. https://accessgudid.nlm.nih.gov/devices/30382904439232
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-30382904439232]]
+= GUDIDRecord_30382904439232
+
+indexterm:[primary DI, 30382904439232]
+indexterm:[GMDN term, sexually transmitted infection testing specimen collection kit]
+indexterm:[labeler, Becton, Dickinson and Company]
+indexterm:[BD Molecular LBC Sample Buffer Tubes]
+indexterm:[FDA product code OUY]
+indexterm:[premarket submission number, K182692]
+
+[cols="<100",width=100%,options=noheader]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/30382904439232/30382904439232-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: BD Molecular LBC Sample Buﬀer *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/30382904439232/30382904439232-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## BD Molecular LBC Sample Buﬀer Tubes [.underline]##Primary DI Number:## 30382904439232 [.underline]##Version or Model:## 443923 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: 443923 [.underline]##Device Count:## 48 Company Name: BECTON, DICKINSON AND COMPANY [.underline]##Labeler D-U-N-S® Number++*++:## 122561087 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: Molecular LBC Sample Buﬀer Tubes 48EA
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |Yes
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|61144 |Sexually transmitted infection (STI) testing specimen collection kit IVD, clinical |A collection of devices intended exclusively for professional use to collect a clinical specimen at the point-of-care for subsequent in vitro diagnostic investigation of sexually transmitted infections (STI) ++[++e.g., Chlamydia trachomatis, Neisseria gonorrhoeae, Trichomonas vaginalis, syphilis and human immunodeﬁciency virus (HIV)++]++. It consists of one or |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<19,<81",width=67%,options=header]
+|===
+|Product Code |Product Code Name
+
+|MKZ |DNA PROBE, NUCLEIC ACID AMPLIFICATION, CHLAMYDIA
+
+|OUY |Trichomonas vaginalis nucleic acid ampliﬁcation test system
+
+|LSL |DNA-REAGENTS, NEISSERIA
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K182692 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 33 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+d3c7444f-0eaf-4d72-85fb-dee2c74b0e47
+
+[.underline]##Public Version Date:## May 17,
+2024
+
+[.underline]##Public Version Number:## 2
+
+[.underline]##DI Record Publish Date:## February 23,
+2024
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+00382904439231
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: +1(800)638-8663
+
+Email: ++Technical_services@bd.com++

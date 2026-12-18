@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>30382904439232</artifactId>
+    <packaging>pom</packaging>
+
+    <name>30382904439232: BD Molecular LBC Sample Buffer Tubes</name>
+    <description>Source documents for BD Molecular LBC Sample Buffer Tubes (GUDID, and the 510(k) K182692 decision summary and 510(k) summary with clearance letter shared with the BD MAX CTGCTV2 kit, DI 00382904439040), rebuilt from the topic library. OPEN NAME FLAG: the GUDID record says "BD Molecular LBC Sample Buffer Tubes" (catalog 443923) while K182692 says "BD MAX LBC Sample Buffer Tubes"; the 510(k) does not link the two, so the match awaits human confirmation.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_30382904439232</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
