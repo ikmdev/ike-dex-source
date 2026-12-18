@@ -1,0 +1,123 @@
+// ext-fda-k152328-review-memo
+// Topic: FreeStyle InsuLinx 510(k) Review Memorandum K152328
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k152328-review-memo
+:topic-type: reference
+:topic-status: review
+:topic-keywords: Special 510(k), review memorandum, K152328, Abbott Diabetes Care Inc., FreeStyle InsuLinx Blood Glucose Monitoring System, cleaning and disinfection wipes, device modification, substantial equivalence, predicate k120568
+:topic-summary: Reproduces the FDA OIR Decision Summary (review memorandum) for Special 510(k) K152328, a device modification of the FreeStyle InsuLinx Blood Glucose Monitoring System: checklist of required items, the change to Clorox Healthcare Bleach Germicidal Wipes for cleaning and disinfection, and the disinfection robustness and efficacy testing.
+:topic-notes: Whole-document topic, 1-page PDF reproduced as converted, no decomposition needed. This is a Special 510(k) review memorandum and it fails the README decision-summary gate: page 1 is headed 'SPECIAL 510(k): Device Modification' and 'OIR Decision Summary', with no '510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION' heading and no 'A. 510(k) Number:' field ('OIR Decision Summary' is a subtitle, not the template heading). It is therefore not a DeX record and is ingested as an ext/regulatory topic by decision. The file was named K152328_510k_decision_summary.pdf. The header reads 'DOCUMENT NUMBER: k153238', while the file name, the PDF's metadata subject and the related documents give K152328; this is accepted by the user as a source typo and left as converted. The memo names no applicant; Abbott Diabetes Care Inc. is taken from the 510(k) summary. It describes the modification as a change of the cleaning and disinfection wipes (Dispatch to Clorox Healthcare Bleach Germicidal Wipes), while the 510(k) summary describes adding the FreeStyle Lancing Device II to the kit; both are left as printed. The memo prints no date, reviewer name or signature. PDF metadata (author Diane Marie Perticone, title 'SPECIAL 510(k): Device Modification', created October 7, 2015) is not part of the content; the converter's title line from it was replaced by the topic title. The retrieval date, December 10, 2026, is the date chosen by the user. The source URL is pattern-derived (the FDA's usual accessdata.fda.gov path for this K-number) and not verified: the document prints no URL and the host could not be checked. Converted with the tagged engine; zero data-integrity findings, zero '// Check' and zero '// REVIEW' comments. Left as converted by decision: the fidelity text gate failed narrowly (content recall 99.1% against 99.5%; the missing tokens are the list numbers and the letter 'b'); the checklist items 1 to 3 are written with every printed line as a list continuation (a '+' line between lines); the sub-item 4b is split by a centred paragraph at the page break ('required, including methods or tests used...'); the character '#' in 'EPA #' is escaped as '++#++'. No copyright notice is stated. Seven index terms.
+:topic-related: gudid-00093815711438, ext-fda-k152328-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Special 510(k): Device Modification, OIR Decision Summary (review memorandum): K152328, FreeStyle InsuLinx Blood Glucose Monitoring System. Applicant: Abbott Diabetes Care Inc. Document K152328 (the header reads k153238), 1 page, PDF created October 7, 2015. Accessed December 10, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K152328.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k152328-review-memo]]
+= FreeStyle InsuLinx 510(k) Review Memorandum K152328
+
+indexterm:[regulatory decision, special 510(k)]
+
+*SPECIAL 510(k): Device Modification* +
+*OIR Decision Summary*
+
+*To:* THE FILE *RE:* DOCUMENT NUMBER:
+k153238
+indexterm:[510(k) number, K152328]
+
+This 510(k) submission contains information/data on
+modifications made to the SUBMITTER’S own
+indexterm:[special 510(k), device modification]
+Class II, Class III or Class I devices requiring 510(k).
+The following items are present and acceptable
+(delete/add items as necessary):
+
+. The name and 510(k) number of the SUBMITTER’S previously cleared device, FreeStyle InsuLinx
+indexterm:[predicate device, k120568]
++
+Blood Glucose Monitoring System (k120568).
+Submitter’s statement that the
++
+*INDICATION/INTENDED USE* of the modified device as described
+in its labeling *HAS NOT*
++
+*CHANGED* along with the proposed labeling which includes
+instructions for use,
+package labeling,
++
+and, if available,
+advertisements or promotional materials (labeling changes are
+permitted as long as
++
+they do not affect the intended use).
+
+. A description of the device *MODIFICATION(S),* including clearly labeled diagrams, engineering
++
+drawings, photographs,
+user’s and/or service manuals in sufficient detail to
+demonstrate that the
++
+*FUNDAMENTAL SCIENTIFIC TECHNOLOGY* of the modified device *has
+not changed*_._
++
+This change was for changing the wipes used for cleaning and
+disinfection from Dispatch hospital
++
+cleaner disinfectant towels with bleach,
+EPA ++#++ 56392-8 to Clorox healthcare bleach germicidal wipes,
++
+EPA ++#++67619-2.
+
+. *Comparison Information* (similarities and differences) to applicant’s legally marketed predicate
++
+device including,
+labeling, intended use,
+physical characteristics,
+and performance characteristics
++
+Studies performed include disinfection robustness testing to
+verify that the meter meets the
++
+acceptance criteria which is to pass the tests to stay
+functional after cleaning and disinfecting.
+In
++
+addition, disinfection efficacy testing was done to ensure that the meter
+meets the disinfection
++
+requirements.
+
+. A *Design Control Activities Summary* which includes:
+
+.. Identification of Risk Analysis method(s) used to assess the impact of the modification on the device and its components, and the results of the analysis
+
+.. Based on the Risk Analysis, an identification of the verification and/or validation activities
+required, including methods or tests used and acceptance criteria to be applied.
+
+The FreeStyle InsuLinx Blood Glucose Monitoring System is
+intended for the quantitative measurement
+indexterm:[intended use, quantitative glucose measurement]
+
+of glucose in fresh capillary whole blood samples for a single person.
+Disinfection efficacy of the Clorox
+
+Healthcare Bleach Germicidal Wipes (EPA ++#++67619-12) was
+validated using materials from the meters
+
+demonstrating complete inactivation of duck hepatitis B virus (HBV).
+The sponsor also performed
+indexterm:[disinfection efficacy, Clorox Healthcare Bleach Germicidal Wipes]
+
+robustness studies demonstrating that there was no change in
+performance or in the materials of the
+
+FreeStyle InsuLinx Blood Glucose Monitoring System after 522
+cleaning and 522 disinfection cycles (1
+
+cycle per week for 5 years) designed to simulate five years use
+life of the device.
+The labeling was
+
+reviewed for adequate instructions for the validated cleaning
+and disinfection procedures.
+indexterm:[cleaning and disinfection, robustness testing]

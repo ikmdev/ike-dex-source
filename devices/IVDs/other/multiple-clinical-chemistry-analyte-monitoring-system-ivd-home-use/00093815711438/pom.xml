@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00093815711438</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00093815711438: FreeStyle InsuLinx</name>
+    <description>Source documents for ABBOTT DIABETES CARE INC FreeStyle InsuLinx Blood Glucose Monitoring System (GUDID, 510(k) review memorandum K152328 and 510(k) summary), rebuilt from the topic library. The package insert (IFU) and the DeX record are not yet ingested.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00093815711438</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>

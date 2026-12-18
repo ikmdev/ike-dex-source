@@ -1,0 +1,233 @@
+// gudid-00093815711438
+// Topic: GUDIDRecord_00093815711438
+// Type: reference
+// Status: review
+:topic-id: gudid-00093815711438
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 62643, FreeStyle InsuLinx, ABBOTT DIABETES CARE INC, multiple clinical chemistry analyte monitoring system IVD, blood glucose monitoring system, NBW, NBW, K152328, IVD
+:topic-summary: Describes the AccessGUDID device record for DI 00093815711438: FreeStyle InsuLinx (FreeStyle InsuLinx Blood Glucose Monitoring System), version or model and catalog number 71143, device count 1, from ABBOTT DIABETES CARE INC, a single-use, over-the-counter IVD kit under GMDN term 62643, product code NBW and premarket submission K152328, not in commercial distribution since May 2, 2020.
+:topic-notes: GUDID record, whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a 'Terms of Use' for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record prints the labeler D-U-N-S number, kept as converted by decision. The retrieval date, December 10, 2026, is the date chosen by the user (the date the file was added); the PDF's own metadata gives a creation date of December 1, 2026 and the PDF prints no date. The source URL follows the AccessGUDID device-record pattern used for the PAXgene record; it was checked to be reachable. The PDF is a browser print that includes the site banner 'NIH Websites Are Changing' (with its Executive Order 14434 text and links), kept as converted by decision; this is a deviation from a record-only reproduction. Converted with the tagged engine (the converter's own title line was replaced by the topic title). Data integrity: 0 items to review; 2 automatic WRAP-JOIN corrections in the Package DI table (30093815711439 in Package DI Number, joined from '3009381571143' and '9'; 00093815711438 in Contains DI Package, joined from '0009381571143' and '8') were checked against the page 3 text layer and confirmed by decision; their comments were removed. Left as converted by decision: the fidelity check failed the in-order text gate (91.0% against 99%; content recall 99.3% against 99.5%) because page 1 was one table in which the record title ran into the Notice line (the Notice is not an admonition); the heading 'DEVICE' is plain text; 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' is doubled (the PDF runs the two words together); ligature characters in 'Definition' and 'Identification' are kept; the AccessGUDID logo is kept as image-01, while the banner's flag and close icons are dropped. Oddities printed in the PDF are kept as printed: the record is 'Not in Commercial Distribution' (end date May 02, 2020), the GMDN term definition is cut off in the PDF itself ('... Analytes detected may include electrolytes, specific') and the Customer Contact email is the placeholder 'xx@xx.xx'. Ten index terms. The headings are structured by the user's decision to match the PAXgene record (gudid-04053727611659) and page 1 was restructured to follow the layout of that record: separate banner, logo, device/notice and DI-information tables, the DI information split into its two PDF columns with hard line breaks, the GMDN line after the characteristics table, and the common 'device identification, ...' index terms; the small info icon (image-02) is no longer referenced and its file is kept.
+:topic-related: ext-fda-k152328-review-memo, ext-fda-k152328-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00093815711438: FreeStyle InsuLinx, ABBOTT DIABETES CARE INC. Public Version Number 6, Public Version Date October 18, 2023, DI Record Publish Date August 26, 2016. Accessed December 10, 2026. https://accessgudid.nlm.nih.gov/devices/00093815711438
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-00093815711438]]
+= GUDIDRecord_00093815711438
+
+indexterm:[device identification, primary DI]
+
+[cols="<99,<1",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know |
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition. |
+
+|===
+
+image:gudid/00093815711438/00093815711438-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|===
+
+|DEVICE: FreeStyle InsuLinx (00093815711438) | *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov].
+
+|===
+
+
+== DEVICE IDENTIFIER (DI) INFORMATION
+|===
+
+|
+
+[.underline]##Brand Name:## FreeStyle InsuLinx +
+ [.underline]##Version or Model:## 71143 +
+  [.underline]##Commercial Distribution Status:## Not in Commercial Distribution Catalog Number: 71143 +
+   Company Name: ABBOTT DIABETES CARE INC +
+    Device Description: FreeStyle InsuLinx Blood Glucose Monitoring System 
+    
+    | [.underline]##Primary DI Number:## 00093815711438 +
+[.underline]##Issuing Agency:## GS1 +
+Commercial Distribution End Date: May 02, 2020 +
+[.underline]##Device Count:## 1 +
+[.underline]##Labeler D-U-N-S® Number++*++:## 966390890 ++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]
+
+|===
+
+
+== DEVICE CHARACTERISTICS
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |Yes
+
+|Prescription Use (Rx): |No
+
+|Over the Counter (OTC): |Yes
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+=== GMDN
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+
+indexterm:[device identification, GMDN]
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|62643 |Multiple clinical chemistry analyte monitoring system IVD, home-use |A collection of devices including a portable, electrically-powered, semi-automated or automated instrument (self-testing meter), reagents, test strips and/or other associated materials and accessories (e.g., control solutions, lancets) intended to be used together for the quantitative measurement of multiple clinical chemistry analytes in a clinical specimen. Analytes detected may include electrolytes, speciﬁc |Active |false
+|===
+
+=== FDA PRODUCT CODE
+
+indexterm:[device identification, FDA product code]
+
+[cols="<20,<80",width=66%,options=header]
+|===
+|Product Code |Product Code Name
+
+|NBW |SYSTEM, TEST, BLOOD GLUCOSE, OVER THE COUNTER
+
+|LFR |Glucose dehydrogenase, glucose
+|===
+
+=== FDA PREMARKET SUBMISSION
+
+indexterm:[device identification, premarket submission]
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K152328 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+=== STERILIZATION
+
+indexterm:[device identification, sterilization]
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+=== STORAGE AND HANDLING
+
+indexterm:[device identification, storage and handling]
+
+[cols="<100",width=67%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between -4 and 140 Degrees Fahrenheit
+|===
+
+=== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+indexterm:[device identification, record status and public version]
+
+[.underline]##Public Device Record Key:##
+739d3d23-3d7a-47a2-b3d3-b3a70eefbfcd
+
+[.underline]##Public Version Date:## October 18,
+2023
+
+[.underline]##Public Version Number:## 6
+
+[.underline]##DI Record Publish Date:## August 26,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+=== PACKAGE DI
+
+indexterm:[device identification, package DI]
+
+[cols="<15,<16,<16,<19,<22,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+|30093815711439 |4 |00093815711438 |2020-05-02 |Not in Commercial Distribution |Case
+|===
+
+=== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+|NDC/NHRIC |99073-0711-43
+|===
+
+=== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+=== DIRECT MARKING (DM)
+
+indexterm:[device identification, direct marking]
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+=== PRODUCTION IDENTIFIER(S) IN UDI
+
+indexterm:[device identification, production identifiers]
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+Yes
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: +1(800)222-3100
+
+Email: xx@xx.xx

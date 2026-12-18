@@ -1,0 +1,477 @@
+// ext-fda-k152328-510k-summary
+// Topic: FreeStyle InsuLinx 510(k) Summary K152328
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k152328-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K152328, clearance letter, Abbott Diabetes Care Inc., FreeStyle InsuLinx Blood Glucose Monitoring System, FreeStyle Lancing Device II, Special 510(k), predicate k120568, Indications for Use, substantial equivalence
+:topic-summary: Reproduces the FDA clearance letter of September 17, 2015, the Indications for Use form (FDA 3881) and Abbott Diabetes Care's 510(k) Summary for K152328, the FreeStyle InsuLinx Blood Glucose Monitoring System: intended use, device description, the added FreeStyle Lancing Device II, and the comparison with the k120568 predicate.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 10-page PDF (FDA clearance letter on pages 1 and 2, FDA Form 3881 Indications for Use on page 3, and Abbott Diabetes Care's cover letter and 510(k) Summary on pages 4 to 10) is reproduced as converted. Whole-document handling is a project decision confirmed by the user; the standard default for external sources is decomposition. Not a DeX record: page 1 is a clearance letter, not a Decision Summary. The file was named K152328_510k_summary.pdf. The retrieval date, December 10, 2026, is the date chosen by the user. The source URL is pattern-derived (the FDA's usual accessdata.fda.gov path for this K-number) and not verified: the document prints no URL and the host could not be checked. The summary part was written by Abbott Diabetes Care, so reuse beyond FDA's public release may need Abbott's permission. No copyright notice is stated; the text uses the marks FreeStyle, InsuLinx and Dispatch without ownership statements. The PDF's metadata title 'Month Day, Year' (author RicafMA, created August 17, 2015) is Word template residue, and the converter's title line from it was replaced by the topic title. The converter used the layout engine; 'FreeStyle Auto-Assist' and similar names are kept as printed. Data integrity: 0 items to review and 1 noted item, left as converted by decision: a symbol font (Symbol, 6 bullet characters on page 9) is reported as not decoded and was not changed; the fidelity run also lists a token mismatch for the comparator '<75' (0 in the PDF text layer, 1 in the AsciiDoc, where it is escaped as '++<++ 75' in the Accuracy row), which was left as converted. Left as converted by decision: the fidelity gates for columns failed (the page draws 3 columns for the comparison tables on pages 7 to 10, the AsciiDoc writes 7 or 5, with spanning cells, and the 'Differences' table is a separate 5-column table); bold is under-detected (49 words against 137); the text gates pass (content recall 100.0%, in-order recall 100.0%) and the excess words (75.7%) are table markup; one banner row is found outside its table; the 'Similarities' table is split into four tables where the PDF shows one that continues over pages; the letterhead is picture image-01 with its first letter lost ('*EPARTMENT OF HEALTH & HUMAN SERVICES*'); the FDA signature 'Katherine S errano -S' is text with a stray space and a picture (image-02); the address block prints 'ABOTT LABORATORIES', and the 'Re:' block prints 'Monotioring', as printed in the PDF; the Form 3881 check boxes are written as list items with [x] and [ ] markers set from the page image (Over-The-Counter Use is checked), its printed expiration date 'January 31, 2017' is left as printed and its page line reads 'Page of'; the cover-letter picture image-03 and the page-4 picture image-04 keep their REVIEW comments. Seven index terms. Hard line breaks (+) were added to the letterhead address block, the addressee block, the 'Re:' block, the signature block and the Form 3881 PRA address block, and the running page header of the clearance letter ('Page 2—Ms. Tatavarty') was removed, by the user's decision, with the words otherwise unchanged; left as converted: the Abbott letterhead above the 510(k) Summary on page 4 (its three columns run together), the signature text 'Katherine S errano -S', the 'Page of' line of the form, and the text inside tables (the pages 4 to 10 headers and footers of the 510(k) Summary were already absent from the conversion). The Indications for Use form was restructured by the user's decision to follow the structure of the PAXgene K231469 summary (title block with hard line breaks, no separate heading, checkbox item); the printed expiration date 'January 31, 2017' and the 'Page of' line of the form were left as printed; the Form 3881 header was restored to the PDF's field order from the page image.
+:topic-related: gudid-00093815711438, ext-fda-k152328-review-memo
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Abbott Diabetes Care Inc. 510(k) clearance letter, Indications for Use and 510(k) Summary: K152328, FreeStyle InsuLinx Blood Glucose Monitoring System. Applicant: Abbott Diabetes Care Inc. FDA letter dated September 17, 2015; FDA Form 3881 (1/14); Abbott letter dated August 17, 2015 with the 510(k) Summary; 10 pages. Accessed December 10, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf15/K152328.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k152328-510k-summary]]
+= FreeStyle InsuLinx 510(k) Summary K152328
+
+indexterm:[regulatory decision, FDA clearance letter]
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/freestyle-insulinx-510k-summary-k152328/k152328-510k-summary-image-01.png["Picture on page 1. Text in the picture: D _",width=107]
+
+*EPARTMENT OF HEALTH & HUMAN SERVICES*
+
+Public Health Service
+
+++___________________________________________________________________________________________________________________________++ +
+Food and Drug Administration +
+10903 New Hampshire Avenue +
+Document Control Center – WO66-G609 +
+Silver Spring, MD 20993-0002
+
+September 17, 2015
+
+ABOTT LABORATORIES +
+SAI TATAVARTY +
+REGULATORY AFFAIRS SPECIALIST +
+1360 SOUTH LOOP ROAD +
+ALAMEDA CA 94502
+
+Re: K152328 +
+Trade/Device Name: Freestyle InsuLinx Blood Glucose Monotioring System +
+Regulation Number: 21 CFR 862.1345 +
+Regulation Name: Glucose test system +
+Regulatory Class: II +
+Product Code: NBW, LFR +
+Dated: August 17, 2015 +
+Received: August 18, 2015
+
+Dear Ms. Tatavarty:
+
+We have reviewed your Section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (Act) that do not require approval of a
+premarket approval application (PMA).
+
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+Please note:
+CDRH does not evaluate information related to contract
+liability warranties.
+We remind you,
+however, that device labeling must be truthful and not misleading.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to additional controls.
+Existing major regulations affecting your device can be found
+in the Code of Federal Regulations,
+Title 21, Parts 800 to 898. In addition,
+FDA may publish further announcements concerning your device in
+the Federal Register.
+
+Please be advised that FDA’s issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies.
+You must comply with all the Act’s requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Parts 801 and 809);
+medical device reporting (reporting of medical device-related
+adverse events) (21 CFR 803);
+good manufacturing practice requirements as set forth in the
+quality systems (QS) regulation (21 CFR Part 820);
+and if applicable,
+the electronic product radiation control provisions (Sections
+531-542 of the Act);
+21 CFR 1000-1050.
+
+If you desire specific advice for your device on our labeling
+regulations (21 CFR Parts 801 and 809),
+please contact the Division of Industry and Consumer Education
+at its toll-free number (800) 638 2041 or (301) 796-7100 or at
+its Internet address
+http://www.fda.gov/MedicalDevices/ResourcesforYou/Industry/default.htm.
+Also, please note the regulation entitled,
+“Misbranding by reference to premarket notification” (21 CFR Part 807.97).
+For questions regarding the reporting of adverse events under
+the MDR regulation (21 CFR Part 803),
+please go to
+[.underline]##http://www.fda.gov/MedicalDevices/Safety/ReportaProblem/default.htm##
+for the CDRH’s Office of Surveillance and Biometrics/Division
+of Postmarket Surveillance.
+
+You may obtain other general information on your
+responsibilities under the Act from the Division of Industry
+and Consumer Education at its toll-free number (800) 638-2041
+or (301) 796-7100 or at its Internet address
+http://www.fda.gov/MedicalDevices/ResourcesforYou/Industry/default.htm.
+
+Sincerely yours,
+
+Katherine Serrano -S
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/freestyle-insulinx-510k-summary-k152328/k152328-510k-summary-image-02.png["Picture on page 2",width=119]
+
+^For:^ Courtney H. Lias +
+Director +
+Division of Chemistry and Toxicology Devices +
+Office of In Vitro Diagnostics 
+and Radiological Health +
+Center for Devices and Radiological Health
+
+Enclosure
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES +
+Food and Drug Administration +
+Indications for Use +
+
+Form Approved: OMB No. 0910-0120 +
+ Expiration Date:
+January 31,
+2017 +
+indexterm:[indications for use, FDA Form 3881]
+_See PRA Statement below._
+
+510(k) Number _(if known)_ +
+K152328
+
+Device Name +
+FreeStyle InsuLinx Blood Glucose Monitoring System
+
+Indications for Use _(Describe)_ +
+The FreeStyle InsuLinx Blood Glucose Monitoring System is
+intended for the quantitative measurement of glucose in fresh
+capillary whole blood samples drawn from the fingertip.
+The FreeStyle lnsuLinx Blood Glucose Monitoring System is
+intended to be used by a single person and should not be shared.
+
+The FreeStyle InsuLinx Blood Glucose Monitoring System is
+intended for self testing outside the body (in vitro diagnostic
+use) by people with diabetes at home as an aid to monitor the
+effectiveness of diabetes control.
+The FreeStyle lnsuLinx Blood Glucose Monitoring System should
+not be used for the diagnosis of or screening for diabetes or
+for neonatal use.
+
+The FreeStyle lnsuLinx Blood Glucose Test Strips are for use
+with the FreeStyle lnsuLinx Blood Glucose Meter to
+quantitatively measure glucose in capillary whole blood samples
+drawn from the fingertip.
+
+Type of Use _(Select one or both,
+as applicable)_
+
+* [ ] Prescription Use (Part 21 CFR 801 Subpart D)
+* [x] Over-The-Counter Use (21 CFR 801 Subpart C)
+
+[.text-center]
+*CONTINUE ON A SEPARATE PAGE IF NEEDED.* +
+This section applies only to requirements of the Paperwork
+Reduction Act of 1995. +
+*++*++DO NOT SEND YOUR COMPLETED FORM TO THE PRA STAFF EMAIL
+ADDRESS BELOW.++*++*
+
+The burden time for this collection of information is estimated
+to average 79 hours per response,
+including the time to review instructions,
+search existing data sources,
+gather and maintain the data needed and complete and review the
+collection of information.
+Send comments regarding this burden estimate or any other
+aspect of this information collection,
+including suggestions for reducing this burden,
+to:
+
+Department of Health and Human Services +
+Food and Drug Administration +
+Office of Chief Information Officer +
+Paperwork Reduction Act (PRA) Staff +
+_PRAStaff@fda.hhs.gov_
+
+[.text-center]
+_“An agency may not conduct or sponsor,
+and a person is not required to respond to,
+a collection of information unless it displays a currently
+valid OMB number.”_
+
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/freestyle-insulinx-510k-summary-k152328/k152328-510k-summary-image-03.png["Picture on page 4",width=134]
+
+[.underline]##*510(k) Summary*##
+indexterm:[510(k) summary, K152328]
+
+According to the requirements per 21 CFR §807.92,
+the following information provides sufficient detail to understand the basis for a determination
+of substantial equivalence.
+
+[cols="<25,<75",width=97%,options=noheader]
+|===
+|Company: |Abbott Laboratories
+
+|Division: |Abbott Diabetes Care, Inc.
+
+|Street Address: |1360 South Loop Road
+
+|City, State Zip: |Alameda, CA 94502
+
+|Contact Person: |Sai Sriharshada Tatavarty +
+Tel No. 510-749-5105 +
+ Fax No. 510-864-4791 +
+ sai.tatavarty@abbott.com
+
+|Proprietary Name: |FreeStyle InsuLinx Blood Glucose Monitoring System
+
+|Common Name: |Glucose Test System
+
+|Classification Name: |Glucose Dehydrogenase, Glucose, Class II (21 CFR§ 862.1345) +
+Product codes: NBW,LFR
+
+|Predicate Device: |FreeStyle InsuLinx Blood Glucose Monitoring System (k120568)
+
+|Legal Manufacturer: |Establishment: +
+Abbott Diabetes Care Inc. +
+1360 South Loop Road +
+Alameda, CA 94502
+|===
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/freestyle-insulinx-510k-summary-k152328/k152328-510k-summary-image-04.jpg["Picture on page 4",width=132]
+
+[.underline]##*Indications for Use:*##
+
+The FreeStyle InsuLinx Blood Glucose Monitoring System is
+intended for the quantitative measurement of glucose in fresh
+capillary whole blood samples drawn from the fingertip.
+The FreeStyle InsuLinx Blood Glucose Monitoring System is
+intended to be used by a single person and should not be shared.
+
+The FreeStyle InsuLinx Blood Glucose Monitoring System is
+intended for self-testing outside the body (in vitro diagnostic
+use) by people with diabetes at home as an aid to monitor the
+effectiveness of diabetes control.
+The FreeStyle InsuLinx Blood Glucose Monitoring System should
+not be used for the diagnosis of or screening for diabetes or
+for neonatal use.
+
+The FreeStyle InsuLinx Blood Glucose Test Strips are for use
+with the FreeStyle InsuLinx Blood Glucose Meter to
+quantitatively measure glucose in capillary whole blood samples
+drawn from the fingertip.
+
+[.underline]##*Description of the Device:*##
+
+The FreeStyle InsuLinx Meter,
+in conjunction with the FreeStyle InsuLinx Test Strips works on
+the principal of coulometric biosensor technology,
+measuring glucose by its reaction with Glucose Dehydrogenase
+(GDH) in blood samples or control solutions,
+through electrochemical mediation.
+
+The device automatically logs blood glucose results to create a
+customized logbook.
+The FreeStyle InsuLinx System has a large touch screen and a
+user interface designed for an easy user experience.
+
+Users can pre-program audible and visual reminders for blood
+glucose testing,
+or other individual needs.
+
+The FreeStyle InsuLinx System has ‘plug and play’ software that
+automatically installs on a computer without the need for a CD
+or internet access (via the meter’s USB port and a provided cable).
+It also provides access to the structured reports for both the
+healthcare professionals and patients.
+
+[.underline]##*Principles of Operation:*##
+indexterm:[principles of operation, coulometric biosensor]
+
+The FreeStyle InsuLinx Meter (in conjunction with FreeStyle
+InsuLinx blood glucose test strips) utilizes coulometric
+biosensor technology to quantitatively measure the glucose
+concentration in whole blood samples and in FreeStyle Control Solutions.
+
+The FreeStyle InsuLinx Meter measures glucose electrochemically.
+The glucose biosensor is capable of recognizing the glucose
+present in whole blood or control solutions by virtue of the
+glucose specificity of the enzyme glucose dehydrogenase (GDH)
+present on the glucose test strip.
+The electrons liberated by this reaction are transferred via a
+co-factor and mediator to the meter where they are read as a
+small electrical current.
+The current is integrated over the analysis time to generate
+charge which is directly proportional to the level of the
+glucose in the applied sample.
+
+The FreeStyle InsuLinx Meter does not require calibration prior
+to use with the FreeStyle InsuLinx Test Strips.
+The device is prepared for use by inserting a FreeStyle
+InsuLinx test strip in the test strip port.
+Upon strip insertion,
+the meter will turn on automatically and perform a display check.
+The ‘apply blood’ message is displayed for the user to apply
+blood to the test strip until the meter begins the test.
+Blood detect will occur when the meter detects trigger current
+from the test strip,
+when enough blood has covered the strip electrodes.
+Following the blood detect,
+the meter performs the glucose assay measurement.
+
+[.underline]##*Description of Modification:*##
+ indexterm:[device modification, FreeStyle Lancing Device II]
+
+The basis for this submission is to include the FreeStyle
+Lancing Device II into the FreeStyle InsuLinx System kit,
+which may be packaged with the following components and
+accessories listed below:
+
+[upperalpha]
+. FreeStyle InsuLinx Meter
+. 10 count vial of FreeStyle InsuLinx Test Strips (may be sold separately)
+. FreeStyle Auto-Assist software (resides in the FreeStyle InsuLinx Meter)
+. Carrying Case
+. Owner’s Booklet
+. Quick Start Guide
+. USB Cable
+. FreeStyle Control Solutions (may be obtained by contacting Customer Service)
+
+[.underline]##*Substantial Equivalence:*##
+indexterm:[substantial equivalence, predicate k120568]
+
+The FreeStyle InsuLinx Blood Glucose Monitoring System is
+substantially equivalent to the predicate,
+which was cleared by the Agency on March 29,
+2012, to market under k120568: FreeStyle InsuLinx Blood Glucose
+Monitoring System.
+The results obtained from performance studies demonstrate that
+the FreeStyle InsuLinx Blood Glucose Monitoring System is safe
+and effective for its intended use and technological
+characteristics,
+and therefore,
+substantially equivalent to the predicate device (k120568).
+
+[.underline]##*Comparison to Predicate Device:*##
+indexterm:[predicate comparison, similarities and differences]
+
+The similarities and differences between the FreeStyle InsuLinx
+Blood Glucose Monitoring System and the predicate (k120568) are
+highlighted in the table below.
+
+[.underline]##*Similarities:*##
+
+[cols="<26,<41,<33",width=98%,options=header]
+|===
+h|PRODUCT NAME h|FreeStyle InsuLinx Blood Glucose Monitoring System (K120568) h|Modified FreeStyle InsuLinx Blood Glucose Monitoring System
+
+h|CHARACTERISTICS | |
+
+h|Indications for Use |The FreeStyle InsuLinx Blood Glucose Monitoring System is intended for the quantitative measurement of glucose in fresh capillary whole blood samples drawn from the fingertip. The FreeStyle InsuLinx Blood Glucose Monitoring System is intended to be used by a single person and should not be shared.
+
+The FreeStyle InsuLinx Blood Glucose Monitoring System is intended for self-testing outside the body (in vitro diagnostic use) by people with diabetes at home as an aid to monitor the effectiveness of diabetes control. The FreeStyle InsuLinx Blood Glucose Monitoring System should not be used for the diagnosis of or screening for diabetes or for neonatal use.
+
+The FreeStyle InsuLinx Blood Glucose Test Strips are for use with the FreeStyle InsuLinx Blood Glucose Meter to quantitatively measure glucose in capillary whole blood samples drawn from the fingertip. |Same
+
+h|Classification Product Code |NBW, LFR |Same
+
+h|Fundamental Technology |The FreeStyle InsuLinx Meter (in conjunction with blood glucose test strips) utilizes coulometric biosensor technology to quantitatively measure the glucose concentration in whole blood samples and in FreeStyle Control Solutions |Same
+
+h|Enzyme |GDH – FAD |Same
+
+h|Sample Type |Whole blood & capillary |Same
+
+h|Test Sites |Finger |Same
+
+h|Sample Volume |0.3 μL |Same
+
+h|Measurement Glucose Range |20 to 500 mg/dL |Same
+
+h|Meter Operating Humidity |5 to 90% Relative Humidity, Non-Condensing |Same
+
+h|Storage Operating Temperature |-4°F to 140°F (-20°C to +60°C) |Same
+
+h|Precision |At glucose levels below 75mg/dL average SD is ≤ 5mg/dL and at glucose levels ≥ 75mg/dL average CV is ≤ 5% |Same
+
+h|Accuracy |95% of results should fall within ± 15mg/dL of the comparative method results at glucose concentrations ++<++ 75mg/dL and within ±20% at glucose concentrations ≥ 75 mg/dL |Same
+
+h|Measurement Module |FreeStyle Super Speedy Algorithm (5 seconds) |Same
+
+h|Double Application |60 seconds |Same
+
+h|Meter Operating Temperature |40°F to 104°F (4°C to 40°C) |Same
+
+h|Meter Operating Pressure |Up to 10000 feet (3048 meters) |Same
+
+h|Hematocrit |15% - 65% |Same
+
+h|Data Management |FreeStyle Auto-Assist software |Same
+
+h|Measurement Time |Average 5 seconds |Same
+
+h|Coding |No coding required |Same
+
+h|Microprocessor |ST |Same
+
+h|User Preferences
+a|The device lets the user set:
+
+* Time and Date Changes
+* Time and Date Formats
+* Audible Alert
+* Personalized test screen
+* Weekly Message glucose ranges
+* Personalized notes and reminders
+|Same
+
+h|Summary Statistic Elements
+a|* Snapshot Report
+* Modal Day Report
+* Logbook Report
+* Daily Statistics Report
+* Meal Event Averages Report
+* Meter Settings Report
+* Weekly messages
+|Same
+
+h|Communications |“Plug and Play” device set-up screen that enables configuration of the device through the PC |Same
+
+h|Lancets |FreeStyle/Thin Lancets |Same
+|===
+
+[.underline]##*Differences:*##
+
+[cols="<26,<37,<37",width=100%,options=header]
+|===
+h|PRODUCT NAME h|FreeStyle InsuLinx Blood Glucose Monitoring System (K120568) h|Modified FreeStyle InsuLinx Blood Glucose Monitoring System
+
+h|CHARACTERISTICS | |
+
+h|Meter cleaning and disinfection |522 cleaning and 522 disinfection cycles (equivalent to cleaning and disinfecting once a week over the 5-year service life) with Dispatch® Hospital Cleaner Disinfectant Towels with Bleach, EPA 56392-8 |522 cleaning and 522 disinfection cycles (2 cycles per week for 5 years) with Clorox Healthcare Bleach Germicidal Wipes, EPA Reg. ++#++67619-12
+
+h|Lancing device cleaning and disinfection |522 cleaning and 522 disinfection cycles (equivalent to cleaning and disinfecting once a week over the 5-year service life) with Dispatch® Hospital Cleaner Disinfectant Towels with Bleach, EPA 56392-8 |210 cleaning and 210 disinfection cycles (2 cycles per week for 2 years) with Clorox Healthcare Bleach Germicidal Wipes, EPA Reg. ++#++67619-12
+
+h|Lancing device |FreeStyle Lancing Device |FreeStyle Lancing Device-II
+|===
