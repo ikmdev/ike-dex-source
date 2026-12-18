@@ -1,0 +1,24 @@
+= GUDID Device Record: Gold Standard Diagnostics Rapid Plasma Reagin (RPR) Test System (B350GSD0116000)
+:doctype: article
+:toc: left
+:toclevels: 3
+:source-highlighter: rouge
+:icons: font
+:author: IKE Network
+:device-primary-di: B350GSD0116000
+:device-name: Gold Standard Diagnostics Rapid Plasma Reagin (RPR) Test System
+:device-labeler: Gold Standard Diagnostics Corporation
+:device-gmdn-term: Treponema pallidum reagin antibody IVD, kit, agglutination
+:document-type: GUDID
+:source-topic: gudid-b350gsd0116000
+:topics: {generated}/topics-asciidoc
+:imagesdir: {topics}/images
+
+// Reconstruction assembly of one ingested source document (IKE-ASSEMBLY).
+// Name the DeX record's :src-*: attribute for this document to match this file name.
+// The topic carries its own numbering, so :sectnums: is deliberately not set.
+// The record asserts no copyright for itself; the GMDN trademark notice is quoted in the topic's :topic-license:.
+// The record lists one GMDN term (51819, the RPR reagin antibody kit; the device folder uses it) and both premarket numbers (K150358, K250249).
+// The topic hand-corrects a converter truncation in the GMDN 51819 definition; see its :topic-notes:.
+
+include::{topics}/topics/gudid/GUDIDRecord_B350GSD0116000.adoc[leveloffset=+1]
