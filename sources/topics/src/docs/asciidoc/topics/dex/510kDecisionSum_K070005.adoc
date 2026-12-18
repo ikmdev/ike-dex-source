@@ -1,0 +1,539 @@
+// dex-k070005
+// Topic: 510kDecisionSum_K070005
+// Type: reference
+// Status: review
+:topic-id: dex-k070005
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K070005, Assay Only Template, GJS, GIS, HemosIL RecombiPlasTin 2G, Instrumentation Laboratory Co., prothrombin time reagent, recombinant human tissue factor, fibrinogen, CUBICIN interference, predicate K043184, substantial equivalence
+:topic-summary: Whole-document DeX record of K070005: the FDA 510(k) Decision Summary (Assay Only Template) for the Instrumentation Laboratory HemosIL RecombiPlasTin 2G, a recombinant human tissue factor thromboplastin reagent for prothrombin time (PT) and fibrinogen on IL Coagulation and ELECTRA Systems (product codes GJS and GIS, 21 CFR 864.7750 and 864.7340, Class II), with the K043184 predicate comparison, performance data and conclusion.
+:topic-notes: DeX record, whole document, as converted, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the three detection signals ('510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION', 'DECISION SUMMARY' with the template name ASSAY ONLY TEMPLATE, and 'A. 510(k) Number:' with K070005); the PDF's own metadata title is 'Microsoft Word - K070005-LZN.doc' (author 'jmb', created October 10, 2007), and the PDF prints no date. File name 510kDecisionSum_K070005 follows the repository convention, not the DeXRecord_ name in IKE-DEX-INGEST. Lettered sections A to O are level-2 headings. The PDF asserts no copyright, trademark-ownership or license terms (the product name CUBICIN carries a registered mark, printed as a superscript, with no ownership statement). The retrieval date, December 17, 2026, is the date chosen by the user; the PDF prints no URL, and the cited URL is the FDA 510(k) database page for K070005, whose availability and device name were checked. Converted with the layout engine (the converter's own title line was replaced by the topic title; the three centered title lines of page 1 were set as a centered block with hard line breaks, as in the other DeX records). Data integrity: 0 items to review, 0 corrected, 1 noted (FONT-EXPOSURE: the symbol font SymbolMT is used for 37 bullet characters on pages 1, 2, 4, 5, 7, 8, 9 and 11, and none are decoded from the Symbol encoding; the bullets are ordinary list bullets on the page and appear as list bullets). Left as converted by decision: the fidelity gates failed on structure only (the text gate passed at 99.6% content recall and 99.1% in-order recall; tables 6 tagged in the PDF against 8 in the AsciiDoc; the column check reported 7 of 8 tables with extra spacer columns). The spacer columns were removed from the tables on pages 3, 4, 6, 7, 10 (second field site table), 10 (fresh vs. frozen table) and 11 (they now have the 3, 3, 7, 7, 5, 4 and 3 columns the pages draw); every cell value was kept and compared with the page images for pages 3, 4, 5, 6, 7, 10 and 11. Other deviations kept as converted: 45 italic words in the PDF against 35 in the AsciiDoc; the 'o' sub-bullets on pages 4, 5 and 7 stay as plain text rather than list items; the 'Special conditions for use statement(s)' item is empty in the PDF as well. Twelve index terms.
+:topic-related: gudid-08426950447627, ext-fda-k070005-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary, Assay Only Template: K070005, HemosIL RecombiPlasTin 2G. Applicant: Instrumentation Laboratory Co. Document K070005, 11 pages, PDF created October 10, 2007. Accessed December 17, 2026. https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K070005
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k070005]]
+= 510kDecisionSum_K070005
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY* +
+*ASSAY ONLY TEMPLATE*
+
+indexterm:[decision summary, assay only template]
+
+== A. 510(k) Number:
+
+indexterm:[510(k) number, K070005]
+
+K070005
+
+== B. Purpose for Submission:
+
+indexterm:[purpose for submission, modified phospholipid ratio]
+
+To seek clearance for HemosIL RecombiPlasTin 2G
+
+HemosIL RecombiPlasTin 2G is modified from the current PT
+reagent HemosIL RecombiPlasTin (K043184).
+The ratio of raw material phospholipids used in the current PT
+reagent is modified to address the assay’s labeled sensitivity
+to the recently released antibiotic CUBICIN (Daptomycin for injection).
+
+== C. Measurand:
+
+indexterm:[measurand, prothrombin time and fibrinogen]
+
+* PT
+* Fibrinogen
+
+== D. Type of Test:
+
+Absorbance or light-scatter clot detection
+
+== E. Applicant:
+
+indexterm:[applicant, Instrumentation Laboratory Co.]
+
+Instrumentation Laboratory Co.
+
+== F. Proprietary and Established Names:
+
+indexterm:[proprietary name, HemosIL RecombiPlasTin 2G]
+
+HemosIL RecombiPlasTin 2G
+
+== G. Regulatory Information:
+
+indexterm:[regulation, 21 CFR 864.7750]
+indexterm:[product code, GJS]
+
+. [.underline]##Regulation section:##
+* CFR 864.7750
+* CFR 864.7340
+. [.underline]##Classification:##
++
+II
+
+. [.underline]##Product code:##
+* GJS
+* GIS
+. [.underline]##Panel:##
++
+Hematology
+
+== H. Intended Use:
+
+indexterm:[intended use, prothrombin time reagent]
+
+. [.underline]##Intended use(s):##
++
+HemosIL RecombiPlasTin 2G is a high sensitivity thromboplastin
+reagent based on recombinant human tissue factor (RTF) for the
+quantitative determination in human citrated plasma of
+Prothrombin Time (PT) on IL Coagulation and ELECTRA Systems and
+Fibrinogen on IL Coagulation Systems only.
+The product is used for the evaluation of the extrinsic
+coagulation pathway and the monitoring of Oral Anticoagulant Therapy (OAT).
+
+. [.underline]##Indication(s) for use:##
++
+HemosIL RecombiPlasTin 2G is a high sensitivity thromboplastin
+reagent based on recombinant human tissue factor (RTF) for the
+quantitative determination in human citrated plasma of
+Prothrombin Time (PT) on IL Coagulation and ELECTRA Systems and
+Fibrinogen on IL Coagulation Systems only.
+The product is used for the evaluation of the extrinsic
+coagulation pathway and the monitoring of Oral Anticoagulant Therapy (OAT).
+
+. [.underline]##Special conditions for use statement(s):##
+. [.underline]##Special instrument requirements:##
+* PT on IL Coagulation and ELECTRA Systems
+* Fibrinogen on IL Coagulation Systems only
+
+== I. Device Description:
+
+The RecombiPlasTin 2G reagent is formulated to be insensitive
+to therapeutic levels of heparin.
+In the PT test,
+the addition of the tissue thromboplastin (RecombiPlasTin 2G
+reagent) to the patient plasma in the presence of calcium ions
+initiates the activation of the extrinsic pathway.
+This results ultimately in the conversion of fibrinogen to fibrin,
+with formation of a solid gel.
+For the IL Coagulation Systems only,
+the Fibrinogen is quantitated (PT-based method) by relating the
+absorbance or light-scatter during clotting to a calibrator.
+
+== J. Substantial Equivalence Information:
+
+indexterm:[predicate device, K043184]
+
+. [.underline]##Predicate device name(s):## HemosIL RecombiPlasTin
+. [.underline]##Predicate 510(k) number(s):## K043184
+. [.underline]##Comparison with predicate:##
+
+[cols="<23,^33,^39",width=93%,options=header]
+|===
+3+^|Similarities
+
+^|[.underline]##Item## |[.underline]##Device:## HemosIL RecombiPlasTin 2G |[.underline]##Predicate:## HemosIL RecombiPlasTin K043184
+
+|Indications for Use/Intended Use |Same |For the quantitative determination in human citrated plasma of PT on IL Coagulation and ELECTRA Systems and Fibrinogen on IL System only.
+
+|Test Principle
+|Same
+a|Reagent is formulated to be insensitive to therapeutic levels of heparin.
+
+* PT: the addition of the tissue thromboplastin to the patient plasma in the presence of calcium initiates the activation of the extrinsic pathway. This results ultimately in the conversion of fibrinogen to fibrin, with the formation of a solid gel.
+* Fibrinogen: it is quantitated (PT based method) by relating the absorbance or light-scatter during clotting to a calibrator.
+
+|Reagent: RecombiPlasTin Diluent |Same |Aqueous solution of calcium chloride, polybrene and a preservative (++<++0.1% sodium azide).
+|===
+
+[cols="<23,^30,^42",width=93%,options=header]
+|===
+3+^|Differences
+
+^|Item |[.underline]##Device:## HemosIL RecombiPlasTin 2G |[.underline]##Predicate:## HemosIL RecombiPlasTin K043184
+
+|Reagent: RecombiPlasTin |Same *_except_* for change in phospholipid raw material ratios to address interference on PT results from CUBICIN^®^. |Lyophilized recombinant human tissue factor, synthetic phospholipids with stabilizers, preservative (++<++0.1% sodium azide) and buffer.
+
+|Labeling: Limitations/ interfering substances |PT results maybe affected by many commonly administered drugs and further studies should be made to determine the source of unexpected abnormal results. |PT results maybe affected by many commonly administered drugs and further studies should be made to determine the source of unexpected abnormal results. [.underline]##Due to a significant dose response, evaluate the PT/INR status of patients being treated with the antibiotic CUBICIN (Daptomycin for Injection) using an alternate HemosIL PT reagent##
+|===
+
+== K. Standard/Guidance Document referenced (if applicable):
+
+== L. Test Principle:
+
+Reagent is formulated to be insensitive to therapeutic levels of heparin.
+In the PT test,
+the addition of the tissue thromboplastin to the patient plasma
+in the presence of calcium initiates the activation of the
+extrinsic pathway.
+This results ultimately in the conversion of fibrinogen to fibrin,
+with the formation of a solid gel.
+
+For the IL Coagulation Systems only,
+the Fibrinogen is quantitated (PT based method) by relating the
+absorbance or light-scatter during clotting to a calibrator.
+
+== M. Performance Characteristics (if/when applicable):
+
+indexterm:[performance characteristics, precision and method comparison]
+
+The following are instruments,
+reagents, calibrator,
+and controls used in the performance testing:
+
+* [.underline]##Representative instruments:##
+** ACL Family of Coagulation Analyzers: +
+o ACL 10000 K060162
+** ACL Futura/ACL Advance Coagulation Analyzers: +
+o ACL Advance K002400
+** ACL TOP Coagulation Analyzer K033414
+** ELECTRA Series of Coagulation Analyzers: +
+o ELECTRA 1600C K931206
+** Additional instruments used for instrument equivalence testing: +
+o ACL 100 K881367
++
+o ACL 1000 K912087
++
+o ACL 6000 K961991
+
+* [.underline]##Reagents:##
+** HemosIL RecombiPlasTin (Predicate) K043184
+** HemosIL Factor II Deficient Plasma K050661
+** HemosIL Factor V Deficient Plasma K023839
+** HemosIL Factor VII Deficient Plasma K024082
+** HemosIL Factor X Deficient Plasma K031122
+* [.underline]##Calibrator and controls:##
+** HemosIL Calibration Plasma K041905
+** HemosIL Normal Control K021023
+** HemosIL Low Abnormal Control K021022
+** HemosIL High Abnormal Control K021024
+** HemosIL Low Fibrinogen Control K033414
+** HemosIL Special Test Control Level 2 K040359
+. [.underline]##Analytical performance:##
+
+[loweralpha]
+.. _Precision/Reproducibility:_
++
+PT and Fibrinogen precision studies were performed over 10 days,
+2 runs per day,
+4 replicates per run,
+using several different representative IL Coagulation System analyzers.
++
+Three levels of Quality Control were used for the PT study,
+and two levels of Quality Control were used for the Fibrinogen study.
+All within-run,
+between-run,
+and total run results ranged from 0.5-3.4% CV for PT study and
+from 0.0-11.8% CV for Fibrinogen study.
++
+[cols="<16,<24,^8,^10,^14,^14,^14",width=87%,options=noheader]
+|===
+7+^h|PT Seconds
+
+^h|Analyzer ^h|Control Level h|N h|Mean h|CV% Within Run h|CV% Between Run h|CV% Total
+
+.3+<|ACL TOP |Normal |80 |11.9 |0.8 |1.1 |2.2
+
+|Low Abnormal |80 |22.0 |0.8 |2.0 |3.1
+
+|High Abnormal |80 |34.0 |0.9 |2.9 |3.1
+
+.3+<|ACL Advance |Normal |80 |12.5 |1.1 |0.7 |1.9
+
+|Low Abnormal |80 |23.8 |1.6 |0.5 |1.9
+
+|High Abnormal |80 |36.0 |1.8 |1.0 |2.4
+
+.3+<|ACL 10000 |Normal |80 |11.7 |0.6 |0.5 |1.5
+
+|Low Abnormal |80 |21.6 |1.0 |1.0 |1.9
+
+|High Abnormal |80 |32.9 |1.1 |1.4 |2.6
+
+.3+<|ACL 6000 |Normal |80 |10.4 |0.7 |0.8 |2.1
+
+|Low Abnormal |80 |20.2 |0.9 |0.9 |2.1
+
+|High Abnormal |80 |31.1 |1.3 |1.7 |2.1
+
+.3+<|ACL 3000 |Normal |80 |10.8 |1.1 |0.6 |1.5
+
+|Low Abnormal |80 |20.5 |1.0 |1.1 |1.5
+
+|High Abnormal |80 |31.6 |1.3 |1.6 |2.0
+
+.3+<|ACL 300 |Normal |80 |10.8 |1.1 |0.8 |1.4
+
+|Low Abnormal |80 |20.9 |1.4 |0.9 |1.8
+
+|High Abnormal |80 |32.1 |1.5 |1.5 |2.2
+
+.3+<|E1600C (PT Only) |Normal |80 |12.2 |1.3 |0.9 |1.9
+
+|Low Abnormal |80 |21.1 |1.2 |1.7 |2.6
+
+|High Abnormal |80 |31.3 |1.3 |1.8 |3.4
+|===
++
+[cols="<16,<24,^8,^10,^14,^14,^14",width=87%,options=noheader]
+|===
+7+^h|Fibrinogen mg/dL
+
+^h|Analyzer ^h|Control Level h|N h|Mean h|CV% Within Run h|CV% Between Run h|CV% Total
+
+.2+<|ACL TOP |Normal |80 |296 |1.4 |1.3 |2.4
+
+|Low Fibrinogen |80 |135 |2.9 |1.8 |3.6
+
+.2+<|ACL Advance |Normal |80 |229 |3.0 |0.0 |3.1
+
+|Low Fibrinogen |80 |157 |3.7 |0.0 |4.5
+
+.2+<|ACL 10000 |Normal |80 |319 |4.2 |2.3 |5.0
+
+|Low Fibrinogen |80 |149 |5.9 |0.0 |6.9
+
+.2+<|ACL 6000 |Normal |80 |292 |4.0 |2.2 |4.9
+
+|Low Fibrinogen |80 |134 |6.4 |3.2 |9.1
+
+.2+<|ACL 3000 |Normal |80 |297 |3.9 |3.8 |6.2
+
+|Low Fibrinogen |80 |128 |6.5 |9.8 |8.3
+
+.2+<|ACL 300 |Normal |80 |327 |4.6 |2.5 |7.4
+
+|Low Fibrinogen |80 |144 |5.7 |6.4 |11.8
+|===
++
+Precision study results for PT and Fibrinogen are within
+acceptance criteria.
+
+[loweralpha]
+[start=2]
+.. _Linearity/assay reportable range:_
+** Linearity study o Fibrinogen linearity studies were performed on representative IL Coagulation Systems. Results met the acceptance criteria of r ++>++ 0.95 supporting their claims in the device’s product insert of: +
+ACL Family and ACL Futura/Advance: 80-700 mg/dL +
+ACL TOP: 60-700 mg/dL
++
+o Extrinsic factor linearity studies were also performed on the factors II,
+V, VII,
+and X. Results met the acceptance criteria of r ++>++0.95.
+
+** Factor recovery o Extrinsic factor recovery studies were performed on the factors II, V, VII, and X. Results met the acceptance criteria of r ++>++0.95.
+.. _Traceability, Stability, Expected values (controls, calibrators, or methods):_
++
+Stability studies (onboard,
+reconstituted,
+and shelf-life) also met the acceptance criteria for validating their claims.
+
+.. _Detection limit:_
+.. _Analytical specificity:_
+** CUBICIN (Daptomycin for injection)
++
+The sponsor provided the justification for the use of plasma
+spiking studies to test for CUBICIN (Daptomycin for injection) interference;
+the expected peak dosing for CUBICIN in circulation blood is 75µg/mL.
+The interference study was performed on representative members
+of the IL Coagulation system families using the following
+specifications:
++
+o Normal sample ± 1 second from unspiked sample o Coumadin
+sample ± 10% recovery of the unspiked sample
++
+The study met the specifications and indicated no clinically
+significant CUBICIN dose response with the modified HemosIL
+RecombiPlasTin 2G.
+
+** Heparin, hemoglobin, triglycerides, and bilirubin
++
+Interference study results met the acceptance criteria for
+validating their claims.
+
+.. _Assay cut-off:_
+. [.underline]##Comparison studies:##
+
+[loweralpha]
+.. _Method comparison with predicate device:_
+** [.underline]##In-house Study:##
++
+A method comparison study was performed to compare the
+performance of the modified HemosIL RecombiPlasTin 2G vs. the
+predicate HemosIL RecombiPlasTin on representative members of
+the different IL Coagulation System Families.
++
+198 citrated frozen plasma samples were used in the study,
+130 normal donors and 68 abnormal patient samples.
+Abnormal patient samples include:
+OAT, Lupus,
+liver disease,
+low fibrinogen,
+high fibrinogen,
+un-fractionated heparin,
+low molecular weight heparin,
+DIC, factor II deficient,
+factor V deficient,
+factor VII deficient,
+factor X deficient.
++
+One sample result was removed from calculations due to
+instrument’s error.
+A single sample outlier was also removed from calculations due
+to severe factor VII deficient concentration.
+The removal of these two results brings their total to N=196.
++
+[cols="<24,<19,^19,^19,^19",width=79%,options=header]
+|===
+^|System ^|Assay |Slope |Intercept |r
+
+|ELECTRA .4+h|PT (Seconds) |0.7637 |3.0427 |0.9789
+
+|ACL Family ^|0.7910 |2.7860 |0.9885
+
+|ACL Futura/ ACL Advance ^|0.8075 |2.8899 |0.9913
+
+|ACL TOP ^|0.8010 |2.7138 |0.9916
+
+|ACL Family .3+h|Fibrinogen (mg/dL) |0.9350 |6.1043 |0.9866
+
+|ACL Futura/ ACL Advance ^|0.9711 |10.933 |0.9783
+
+|ACL TOP ^|1.0129 |-3.6298 |0.9969
+|===
++
+Additional studies on other instruments,
+ACL 300 and ACL 3000 using the ACL 6000 as the reference device,
+were performed to demonstrate instrument equivalency.
++
+The product insert provides a statement indicating that
+customers can expect to see a discrepancy in slopes for PT
+seconds when comparing reagents with different ISI assignments.
+
+** [.underline]##Field Site Study:##
++
+The following IL coagulation instruments were grouped as
+instrument equivalency:
++
+o Linear Analyzer Group:
+ACL TOP, ACL Advance/Futura,
+and ELECTRA Series o Centrifugal Analyzer Group:
+ACL 8/9/10000/Elite/ElitePro,
+ACL 100-7000 Series
+
+*** First field site study: +
+PT seconds, INR and Fibrinogen method comparison study was performed on an ACL TOP representing the linear analyzer group. 207 patient samples were used in this study. The patient samples included 119 normal samples and 88 abnormal samples, including 61 patients on OAT and 27 patients with various disease states.
++
+For Fibrinogen,
+thirteen samples were not included in the calculations due to
+no available results from either the reference or test instrument,
+N=194.
++
+[cols="^23,<18,^19,^20,^20",width=77%,options=header]
+|===
+|System ^|Assay |Slope |Intercept |r
+
+.3+<|ACL TOP |PT (Sec.) |0.8137 |4.0035 |0.9934
+
+<|PT INR ^|1.0838 |-0.1071 |0.9945
+
+<|Fibrinogen (mg/dL) ^|0.9805 |5.3466 |0.9946
+|===
++
+The sponsor also provided the INR study using only samples from
+patients on OAT.
+The resultant statistics indicate no significant difference in
+the correlation statistics with the results obtained from OAT
+and normal samples.
+The slope for the subset of OAT samples alone was 1.0855.
+
+*** Second field site study: +
+PT seconds, INR and Fibrinogen method comparison study was performed on an ACL 10000 representing the centrifugal analyzer group. 88 patient samples were used in this study. The patient samples included 20 normal samples and 68 patients on OAT.
++
+[cols="<23,<18,^19,^20,^20",width=77%,options=noheader]
+|===
+h|System h|Assay h|Slope h|Intercept h|r
+
+.3+<|ACL 10000 |PT (Sec.) |0.7935 |2.1733 |0.9887
+
+|PT INR |0.9446 |0.0367 |0.9881
+
+|Fibrinogen (mg/dL) |0.9431 |7.5763 |0.9832
+|===
+
+.. _Matrix comparison:_
++
+A fresh versus frozen sample was performed and the data showed
+no significant difference in performance for PT seconds,
+INR or fibrinogen.
+The patient samples included 20 normal samples and 68 patients on OAT.
++
+[cols="<30,^23,^25,^22",width=54%,options=noheader]
+|===
+.2+h|Parameter 3+^h|Fresh vs. Frozen
+
+h|Slope h|Intercept h|R^2^
+
+|INR |1.0120 |0.0077 |0.9844
+
+|PT seconds |1.0119 |0.1063 |0.9843
+
+|Fibrinogen |0.9527 |29.35 |0.9819
+|===
+
+. [.underline]##Clinical studies:##
+
+[loweralpha]
+.. _Clinical Sensitivity:_
+.. _Clinical specificity_*_:_*
+.. Other clinical supportive data (when a. and b. are not applicable):
+. [.underline]##Clinical cut-off##[.underline]##*:*##
+. [.underline]##Expected values/Reference range:##
++
+Normal range studies were performed for PT and Fibrinogen with
+130 donors on representative analyzers.
+For Fibrinogen,
+a single normal sample was eliminated from calculations as an outlier,
+bringing their total to N=129.
++
+[cols="<49,^7,^34",width=73%,options=noheader]
+|===
+h|PT h|N h|Range
+
+a|* ELECTRA (PT only) |130 |9.8 - 12.2 (seconds)
+
+a|* ACL Family |130 |9.1 - 12.1 (seconds)
+
+a|* ACL Futura/ACL Advance |130 |9.9 - 12.9 (seconds)
+
+a|* ACL TOP |130 |9.4 - 12.5 (seconds)
+
+h|Fibrinogen h|N h|Range
+
+a|* ACL Family |129 |308 - 613 (mg/dL)
+
+a|* ACL Futura/ACL Advance |129 |222 - 340 (mg/dL)
+
+a|* ACL TOP |129 |276 - 471 (mg/dL)
+|===
++
+The product insert advises customers that “These results were
+obtained using a specific lot of reagent.
+Due to many variables which may affect clotting times,
+each laboratory should establish its own normal range.”
+
+== N. Proposed Labeling:
+
+The labeling is sufficient and it satisfies the requirements of
+21 CFR Part 809.10.
+
+== O. Conclusion:
+
+indexterm:[conclusion, substantial equivalence]
+
+. The submitted information in this premarket notification is complete and supports a substantial equivalence decision.
