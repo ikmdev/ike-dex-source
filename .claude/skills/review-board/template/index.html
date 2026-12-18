@@ -8,8 +8,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.5.0/dist/purify.min.js" defer></script>
 <style>
-/* Layout idea: fixed sidebar tree (device > document > item) beside one item workspace; evidence is the widest column. */
+/* Layout idea: fixed sidebar tree (device > document > item) beside one item workspace. Evidence has two columns: the PDF page on the left; on the right the AsciiDoc rendered (top) above the AsciiDoc source (bottom). The right column stays in view while the page image scrolls. */
 :root{
   --bg:#eef1f4; --panel:#ffffff; --ink:#1b2630; --muted:#5b6b78; --line:#d5dce2;
   --accent:#1c5aa6; --accent-ink:#ffffff; --bad:#c2255c; --bad-bg:#fde8ef; --ok:#1f7a4d; --ok-bg:#e3f4ea; --note:#a35f00; --note-bg:#fff1d6;
@@ -81,7 +82,17 @@ h2{font-size:21px;line-height:1.25;margin:8px 0 12px;text-wrap:balance;font-weig
 .hide .box{display:none}
 .crop{border-top:1px solid var(--line);padding:8px 12px 12px}.crop img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:4px}
 .cap{font-size:12px;color:var(--muted);margin:0 0 6px}
-.code{font:12.5px/1.55 var(--mono);overflow:auto;max-height:560px}
+.card>header small{font:400 11px var(--mono);color:var(--muted)}
+.rcol{display:grid;grid-template-rows:minmax(0,1.15fr) minmax(0,1fr);gap:14px;min-width:0;align-self:start;position:sticky;top:0;height:calc(100vh - 36px)}
+.rcol.one{grid-template-rows:minmax(0,1fr)}
+.rcol .card{display:flex;flex-direction:column;min-height:0}
+.rcol .body{flex:1;min-height:0;overflow:auto;position:relative}
+.rcol .rbody{contain:paint}
+.code{font:12.5px/1.55 var(--mono);position:relative}
+.pulse{outline:2px solid var(--accent);outline-offset:-2px}
+.ln[data-n]{cursor:pointer}
+.nopreview{padding:18px 14px;color:var(--muted);font-size:13px}
+@media (max-width:1100px){.rcol{position:static;height:auto;grid-template-rows:none}.rcol .body{max-height:60vh}}
 .ln{display:grid;grid-template-columns:44px minmax(0,1fr);border-bottom:1px solid transparent}
 .ln .no{color:var(--muted);text-align:right;padding:0 8px 0 0;user-select:none;border-right:1px solid var(--line)}
 .ln .tx{padding:0 10px;white-space:pre-wrap;overflow-wrap:anywhere}
@@ -199,26 +210,54 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     } else left.append(el('div','empty','No page image attached.'));
     ev.append(left);
 
-    var right=el('div','card');
     var conv=i.evidence&&i.evidence.converted;
-    if(conv){
-      var h2=el('header');h2.append(el('span',null,conv.caption||'Converted text'));h2.append(el('span','tools',(conv.file?conv.file+' · ':'')+'lines '+(conv.lines&&conv.lines.length?conv.lines[0].n+'–'+conv.lines[conv.lines.length-1].n:'')));right.append(h2);
-      var cd=el('div','code');
-      (conv.lines||[]).forEach(function(l){
-        var r=el('div','ln'+(l.flag?' '+l.flag:''));r.append(el('div','no',String(l.n)));
-        var tx=el('div','tx');if(l.k)tx.append(el('span','k',String(l.k)));tx.append(document.createTextNode(l.t||' '));r.append(tx);cd.append(r)});
-      right.append(cd);
-    }
     var cands=i.evidence&&i.evidence.candidates;
+    var rcol=el('div','rcol'+(conv||i.evidence&&i.evidence.rendered?'':' one'));
+
+    // Top right: the converted AsciiDoc rendered by Asciidoctor, blocks that hold flagged lines marked with the same numbers.
+    var rend=i.evidence&&i.evidence.rendered, flagged=[];
+    if(conv||rend){
+      var rc=el('div','card');
+      var rh=el('header');rh.append(el('span',null,'Rendered AsciiDoc'));
+      rh.append(el('span','tools',rend&&rend.l0?'lines '+rend.l0+'–'+rend.l1:''));rc.append(rh);
+      var rb=el('div','body rbody');
+      if(rend&&rend.html){
+        var host=el('div');rb.append(host);flagged=renderAdoc(host,rend.html,conv&&conv.lines||[],rb);
+      } else rb.append(el('div','nopreview','No rendered preview was attached to this item. The source is below.'));
+      rc.append(rb);rcol.append(rc);
+    }
+
+    // Bottom right: the AsciiDoc source lines, as before; the readings of an OCR value follow them.
+    var right=el('div','card');
+    var cd=null;
+    if(conv){
+      var h2=el('header');h2.append(el('span',null,'AsciiDoc source'+(conv.caption?' · '+conv.caption:'')));h2.append(el('span','tools',(conv.file?conv.file+' · ':'')+'lines '+(conv.lines&&conv.lines.length?conv.lines[0].n+'–'+conv.lines[conv.lines.length-1].n:'')));right.append(h2);
+    }
+    var sb=el('div','body');
+    if(conv){
+      cd=el('div','code');
+      (conv.lines||[]).forEach(function(l){
+        var r=el('div','ln'+(l.flag?' '+l.flag:''));r.dataset.n=String(l.n);r.append(el('div','no',String(l.n)));
+        var tx=el('div','tx');if(l.k)tx.append(el('span','k',String(l.k)));tx.append(document.createTextNode(l.t||' '));r.append(tx);cd.append(r)});
+      sb.append(cd);
+    }
     if(cands&&cands.length){
-      var h3=el('header');h3.append(el('span',null,'Readings of the same text'));right.append(h3);
+      var h3=el('header');h3.append(el('span',null,'Readings of the same text'));sb.append(h3);
       var tb=el('table','cand');var th=el('tr');['Source','Reading','Confidence'].forEach(function(x){th.append(el('th',null,x))});tb.append(th);
       cands.forEach(function(c){var tr=el('tr');tr.append(el('td',null,c.source));var v=el('td','v');
         if(c.mark&&c.text.indexOf(c.mark)>=0){var p=c.text.split(c.mark);v.append(document.createTextNode(p[0]),el('mark',null,c.mark),document.createTextNode(p.slice(1).join(c.mark)))}else v.textContent=c.text;
         tr.append(v,el('td',null,c.confidence!=null?pct(c.confidence)+'%':'–'));tb.append(tr)});
-      right.append(tb);
+      sb.append(tb);
     }
-    ev.append(right);m.append(ev);
+    right.append(sb);rcol.append(right);
+    ev.append(rcol);m.append(ev);
+    if(cd)cd.addEventListener('click',function(e){
+      var ln=e.target.closest&&e.target.closest('.ln[data-n]');if(!ln)return;
+      var n=+ln.dataset.n,bl=null;
+      document.querySelectorAll('.rbody').forEach(function(rb){var root=rb.firstChild&&rb.firstChild.shadowRoot;if(!root)return;
+        root.querySelectorAll('.blk').forEach(function(b){if(!bl&&n>=+b.dataset.l0&&n<=+b.dataset.l1)bl=[rb,b]})});
+      if(bl){scrollIn(bl[0],bl[1]);pulse(bl[1])}
+    });
 
     if(i.notes&&i.notes.length){var nt=el('div','notes');i.notes.forEach(function(n){var d=el('div','note-i '+(n.kind||'bad'));d.append(el('span','k',String(n.n||'•')),el('span',null,n.t));nt.append(d)});m.append(nt)}
 
@@ -228,6 +267,78 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     pv.addEventListener('click',function(){go(sorted[ix-1].id)});nx.addEventListener('click',function(){go(sorted[ix+1].id)});
     pg.append(pv,nx);m.append(pg);
     m.scrollTop=0;
+  }
+
+  // Rendered AsciiDoc: sanitize, show in a shadow root (its own styles), mark blocks that hold flagged source lines.
+  var ADOC_CSS='.doc{font:14px/1.55 var(--sans);color:var(--ink);padding:10px 14px 18px;position:relative}'
+   +'.blk{position:relative;padding:2px 6px 2px 8px;margin:0 0 6px;border-left:3px solid transparent;border-radius:3px}'
+   +'.blk.bad{border-left-color:var(--bad);background:var(--bad-bg)}.blk.ok{border-left-color:var(--ok);background:var(--ok-bg)}.blk.note{border-left-color:var(--note);background:var(--note-bg)}'
+   +'.blk>.k{position:absolute;right:4px;top:2px;display:flex;gap:3px}.k i{font:600 10px/15px var(--mono);font-style:normal;color:#fff;background:var(--bad);padding:0 5px;border-radius:3px}.blk.ok .k i{background:var(--ok)}.blk.note .k i{background:var(--note)}'
+   +'.blk.pulse,tr.pulse{outline:2px solid var(--accent);outline-offset:-1px}'
+   +'tr.r-bad>td,tr.r-bad>th{background:var(--bad-bg)}tr.r-ok>td,tr.r-ok>th{background:var(--ok-bg)}tr.r-note>td,tr.r-note>th{background:var(--note-bg)}tr[data-l0]{cursor:pointer}'
+   +'.kr{float:left;margin:1px 6px 0 0}.kr i{font:600 10px/15px var(--mono);font-style:normal;color:#fff;background:var(--bad);padding:0 5px;border-radius:3px;margin-right:3px}tr.r-ok .kr i{background:var(--ok)}tr.r-note .kr i{background:var(--note)}'
+   +'h1,h2,h3,h4,h5,h6{margin:.7em 0 .3em;line-height:1.25;font-weight:600}h1{font-size:1.5em}h2{font-size:1.25em}h3{font-size:1.1em}h4,h5,h6{font-size:1em}'
+   +'p{margin:.4em 0}ul,ol{margin:.4em 0;padding-left:1.5em}li>p{margin:.1em 0}'
+   +'table{border-collapse:collapse;width:100%;margin:.4em 0;font-size:13px}th,td{border:1px solid var(--line);padding:4px 7px;vertical-align:top;text-align:left}th{background:var(--bg)}'
+   +'table.stretch{width:100%}caption,.title{font-weight:600;font-size:13px;text-align:left;margin:.3em 0}'
+   +'pre,code{font:12.5px var(--mono)}pre{white-space:pre-wrap;background:var(--bg);padding:8px;border-radius:4px}'
+   +'.imgph{display:inline-block;border:1px dashed var(--line);color:var(--muted);font:12px var(--mono);padding:4px 8px;border-radius:4px}'
+   +'blockquote{margin:.4em 0;padding-left:10px;border-left:3px solid var(--line);color:var(--muted)}.admonitionblock td.icon{font-weight:600;white-space:nowrap}';
+  function cleanHtml(html){
+    if(window.DOMPurify){
+      return DOMPurify.sanitize(html,{FORBID_TAGS:['style','img','svg','math','form','input','button','select','textarea','iframe','object','embed','link','script'],
+        FORBID_ATTR:['style','href','src','srcset','xlink:href','action','target'],RETURN_DOM_FRAGMENT:true});
+    }
+    var f=document.createDocumentFragment(),pre=el('pre',null,new DOMParser().parseFromString(html,'text/html').body.textContent||'');f.append(pre);return f;
+  }
+  function scrollIn(box,node){
+    var t=node.getBoundingClientRect().top-box.getBoundingClientRect().top+box.scrollTop;
+    box.scrollTo({top:Math.max(0,t-box.clientHeight/3),behavior:'smooth'});
+  }
+  function syncSource(l0,l1){
+    var cd=document.querySelector('.code'),hit=null;if(!cd)return;
+    Array.prototype.some.call(cd.querySelectorAll('.ln[data-n]'),function(r){var n=+r.dataset.n;if(n>=l0&&n<=l1){hit=r;return true}});
+    if(hit){scrollIn(cd.parentNode,hit);pulse(hit)}
+  }
+  function pulse(node){node.classList.add('pulse');setTimeout(function(){node.classList.remove('pulse')},1400)}
+  function renderAdoc(host,html,lines,scroller){
+    var root=host.attachShadow({mode:'open'});
+    var st=document.createElement('style');st.textContent=ADOC_CSS;
+    var doc=el('div','doc');doc.append(cleanHtml(html));root.append(st,doc);
+    var blocks=Array.prototype.slice.call(doc.querySelectorAll('.blk'));
+    var rank={bad:3,note:2,ok:1};
+    lines.forEach(function(l){
+      if(!l.flag)return;
+      blocks.forEach(function(b){
+        if(l.n<+b.dataset.l0||l.n>+b.dataset.l1)return;
+        var cur=b.dataset.flag;if(!cur||rank[l.flag]>rank[cur]){b.dataset.flag=l.flag}
+        if(l.k!=null&&l.k!==''){var kk=b.querySelector(':scope>.k');if(!kk){kk=el('span','k');b.prepend(kk)}
+          var seen=Array.prototype.some.call(kk.children,function(c){return c.textContent===String(l.k)});if(!seen)kk.append(el('i',null,String(l.k)))}
+      });
+    });
+    // Tables: mark the row (not the whole table) that holds the flagged line. A row runs to the line before the next row; the last one to the table's end.
+    doc.querySelectorAll('.blk tr[data-l0]').forEach(function(tr){var nx=tr.nextElementSibling;if(!tr.dataset.l1)tr.dataset.l1=tr.closest('.blk').dataset.l1});
+    var rows=Array.prototype.slice.call(doc.querySelectorAll('.blk tr[data-l0]'));
+    lines.forEach(function(l){
+      if(!l.flag)return;
+      rows.forEach(function(tr){
+        if(l.n<+tr.dataset.l0||l.n>+tr.dataset.l1)return;
+        var cur=tr.dataset.flag;if(!cur||rank[l.flag]>rank[cur])tr.dataset.flag=l.flag;
+        if(l.k!=null&&l.k!==''){var td=tr.querySelector('td,th');var kk=td.querySelector(':scope>.kr');if(!kk){kk=el('span','kr');td.prepend(kk)}
+          var seen=Array.prototype.some.call(kk.children,function(c){return c.textContent===String(l.k)});if(!seen)kk.append(el('i',null,String(l.k)))}
+      });
+    });
+    rows.forEach(function(tr){if(tr.dataset.flag){tr.classList.add('r-'+tr.dataset.flag);var b=tr.closest('.blk');b.dataset.rowflag='1'}
+      tr.addEventListener('click',function(e){e.stopPropagation();syncSource(+tr.dataset.l0,+tr.dataset.l1);pulse(tr)})});
+    blocks.forEach(function(b){
+      // A table whose flagged rows are marked individually stays unmarked as a whole.
+      if(b.dataset.flag&&b.dataset.rowflag){delete b.dataset.flag;var kb=b.querySelector(':scope>.k');if(kb)kb.remove()}
+      if(b.dataset.flag)b.classList.add(b.dataset.flag);
+      b.addEventListener('click',function(){syncSource(+b.dataset.l0,+b.dataset.l1);pulse(b)});
+    });
+    var first=doc.querySelector('.r-bad')||doc.querySelector('.blk.bad')||doc.querySelector('[class*="r-"]')||doc.querySelector('.blk.note,.blk.ok');
+    if(first)setTimeout(function(){scrollIn(scroller,first)},60);
+    return blocks;
   }
 
   function openZoom(i,pdf){
