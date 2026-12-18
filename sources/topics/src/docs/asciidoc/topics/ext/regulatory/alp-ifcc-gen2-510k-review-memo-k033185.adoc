@@ -1,0 +1,101 @@
+// ext-fda-k033185-review-memo
+// Topic: COBAS Integra ALP IFCC Gen.2 510(k) Review Memorandum K033185
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k033185-review-memo
+:topic-type: reference
+:topic-status: review
+:topic-keywords: Special 510(k), review memorandum, K033185, Roche Diagnostics, COBAS Integra ALP IFCC Gen.2, device modification, buffer change, substantial equivalence, design controls
+:topic-summary: Reproduces the FDA ODE Review Memorandum for Special 510(k) K033185, a device modification of COBAS Integra ALP IFCC Gen.2 (Roche Diagnostics): checklist of required items, the change from a succinate to a citrate buffer and to a dual-reagent format, and the reviewer's recommendation of substantial equivalence.
+:topic-notes: Whole-document topic, 1-page PDF reproduced as converted, no decomposition needed. This is a Special 510(k) review memorandum and it fails the README decision-summary gate: page 1 is headed 'SPECIAL 510(k): Device Modification' and 'ODE Review Memorandum (Decision Making Document is Attached)' with 'DOCUMENT NUMBER K033185', with no '510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION' heading, no 'DECISION SUMMARY' heading and no 'A. 510(k) Number:' field. It is therefore not a DeX record and is ingested as an ext/regulatory topic by decision. The file was named K033185_510k_decision_summary.pdf. The memo names no applicant, device or date; Roche Diagnostics Corporation and the name COBAS Integra ALP IFCC Gen.2 are taken from the 510(k) summary, and the GUDID brand name 'Alkaline Phosphatase acc to IFCC Gen2' omits 'COBAS Integra' (treated as the same device by decision). It states the change as 'changing from a succinate buffer to a citrate buffer, changing from a mono reagent (R1) to a dual reagent (R2) and changing the name of the assay to COBAS Integra ALP IFCC Gen2.', underlined in the PDF; it prints no reviewer name or signature. The 'Decision Making Document' the memo says is attached is not part of this PDF. The PDF has no title or author metadata (producer iTextSharp 4.0.3, created April 12, 2012); the converter's title line was replaced by the topic title. The retrieval date, December 10, 2026, is the date chosen by the user. The source URL is pattern-derived (the FDA's usual accessdata.fda.gov path for this K-number) and not verified: the document prints no URL and the host could not be checked. Converted with the tagged engine; zero data-integrity findings, zero '// Check' and zero '// REVIEW' comments. Left as converted by decision: the fidelity text gate failed narrowly (content recall 98.8% against 99.5%, in-order recall 98.8% against 99%; the missing tokens are list numbers and letters); the checklist items were rewritten without the converter's mid-sentence '+' continuation lines and stray blank lines, and without centred paragraphs, by the user's decision, with the words unchanged; the sub-items split at the page break were rejoined; items 5c and the roman sub-items i and ii are separate lists, not nested under item 5 (the converter restarts the numbering with '[start=3]' and '[start=6]'). No copyright notice is stated. Seven index terms.
+:topic-related: gudid-04015630924837, ext-fda-k033185-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Special 510(k): Device Modification, ODE Review Memorandum (Decision Making Document is Attached): K033185, COBAS Integra ALP IFCC Gen.2 (GUDID name Alkaline Phosphatase acc to IFCC Gen2). Applicant: Roche Diagnostics Corporation. Document K033185, 1 page, PDF created April 12, 2012. Accessed December 10, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K033185.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k033185-review-memo]]
+= COBAS Integra ALP IFCC Gen.2 510(k) Review Memorandum K033185
+
+indexterm:[regulatory decision, special 510(k)]
+
+*SPECIAL 510(k):
+Device Modification*
+
+*ODE Review Memorandum (Decision Making Document is Attached)*
+
+*To:* THE FILE *RE:* DOCUMENT NUMBER *K033185*
+indexterm:[510(k) number, K033185]
+
+This 510(k) submission contains information/data on
+modifications made to the SUBMITTER’S own
+indexterm:[special 510(k), device modification]
+Class II, Class III or Class I devices requiring 510(k).
+The following items are present and acceptable
+(delete/add items as necessary):
+
+. The name and 510(k) number of the SUBMITTER’S previously cleared device. (For a preamendments device,
+a statement to this effect has been provided.)
+
+. Submitter’s statement that the *INDICATION/INTENDED USE* of the modified device as described in its labeling *HAS NOT CHANGED* along with the proposed labeling
+which includes instructions for use, package labeling,
+and, if available,
+advertisements or promotional materials.
+
+. A description of the device *MODIFICATION(S),* including clearly labeled diagrams, engineering drawings, photographs,
+user’s and/or service manuals in sufficient detail to
+demonstrate that the *FUNDAMENTAL SCIENTIFIC TECHNOLOGY* of the modified device *has
+not changed*_._
++
+*This change was for* [.underline]##changing from a succinate
+buffer to a citrate buffer,
+changing from a mono## [.underline]##reagent (R1) to a dual reagent (R2) and changing
+indexterm:[device modification, citrate buffer and dual-reagent format]
+the name of the assay to COBAS Integra ALP## [.underline]##IFCC Gen2. ++________________________++##
+
+. *Comparison Information* (similarities and differences) to applicant’s legally marketed predicate device including,
+labeling, intended use,
+physical characteristics,
+and performance characteristics.
+
+. A *Design Control Activities Summary* which includes:
+indexterm:[design control activities summary]
+[loweralpha]
+.. Identification of Risk Analysis method(s) used to assess the impact of the modification on the
+device and its components,
+and the results of the analysis
+
+.. Based on the Risk Analysis, an identification of the verification and/or validation activities
+required, including methods or tests used and acceptance criteria to be applied
+
+.. declaration of conformity with design controls. The declaration of conformity should include:
+indexterm:[declaration of conformity, design controls]
+
+...  statement signed by the individual responsible, that, as required by the risk analysis, all
+verification and validation activities were performed by the
+designated individual(s) and the
+results demonstrated that the predetermined acceptance criteria were met,
+and
+
+... A statement signed by the individual responsible, that the manufacturing facility is in
+conformance with design control procedure requirements as
+specified in 21 CFR 820.30 and
+the records are available for review.
+
+[start=6]
+. A *Truthful and Accurate Statement*, a *510(k) Summary or Statement* and the *Indications for* *Use Enclosure (and Class III Summary for Class III devices).*
+
+The labeling for this modified subject device has been reviewed
+to verify that the indication/intended use
+for the device is unaffected by the modification.
+In addition,
+the submitter’s description of the particular
+modification(s) and the comparative information between the
+modified and unmodified devices
+demonstrate that the fundamental scientific technology has not changed.
+The submitter has provided the
+design control information as specified in The New 510(k)
+Paradigm and on this basis,
+I recommend the
+indexterm:[substantial equivalence, recommendation]
+device be determined substantially equivalent to the previously
+cleared (or their preamendment) device.
