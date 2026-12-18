@@ -1,0 +1,195 @@
+// gudid-10758750004461
+// Topic: GUDIDRecord_10758750004461
+// Type: reference
+// Status: review
+:topic-id: gudid-10758750004461
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 53231, total bilirubin IVD reagent, TBIL slides, CIG, VITROS, ORTHO-CLINICAL DIAGNOSTICS, Rx, kit, in commercial distribution, K182063
+:topic-summary: Describes the AccessGUDID device record for DI 10758750004461: VITROS (VITROS Chemistry Products TBIL Slides) from ORTHO-CLINICAL DIAGNOSTICS, INC., catalog 8159931, a prescription kit under GMDN term 53231 (Total bilirubin IVD, reagent) with FDA product code CIG, stored at 2 to 8 degrees Celsius. The record lists no premarket submission number.
+:topic-notes: GUDID record: whole document, as converted from the PDF (3 pages, text layer present, tagged engine, OCR unavailable so the two page-1 pictures stay pictures); exempt from size bounds as for the other GUDID records. HAND-CORRECTED by decision, NOT reproducible by re-running the converter: the converter cut the GMDN Term Definition cell of term 53231 after 'to perform a specific function in an'; the missing end 'assay that is used for the quantitative measurement of total bilirubin in a clinical specimen.' (printed on page 2 and present in the PDF text layer) was added. A re-conversion reintroduces the truncation. Left as converted by decision: the page-1 banner, notice and device identifier fields converted as one table with the fields running together in one cell, all headings at level 1, the Notice box as plain text, the two small page-1 pictures (AccessGUDID logo and close icon) as pictures. Source file: GUDID PDF created December 15, 2026 (file metadata), SHA-256 effb6c39dd2cb8c971dfc691b7a0d3e1b82d9f9e4f5450b1467880ce491c1ff1. NAME AND NUMBER CHECK, one item kept open: the record's FDA Premarket Submission section reads 'Premarket Submission Number Not Available/Not Released' (Device Exempt from Premarket Submission: No), so it does not list K182063; the link to K182063 rests on the device description 'VITROS Chemistry Products TBIL Slides' matching the TBIL slides named in K182063 (VITROS Chemistry Products CRBM, CREA and TBIL Slides on the VITROS XT 7600 Integrated System) and on FDA product code CIG (DIAZO COLORIMETRY, BILIRUBIN), which the K182063 documents give for the TBIL slides, not on a number printed in this record. K182063 clears the slides on the VITROS XT 7600 system, while this record describes the slides (catalog 8159931) without naming an instrument. No other name or number differs. The 510(k) topics dex-k182063 and ext-fda-k182063-510k-summary were ingested earlier for DI 10758750002849 (VITROS CREA Slides) and are reused here: the supplied K182063 decision summary and 510(k) summary are byte-identical (SHA-256 7a87e9e4bfdb43676554bd9e03f6a3fc13302b1447ca385a64c4cb08c87bd418 and bdfef64d1b9a78d39d72268ca9299ffcdeace7f6de02e254314cb2c36cc01f37). No IFU exists for this device in the supplied documents (not applicable). The record states no copyright for itself; the GMDN trademark notice is quoted in :topic-license:. The record links Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document. Package DIs: none found. The PDF carries no URL; the URL below is the AccessGUDID address constructed from the DI and was not opened. Six index terms.
+:topic-related: dex-k182063, ext-fda-k182063-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 10758750004461: VITROS, ORTHO-CLINICAL DIAGNOSTICS, INC. Public Version Number 4, Public Version Date June 21, 2023, DI Record Publish Date August 10, 2016, Version or Model and Catalog Number 8159931. Retrieved December 15, 2026. https://accessgudid.nlm.nih.gov/devices/10758750004461
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the GMDN terms and D-U-N-S numbers; their text is not in the document, and no other use terms are stated.
+
+[[gudid-10758750004461]]
+= GUDIDRecord_10758750004461
+
+indexterm:[primary DI, 10758750004461]
+indexterm:[GMDN term, total bilirubin IVD reagent]
+indexterm:[labeler, Ortho-Clinical Diagnostics]
+indexterm:[VITROS TBIL Slides]
+indexterm:[FDA product code CIG]
+indexterm:[premarket submission, not available]
+
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/10758750004461/10758750004461-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: VITROS (10758750004461) *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/10758750004461/10758750004461-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## VITROS [.underline]##Primary DI Number:## 10758750004461 [.underline]##Version or Model:## 8159931 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: 8159931 [.underline]##Device Count:## 1 Company Name: ORTHO-CLINICAL DIAGNOSTICS, INC. [.underline]##Labeler D-U-N-S® Number++*++:## 623873044 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: VITROS Chemistry Products TBIL Slides
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|53231 |Total bilirubin IVD, reagent |A substance or reactant intended to be used together with a parent IVD to perform a speciﬁc function in an assay that is used for the quantitative measurement of total bilirubin in a clinical specimen. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<29,<71",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|CIG |DIAZO COLORIMETRY, BILIRUBIN
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+2+|Premarket Submission Number Not Available/Not Released
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 8 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+d8b71653-0ae4-4033-ab57-7e543c2fa211
+
+[.underline]##Public Version Date:## June 21,
+2023
+
+[.underline]##Public Version Number:## 4
+
+[.underline]##DI Record Publish Date:## August 10,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently deﬁned
