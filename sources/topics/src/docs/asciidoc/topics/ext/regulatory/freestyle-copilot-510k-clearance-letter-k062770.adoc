@@ -1,0 +1,91 @@
+// ext-fda-k062770-clearance-letter
+// Topic: FreeStyle CoPilot 510(k) Clearance Letter K062770
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k062770-clearance-letter
+:topic-type: reference
+:topic-status: review
+:topic-keywords: clearance letter, K062770, Abbott Diabetes Care Inc., CoPilot Health Management System, glucose test system, NBW, 21 CFR 862.1345, corrected letter, substantial equivalence
+:topic-summary: Reproduces, from an OCR of a scan, the FDA clearance letter stamped January 16, 2007 for K062770, the CoPilot Health Management System (Abbott Diabetes Care, Inc.): regulation 21 CFR 862.1345, Class II, product code NBW, the statement that the letter corrects the letter of December 14, 2006, and the general-controls paragraphs.
+:topic-notes: Whole-document topic, 1-page scanned PDF converted by OCR and left as converted. Not a decision summary and not a DeX record: the file was named K062770_510k_decision_summary.pdf, but page 1 is an FDA clearance letter stamped 'JAN 16 2007' that states 'This letter corrects our substantially equivalent letter of December 14, 2006'; it has none of the Decision Summary signals and is ingested as an ext/regulatory topic by decision. The letter stops at the paragraph on the general controls, and the same letter page is also page 3 of the 510(k) summary PDF. The PDF is a scan made by the Adobe Acrobat 7.05 Image Conversion Plug-in (created January 16, 2007) with no text layer, so the converter used the Docling engine (OCR); the OCR text, and every number, unit and identifier in it, is unverified. The retrieval date, December 10, 2026, is the date chosen by the user. The source URL is pattern-derived (the FDA's usual accessdata.fda.gov path for this K-number) and not verified: the document prints no URL and the host could not be checked. Data integrity: the converter's DOCLING-TEXT-UNVERIFIED check, and 21 token mismatches in the fidelity run, all because the PDF has no text layer to compare with (for example '20850', '862.1345', '94502', 'k062770', '1360', '18,2006', '2006' and '2007'); the text gates cannot be applied (0 PDF words). The DATA-CHECK comment was removed by decision. Left as converted by decision, with the page image compared: the recipient block runs together with the stamp ('Ms. Rose Regulatory Affairs Supervisor ... Alameda, CA 94502 Mary Jan 1 6 2007'; the page prints 'Ms. Mary Rose' and a separate date stamp); the 'Re:' fields are out of order ('Re:', 'k062770', 'TradelDevice Name:', 'Regulation Number:', ...) and the device name is split from its label; body words are lost or misplaced in the OCR text ('commerce to 28,1976' for 'commerce prior to May 28, 1976', 'o to devices', 'your May prior good' and similar fragments after paragraphs); the letterhead lines ('Public Health Service Food and Drug Administration 2098 Gaither Road Rockville MD 20850') come after the body; the logo is the picture at the top. The picture link was written by the converter as an absolute temporary path ('image:file:///C:/...'), which does not exist after the conversion; by decision the image was recovered from a re-run of the same conversion with the temporary folder kept (the OCR text of the re-run is identical), copied into the topic's image folder and the link repointed; this is the only change to the converted text. The PDF asserts no copyright, trademark-ownership or license terms. Four index terms. Hard line breaks (+) were added to the 'Dated:' and 'Received:' lines of the 'Re:' block and to the three-line Food and Drug Administration address block, by the user's decision, with the words otherwise unchanged; no running headers or footers were found (the letter is one page); left as converted: the scrambled OCR recipient block (merged with the date stamp) and the out-of-order 'Re:' fields.
+:topic-related: gudid-00357599000172, ext-fda-k062770-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration. 510(k) clearance letter (1-page scan): K062770, CoPilot Health Management System. Applicant: Abbott Diabetes Care, Inc. Letter stamped JAN 16 2007 (it corrects the letter of December 14, 2006); device dated September 14, 2006, received September 18, 2006; PDF created January 16, 2007. Accessed December 10, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K062770.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k062770-clearance-letter]]
+= FreeStyle CoPilot 510(k) Clearance Letter K062770
+
+indexterm:[regulatory decision, FDA clearance letter]
+
+image:ext/freestyle-copilot-510k-clearance-letter-k062770/k062770-clearance-letter-image-01.png[Image]
+
+== DEPARTMENT OF HEALTH & HUMAN SERVICES
+
+Ms. Rose Regulatory Affairs Supervisor Abbott Diabetes Care,
+Inc. 1360 South Loop Road Alameda,
+CA 94502 Mary Jan 1 6 2007
+
+Re:
+
+k062770
+indexterm:[510(k) number, K062770]
+
+Trade/Device Name: CoPilot Health Management System +
+indexterm:[device name, CoPilot Health Management System] +
+Regulation Number: 21 CFR 862.1345 +
+Regulation Name: Glucose test system +
+Regulatory Class: Class II +
+Product Code: NBW +
+Dated: September 14, 2006 +
+Received: September 18, 2006 
+
+Dear Ms Rose:
+
+__This letter corrects our substantially equivalent letter of December 14,
+indexterm:[corrected clearance letter, December 14, 2006]
+2006.__
+
+We have reviewed Section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce to May 28, 1976,
+the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with the
+provisions of the Federal Food,
+Drug, and Cosmetic Act (Act) that do not require approval of a
+premarket approval application (PMA). You may,
+therefore, market the device,
+subject to the general controls provisions of the Act;
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to such additional controls. Existing major
+regulations affecting your device can be found in Title 21,
+Code of Federal Regulations (CFR),
+Parts 800 to 895. In addition,
+FDA may publish further announcements concerning your device in the
+Federal Register.
+
+Please be advised that FDA’s issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies. 
+You must comply with all the Act's requir3ements, including, but not limieted to: 
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Parts 801 and 809);
+and good manufacturing practice requirements as set forth in the
+quality systems (QS) regulation (21 CFR Part 820).
+
+Public Health Service
+
+Food and Drug Administration +
+2098 Gaither Road +
+Rockville MD 20850
