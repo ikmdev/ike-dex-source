@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Device module for DI 00884999008366 (Vysis EGR1 FISH Probe Kit, K091960).
+  Built from devices/_template. pdf.source.document names the DeX record, DeXRecord_00884999008366.adoc.
+  Listed in devices/pom.xml subprojects.
+-->
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00884999008366</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00884999008366: Vysis EGR1 FISH Probe Kit</name>
+    <description>Assembly of the ingested source documents for device 00884999008366.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00884999008366</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
