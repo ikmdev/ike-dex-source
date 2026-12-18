@@ -1,0 +1,272 @@
+// dex-k201405
+// Topic: 510kDecisionSum_K201405
+// Type: reference
+// Status: review
+:topic-id: dex-k201405
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K201405, LabPro Data Management System, Beckman Coulter, LON, antimicrobial susceptibility, predicate K070346, software, substantial equivalence
+:topic-summary: Whole-document DeX record of K201405: the FDA 510(k) Substantial Equivalence Determination Decision Summary for the Beckman Coulter LabPro Data Management System, a new version of the microbial identification and susceptibility data management software (product code LON, 21 CFR 866.1645, Class II; predicate K070346), with the software review summary and the substantial equivalence conclusion.
+:topic-notes: DeX record, whole document, verbatim as converted, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the three detection signals ('510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION', 'DECISION SUMMARY' and the field 'A 510(k) Number', which has no period or colon, as in the K231469 record); the PDF prints no template name under DECISION SUMMARY. File name 510kDecisionSum_K201405 follows the repository convention, not the DeXRecord_ name in IKE-DEX-INGEST. Roman-numeral sections are level-2 headings; lettered subsections are level-3 headings. The PDF asserts no copyright, trademark-ownership or license terms. The retrieval date, December 10, 2026, is the date chosen by the user. URL pattern-derived; not verified. Gap with the GUDID record: the record for DI 15099590772741 names the brand 'MicroScan' and 'LabPro V5.0 Panel Update 10 (US)', which are not in this document; it names the 'LabPro Data Management System' (v5.0). Converted with the tagged engine (the converter's own title line was replaced by the topic title); data integrity 0 findings. Left as converted by decision: the fidelity check failed the content recall gate narrowly (99.4% against 99.5%; in-order 99.3% passes) and the column gate (page 4, the comparison table: 3 columns drawn, 6 in the AsciiDoc; the table was rebuilt afterwards, see the end of these notes); the 1 '// Cell spans could not be recovered' comment was removed when that table was rebuilt; the FDA logo is kept as a picture (the REVIEW comment is kept). Ten index terms, within the 5 to 15 range for DeX. Tables with extra spacer columns and empty cells (the section V.C comparison with predicate table) were rebuilt to the printed three columns by the user's decision, with the words unchanged and the page-3 text 'conditions, which may warrant further analysis or action.' joined back to the end of the device's Intended Use cell; the product code table was left as converted because it already matches the page.
+:topic-related: gudid-15099590772741, ext-fda-k201405-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary: K201405, LabPro Data Management System. Applicant: Beckman Coulter Inc. Document K201405, 6 pages, PDF created September 2, 2020. Accessed December 10, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K201405.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k201405]]
+= 510kDecisionSum_K201405
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::dex/k201405/k201405-510k-decision-summary-image-01.jpg["Picture on page 1",width=255]
+
+indexterm:[510(k) decision summary, substantial equivalence determination]
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY*
+
+== I Background Information:
+
+=== A 510(k) Number
+
+indexterm:[510(k) number, K201405]
+
+K201405
+
+=== B Applicant
+
+indexterm:[applicant, Beckman Coulter Inc.]
+
+Beckman Coulter Inc.
+
+=== C Proprietary and Established Names
+
+indexterm:[proprietary name, LabPro Data Management System]
+
+LabPro Data Management System
+
+=== D Regulatory Information
+
+indexterm:[regulation, 21 CFR 866.1645]
+
+indexterm:[product code, LON]
+
+[cols="^25,^25,^25,^25",width=100%,options=noheader]
+|===
+|*Product Code(s)* |*Classification* |*Regulation Section* |*Panel*
+
+|LON |Class II |21 CFR 866.1645 - Fully Automated Short-Term Incubation Cycle Antimicrobial Susceptibility System |MI - Microbiology
+|===
+
+== II Submission/Device Overview:
+
+=== A Purpose for Submission:
+
+To obtain a substantial equivalence determination for a new
+version of LabPro Data Management System
+
+=== B Type of Test:
+
+LabPro Data Management System.
+
+== III Intended Use/Indications for Use:
+
+=== A Intended Use(s):
+
+See Indications for Use below.
+
+=== B Indication(s) for Use:
+
+indexterm:[indications for use, microbial identification and susceptibility data]
+
+LabPro Data Management System is a Microsoft Windows based
+software program and
+is intended to manage both microbial identification (ID) and
+antimicrobial agent
+susceptibility testing (AST) data generated from Beckman
+Coulter instruments or manually
+entered microbiology test results,
+for use by trained laboratory personnel.
+LabPro AlertEx is a functional subset of the LabPro Data
+Management System that
+analyzes Beckman Coulter ID and AST data,
+or other pre-defined parameters,
+against a series of
+established rules/ alerts and notifies the user of unusual,
+and/or critical conditions,
+which
+may warrant further analysis or action.
+LabPro-MBT software is a functional subset of the LabPro Data
+Management System
+intended to electronically transfer and display organism
+identifications from the Bruker
+MALDI BioTyper System to the LabPro Data Management System.
+LabPro-MBT software
+is a device that is intended to electronically transfer medical device data,
+without controlling
+or altering the functions or parameters of any connected
+medical devices.
+
+=== C Special Conditions for Use Statement(s):
+
+Rx - For Prescription Use Only
+
+== IV Device/System Characteristics:
+
+=== A Device Description:
+
+The proposed LabPro Data Management System (LPDMS) software
+device is a system intended to be used in laboratory settings
+by trained personnel to manage both microbial identification
+(ID) and antimicrobial agent susceptibility testing (AST) data
+generated from Beckman Coulter instruments,
+manually entered data and/or data from select third party
+microbiology instruments.
+
+The LPDMS consists of two functional subsets.
+The first subset is The LabPro AlertEx that analyzes Beckman
+Coulter ID and AST data against a series of established
+rules/alerts and notifies the laboratory user of unusual,
+and/or critical conditions.
+The second subset is the LabPro MBT software that allows for
+transfer and display of organism identifications from the
+Bruker MALDI BioTyper System to the proposed LabPro Data
+Management System.
+
+=== B Instrument Description Information:
+
+. [.underline]##Instrument Name:##
++
+LabPro Data Management System (LPDMS) software
+
+. [.underline]##Specimen Identification:##
++
+Microbial identification (ID) and antimicrobial agent
+susceptibility testing (AST)
+
+. [.underline]##Specimen Sampling and Handling:## N/A
+. [.underline]##Calibration:## N/A
+. [.underline]##Quality Control:## N/A
+
+== V Substantial Equivalence Information:
+
+=== A Predicate Device Name(s):
+
+indexterm:[predicate device, K070346]
+
+Dade Behring Labpro Alert Software System
+
+=== B Predicate 510(k) Number(s):
+
+K070346
+
+=== C Comparison with Predicate(s):
+
+[cols="<26,<37,<37",options=noheader]
+|===
+|*Device & Predicate Device(s):* ^|[.underline]##Device: K201405## ^|[.underline]##Predicate: K070346##
+
+|Device Trade Name |LabPro Data Management System v5.0 |Dade Behring LabPro AlertEx Software System
+
+|*General Device Characteristic Similarities* | |
+
+|Intended Use/Indications For Use |Microsoft Windows based software program and is intended to manage both microbial identification (ID) and antimicrobial agent susceptibility testing (AST) data generated from Beckman Coulter instruments or manually entered microbiology test results, for use by trained laboratory personnel. LabPro Alert EX is a functional subset of the LabPro Data Manage-ment System that analyzes Beckman Coulter ID and AST data, or other pre-defined parameters, against a series of established rules/ alerts and notifies the user of unusual, and/or critical conditions, which may warrant further analysis or action. |The Dade Behring LabPro AlertEx Software System is intended for use with the LabPro Data Management System Software, version 3.0 and Beckman Coulter Instruments (e.g., WalkAway SI, autoSCAN-4). The AlertEx Software notifies the user of unusual conditions, or out-of-range results that may warrant further analysis or action, and/or provides the user with the ability to change organism identifications and/or antibiotic susceptibility test interpretations.
+
+|*General Device Characteristic Differences* | |
+
+|Installed Help topics:
+a|The new LabPro Data Management System v5.0 includes the following additional help topics:
+
+* LabPro-MBT Software Operator's Guide
+* LabPro software Interface Implementation Guide.
+* Instrument Safety Guide
+* WalkAway Instrument Guide
+* Turbidity Meter Instrument Guide
+* Organism Reference Guide- as an organism reference for LabPro software and Beckman Coulter instrument and panel use.
+* Microbiology Information Manual-supplementary information on automated identification testing.
+* Microbiology System Reference – includes information about Beckman Coulter Microbiology Instruments and Software.
+a|Dade Behring Behring LabPro AlertEx Software System installed topics include:
+
+* LabPro Software Operator's Guide
+* LabPro Alert Ex System Guide (was part of the LabPro Software Operator’s Guide).
+|===
+
+== VI Standards/Guidance Documents Referenced:
+
+N/A
+
+== VII Performance Characteristics (if/when applicable):
+
+=== A Analytical Performance:
+
+. [.underline]##Precision/Reproducibility:##
++
+N/A
+
+. [.underline]##Linearity:##
++
+N/A
+
+. [.underline]##Analytical Specificity/Interference:##
++
+N/A
+
+. [.underline]##Accuracy (Instrument):##
++
+N/A
+
+. [.underline]##Carry-Over:##
++
+N/A
+
+=== B Other Supportive Instrument Performance Characteristics Data:
+
+indexterm:[software validation, moderate level of concern]
+
+The sponsor indicated that the proposed LabPro Data Management
+System software device qualifies as a Moderate Level of Concern
+in accordance with the Guidance for the Content of Premarket
+Submissions for Software Contained in Medical Devices.
+The following was reviewed and found acceptable:
+Level of Concern,
+Software Description,
+Device Hazard Analysis,
+Software Requirement Specification (SRS),
+Architectural Design Chart,
+Software Design Specification,
+Traceability,
+Analysis, Development Life cycle,
+Verification and Validation Testing,
+Revision Level History,
+Unresolved Anomalies (Defects),
+and Release Version Number.
+
+The documentation provided in this submission indicated that
+all tests were executed and completed successfully.
+The Pass status of each validation test workflow of the
+validation studies confirmed that the user needs listed in the
+LabPro Design Output Traceability Matrix,
+MB-04173 have been successfully met after introduction of the
+design changes outlined in the LabPro Security Design and
+Development Plan.
+The validation of the LabPro v5.0 and LabPro MBT Activation
+software is considered acceptable.
+The final build of LabPro and LabPro connect software is v5.00 Build 94;
+the final build of LabPro MBT Activation is v3.00 Build 3."
+A total of 13 tests were executed under five protocols,
+with 13 tests passed and none that failed.
+The proposed software device passed all validation testing and
+all acceptance criteria were met.
+
+== VIII Proposed Labeling:
+
+The labeling supports the finding of substantial equivalence
+for this device.
+
+== IX Conclusion:
+
+indexterm:[conclusion, substantial equivalence]
+
+The submitted information in this premarket notification is
+complete and supports a substantial equivalence decision.

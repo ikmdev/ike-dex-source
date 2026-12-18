@@ -1,0 +1,24 @@
+= GUDID Device Record: MicroScan (15099590772741)
+:doctype: article
+:toc: left
+:toclevels: 3
+:source-highlighter: rouge
+:icons: font
+:author: IKE Network
+:device-primary-di: 15099590772741
+:device-name: MicroScan
+:device-labeler: Beckman Coulter, Inc.
+:device-gmdn-term: Microorganism identification/antimicrobial-susceptibility analyser IVD
+:document-type: GUDID
+:source-topic: gudid-15099590772741
+:topics: {generated}/topics-asciidoc
+:imagesdir: {topics}/images
+
+// Reconstruction assembly of one ingested source document (IKE-ASSEMBLY).
+// The file name matches the name the DeX record will use in its :src-*: attributes, so the record's links resolve.
+// The topic carries its own numbering and lettering, so :sectnums: is deliberately not set.
+// The record asserts no copyright for itself; the GMDN trademark notice is quoted in the topic's :topic-license:.
+// The GMDN term name is the full name from the AccessGUDID API (relayed by the orchestrator); the GUDID PDF prints it cut short as 'Microorganism identification/anti'. The GUDID record names 'MicroScan' / 'LabPro V5.0 Panel Update 10 (US)'; the K201405 documents name only the LabPro Data Management System.
+// No IFU assembly: no package insert was supplied for this device.
+
+include::{topics}/topics/gudid/GUDIDRecord_15099590772741.adoc[leveloffset=+1]

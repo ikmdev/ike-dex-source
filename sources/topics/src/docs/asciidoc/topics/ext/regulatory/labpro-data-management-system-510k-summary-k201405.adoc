@@ -1,0 +1,405 @@
+// ext-fda-k201405-510k-summary
+// Topic: LabPro Data Management System 510(k) Summary K201405
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k201405-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K201405, clearance letter, Beckman Coulter, LabPro Data Management System, antimicrobial susceptibility, predicate K070346, software, substantial equivalence
+:topic-summary: Reproduces the FDA clearance letter of August 30, 2020, the Indications for Use form (FDA 3881, transcribed from the page image) and Beckman Coulter's 510(k) Summary for K201405, the LabPro Data Management System: device description, indications for use, the comparison with the K070346 predicate, software testing and the substantial equivalence conclusion.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 6-page PDF (FDA clearance letter, FDA Form 3881 Indications for Use, and Beckman Coulter's 510(k) Summary) is reproduced as converted. Whole-document handling is a project decision confirmed by the user; the standard default for external sources is decomposition. Not a DeX record: page 1 is a clearance letter, not a Decision Summary. The retrieval date, December 10, 2026, is the date chosen by the user. URL pattern-derived; not verified. The summary part was written by Beckman Coulter, Inc., so reuse beyond FDA's public release may need Beckman Coulter's permission. No copyright notice is stated; the text uses the mark Microsoft® without an ownership statement. The PDF carries no metadata. Scan and OCR deviation: page 3, the Form FDA 3881 Indications for Use (6/20, expiration date 06/30/2023), is a scan with no text layer; the converter kept four fragments of it as pictures, which were replaced, by the user's decision, with a transcription of the page read from the page image (the four picture files were removed); the check box marks were read as Prescription Use checked and Over-The-Counter Use unchecked. The converter used the layout engine (the PDF has no usable tags). Gap with the GUDID record: the record for DI 15099590772741 names 'MicroScan' and 'LabPro V5.0 Panel Update 10 (US)', which are not in this document. Data integrity 0 findings. Fidelity gates failed and were left as converted by decision: in-order text recall 98.1% against 99% (weakest page 1; content recall 99.8% passes); the address DICE@fda.hhs.gov is not matched as linked (its mailto target carries an encoded space); bold words 25 in the PDF against 19; all 9 headings are written at one level; pictures in the AsciiDoc fewer than in the PDF because of the page 3 transcription. Also left as converted: the FDA logo is kept as a picture; '21 CF 807.92' is printed so in the PDF. Oddities printed in the PDF are left as printed. The converter's own title line was replaced by the topic title. Eight index terms. Hard line breaks (+) were added to the addressee block, the 'Re:' block, the signature block, and the Submitter, Contact, Proposed Device Information (from 'Common Name:' on) and Predicate Device Information blocks of the 510(k) Summary (their labels and values, which the PDF prints on one line, were joined; where the PDF wraps a field value, the wrapped line is kept as its own line), and the running page furniture of the clearance letter was removed, by the user's decision, with the words otherwise unchanged: the FDA footer of page 1 ('U.S. Food & Drug Administration 10903 New Hampshire Avenue Doc ID# 04017.04.17 Silver Spring, MD 20993 www.fda.gov', which also removes the only body occurrence of the Doc ID, spaced out as converted) and the page 2 header 'K201405 - Christina Thomas Page 2' (one occurrence of K201405 less in the body); the page headers of the 510(k) Summary pages (the rule and 'LabPro Data Management System - 510(k) Submission Page n of 3') were already absent from the conversion ('Trade Name:' and its value were joined and the centring marker removed after a split-paragraph scan).
+:topic-related: gudid-15099590772741, dex-k201405
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Beckman Coulter, Inc. 510(k) clearance letter, Indications for Use and 510(k) Summary: K201405, LabPro Data Management System. Applicant: Beckman Coulter Inc. FDA letter dated August 30, 2020 (Doc ID 04017.04.17); FDA Form 3881 (6/20); Beckman Coulter 510(k) Summary, dated August 28, 2020; 6 pages. Accessed December 10, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf20/K201405.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k201405-510k-summary]]
+= LabPro Data Management System 510(k) Summary K201405
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/labpro-data-management-system-510k-summary-k201405/k201405-510k-summary-image-01.jpg["Picture on page 1. Text in the picture: August 30, 2020",width=256]
+
+indexterm:[regulatory decision, FDA clearance letter]
+
+Beckman Coulter Inc. +
+Christina Thomas +
+Staff, Regulatory Affairs +
+1584 Enterprise Blvd +
+West Sacramento, California 95691
+
+Re: K201405 +
+Trade/Device Name: LabPro Data Management System +
+Regulation Number: 21 CFR 866.1645 +
+Regulation Name: Fully Automated Short-Term Incubation Cycle Antimicrobial Susceptibility System +
+Regulatory Class: Class II +
+Product Code: LON, +
+Dated: May 28, 2020 +
+Received: June 1, 2020
+
+Dear Christina Thomas:
+
+We have reviewed your Section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (Act) that do not require approval of a
+premarket approval application (PMA).
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+Although this letter refers to your product as a device,
+please be aware that some cleared products may instead be
+combination products.
+The 510(k) Premarket Notification Database located at
+link:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm[{empty}https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm]
+identifies combination product submissions.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+Please note:
+CDRH does not evaluate information related to contract
+liability warranties.
+We remind you,
+however, that device labeling must be truthful and not misleading.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to additional controls.
+Existing major regulations affecting your device can be found
+in the Code of Federal Regulations,
+Title 21, Parts 800 to 898. In addition,
+FDA may publish further announcements concerning your device in
+the [.underline]##Federal Register.##
+
+Please be advised that FDA's issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies.
+You must comply with all the Act's requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Part
+801 and Part 809);
+medical device reporting (reporting of medical device-related
+adverse events) (21 CFR 803) for devices or postmarketing
+safety reporting (21 CFR 4,
+Subpart B) for combination products (see
+link:https://www.fda.gov/combination-products/guidance-regulatory-information/postmarketing-safety-reporting-combination-products[{empty}https://www.fda.gov/combination-products/guidance-regulatory-information/postmarketing-safety-reporting-combination-products)];
+good manufacturing practice requirements as set forth in the
+quality systems (QS) regulation (21 CFR Part 820) for devices
+or current good manufacturing practices (21 CFR 4,
+Subpart A) for combination products;
+and, if applicable,
+the electronic product radiation control provisions (Sections
+531-542 of the Act);
+21 CFR 1000-1050.
+
+Also, please note the regulation entitled,
+"Misbranding by reference to premarket notification" (21 CFR Part 807.97).
+For questions regarding the reporting of adverse events under
+the MDR regulation (21 CFR Part 803),
+please go to
+link:https://www.fda.gov/medical-devices/medical-device-safety/medical-device-reporting-mdr-how-report-medical-device-problems[{empty}https://www.fda.gov/medical-devices/medical-device-safety/medical-device-reporting-mdr-how-report-medical-device-problems.]
+
+For comprehensive regulatory information about medical devices
+and radiation-emitting products,
+including information about labeling regulations,
+please see Device Advice
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance)]
+and CDRH Learn
+link:https://www.fda.gov/training-and-continuing-education/cdrh-learn[{empty}(https://www.fda.gov/training-and-continuing-education/cdrh-learn)].
+Additionally,
+you may contact the Division of Industry and Consumer Education
+(DICE) to ask a question about a specific regulatory topic.
+See the DICE website
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice)]
+for more information or contact DICE by email
+mailto:%20DICE@fda.hhs.gov[{empty}(DICE@fda.hhs.gov)] or phone
+(1-800-638-2041 or 301-796-7100).
+
+[.text-center]
+Sincerely,
+
+Ribhi Shawar, Ph.D. (ABMM) +
+Chief +
+General Bacteriology and Antimicrobial Susceptibility +
+Branch +
+Division of Microbiology Devices +
+OHT7: Office of In Vitro Diagnostics +
+and Radiological Health +
+Office of Product Evaluation and Quality +
+Center for Devices and Radiological Health
+
+Enclosure
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES +
+Food and Drug Administration +
+Indications for Use
+
+Form Approved:
+OMB No. 0910-0120 +
+Expiration Date:
+06/30/2023 +
+indexterm:[indications for use, FDA Form 3881]
+_See PRA Statement below._
+
+510(k) Number _(if known)_ +
+K201405
+
+Device Name +
+LabPro Data Management System
+
+Indications for Use _(Describe)_ +
+LabPro Data Management System is a Microsoft® Windows based
+software program and is intended to manage both microbial
+identification (ID) and antimicrobial agent susceptibility testing
+(AST) data generated from Beckman Coulter instruments or manually
+entered microbiology test results,
+for use by trained laboratory personnel.
+LabPro AlertEx is a functional subset of the LabPro Data Management
+System that analyzes Beckman Coulter ID and AST data,
+or other pre-defined parameters,
+against a series of established rules/ alerts and notifies the user
+of unusual, and/or critical conditions,
+which may warrant further analysis or action.
+LabPro-MBT software is a functional subset of LPDMS intended to
+electronically transfer and display organism identifications from
+the Bruker MALDI Biotyper System to the LabPro Data Management System.
+LabPro-MBT software is a device that is intended to electronically
+transfer medical device data,
+without controlling or altering the functions or parameters of any
+connected medical devices.
+
+Type of Use _(Select one or both,
+as applicable)_
+
+* [x] Prescription Use (Part 21 CFR 801 Subpart D)
+* [ ] Over-The-Counter Use (21 CFR 801 Subpart C)
+
+[.text-center]
+*CONTINUE ON A SEPARATE PAGE IF NEEDED.* +
+This section applies only to requirements of the Paperwork
+Reduction Act of 1995. +
+*++*++DO NOT SEND YOUR COMPLETED FORM TO THE PRA STAFF EMAIL
+ADDRESS BELOW.++*++*
+
+The burden time for this collection of information is estimated
+to average 79 hours per response,
+including the time to review instructions,
+search existing data sources,
+gather and maintain the data needed and complete and review the
+collection of information.
+Send comments regarding this burden estimate or any other
+aspect of this information collection,
+including suggestions for reducing this burden,
+to:
+
+Department of Health and Human Services +
+Food and Drug Administration +
+Office of Chief Information Officer +
+Paperwork Reduction Act (PRA) Staff +
+_PRAStaff@fda.hhs.gov_
+
+[.text-center]
+_“An agency may not conduct or sponsor,
+and a person is not required to respond to,
+a collection of information unless it displays a currently
+valid OMB number.”_
+
+*FORM FDA 3881 (6/20)* +
+Page 1 of 1 +
+PSC Publishing Services (301) 443-6740 EF
+
+[.text-center]
+510(k) Summary +
+(in accordance with 21 CF 807.92)
+
+*Date:* August 28, 2020
+
+== [.underline]##Submitter:##
+
+Beckman Coulter, Inc. +
+1584 Enterprise Blvd. +
+West Sacramento, CA 95691, USA
+
+== [.underline]##Contact:##
+
+Name: Christina Thomas +
+Title: Staff, Regulatory Affairs +
+Phone: 916.374.2215 +
+Email: mailto:clthomas@beckman.com[{empty}clthomas@beckman.com]
+
+== [.underline]##Proposed Device Information:##
+
+Trade Name:
+LabPro Data Management System
+
+Common Name: LabPro +
+510(k) Number: K201405 +
+Classification Regulation: 866.1645 +
+Product Code: LON +
+Device: System, Test, Automated, Antimicrobial Susceptibility, Short +
+Incubation +
+Regulation Description: Fully automated short-term incubation cycle antimicrobial +
+susceptibility system +
+Review Panel: Microbiology +
+Device Class: 2
+
+== [.underline]##Predicate Device Information:##
+
+indexterm:[predicate device, K070346]
+
+Trade Name: Dade Behring LabPro Data Management System v3.01 +
+Common Name: LabPro +
+510(k) Number: K070346 +
+Classification Regulation: 866.1645 +
+Product Code: LON +
+Device: System, Test, Automated, Antimicrobial Susceptibility, Short +
+Incubation +
+Regulation Description: Fully automated short-term incubation cycle antimicrobial +
+susceptibility system +
+Review Panel: Microbiology +
+Device Class: 2
+
+== Device Description
+
+indexterm:[device description, LabPro AlertEx and LabPro MBT]
+
+The proposed LabPro Data Management System device is a system
+intended to be used in laboratory settings by trained personnel
+to manage both microbial identification (ID) and antimicrobial
+agent susceptibility testing (AST) data generated from Beckman
+Coulter instruments,
+manually entered panels and select third party microbiology instruments.
+
+The LabPro AlertEx is a functional subset of the LabPro Data
+Management System and analyzes Beckman Coulter ID and AST data
+against a series of established rules/alerts and notifies the
+user of unusual,
+and/or critical conditions.
+
+The LabPro MBT is an optional functional subset of the LabPro
+Data Management System that provides connectivity to a Bruker
+MALDI Biotyper (MBT) System.
+The LabPro MBT subset software allows for transfer and display
+of organism identifications from the Bruker MALDI Biotyper
+System to the proposed LabPro Data Management System.
+
+== Indications for Use
+
+indexterm:[indications for use, microbial identification and susceptibility data]
+
+LabPro Data Management System is a Microsoft® Windows based
+software program and is intended to manage both microbial
+identification (ID) and antimicrobial agent susceptibility
+testing (AST) data generated from Beckman Coulter instruments
+or manually entered microbiology test results,
+for use by trained laboratory personnel.
+
+LabPro AlertEx is a functional subset of the LabPro Data
+Management System that analyzes Beckman Coulter ID and AST data,
+or other pre-defined parameters,
+against a series of established rules/ alerts and notifies the
+user of unusual,
+and/or critical conditions,
+which may warrant further analysis or action.
+
+LabPro-MBT software is a functional subset of LPDMS intended to
+electronically transfer and display organism identifications
+from the Bruker MALDI Biotyper System to the LabPro Data
+Management System.
+LabPro-MBT software is a device that is intended to
+electronically transfer medical device data,
+without controlling or altering the functions or parameters of
+any connected medical devices.
+
+== [.underline]##Substantial Equivalence##
+
+indexterm:[substantial equivalence, software update]
+
+The proposed LabPro Data Management System has been updated to
+maintain parity with currently available operating systems and databases,
+cybersecurity,
+programming languages and hardware platforms.
+In addition to technological advances,
+the proposed LabPro Data Management System offers improvements
+to the user experience which include consolidation of AlertEx
+into the LabPro Data Management System software,
+support of additional languages,
+reorganization to improve the presentation of help
+documentation and Alert rules,
+connectivity of multiple computers into a single network to
+improve system usability,
+connectivity to multiple WalkAway and autoSCAN-4 instruments to
+improve usability and connectivity to a Bruker MALDI Biotyper.
+
+The differences between the proposed software and predicate
+device do not impact the core functionality and intended use of
+the LabPro Data Management System;
+i.e., to manage microbial identification (ID) and antimicrobial
+susceptibility test (AST) results from patient samples and
+provide the interface to ID and AST instruments attached to the system.
+Rather the changes enhance the overall flexibility and use of
+the system and provide a safe and secure software product for
+use in the microbiology clinical laboratory setting.
+
+The proposed LabPro Data Management System software device and
+its predicate are equivalent to,
+or the same,
+with respect to mapped intended use,
+functionality,
+performance,
+technological characteristics as well as safety and effectiveness.
+
+== Clinical Trials
+
+indexterm:[performance bench testing, software only]
+
+Clinical performance testing is not applicable for the proposed
+LabPro Data Management System,
+as it is a software only product.
+
+Performance Bench Testing was performed.
+See Section 18 for Performance Bench Testing.
+
+== Conclusion
+
+indexterm:[design controls, software verification and validation]
+
+The proposed LabPro Data Management System was developed in
+accordance with 820.30 Design Controls as well as the
+[.underline]##"##[.underline]##_FDA Guidance for the Content of
+Premarket Submissions for Software Contained in Medical
+Devices_##[.underline]##"## The software was thoroughly tested
+including verification and validation to ensure it will be as safe,
+as effective,
+and performed as well as the predicate device's substantially
+mapped functionality,
+when utilized within its intended use and in accordance with labeling,
+as demonstrated by the testing performed.
+
+Based on the functionality and performance comparison,
+technological characteristic comparison and the intended use,
+the proposed LabPro Data Management System software device
+performs as intended in all aspects of the predicate devices'
+mapped functionality characteristics.
+The safety aspects of the proposed LabPro Data Management
+System device have been thoroughly tested in accordance with
+validation practices as outlined in 820.30,
+Design Controls.
+All testing passed demonstrating that the proposed LabPro Data
+Management System device is substantially equivalent to the
+predicate device in terms of intended use,
+functionality,
+performance,
+technological characteristics as well as safety and effectiveness.
