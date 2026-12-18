@@ -1,0 +1,96 @@
+// dex-k231469
+// Topic: 510kDecisionSum_K231469
+// Type: reference
+// Status: review
+:topic-id: dex-k231469
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K231469, Special 510(k), PJE, PAXgene Blood DNA Tube, PreAnalytiX GmbH, blood specimen collection device, predicate K142821, draw volume, substantial equivalence
+:topic-summary: Whole-document DeX record of K231469: the FDA Special 510(k) Substantial Equivalence Determination Decision Summary for the PreAnalytiX GmbH PAXgene Blood DNA Tube (product code PJE, 21 CFR 862.1675, Class II), a change to the nominal 2.5 mL draw volume range of the K142821 predicate, with the review summary and the recommendation of substantial equivalence.
+:topic-notes: DeX record, whole document, verbatim as converted, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the three detection signals, accepted by the user although the heading reads 'SPECIAL 510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION' and the field reads 'A 510(k) Number' with no period or colon; the PDF prints no template name under DECISION SUMMARY. The 510(k) database page for K231469 lists this PDF as its Decision Summary. File name 510kDecisionSum_K231469 follows the repository convention, not the DeXRecord_ name in IKE-DEX-INGEST. Roman-numeral sections are level-2 headings; lettered subsections are level-3 headings. The PDF asserts no copyright, trademark-ownership or license terms. The retrieval date, December 10, 2026, is the date chosen by the user. Converted with the tagged engine; fidelity gates all pass (text 99.7%), data integrity 0 findings. Left as converted by decision: in section II, list item 3 runs into item 4 on one line ('4. Comparison Information ...') and a bold run extends over text that is not bold in the PDF, because the PDF breaks the page there; the regulatory table is marked noheader although the PDF shows a header row; the FDA logo is kept as a picture (the REVIEW comment is kept). The converter's own title line was replaced by the topic title. Ten index terms, within the 5 to 15 range for DeX.
+:topic-related: gudid-04053727611659, ext-fda-k231469-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Special 510(k) Substantial Equivalence Determination Decision Summary: K231469, PAXgene Blood DNA Tube. Applicant: PreAnalytiX GmbH. Document K231469, 2 pages, PDF created June 28, 2023. Accessed December 10, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K231469.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k231469]]
+= 510kDecisionSum_K231469
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::dex/k231469/k231469-510k-decision-summary-image-01.jpg["Picture on page 1",width=255]
+
+indexterm:[special 510(k), decision summary]
+
+[.text-center]
+*SPECIAL 510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY*
+
+== I Background Information:
+
+=== A 510(k) Number
+
+indexterm:[510(k) number, K231469]
+
+K231469
+
+=== B Applicant
+
+indexterm:[applicant, PreAnalytiX GmbH]
+
+PreAnalytiX GmbH
+
+=== C Proprietary and Established Names
+
+indexterm:[proprietary name, PAXgene Blood DNA Tube]
+
+PAXgene^®^ Blood DNA Tube
+
+=== D Regulatory Information
+
+indexterm:[product code, PJE]
+
+indexterm:[regulation, 21 CFR 862.1675]
+
+[cols="^25,^25,^25,^25",width=100%,options=noheader]
+|===
+|*Product Code(s)* |*Classification* |*Regulation Section* |*Panel*
+
+|PJE |Class II |21 CFR 862.1675 - Blood Specimen Collection Device |CH - Clinical Chemistry
+|===
+
+== II Review Summary:
+
+indexterm:[review summary, special 510(k)]
+
+This 510(k) submission contains information/data on
+modifications made to the submitter's own CLASS II device
+requiring 510(k).
+The following items are present and acceptable.
+
+indexterm:[predicate device, K142821]
+
+. The name and 510(k) number of the SUBMITTER'S previously cleared device: K142821, PAXgene^®^ Blood DNA Tube.
+. Submitter's statement that the *INDICATIONS FOR USE/INTENDED USE* of the modified device as described in its labeling *HAS NOT CHANGED* along with the proposed labeling which includes instructions for use, package labeling, and, if available, advertisements or promotional materials (labeling changes are permitted as long as they do not affect the intended use).
+. A description of the device *MODIFICATION(S)*, including clearly labeled diagrams, engineering drawings, photographs, user's and/or service manuals in sufficient detail to demonstrate that the *FUNDAMENTAL SCIENTIFIC TECHNOLOGY* of the modified device *has not changed. The device modification is a change to the PAXgene*^®^ *Blood DNA Tube’s nominal (2.5 mL) draw volume range.* 
+. Comparison Information (i.e., similarities and differences) to the submitter's legally marketed predicate device including, labeling, intended use, and physical characteristics.
+. A Design Control Activities Summary which includes:
+.. Identification of Risk Analysis method(s) used to assess the impact of the modification on the device and its components, and the results of the analysis.
+.. Based on the Risk Analysis, an identification of the verification and/or validation activities required, including methods or tests used and acceptance criteria to be applied.
+
+indexterm:[substantial equivalence, recommendation]
+
+indexterm:[draw volume range, modification]
+
+The labeling for this modified subject device has been reviewed
+to verify that the indication/intended use for the device is
+unaffected by the modification.
+In addition,
+the submitter's description of the particular modification(s)
+and the comparative information between the modified and
+unmodified devices demonstrate that the fundamental scientific
+technology has not changed.
+The submitter has provided the design control information as
+specified in The New 510(k) Paradigm and on this basis,
+I recommend the device be determined substantially equivalent
+to the previously cleared (or their preamendment) device.
