@@ -1,0 +1,198 @@
+// gudid-10816101025142
+// Topic: GUDIDRecord_10816101025142
+// Type: reference
+// Status: review
+:topic-id: gudid-10816101025142
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 48031, thermal cycler nucleic acid amplification analyser IVD laboratory, LIAISON NES Instrument, NES1001, DiaSorin Molecular, OOI, real time nucleic acid amplification system, Rx, in commercial distribution, K251978
+:topic-summary: Describes the AccessGUDID device record for DI 10816101025142: LIAISON NES Instrument (catalog and model NES1001) from DIASORIN MOLECULAR LLC, a prescription instrument under GMDN term 48031 (Thermal cycler nucleic acid amplification analyser IVD, laboratory) with FDA product code OOI, listed with premarket submission K251978.
+:topic-notes: GUDID record: whole document, as converted from the PDF (3 pages, text layer present, tagged engine; OCR was selected but is not available on this machine, so the one picture on page 1, the NIH page logo, stays a picture). Exempt from size bounds as for the other GUDID records. Left as converted by decision (not reproducible by hand edits, and the converter output reproduces exactly): the page-1 banner, notice and identifier fields converted as one table with the fields running together in one cell, and the NIH banner text as converted. Source file: AccessGUDID print created December 15, 2026 (file metadata), SHA-256 4c1383a5f19e9bdcc534234432f07686e34845ce2d914b5d106c980faee91eaa. Name check, kept as a pairing note: the GUDID names the LIAISON NES Instrument (NES1001), while the 510(k) K251978 is for the LIAISON NES FLU A/B, RSV and COVID-19 assay on the instrument ("ASSAY AND INSTRUMENT"); the pairing was accepted by the user. Package DIs and secondary DIs: none found. The PDF carries no URL; the URL below is the AccessGUDID address built from the DI and was not opened. Six index terms.
+:topic-related: dex-k251978, ext-fda-k251978-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 10816101025142: LIAISON NES Instrument, DIASORIN MOLECULAR LLC. Public Version Number 1, Public Version Date January 30, 2026, DI Record Publish Date January 22, 2026, Version or Model and Catalog Number NES1001. Retrieved December 15, 2026. https://accessgudid.nlm.nih.gov/devices/10816101025142
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the GMDN terms and D-U-N-S numbers; their text is not in the document, and no other use terms are stated.
+
+[[gudid-10816101025142]]
+= GUDIDRecord_10816101025142
+
+indexterm:[primary DI, 10816101025142]
+indexterm:[GMDN term, thermal cycler nucleic acid amplification analyser IVD laboratory]
+indexterm:[labeler, DiaSorin Molecular LLC]
+indexterm:[LIAISON NES Instrument]
+indexterm:[FDA product code OOI]
+indexterm:[premarket submission K251978]
+
+
+[cols="<99,<1",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know |
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition. |
+
+| |
+
+|image:gudid/10816101025142/10816101025142-gudid-record-image-01.png["Picture on page 1",width=200] |
+
+|DEVICE: LIAISON NES® Instrument *Notice:* Any discrepancies with this record compared to the label? (10816101025142) If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov]. |
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## LIAISON NES® Instrument [.underline]##Primary DI Number:## 10816101025142 [.underline]##Version or Model:## NES1001 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: NES1001 [.underline]##Device Count:## 1 Company Name: DIASORIN MOLECULAR LLC [.underline]##Labeler D-U-N-S® Number++*++:## 080271715 ++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use] Device Description: No description.
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Definitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|48031 |Thermal cycler nucleic acid amplification analyser IVD, laboratory |An electrically-powered automated or semi-automated laboratory instrument intended to amplify target deoxyribonucleic acid (DNA) or ribonucleic acid (RNA) in a clinical specimen using heat-stable polymerase enzymes and cycles of repeated heating and cooling (i.e., thermal cycling) to replicate a product ++[++i.e., a polymerase chain reaction (PCR)++]++. Amplified product is detected and/or quantified using oligonucleotide markers as it is produced (i.e., in real-time) or at the end-point. The analyser may also isolate, extract and/or prepare nucleic acid from the clinical specimen and/or culture isolate prior to amplification. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<24,<76",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|OOI |Real Time Nucleic Acid Amplification System
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K251978 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Handling Environment Temperature: between 15 and 30 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+95e8aee9-27c0-43b7-9d55-dee7dbf473f9
+
+[.underline]##Public Version Date:## January 30,
+2026
+
+[.underline]##Public Version Number:## 1
+
+[.underline]##DI Record Publish Date:## January 22,
+2026
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+No
+
+Serial Number:
+Yes
+
+Expiration Date:
+No
+
+Manufacturing Date:
+Yes
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: 1-562-240-6500
+
+Email: TS.Molecular@DiaSorin.com
