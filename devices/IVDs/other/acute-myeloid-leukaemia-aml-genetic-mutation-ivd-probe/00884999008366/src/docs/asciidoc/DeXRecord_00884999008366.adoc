@@ -1,0 +1,178 @@
+= DeX Record: Vysis EGR1 FISH Probe Kit (K091960)
+:toc: left
+:toclevels: 4
+:sectnums:
+:source-highlighter: none
+:record-name: Vysis EGR1 FISH Probe Kit
+:primary-author: To be assigned
+:reviewer: To be assigned
+:review-date: To be assigned
+:src-gudid: GUDIDRecord_00884999008366.adoc
+:src-gudid-id: gudid-00884999008366
+:src-510k: 510kDecisionSum_K091960.adoc
+:src-510k-id: dex-k091960
+:src-510k-summary: 510kSummary_K091960.adoc
+:src-510k-summary-id: ext-fda-k091960-510k-summary
+
+[abstract]
+DRAFT DeX record for the Vysis EGR1 FISH Probe Kit (DI 00884999008366), a Class II device cleared under 510(k) K091960 for detection of EGR1 gene deletion on chromosome 5q in bone marrow from patients with acute myeloid leukemia (AML), as an aid in determining prognosis.
+Items marked "To complete" are not yet authored from the source documents. The record is not reviewed.
+
+[[record-metadata]]
+== Record Metadata
+
+Primary Author::
+{primary-author}
+
+Reviewer::
+{reviewer}
+
+Reviewer Sign-off Date::
+{review-date}
+
+[[sources]]
+== Sources
+
+GUDID::
+U.S. Food and Drug Administration and U.S. National Library of Medicine.
+AccessGUDID, device record for DI 00884999008366: Vysis EGR1 FISH Probe Kit, Abbott Molecular Inc. Public Version 3, July 06, 2018.
+Source URL not stated in the document. +
+Document: xref:{src-gudid}#{src-gudid-id}[{src-gudid}]
+
+510(k) Decision Summary::
+U.S. Food and Drug Administration, Center for Devices and Radiological Health.
+510(k) Substantial Equivalence Determination Decision Summary, K091960. Undated.
+Applicant: Abbott Molecular, Inc. +
+Document: xref:{src-510k}#{src-510k-id}[{src-510k}]
+
+510(k) Summary::
+Abbott Molecular Inc. 510(k) Summary, K091960, dated August 25, 2011, with the FDA clearance letter dated AUG 29 2011.
+Scanned document; the converted text is unverified against the page images. +
+Document: xref:{src-510k-summary}#{src-510k-summary-id}[{src-510k-summary}]
+
+[[device]]
+== Device
+
+[[device-identity]]
+=== Device Identity
+
+[cols="2,5a,2",options="header"]
+|===
+| Data Element | Value | Source
+
+| Brand name
+| Vysis
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Device description
+| Vysis EGR1 FISH Probe Kit
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Primary DI (GS1)
+| 00884999008366
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Catalog number
+| 04N37-020 (printed as 4N37-020 in the 510(k) documents)
+| xref:{src-gudid}#{src-gudid-id}[GUDID]; xref:{src-510k-summary}#{src-510k-summary-id}[510(k) Summary]
+
+| Company name
+| Abbott Molecular Inc.
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| GMDN term
+| Acute myeloid leukaemia (AML) genetic mutation IVD, probe
+| xref:{src-gudid}#{src-gudid-id}[GUDID]. Accepted as printed; no reviewer decision is recorded yet. The 510(k) describes an EGR1 (5q) deletion probe kit.
+
+| Product code
+| OWK, Early growth response 1 (EGR1) FISH probe kit
+| xref:{src-gudid}#{src-gudid-id}[GUDID]; xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| 510(k) number
+| K091960
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+[[indication]]
+=== Indication for Use
+
+The Vysis EGR1 FISH Probe Kit is intended to detect deletion of the LSI EGR1 probe target on chromosome 5 in bone marrow specimens. It is to be used, in addition to cytogenetics, other biomarkers, morphology and other clinical information, at the time of acute myeloid leukemia (AML) diagnosis as an aid in determining prognosis. Deletion of chromosome 5q has been associated with an unfavorable prognosis in AML patients.
+Source: xref:{src-510k}#{src-510k-id}[510(k) Decision Summary], section H.
+
+[[regulatory]]
+=== Regulatory Classification
+
+[cols="2,5,2",options="header"]
+|===
+| Data Element | Value | Source
+
+| Regulation section
+| 21 CFR 866.6040 (as printed; the printed title is "Gene expression profiling test system for breast cancer prognosis"). See open items.
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Classification
+| Class II
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Panel
+| Immunology (82), as printed
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Pathway
+| 510(k), new device; predicate Vysis Chronic Lymphocytic Leukemia (CLL) FISH Probe Kit, k100015
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Special conditions for use
+| For prescription use only
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+[[test-performed]]
+== Test Performed
+
+[[test-measurand]]
+=== Measurand and Test Type
+
+Measurand::
+EGR1 gene deletion on chromosome 5q (LSI EGR1 probe target at 5q31). The reference probes LSI D5S23 and D5S721 map to 5p15.2.
+Source: xref:{src-510k}#{src-510k-id}[510(k) Decision Summary], sections C, I and L.
+
+Test type::
+Fluorescence in situ hybridization (FISH), on bone marrow specimens attached to slides.
+Source: xref:{src-510k}#{src-510k-id}[510(k) Decision Summary], sections D and L.
+
+Special instrument requirement::
+Fluorescence microscope with appropriate excitation and emission filters.
+Source: xref:{src-510k}#{src-510k-id}[510(k) Decision Summary], section H, item 4.
+
+[[test-performance]]
+=== Performance
+
+Analytical performance, as printed in the 510(k) Decision Summary, section M:
+
+* Analytical sensitivity of the LSI EGR1 and D5S23/D5S721 probes: 99.6% (4979 of 5000 nuclei with the expected signal pattern).
+* Analytical specificity: 100% for both probes (200 of 200 metaphase target signals on the correct locus each).
+* Assay normal cut-off: 6%, or more than 12 of 200 nuclei with the 1R2G pattern, is abnormal. The cut-off was adopted from Vance et al and validated on 25 normal or deletion-free specimens.
+* Reproducibility: 100% agreement among three sites for high and low positive specimens, and 98% (59 of 60) for normal specimens.
+
+To complete: the within-day, between-day and lot-to-lot results as authored in this record, the clinical performance study, and the stability values. Source: xref:{src-510k}#{src-510k-id}[510(k) Decision Summary], section M. The 510(k) Summary (xref:{src-510k-summary}#{src-510k-summary-id}[510(k) Summary]) is unverified against the scanned pages.
+
+[[labeling-and-controls]]
+== Labeling and Special Controls
+
+The 510(k) Decision Summary (xref:{src-510k}#{src-510k-id}[special conditions for use]) sets the labeling statement: prescription use only.
+To complete: the remaining labeling statements, the storage and handling statements, and any special controls as authored in this record. The GUDID storage statement is -30 to -10 degrees Celsius. The 510(k) lists -20 degrees Celsius plus or minus 10 degrees for the probes and buffer, and room temperature for NP-40 and 20X SSC. The Instructions for Use are deferred and were not ingested.
+
+[[open-items]]
+== Open Items
+
+* Authorship, reviewer and sign-off date are not assigned.
+* The GMDN term is accepted as printed in GUDID. The term describes a probe, not a kit, and it names AML genetic mutation; the 510(k) describes a 5q deletion (EGR1) probe kit. Reviewer decision needed.
+* The regulation section 21 CFR 866.6040 is titled "Gene expression profiling test system for breast cancer prognosis" in the 510(k) Decision Summary. The panel and title do not match the AML intended use. Reviewer decision needed.
+* The storage temperature differs between the GUDID (-30 to -10 degrees Celsius) and the 510(k) (-20 degrees Celsius plus or minus 10 degrees). Reviewer decision needed.
+* Performance values beyond the summary above are not authored.
+* Labeling statements and special controls are not authored.
+* The 510(k) Summary text is OCR output and is unverified against the scanned pages.
+* The Instructions for Use (IFU) are not ingested.
+* The 510(k) Decision Summary is undated.
+* This record is a draft and has not been checked by a reviewer.
