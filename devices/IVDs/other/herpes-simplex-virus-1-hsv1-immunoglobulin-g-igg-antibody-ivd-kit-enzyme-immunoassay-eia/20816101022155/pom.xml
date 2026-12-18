@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>20816101022155</artifactId>
+    <packaging>pom</packaging>
+
+    <name>20816101022155: HerpeSelect® 1 ELISA IgG</name>
+    <description>Source documents for DIASORIN MOLECULAR LLC HerpeSelect® 1 ELISA IgG (GUDID and 510(k) K993754 summary), rebuilt from the topic library. The package insert (IFU) is supplied but not ingested; the DeX record is not yet ingested.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_20816101022155</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
