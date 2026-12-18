@@ -1,0 +1,243 @@
+// ext-fda-k033009-510k-summary
+// Topic: COBAS Integra Albumin Gen.2 510(k) Summary K033009
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k033009-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K033009, clearance letter, Roche Diagnostics Corporation, COBAS Integra Albumin Gen.2, Special 510(k), Indications for Use, substantial equivalence
+:topic-summary: Reproduces, from the OCR layer of a scan, Roche Diagnostics' 510(k) Summary of September 24, 2003 for K033009, COBAS Integra Albumin Gen.2: device description, intended use, the comparison with the predicate (a garbled table), the FDA clearance letter of October 16, 2003 (class II, product code CIX) and the Indications for Use Statement.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 5-page scanned PDF (Roche Diagnostics' 510(k) Summary on pages 1 and 2, the FDA clearance letter stamped OCT 16 2003 on pages 3 and 4, and the Indications for Use Statement on page 5) is reproduced as converted. Whole-document handling is a project decision confirmed by the user; the standard default for external sources is decomposition. Not a DeX record: page 1 is a '510(k) Summary', not the DECISION SUMMARY template. The file was named K033009_510k_summary.pdf. The summary and the letter name the device 'COBAS Integra Albumin Gen.2'; the GUDID brand name 'Albumin Gen2' omits 'COBAS Integra' (treated as the same device by decision). The retrieval date, December 10, 2026, is the date chosen by the user. The source URL is pattern-derived (the FDA's usual accessdata.fda.gov path for this K-number) and not verified: the document prints no URL and the host could not be checked. The summary part was written by Roche Diagnostics Corporation, so reuse beyond FDA's public release may need Roche's permission. No copyright notice is stated; the text uses the marks COBAS and Integra (and 'Roche Diagnostics') without ownership statements. The PDF is a scan (Acrobat Capture 3.0, 'Searchable Image (Exact)', created November 4, 2003) whose invisible OCR text layer is noisy on stamps, letterheads and tables; it was converted with the layout engine from that text layer, with OCR default on, and the common OCR errors were then corrected from the PDF page images by the user's decision (see the end of these notes). Data integrity, left as converted by decision (the DATA-CHECK comments were removed): the converter's SCAN-OCR-LAYER check (5726 characters of OCR text; every number, unit and identifier is unverified) and LETTER-IN-NUMBER 'I11' on page 3 (the OCR 'class I1 (Special Controls) or class I11 (PMA)' for the printed 'II' and 'III' was corrected); the fidelity run lists 29 items to review, mostly token mismatches caused by the garbled page-2 comparison table: values in the PDF text layer that are missing from the AsciiDoc ('>60', 'K951595' (the predicate), '2.8', '3.2', '3.4', '3.5', '3.8', '4.4', '4.5', '4.8', '5.0', '5.4', '4.4g/dL', '4.8g/dL', '5.0g/dL', '5.4g/dL') and OCR noise in the AsciiDoc that is not in the PDF text layer ('>1', '6142-064', '1424', '538', '23g', '4s', '8g', '8s'). Left as converted by decision: the fidelity text gates failed (content recall 92.5% against 99.5%, in-order recall 85.5% against 99%; page 2 is only 37%); all five pages are covered by pictures and five full-page pictures keep their REVIEW comments; the form's check lines are OCR noise. Six index terms. Hard line breaks (+) were added to the clearance letter's addressee block, its 'Re:' field list and the signature name and title block, and to the 510(k) Number and Device Name fields of the Indications for Use Statement, and the running page headers and footers (the printed page numbers '24', '25' and '22', the page-2 header 'COBAS Integra Creatinine plus ver.2, continued' and the letter's page-2 header 'Page 2 -') were removed, by the user's decision, with the words otherwise unchanged; the stray OCR lines of dots beside the page numbers were removed. The Indications for Use form was restructured by the user's decision to follow the structure of the PAXgene K231469 summary (title block with hard line breaks, no separate heading, checkbox item); this older 'Indications for Use Statement' has no Form 3881 title block, so its title is a plain line; Prescription Use is the checked box in the page image, but the OCR text has no check mark, loses '801.109)' and has no Division Sign-Off text, and nothing was added, so the noisy 510(k) Number line and the signature block were left as converted. Common OCR spelling and spacing errors were corrected from the PDF page images by the user's decision, with the page image as the reference: '21 CFR 807.92', '9115 Hague Rd', 'COBAS', 'K951595', 'Section 510(k)', the page 1 submitter block, the Device description and Predicate Device labels, 'class II' and 'class III', the toll-free number '(800) 638-2041' (the '(800)' restored), the Internet address, 'Gutman', 'Concurrence', 'Office of In Vitro Diagnostic Device', 'Indications For Use', the handwritten number K033009 and '(Per 21 CFR 801.109)'; the page 2 comparison table was rebuilt from the page image as a three-column table (the OCR gibberish and its bogus heading were removed). The page 1 label/text blocks (Introduction, Submitter, Device Name, Device description, Intended use, Predicate Device) and the page 2 Reagent Summary block are two-column tables with the bold label in the left column, by the user's decision, with the words unchanged.
+:topic-related: gudid-04015630922581, ext-fda-k033009-review-memo
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Roche Diagnostics Corporation. 510(k) Summary, FDA clearance letter and Indications for Use Statement: K033009, COBAS Integra Albumin Gen.2. Applicant: Roche Diagnostics Corporation. 510(k) Summary date prepared September 24, 2003; FDA letter stamped October 16, 2003; 5 pages (scanned), PDF created November 4, 2003. Accessed December 10, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf3/K033009.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k033009-510k-summary]]
+= COBAS Integra Albumin Gen.2 510(k) Summary K033009
+
+indexterm:[regulatory decision, 510(k) summary]
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/albumin-gen2-510k-summary-k033009/k033009-510k-summary-image-01.png["Picture on page 1",width=824]
+
+== 510(k) Summary - COBAS Integra Albumin Gen.2
+
+indexterm:[510(k) summary, K033009]
+
+[cols="<18,<82",width=100%,options=noheader]
+|===
+|*Introduction* |According to the requirements of 21 CFR 807.92,
+the following information provides sufficient detail to
+understand the basis for a determination of substantial equivalence
+
+|*Submitter name, address, contact* |Roche Diagnostics Corporation +
+9115 Hague Rd +
+Indianapolis IN 46250 +
+(317) 521-3831
+
+Contact person:
+Sherri L. Coenen
+
+Date prepared:
+September 24, 2003
+
+|*Device Name* |Proprietary name:
+Roche Diagnostics COBAS Integra Albumin Gen.2
+
+Common name:
+Albumin Assay
+
+Classification name:
+Albumin test system
+
+|*Device description* |
+indexterm:[device description, colorimetric assay]
+
+The COBAS Integra Albumin Gen.2 is a colorimetric assay for the
+determination of albumin concentration in serum or plasma.
+At a pH value of 4.1,
+albumin displays a sufficiently cationic character to be able
+to bind with bromcresol green (BCG) to form a blue-green complex.
+The color intensity is directly proportional to the albumin
+concentration and can be determined photometrically.
+
+|*Intended use* |The cassette COBAS Integra Albumin Gen.2 (ALB2)
+contains an in vitro diagnostic reagent system intended for use
+on COBAS Integra systems for the quantitative determination of
+the albumin concentration in human serum and plasma.
+indexterm:[intended use, albumin in serum and plasma]
+
+|*Predicate Device* |We claim substantial equivalence to the currently marketed COBAS Integra
+Albumin Assay. (K951595).
+
+|*Reagent Summary* |The following table describes the similarities and differences between the
+COBAS Integra Albumin Gen.2 and the predicate device.
+|===
+
+[cols="<17,<42,<41",width=96%,options=header]
+|===
+|Topic |COBAS Integra Albumin (K951595) |COBAS Integra Albumin Gen.2 (Modified Device)
+
+|Intended Use |The cassette COBAS Integra Albumin (ALB) contains an in vitro diagnostic reagent system intended for use on COBAS Integra systems for the quantitative determination of the albumin concentration in serum and plasma. |The cassette COBAS Integra Albumin Gen.2 (ALB2) contains an in vitro diagnostic reagent system intended for use on COBAS Integra systems for the quantitative determination of the albumin concentration in serum and plasma.
+
+|Method |BCG colorimetric assay with endpoint method |Same
+
+|Sample type |Serum +
+Heparin or EDTA plasma |Same
+
+|Measuring range |0.08 - 60 g/L |2 - 60 g/L
+
+|Expected values |Adults (18-60 yrs): 3.5 - 5.0 g/dL +
+Adults (> 60 yrs): 3.4 - 4.8 g/dL +
+Newborn: 2.8 - 4.4 g/dL +
+Children (4 days - 14 yrs): 3.8 - 5.4 g/dL +
+Children (14 - 18 years): 3.2 - 4.5 g/dL |Adults: 3.4 - 4.8 g/dL +
+Newborn: 2.8 - 4.4 g/dL +
+Children (4 days - 14 yrs): 3.8 - 5.4 g/dL +
+Children (14 - 18 years): 3.2 - 4.5 g/dL
+|===
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/albumin-gen2-510k-summary-k033009/k033009-510k-summary-image-03.png["Picture on page 3",width=822]
+
+DEPARTMENT OF HEALTH & HUMAN SERVICES
+
+Food and Drug Administration +
+2098 Gaither Road +
+OCT 16 2003 +
+Rockville MD 20850
+
+Ms. Sherri L. Coenen +
+Regulatory Affairs Consultant +
+Regulatory Submissions, Centralized Diagnostics +
+Roche Diagnostics Corporation +
+9115 Hague Road +
+P.O. Box 50457 +
+Indianapolis, IN 46250-0457
+
+Re: k033009 +
+Trade/Device Name: COBAS Integra Albumin Gen.2 +
+Regulation Number: 21 CFR 862.1035 +
+Regulation Name: Albumin test system +
+Regulatory Class: Class II +
+Product Code: CIX +
+Dated: September 24, 2003 +
+Received: September 26, 2003
+indexterm:[510(k) number, K033009]
+
+Dear Ms. Coenen:
+
+We have reviewed your Section 510(k) premarket notification
+of intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (Act) that do not require approval of a
+premarket approval application (PMA).
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to such additional controls.
+Existing major regulations affecting your device can be found in Title 21,
+Code of Federal Regulations (CFR),
+Parts 800 to 895. In addition,
+FDA may publish further announcements concerning your device in
+the Federal Register.
+
+Please be advised that FDA’s issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies.
+You must comply with all the Act’s requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Parts 801 and 809);
+and good manufacturing practice requirements as set forth in
+the quality systems (QS) regulation (21 CFR Part 820).
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/albumin-gen2-510k-summary-k033009/k033009-510k-summary-image-04.png["Picture on page 4",width=822]
+
+This letter will allow you to begin marketing your device *as*
+described in your Section 510(k)
+premarket notification.
+The FDA finding of substantial equivalence of your device to a
+legally marketed predicate device results in a classification
+for your device and thus,
+permits your device to proceed to the market.
+
+If you desire specific information about the application of
+labeling requirements to your device,
+or questions on the promotion and advertising of your device,
+please contact the Office of In Vitro Diagnostic Device Evaluation and Safety at (301)
+594-3084. Also,
+please note the regulation entitled,
+"Misbranding by reference to premarket notification" (21 CFR
+Part 807.97). 
+You may obtain other general information on your
+responsibilities under the Act from the Division of Small Manufacturers,
+International and Consumer Assistance at its toll-free number
+(800) 638-2041 or (301) 443-6597 or at its Internet address
+http://www.fda.gov/cdrh/dsma/dsmamain.html.
+
+Sincerely yours,
+
+Steven I. Gutman, M.D., M.B.A. +
+Director +
+Office of _In Vitro_ Diagnostic Device Evaluation and Safety +
+Center for Devices and Radiological Health
+
+Enclosure
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/albumin-gen2-510k-summary-k033009/k033009-510k-summary-image-05.png["Picture on page 5",width=822]
+
+== Indications for Use Statement +
+indexterm:[indications for use, albumin assay]
+
+510(k) Number (if known): K033009 +
+Device Name: COBAS Integra Albumin Gen.2
+
+Indications For Use: +
+The cassette COBAS Integra Albumin Gen.2 (ALB2) contains an in
+vitro diagnostic reagent system intended for use on COBAS
+Integra systems for the quantitative determination of the
+albumin concentration in human serum and plasma.
+Albumin measurements are used in the diagnosis and treatment of
+numerous diseases involving primarily the liver or kidneys.
+
+[.text-center]
+(PLEASE DO NOT WRITE BELOW THIS LINE - CONTINUE ON ANOTHER PAGE IF
+NEEDED)
+
+[.text-center]
+Concurrence of CDRH,
+Office of Device Evaluation (ODE)
+
+* [x] Prescription Use OR +
+Over-The-Counter Use +
+(Per 21 CFR 801.109)
+(Optional Format 1-2-96)
+
+[.text-center]
+Office of In Vitro Diagnostic Device +
+Evaluation and Safety
