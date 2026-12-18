@@ -1,0 +1,376 @@
+// ext-fda-k190315-510k-summary
+// Topic: ImmunoCAP e229 e230 e231 510(k) Summary K190315
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k190315-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K190315, clearance letter, Phadia AB, ImmunoCAP Allergen e229, e230, e231, allergen-specific IgE, predicate K051218, substantial equivalence
+:topic-summary: Reproduces the FDA clearance letter of May 15, 2019 (which corrects the letter of May 14, 2019), the Indications for Use form (FDA 3881) and Phadia AB's 510(k) Summary for K190315, the addition of ImmunoCAP Allergen e229, e230 and e231 to the ImmunoCAP Specific IgE assay: device description, performance characteristics and the substantial equivalence conclusion.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 6-page PDF (FDA clearance letter, FDA Form 3881 Indications for Use, and Phadia AB's 510(k) Summary) is reproduced as converted. Whole-document handling is a project decision confirmed by the user; the standard default for external sources is decomposition. Not a DeX record: page 1 is a clearance letter, not a Decision Summary. The letter states 'This letter corrects our substantially equivalent letter of May 14, 2019'; the FDA 510(k) database page for K190315 (fetched December 14, 2026) gives decision date 05/14/2019 and lists this PDF as the Summary (https://www.accessdata.fda.gov/cdrh_docs/pdf19/K190315.pdf). K190315 covers three devices (e229, e230 and e231); only the e231 device (DI 07333066016924) is ingested so far, and e229 and e230 are not yet ingested. The retrieval date, December 10, 2026, is the date chosen by the user. The summary part was written by Phadia AB, so reuse beyond FDA's public release may need Phadia AB's permission. No copyright notice is stated. The PDF's metadata gives a creation date of February 27, 2020 (Adobe Acrobat Pro) and no title. The converter used the layout engine (the PDF has no usable tags); data integrity 0 findings. Fidelity gates failed and were left as converted by decision: in-order text recall 97.1% against 99% (weakest pages 3 and 1; content recall 99.9% passes). Also left as converted: the signature block is garbled (picture image-02 with alt text 'glas A. Jeffe D ou y -S', a stray 'r' line, and the words 'Douglas' and 'Jeffery' of the PDF text layer absent from the AsciiDoc; the closing block reads 'Doug Jeffery Acting Deputy Director'); the check boxes of Form 3881 are written as list items with [x] and [ ] markers set from the page image (Prescription Use is checked); the FDA logo is kept as a picture (the REVIEW comments are kept). Oddities printed in the PDF are left as printed. The converter's own title line was replaced by the topic title. Five index terms. Hard line breaks (+) were added to the clearance letter's addressee block, 'Re:' field list and signature block, the Form 3881 PRA Staff address block, and the summary's Manufacturer, Distributor, Company Contact Person, Device Name, Classification and Substantial Equivalence blocks, and the running page header and footer of letter page 2 ('K190315 - Sheryl Skinner Page 2' and the FDA address footer with its 'Doc ID# 04017.04.03', which is therefore no longer kept as printed) were removed, by the user's decision, with the words otherwise unchanged; left as converted are the separate Distributor name line (which keeps its centering), and the garbled signature picture text with its stray 'r' line. The Indications for Use form was restructured by the user's decision to follow the structure of the PAXgene K231469 summary (title block with hard line breaks, no separate heading, checkbox item); the lower-case 'k190315' and the 'Page 1 of 1' line were left as printed; the Form 3881 header was restored to the PDF's field order from the page image.
+:topic-related: gudid-07333066016924, ext-fda-k190315-510k-decision-memorandum
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Phadia AB. 510(k) clearance letter, Indications for Use and 510(k) Summary: K190315, ImmunoCAP Allergen e229, Allergen Component rCan f 4 Dog; e230, rCan f 6 Dog; e231, rFel d 7 Cat. Applicant: Phadia AB. FDA letter dated May 15, 2019 (Doc ID 04017.04.03), correcting the letter of May 14, 2019; FDA Form 3881 (7/17); Phadia AB 510(k) Summary, Date of Summary Preparation February 11, 2019; 6 pages. Accessed December 10, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf19/K190315.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k190315-510k-summary]]
+= ImmunoCAP e229 e230 e231 510(k) Summary K190315
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/immunocap-e229-e230-e231-510k-summary-k190315/k190315-510k-summary-image-01.jpg["Picture on page 1",width=256]
+
+indexterm:[regulatory decision, FDA clearance letter]
+
+May 15, 2019
+
+Phadia AB +
+Sheryl Skinner +
+Associate Director Regulatory and Quality +
+Phadia US Inc +
+4169 Commercial Ave +
+Portage, Michigan 49002
+
+Re: K190315 +
+Trade/Device Name: ImmunoCAP Allergen e229, Allergen Component rCan f 4 Dog, ImmunoCAP Allergen e230, Allergen Component rCan f 6 Dog, ImmunoCAP Allergen e231, Allergen Component rFel d 7 Cat +
+Regulation Number: 21 CFR 866.5750 +
+Regulation Name: Radioallergosorbent (RAST) immunological test system +
+Regulatory Class: Class II +
+Product Code: DHB +
+Dated: February 12, 2019 +
+Received: February 13, 2019
+
+Dear Sheryl Skinner:
+
+This letter corrects our substantially equivalent letter of May 14,
+2019.
+
+We have reviewed your Section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (Act) that do not require approval of a
+premarket approval application (PMA).
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+Although this letter refers to your product as a device,
+please be aware that some cleared products may instead be
+combination products.
+The 510(k) Premarket Notification Database located at
+[.underline]##https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm##
+identifies combination product submissions.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+Please note:
+CDRH does not evaluate information related to contract
+liability warranties.
+We remind you,
+however, that device labeling must be truthful and not misleading.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to additional controls.
+Existing major regulations affecting your device can be found in the Code of
+Federal Regulations,
+Title 21, Parts 800 to 898. In addition,
+FDA may publish further announcements concerning your device in
+the [.underline]##Federal Register.##
+
+Please be advised that FDA's issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies.
+You must comply with all the Act's requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Part 801 and Part 809);
+medical device reporting (reporting of medical device-related
+adverse events) (21 CFR 803) for devices or postmarketing
+safety reporting (21 CFR 4,
+Subpart B) for combination products (see
+[.underline]##link:https://www.fda.gov/CombinationProducts/GuidanceRegulatoryInformation/ucm597488.htm[{empty}https://www.fda.gov/CombinationProducts/GuidanceRegulatoryInformation/ucm597488.htm)];##
+good manufacturing practice requirements as set forth in the
+quality systems (QS) regulation (21 CFR Part 820) for devices
+or current good manufacturing practices (21 CFR 4,
+Subpart A) for combination products;
+and, if applicable,
+the electronic product radiation control provisions (Sections
+531-542 of the Act);
+21 CFR 1000-1050.
+
+Also, please note the regulation entitled,
+"Misbranding by reference to premarket notification" (21 CFR Part 807.97).
+For questions regarding the reporting of adverse events under
+the MDR regulation (21 CFR Part 803),
+please go to
+http://www.fda.gov/MedicalDevices/Safety/ReportaProblem/default.htm.
+
+For comprehensive regulatory information about medical devices
+and radiation-emitting products,
+including information about labeling regulations,
+please see Device Advice
+[.underline]##link:https://www.fda.gov/MedicalDevices/DeviceRegulationandGuidance/[{empty}(https://www.fda.gov/MedicalDevices/DeviceRegulationandGuidance/)]##
+and CDRH Learn
+[.underline]##link:http://www.fda.gov/Training/CDRHLearn[{empty}(http://www.fda.gov/Training/CDRHLearn)].## Additionally,
+you may contact the Division of Industry and Consumer Education
+(DICE) to ask a question about a specific regulatory topic.
+See the DICE website [.underline]##link:http://www.fda.gov/DICE[{empty}(http://www.fda.gov/DICE)]##
+for more information or contact DICE by email
+[.underline]##(DICE@fda.hhs.gov)## or phone (1-800-638-2041 or 301-796-7100).
+
+[.text-center]
+Sincerely,
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/immunocap-e229-e230-e231-510k-summary-k190315/k190315-510k-summary-image-02.png["Picture on page 2. Text in the picture: glas A. Jeffe D ou y -S",width=252]
+
+r
+
+Doug Jeffery +
+Acting Deputy Director +
+Division of Immunology and Hematology Devices +
+OHT7: Office of In Vitro Diagnostics and Radiological Health +
+Office of Product Evaluation and Quality +
+Center for Devices and Radiological Health
+
+Enclosure
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES +
+Food and Drug Administration +
+Indications for Use +
+
+Form Approved: OMB No. 0910-0120 +
+ Expiration Date:
+06/30/2020 +
+indexterm:[indications for use, ImmunoCAP Specific IgE]
+_See PRA Statement below._
+
+510(k) Number _(if known)_ +
+k190315
+
+Device Name +
+ImmunoCAP Specific IgE +
+ImmunoCAP Allergen e229, Allergen Component rCan f 4 Dog, ImmunoCAP Allergen e230, Allergen Component rCan f 6 Dog, ImmunoCAP Allergen e231, Allergen Component rFel d 7 Cat
+
+Indications for Use _(Describe)_ +
+ImmunoCAP Specific IgE Assay is an in vitro quantitative assay
+for the measurement of allergen specific IgE in human serum or
+plasma (EDTA or Na-Heparin).
+It is intended for in vitro diagnostic use as an aid in the
+clinical diagnosis of IgE mediated allergic disorders in
+conjunction with other clinical findings,
+and is to be used in clinical laboratories.
+ImmunoCAP Specific IgE is to be used with the instrument Phadia 100,
+Phadia 250,
+Phadia 1000,
+Phadia 2500 and Phadia 5000.
+
+Type of Use _(Select one or both,
+as applicable)_
+
+* [x] Prescription Use (Part 21 CFR 801 Subpart D) +
+Over-The-Counter
+Use (21 CFR 801 Subpart C)
+
+[.text-center]
+*CONTINUE ON A SEPARATE PAGE IF NEEDED.* +
+This section applies only to requirements of the Paperwork
+Reduction Act of 1995. +
+*++*++DO NOT SEND YOUR COMPLETED FORM TO THE PRA STAFF EMAIL
+ADDRESS BELOW.++*++*
+
+The burden time for this collection of information is estimated
+to average 79 hours per response,
+including the time to review instructions,
+search existing data sources,
+gather and maintain the data needed and complete and review the
+collection of information.
+Send comments regarding this burden estimate or any other
+aspect of this information collection,
+including suggestions for reducing this burden,
+to:
+
+Department of Health and Human Services +
+Food and Drug Administration +
+Office of Chief Information Officer +
+Paperwork Reduction Act (PRA) Staff +
+_PRAStaff@fda.hhs.gov_
+
+[.text-center]
+_“An agency may not conduct or sponsor,
+and a person is not required to respond to,
+a collection of information unless it displays a currently
+valid OMB number.”_
+
+*FORM FDA 3881 (7/17)*
+
+[.text-center]
+Page 1 of 1
+
+PSC Publishing Services (301) 443-6740 EF
+
+*510(k) Summary*
+
+indexterm:[510(k) summary, Phadia AB]
+
+This 510(k) Summary is prepared in accordance with the
+requirements of 21 CFR Part 807.92.
+
+*Premarket Notification 510(k) No*:
+K190315
+
+*Date of Summary Preparation*:
+February 11,
+2019
+
+*Manufacturer*:
+
+Phadia AB +
+Rapsgatan 7P +
+P.O. Box 6460 +
+751 37 Uppsala, Sweden
+
+*Distributor*:
+Phadia US Inc. +
+4169 Commercial Avenue +
+Portage, MI 49002
+
+*Company Contact Person*:
+
+Sheryl Skinner +
+Associate Director Quality and Regulatory +
+Phadia US Inc. +
+4169 Commercial Avenue +
+(269) 568-3603 +
+[.underline]##sheryl.skinner@thermofisher.com##
+
+*Device Name*:
+
+ImmunoCAP Specific IgE +
+*-* ImmunoCAP Allergen e229, Allergen Component rCan f4, Dog (14-5755-01) +
+*-* ImmunoCAP Allergen e230, Allergen Component rCan f6, Dog (14-6081-01) +
+*-* ImmunoCAP Allergen e231, Allergen Component rFel d7, Cat (14-6082-01)
+
+*Common Name*:
+
+Automated in vitro quantitative assay for the measurement of
+allergen specific IgE antibodies.
+
+*Classification*:
+
+[.underline]##Product Code## DHB +
+[.underline]##Class## II +
+[.underline]##CFR## 866.5750
+
+*Substantial Equivalence to:*
+
+K051218, K962274
+
+indexterm:[predicate device, K051218]
+
+ImmunoCAP Specific IgE +
+*-* ImmunoCAP Allergen e5, Dog dander (14-4110-01) +
+*-* ImmunoCAP Allergen e1, Cat dander (14-4109-01)
+
+*Indications For Use Statement*
+
+ImmunoCAP Specific IgE is an in vitro quantitative assay for
+the measurement of allergen specific IgE in human serum or
+plasma (EDTA or Na-Heparin).
+It is intended for in vitro diagnostic use as an aid in the
+clinical diagnosis of IgE mediated allergic disorders in
+conjunction with other clinical findings,
+and is to be used in clinical laboratories.
+ImmunoCAP Specific IgE is to be used with the instruments Phadia 100,
+Phadia 250,
+Phadia 1000,
+Phadia 2500,
+and Phadia 5000.
+
+*Device Description Reagents*
+
+ImmunoCAP Specific IgE reagents are modular in concept and are
+available individually.
+For a complete listing of reagents needed to perform the Phadia
+ImmunoCAP Specific IgE assay,
+please consult the ImmunoCAP Specific IgE Conjugate Directions for Use.
+
+*Instrument System*
+
+Phadia 100,
+Phadia 250,
+Phadia 1000,
+Phadia 2500 and Phadia 5000 instrument systems,
+and associated software,
+processes all steps of the assay and calculates results
+automatically after the assay is completed.
+
+*ImmunoCAP Specific IgE,
+Test Principle*
+
+The allergen of interest,
+covalently coupled to ImmunoCAP,
+reacts with the specific IgE in the patient sample.
+After washing away non-specific IgE,
+enzyme labeled antibodies against IgE are added to form a complex.
+After incubation,
+unbound enzyme-anti-IgE is washed away and the bound complex is
+then incubated with a developing agent.
+After stopping the reaction,
+the fluorescence of the eluate is measured.
+The higher the response value,
+the more specific IgE is present in the specimen.
+To evaluate the test results,
+the responses for the patient samples are transformed to
+concentrations with the use of a calibration curve.
+
+*Reason for Submission*
+
+This submission is to add three new ImmunoCAP Allergen
+Components to the previously cleared ImmunoCAP Allergen
+Specific IgE assay system.
+
+The addition of the new ImmunoCAP Allergen Components do not
+affect the Intended Use or the Indications for Use Statements.
+The previously cleared system may be referenced under K051218.
+
+*Performance Characteristics*
+
+The new ImmunoCAP Allergen Components were compared to the
+extract based predicate device with the use of clinical
+positive samples.
+In addition,
+samples from healthy,
+non-atopic donors were studied.
+Analytical performance characteristics for the new ImmunoCAP
+Allergen Components were established by Precision,
+Lot-to-Lot Reproducibility,
+Linearity,
+Limit of Detection,
+and Stability studies.
+Inhibition studies verified the analytical specificity of the
+allergen components.
+
+*Conclusion*
+
+indexterm:[substantial equivalence, ImmunoCAP Specific IgE]
+
+The safety and effectiveness of the cleared device ImmunoCAP
+Specific IgE system for the determination of specific IgE
+antibodies have been established in previous 510(k) submissions.
+This submission covers the addition of three new ImmunoCAP
+Allergen Component to the existing ImmunoCAP Specific IgE assay.
+The addition of the new ImmunoCAP Allergen Components do not
+affect the Intended Use / Indications for Use Statements.

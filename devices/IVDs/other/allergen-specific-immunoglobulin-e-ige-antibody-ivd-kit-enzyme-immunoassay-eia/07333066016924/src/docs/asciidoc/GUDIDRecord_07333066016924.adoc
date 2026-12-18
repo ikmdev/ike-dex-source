@@ -1,0 +1,24 @@
+= GUDID Device Record: ImmunoCAP Allergen e231, Allergen component rFel d 7 Cat (07333066016924)
+:doctype: article
+:toc: left
+:toclevels: 3
+:source-highlighter: rouge
+:icons: font
+:author: IKE Network
+:device-primary-di: 07333066016924
+:device-name: ImmunoCAP Allergen e231, Allergen component rFel d 7 Cat
+:device-labeler: Phadia AB
+:device-gmdn-term: Allergen-specific immunoglobulin E (IgE) antibody IVD, kit, enzyme immunoassay (EIA)
+:document-type: GUDID
+:source-topic: gudid-07333066016924
+:topics: {generated}/topics-asciidoc
+:imagesdir: {topics}/images
+
+// Reconstruction assembly of one ingested source document (IKE-ASSEMBLY).
+// The file name matches the name the DeX record will use in its :src-*: attributes, so the record's links resolve.
+// The topic carries its own numbering and lettering, so :sectnums: is deliberately not set.
+// The record asserts no copyright for itself; the GMDN trademark notice is quoted in the topic's :topic-license:.
+// The GMDN term name is the full name from the AccessGUDID API (relayed by the orchestrator); the GUDID PDF prints it truncated as 'Allergen-specific'. K190315 also covers ImmunoCAP Allergen e229 and e230, which are not yet ingested.
+// No IFU assembly: no package insert was supplied for this device.
+
+include::{topics}/topics/gudid/GUDIDRecord_07333066016924.adoc[leveloffset=+1]
