@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00810173651257</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00810173651257: Healgen COVID-19 FLU A/B Combo De Novo Test (GCFC-525SKa-H4)</name>
+    <description>Source documents for Healgen Scientific Limited Liability Company Healgen COVID-19 FLU A/B Combo De Novo Test (GCFC-525SKa-H4) (GUDID, De Novo DEN240029 classification order and decision summary), rebuilt from the topic library. The IFU is deferred and not ingested.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00810173651257</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00850076346027</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00850076346027: Healgen fentanyl test (FBFEN-102G)</name>
+    <description>Source documents for Healgen Life Science, LLC Healgen fentanyl test (FBFEN-102G) (GUDID, the K251972 decision summary and 510(k) summary already ingested, and CLIA waiver CW250016 decision summary), rebuilt from the topic library. The IFU is deferred and not ingested.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00850076346027</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>

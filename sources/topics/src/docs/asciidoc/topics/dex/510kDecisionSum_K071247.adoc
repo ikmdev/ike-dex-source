@@ -1,0 +1,329 @@
+// dex-k071247
+// Topic: 510kDecisionSum_K071247
+// Type: reference
+// Status: review
+:topic-id: dex-k071247
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K071247, DHR, N Latex RF Kit, rheumatoid factor, particle enhanced nephelometry, Dade Behring, BN systems, substantial equivalence
+:topic-summary: Whole-document DeX record of K071247: Dade Behring's N Latex RF Kit, a particle enhanced nephelometric assay for rheumatoid factor in human serum and plasma on BN systems, with the regulation, predicate, performance data and the substantial equivalence conclusion.
+:topic-notes: DeX record: whole document, verbatim as converted, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the 510(k) gate text (510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION, DECISION SUMMARY, A. 510(k) Number K071247). The PDF asserts no copyright, trademark-ownership or license terms. The URL follows the pattern recorded in the source tracker and was not opened. The PDF has 6 pages. Automated fidelity gates were run on the converter output (tables and links pass; the text gate fails (1,287 PDF words against 1,294 in the AsciiDoc) and 2 of 7 ruled tables differ in column count). Conversion problems were listed to the user, who chose to leave them as converted (the failed text and column gates); nothing else was hand-edited. 8 index terms, within the 5-15 range for DeX.
+:topic-related: gudid-00842768006890, ext-fda-k071247-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary: K071247, N Latex RF Kit. Applicant: Dade Behring, Inc.. Document K071247, 6 pages. Accessed December 1, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K071247.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k071247]]
+= 510kDecisionSum_K071247
+
+indexterm:[510(k) number, K071247]
+indexterm:[N Latex RF Kit]
+indexterm:[rheumatoid factor]
+indexterm:[particle enhanced nephelometry]
+indexterm:[FDA product code DHR]
+indexterm:[21 CFR 866.5775, rheumatoid factor test system]
+indexterm:[Dade Behring, Inc.]
+indexterm:[substantial equivalence]
+
+== A. 510(k) Number:
+
+k071247
+
+== B. Purpose for Submission:
+
+New device
+
+== C. Measurand:
+
+Rheumatoid factor (RF)
+
+== D. Type of Test:
+
+Particle enhanced nephelometry
+
+== E. Applicant:
+
+Dade Behring,
+Inc.
+
+== F. Proprietary and Established Names:
+
+N Latex RF Kit
+
+== G. Regulatory Information:
+
+. [.underline]##Regulation sections:##
+
+21 CFR 866.5775 Rheumatoid factor immunological test system 2.
+[.underline]##Classifications:##
+
+Class II 3. [.underline]##Product codes:##
+
+DHR System,
+test, rheumatoid factor 4. [.underline]##Panel:##
+
+Immunology (82)
+
+== H. Intended Use:
+
+. [.underline]##Intended use(s):##
++
+Quantitative determination of rheumatoid factors (RF) in human serum,
+lithium heparin and EDTA plasma on the BN™ II and BN ProSpec®
+Systems as an aid in the diagnosis of rheumatoid arthritis.
+
+. [.underline]##Indication(s) for use:##
+
+Same as the Intended Use 3. [.underline]##Special conditions
+for use statement(s):##
+
+Prescription use 4. [.underline]##Special instrument
+requirements:##
+
+BN II or BN ProSpec Systems
+
+== I. Device Description:
+
+The device consists of N RF Reagent:
+a suspension of polystyrene particles coated with an
+immunocomplex of human-γ-globulin/anti-human-γ-globulin from sheep;
+and N RF Supplement:
+an aqueous solution of polyethylene glycol containing detergent.
+
+== J. Substantial Equivalence Information:
+
+. [.underline]##Predicate device name(s):##
+
+Dade Behring N RF Latex 2. [.underline]##Predicate 510(k) number(s):##
+
+k942328
+
+[start=3]
+. [.underline]##Comparison with predicate:##
++
+[cols="<1,<32,<33,<32,<1",width=83%,options=noheader]
+|===
+| 3+^h|Similarities |
+
+2+^h|Item ^h|New Device 2+^h|Predicate
+
+2+| h|N Latex RF Kit 2+h|N Latex RF
+
+2+|Indications for use |Aid in the diagnosis of rheumatoid arthritis 2+|Same
+
+2+|Methodology |Nephelometry 2+|Same
+
+2+|Capture |Immunocomplex of human-γ-globulin/sheep anti-human-γ-globulin 2+|Same
+
+2+|Calibrator referenced to: |N Rheumatology Standard SL and 1^st^ British Standard 64/0023 2+|Same
+
+2+|Reportable range |10-640 IU/mL 2+|Same
+|===
++
+[cols="<1,<32,<1,^30,<1,<1,^31,<1",width=83%,options=noheader]
+|===
+| 6+^h|Differences |
+
+2+^h|Item | h|New Device | | h|Predicate |
+
+2+|Reagents
+3+|N RF Reagent – _liquid_ and N RF Supplement Reagent - liquid
+3+a|N RF Reagent – _lyophilized_ and N RF Supplementary Reagent
+
+* liquid
+
+2+|Sample type 3+|Serum 3+|Serum, lithium heparin or EDTA plasma
+
+2+|Analyzer 3+|BN Systems 3+|BN II and BN ProSpec Systems
+|===
+
+== K. Standard/Guidance Document Referenced (if applicable):
+
+CLSI EP5-_A2 Evaluation of Precision Performance of
+Quantitative Measurement Methods_;
+Approved Guideline-Second Edition;
+and CLSI EP7-A2 _Interference Testing in Clinical Chemistry_;
+Approved Guideline-Second Edition
+
+== L. Test Principle:
+
+Polystyrene particles coated with an immunocomplex consisting
+of human immunoglobulin and anti-human IgG from sheep are
+aggregated when mixed with samples containing RF.
+These aggregates scatter a beam of light passed through the sample.
+The intensity of the scattered light is proportional to the
+concentration of the protein in the sample.
+The result is evaluated by comparison with a standard of known concentration.
+
+== M. Performance Characteristics (if/when applicable):
+
+. [.underline]##Analytical performance:##
+
+[loweralpha]
+.. _Precision/Reproducibility:_
++
+Precision testing was performed on a BN II System in accordance
+with CLSI EP5-A2. Specimens at each level were analyzed in duplicate,
+twice a day,
+for 20 days.
+The repeatability,
+between-run and within-lab %CVs were calculated by the analysis
+of variance method.
++
+[cols="<27,^12,^21,^23,^17",width=84%,options=header]
+|===
+^|Sample |Mean IU/mL |Repeatability %CV |Between Run %CV |Within Lab %CV
+
+|Control SL/1 |69.3 |2.2 |5.2 |5.7
+
+|Control SL/2 |170.2 |2.2 |3.1 |3.8
+
+|Serum pool low 1 |27.9 |2.7 |5.4 |7.9
+
+|Serum pool low 2 |81.3 |2.2 |4.8 |5.3
+
+|Serum pool high 1 |582.7 |5.1 |4.8 |7.7
+
+|Serum pool high 2 |600.8 |5.3 |5.8 |8.1
+|===
+
+.. Linearity/assay reportable range:
++
+[.underline]##Linearity## across the assay range (approximately
+10 to 640 IU/mL) was confirmed by testing an internal,
+high standard.
+The standard was serially diluted with System Diluent down to
+the lower measuring range (693.2 down to 10.8 IU/mL) on a BN II Analyzer.
+Each dilution was tested in replicates of three.
+Data were analyzed using linear regression analysis.
+The slope was 1.021,
+intercept 0.665 and r = 1.00.
++
+image::dex/k071247/k071247-510k-decision-summary-image-01.png["Picture on page 3",width=478]
++
+[.underline]##Hook Effect:## The possibility of hook effect
+occurring was evaluated with a serum sample above the assay range.
+The sample was serially diluted and analyzed on the BN II
+analyzer and demonstrated no hook effect up to 3967 IU/mL.
+
+.. Traceability, Stability, Expected values (controls, calibrators, or methods): The calibrator is standardized against the N Rheumatology Standard SL and 1^st^ British Standard 64/0023.
+.. Detection Limit/Analytical Sensitivity: +
+The analytical sensitivity of the assay was determined by the lower limit of the reference curve (approximately 10 IU/mL).
+.. Analytical specificity: +
+Interference testing was performed according to CLSI EP7-A2 to determine the effect of bilirubin (0.6 g/L) and hemoglobin (10/g/L). Testing was conducted by running a serum sample without the interferant and comparing it to the value obtained from the same sample to which the potential interferant had been added. For each spiked sample, the % recovery was determined. Percent recoveries ranged from 92.3 to 100.7% in the bilirubin spiked samples and from 89.7 to 95.6% for hemoglobin f. Assay cut-off:
++
+Testing of serum from 253 adult European blood donors resulted
+in a 97.5^th^ percentile of 15.9 IU/mL.
+
+. [.underline]##Comparison studies:##
+
+[loweralpha]
+.. _Method comparison with predicate device:_
++
+Serum samples from 90 subjects were tested on the BN II analyzer.
++
+image::dex/k071247/k071247-510k-decision-summary-image-02.png["Picture on page 4",width=576]
++
+[cols="<31,^31,^39",width=82%,options=noheader]
+|===
+2+|*Parameter*: h|95% confidence interval
+
+3+|N = 90 (15.8 – 598.8 IU/mL)
+
+|Slope |1.098 |1.0505, 1.1560
+
+|Intercept |-12.94 |-19.7692, -8.6201
+
+|Pearson correlation coefficient |r=0.9757 (r^2^=0.9520) <|
+|===
++
+For samples with results ++<++100 IU/mL:
++
+image::dex/k071247/k071247-510k-decision-summary-image-03.png["Picture on page 5",width=538]
++
+[cols="<31,^31,^39",width=82%,options=noheader]
+|===
+2+|*Parameter*: h|95% confidence interval
+
+3+|N=43 (20 – 78.3)
+
+|Slope |0.9916 |0.8310, 1.1713
+
+|Intercept |-6.8057 |-17.4694, 1.5805
+
+|Pearson correlation coefficient |r=0.8709 (r^2^=0.7584) <|
+|===
+
+[loweralpha]
+[start=2]
+.. _Matrix comparison:_
++
+A comparison was performed with matched specimens of serum,
+lithium heparin (n=111) and EDTA (n=33) plasma.
+Passing-Bablok regression analyses showed the following:
++
+Serum vs. lithium heparin plasma
++
+[cols="<31,^31,^39",width=82%,options=noheader]
+|===
+2+|*Parameter*: h|95% confidence interval
+
+3+|N = 111 (14.5 – 533 IU/mL)
+
+|Slope |0.963 |0.949, 0.977
+
+|Intercept |0.928 |-0.767, 2.221
+
+|Pearson correlation coefficient |r=0.992 (r^2^=0.984) <|
+|===
++
+Serum vs. EDTA plasma (n=33)
++
+[cols="<31,^31,^39",width=82%,options=noheader]
+|===
+2+|*Parameter*: h|95% confidence interval
+
+3+|N = 33 (19.1 – 527 IU/mL)
+
+|Slope |0.957 |0.923, 0.998
+
+|Intercept |-12.94 |-3.670, 1.659
+
+|Pearson correlation coefficient |r=0.997 (r^2^=0.994) <|
+|===
+
+.. _Behring ProSpec analyzer (k001647) compared to the BN II analyzer_ The Performance Study Protocol included method comparison and precision. Between run %CVs ranged from 1.1 to 5.3% and within lab ranged from 2.2 to 6.3%. The linearity studies showed a slope of 0.98 and r = 1.0. The two instruments were compared by testing 86 samples ranging from 18.7 to 510.3 IU/mL. The comparison showed the following: y = 1.1 – 13.4, r = 0.99. Established acceptance criteria were met.
+. [.underline]##Clinical studies:##
+
+[loweralpha]
+.. _Clinical Sensitivity:_
++
+Not determined _b.
+Clinical specificity_*_:_*
++
+Not determined c.
+Other clinical supportive data (when a. and b. are not applicable):
++
+Not applicable
+
+. [.underline]##Clinical cut-off##[.underline]##*:*##
++
+Not determined
+
+. [.underline]##Expected values/Reference range:##
++
+The expected value in the normal population is negative.
+However, apparently healthy asymptomatic individuals may have RF,
+usually of low titer.
+The incidence of false positive increases with age and is
+similar in females and males.
+
+== N. Proposed Labeling:
+
+The labeling is sufficient and satisfies the requirements of 21
+CFR Part 809.10.
+
+== O. Conclusion:
+
+The submitted information in this premarket notification is
+complete and supports a substantial equivalence decision.
