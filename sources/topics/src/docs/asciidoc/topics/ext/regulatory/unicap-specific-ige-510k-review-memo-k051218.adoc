@@ -1,0 +1,73 @@
+// ext-fda-k051218-review-memo
+// Topic: UniCAP Specific IgE 510(k) Review Memorandum K051218
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k051218-review-memo
+:topic-type: reference
+:topic-status: review
+:topic-keywords: Special 510(k), review memorandum, K051218, Pharmacia Diagnostics AB, UniCAP Specific IgE, ImmunoCAP Specific IgE Calibrators 0-100, calibrator system, limit of detection, device modification, substantial equivalence, predicate k962274
+:topic-summary: Reproduces the FDA review memorandum for Special 510(k) K051218, a device modification of the UniCAP Specific IgE assay and conjugate: checklist of required items, the change to the calibrator system (0 kU/l calibrator added, 50 kU/l calibrator removed, range extended below 0.35 kU/l, limit of detection 0.1 kU/l) and the recommendation of substantial equivalence to predicate k962274.
+:topic-notes: Whole-document topic, 2-page PDF reproduced as converted, no decomposition needed. This is a Special 510(k) review memorandum and it fails the README decision-summary gate: page 1 is headed 'SPECIAL 510(k): Device Modification' and 'To: THE FILE RE: DOCUMENT NUMBER K051218', with no '510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION' heading, no 'DECISION SUMMARY' heading and no 'A. 510(k) Number:' field. FDA's 510(k) database page for K051218 lists this PDF (reviews/K051218.pdf) as 'Decision Summary (FDA Review)'; by the user's decision it is ingested as an ext/regulatory topic, the same rule as the other Special 510(k) memoranda, and no dex-k051218 record is created. The file was named K051218_510k_decision_summary.pdf. The memo names no applicant, author, date or signature. Applicant Pharmacia Diagnostics AB (database device name 'MODIFICATION TO: UNICAP SPECIFIC IGE', decision date 06/09/2005, product code DHB) and the listing of this PDF come from the FDA 510(k) database page https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K051218, fetched via WebFetch on December 14, 2026; the source URL below is the one that page gives (http, as listed). PDF metadata (author 'CDRH', company 'FDA/CDRH', creator Acrobat PDFMaker 7.0.5 for Word, title 'SPECIAL 510(k): Device Modification', created April 20, 2006, source modified June 13, 2005) is not part of the content; the converter's level-1 title line from it was replaced by the topic title. This one topic is shared by the three K051218 device folders (DIs 07333066019604, 07333066019659 and 07333066019666). The retrieval date, December 10, 2026, is the date chosen by the user. The PDF asserts no copyright, trademark-ownership or license terms (it uses the mark UniCAP®). It is a text PDF, not a scan, converted with the tagged engine; no '// Check', '// REVIEW' or '// DATA-CHECK' comments. Left as converted by decision: the fidelity check failed the text gates (content recall 98.4% against 99.5%; in-order 98.1% against 99%) and flagged two data tokens ('0.35 kU' twice and '0.1 kU') because the subscript A of the unit kU_A/l is lost throughout ('kUA/l' in the bullets 'below 0.35 kUA/l' and 'LOD from <0.35 kUA/l to 0.1 kUA/l'); no other numbers differ from the PDF. The less-than sign is written ++<++ and renders as '<'. The heading line 'To: THE FILE RE: DOCUMENT NUMBER K051218' runs onto one line and the rule under it is dropped. The converter reads 15 list items against 11 in the PDF tags; the nested alpha and roman sub-lists (5a-5c and i-ii) are separated from item 5 by blank lines and attribute lines, so they may not render nested under item 5 and item 6 ('Truthful and Accurate Statement') follows the roman list (not rendered here: asciidoctor is not installed), as in the K063591 memo. The dashes of the bulleted items under 'This change was for:' are kept as a bullet list. Four index terms.
+:topic-related: gudid-07333066019604, gudid-07333066019659, gudid-07333066019666, ext-fda-k051218-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Special 510(k): Device Modification, review memorandum (listed by FDA's 510(k) database as Decision Summary (FDA Review)): K051218, UniCAP Specific IgE Assay and UniCAP Specific IgE Conjugate 100 and 400. Applicant: Pharmacia Diagnostics AB. Document K051218, 2 pages, PDF created April 20, 2006. Accessed December 10, 2026. http://www.accessdata.fda.gov/cdrh_docs/reviews/K051218.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k051218-review-memo]]
+= UniCAP Specific IgE 510(k) Review Memorandum K051218
+
+indexterm:[regulatory decision, special 510(k)]
+
+*SPECIAL 510(k):
+Device Modification*
+
+*To:* THE FILE *RE:* DOCUMENT NUMBER K051218
+
+UniCAP® Specific IgE Assay and UniCAP® Specific IgE Conjugate 100 and 400
+
+indexterm:[device modification, calibrator system]
+
+indexterm:[predicate device, UniCAP Specific IgE Assay K962274]
+
+This 510(k) submission contains information/data on
+modifications made to the SUBMITTER’S own Class II devices
+requiring 510(k).
+The following items are present and acceptable:
+
+. The name and 510(k) number of the SUBMITTER’S previously cleared device: UniCAP® Specific IgE Assay (k962274)
+. Submitter’s statement that the *INDICATION/INTENDED USE* of the modified device as described in its labeling *HAS NOT CHANGED* *_(page 1 of 16 under the section “General Information”)_* along with the proposed labeling which includes instructions for use, package labeling.
+. A description of the device *MODIFICATION(S),* including clearly labeled diagrams, engineering drawings, photographs, user’s and/or service manuals in sufficient detail to demonstrate that the *FUNDAMENTAL SCIENTIFIC TECHNOLOGY* of the modified device *has not changed*_._
++
+*This change was for:*
+
+* a change in the calibrator system in order to extend the technical measuring range for specific IgE antibodies below 0.35 kUA/l;
+* The change includes addition of a 0 kU/l calibrator and removal of the 50 kU/l calibrator, keeping the same number of calibrators in the kit;
+* change in LOD from ++<++0.35 kUA/l to 0.1 kUA/l; and
+* change in calibrator reagent name from UniCAP Specific IgE Calibrators to ImmunoCAP Specific IgE Calibrators 0-100
+. *Comparison Information* (similarities and differences): The differences to applicant’s legally marketed predicate device are listed in ++#++3. The similarities to applicant’s legally marketed predicate device are in labeling, intended use, sample type, antibody, method principle, instrumentation, sample volume, incubation temperature and process time.
+. A *Design Control Activities Summary* which includes:
+
+[loweralpha]
+.. Identification of Risk Analysis method(s) used to assess the impact of the modification on the device and its components, and the results of the analysis *_(page 7 of 16 and Report on Risk Analysis)._*
+.. Based on the Risk Analysis, an identification of the verification and/or validation activities required, including methods or tests used and acceptance criteria to be applied *_(page 7 of 16 and Report on Risk Analysis)._*
+.. A declaration of conformity with design controls. The declaration of conformity should include:
+
+[lowerroman]
+... A statement signed by the individual responsible, that, as required by the risk analysis, all verification and validation activities were performed by the designated individual(s) and the results demonstrated that the predetermined acceptance criteria were met *_(page 12 of 16)_*, and
+... A statement signed by the individual responsible, that the manufacturing facility is in conformance with design control procedure requirements as specified in 21 CFR 820.30 and the records are available for review *_(page 12 of 16)_*.
+. A *Truthful and Accurate Statement*, a *510(k) Summary* and the *Indications for Use Enclosure.*
+
+indexterm:[substantial equivalence, recommendation]
+
+The labeling for the modified subject devices has been reviewed
+to verify that the indication/intended use statements for the
+devices are unaffected by the modification.
+In addition,
+the submitter’s description of the particular modification(s)
+and the comparative information between the modified and
+unmodified devices demonstrate that the fundamental scientific
+technology has not changed.
+The submitter has provided the design control information as
+specified in The New 510(k) Paradigm and on this basis,
+I recommend the devices be determined substantially equivalent
+to the previously cleared devices.

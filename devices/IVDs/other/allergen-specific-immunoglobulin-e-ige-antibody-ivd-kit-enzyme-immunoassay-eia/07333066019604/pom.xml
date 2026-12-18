@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>07333066019604</artifactId>
+    <packaging>pom</packaging>
+
+    <name>07333066019604: ImmunoCAP Specific IgE Curve Controls</name>
+    <description>Source documents for Phadia AB ImmunoCAP Specific IgE Curve Controls (GUDID, 510(k) K051218 review memorandum and 510(k) summary; the two K051218 documents are shared with the other K051218 devices 07333066019604, 07333066019659 and 07333066019666), rebuilt from the topic library. The DeX record is not yet ingested.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_07333066019604</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
