@@ -1,0 +1,197 @@
+// gudid-07333066013152
+// Topic: GUDIDRecord_07333066013152
+// Type: reference
+// Status: review
+:topic-id: gudid-07333066013152
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 30506, Plasma protein IVD control, EliA ANCA/GBM Positive Control 2500/5000, EliA, Phadia AB, Phadia 2500/5000, 83-0008-71, JJY, multi-analyte control, ANCA, GBM, Rx, K173792
+:topic-summary: Describes the AccessGUDID device record for DI 07333066013152: EliA ANCA/GBM Positive Control 2500/5000, catalog and model 83-0008-71, a single-use prescription control from Phadia AB stored at 2 to 8 degrees Celsius, under GMDN term 30506, product code JJY, listed as exempt from premarket submission with no submission number.
+:topic-notes: GUDID record: whole document, as converted from the PDF (3 pages, text layer present, tagged engine, OCR off so the two page-1 pictures stay pictures); exempt from size bounds as for the other GUDID records. Nothing hand-corrected. GMDN CHECK: the GMDN Term Name ('Plasma protein IVD, control') and the GMDN Term Definition ('A material which is used to verify the performance of an assay intended to be used for the quantitative measurement of plasma proteins in a clinical specimen.') were compared with the PDF text on page 2 and are complete; there was no converter truncation, so no hand fix was made. One automatic correction by the converter (the Package DI number 07333066014166 was split across two lines in the PDF, 0733306601416 and 6, and was joined without a space; confirmed against the PDF text). Left as converted by decision: the page-1 banner, notice and device identifier fields converted as one table with fields running together in one cell (check_fidelity.py: text content recall 99.6% against the 99.5% gate, in-order recall 90.7% against the 99.0% gate, FAIL, weakest on page 1), the NIH banner text (including its Executive Order 14434 sentence) as printed, ligature characters (the fi ligature) in 'Deﬁnition', all headings at level 1, the Notice box as plain text, the two small page-1 pictures (AccessGUDID logo and close icon) as pictures. Source file: GUDID PDF created December 15, 2026 (file metadata), SHA-256 d04086ba9b5d4b599709bbd5117a27135338ee595d65f8e6820db3f3c11ab4b6. NAME AND NUMBER CHECK: the record has no premarket submission number ('Premarket Submission Number Not Available/Not Released') and reads 'Device Exempt from Premarket Submission: Yes', yet the 510(k) K173792 that is ingested for this device lists the EliA ANCA/GBM Positive Control 2500/5000 (human serum with IgG antibodies to PR3, MPO and GBM, 6 single-use vials of 0.3 mL) as a component of the EliA PR3S, MPOS and GBM test systems on the Phadia 2500/5000, so the link to K173792 comes from the product name, not from a number in the record. The record's labeler is Phadia AB; the K173792 Decision Memorandum names Phadia US, Inc. as applicant, while the 510(k) summary and the clearance letter give Phadia AB (contact at Phadia US Inc.). The record gives FDA product code JJY (Multi-analyte controls, all kinds (assayed)), while K173792 lists product codes MOB and MVJ for the assays. The package DI 07333066014166 holds 6 units of the primary DI. The customer contact phone and email in the record are placeholders (+469999999999, xx@xx.xx), reproduced as printed. The URL below is the AccessGUDID address constructed from the DI and was not opened. Retrieval date: the date the PDF was created (December 15, 2026) is used. Provenance (originating party, URL, version, retrieval date, handling and quotation) and the converter issues were confirmed by the user in the ingest session; the converter issues were left as converted, and copyright and license wording follows the precedent of earlier GUDID ingests, by the user's decision.
+:topic-related: ext-fda-k173792-decision-memo, ext-fda-k173792-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 07333066013152: EliA ANCA/GBM Positive Control 2500/5000, Phadia AB. Public Version Number 2, Public Version Date September 06, 2023, DI Record Publish Date December 09, 2020, Version or Model 83-0008-71, Public Device Record Key 685af87f-6c13-40be-9b3b-7804ff3a8fd1. Retrieved December 15, 2026. https://accessgudid.nlm.nih.gov/devices/07333066013152
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-07333066013152]]
+= GUDIDRecord_07333066013152
+indexterm:[primary DI, 07333066013152]
+indexterm:[GMDN term, Plasma protein IVD control]
+indexterm:[labeler, Phadia AB]
+indexterm:[EliA ANCA/GBM Positive Control 2500/5000]
+indexterm:[FDA product code JJY]
+indexterm:[version or model, 83-0008-71]
+indexterm:[exempt from premarket submission]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/07333066013152/07333066013152-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: EliA ANCA/GBM Positive Control *Notice:* Any discrepancies with this record compared to the label? 2500/5000 (07333066013152) If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/07333066013152/07333066013152-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## EliA ANCA/GBM Positive Control 2500/5000 [.underline]##Primary DI Number:## 07333066013152 [.underline]##Version or Model:## 83-0008-71 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: 83-0008-71 [.underline]##Device Count:## 1 Company Name: Phadia AB [.underline]##Labeler D-U-N-S® Number++*++:## 354019424 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: EliA ANCA/GBM Positive Control 2500/5000
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |Yes
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|30506 |Plasma protein IVD, control |A material which is used to verify the performance of an assay intended to be used for the quantitative measurement of plasma proteins in a clinical specimen. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<26,<74",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|JJY |Multi-analyte controls, all kinds (assayed)
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+2+|Premarket Submission Number Not Available/Not Released
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## Yes
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 8 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+685af87f-6c13-40be-9b3b-7804ﬀ3a8fd1
+
+[.underline]##Public Version Date:## September 06,
+2023
+
+[.underline]##Public Version Number:## 2
+
+[.underline]##DI Record Publish Date:## December 09,
+2020
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+// DATA-CHECK [fixed] WRAP-JOIN p3 digits split across two lines of a cell or paragraph were joined without a space: '07333066014166' (the PDF wrote no space between '0733306601416' and '6')
+[cols="<16,<17,<16,<19,<21,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+|07333066014166 |6 |07333066013152 | |In Commercial Distribution |
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: +469999999999
+
+Email: xx@xx.xx
