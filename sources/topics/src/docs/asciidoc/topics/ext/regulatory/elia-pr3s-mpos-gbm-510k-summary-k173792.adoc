@@ -1,0 +1,997 @@
+// ext-fda-k173792-510k-summary
+// Topic: EliA PR3S MPOS GBM 510(k) Summary K173792
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k173792-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K173792, clearance letter, Indications for Use, Phadia AB, Phadia US, EliA PR3S, EliA MPOS, EliA GBM, Phadia 2500, Phadia 5000, ANCA, Goodpasture syndrome, MOB, MVJ
+:topic-summary: Reproduces the FDA clearance letter of March 13, 2018, the Indications for Use form and Phadia's 510(k) Summary for K173792: the EliA PR3S, MPOS and GBM immunoassays on the Phadia 2500 and 5000 instruments, with device description, comparison with the cleared assays and performance studies.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 18-page PDF (FDA clearance letter, Indications for Use form and Phadia's 510(k) Summary of Safety and Effectiveness) is reproduced as converted. Whole-document handling is a project decision; the standard default for external sources is decomposition. Not a DeX record: page 1 is a clearance letter, not a Decision Summary; the Decision Memorandum is the separate topic ext-fda-k173792-decision-memo. Converted with the layout engine (auto), OCR off; the converter's own title line ('510(k) Summary of Safety and Effectiveness', from the PDF) was replaced by the topic title; 2 pictures left as pictures (the FDA logo on page 1 and the signature overlay on page 2). HAND-CORRECTED by user decision, NOT reproducible by re-running the converter: the page-2 signature picture's alt text read 'elly Oliner -' and was changed to 'Kelly Oliner -S', and the two stray letters 'K S' the converter wrote as a paragraph next to the picture were removed; a re-conversion reintroduces both. Nothing else hand-corrected. Automatic correction by the converter, shown by a DATA-CHECK comment: a Symbol-font private-use character on page 6 was written as the Greek letter alpha ('alpha3 chain of collagen IV'). Left as converted by decision (the default; no fix was requested): the column gate fails (14 of 25 ruled tables have more columns in the AsciiDoc than the page draws, for example the Feature tables on pages 7 and 9, the 20-column result tables on page 11 and the Dilution range tables on page 12) and the rendering check reports 81 words of table cells it could not match; the running page headers and numbers are in the body. Source file: 510(k) Summary PDF created March 9, 2018 and modified March 15, 2018 (file metadata, Microsoft Word 2013, author Manuela Hog), SHA-256 5d36eae8eb5de29702d10440fb38c159ac8aeb0369e126fd4b9346312df3e3a7. The FDA letter is dated March 13, 2018 (submission dated December 12, 2017, received December 14, 2017) and is addressed to Phadia AB in care of Phadia US Inc.; it lists product codes MOB and MVJ. K140225 is the predicate 510(k). The PDF asserts no copyright, trademark-ownership or license terms. The URL below is the FDA 510(k) summary address constructed from the K-number and was not opened. Retrieval date: no download date is recorded in the file, so the date the file was staged for ingest is used. Seven index terms.
+:topic-related: gudid-07333066014777, gudid-07333066013152, gudid-07333066014630, ext-fda-k173792-decision-memo, ext-fda-k140225-decision-memo, ext-fda-k140225-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Phadia. 510(k) clearance letter, Indications for Use (Form FDA 3881) and 510(k) Summary of Safety and Effectiveness: K173792, EliA PR3S Immunoassay, EliA MPOS Immunoassay, EliA GBM Immunoassay. Applicant: Phadia AB (in care of Phadia US Inc.). FDA letter dated March 13, 2018; 18 pages; FORM FDA 3881 (7/17). Retrieved December 15, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf17/K173792.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k173792-510k-summary]]
+= EliA PR3S MPOS GBM 510(k) Summary K173792
+indexterm:[510(k) summary, K173792]
+indexterm:[clearance letter, March 13, 2018]
+indexterm:[Indications for Use, K173792]
+indexterm:[EliA PR3S, MPOS and GBM immunoassays]
+indexterm:[Phadia 2500 and Phadia 5000 instruments]
+indexterm:[ANCA and anti-GBM antibodies]
+indexterm:[FDA product codes MOB and MVJ]
+
+// ======================================================================
+// DATA-CHECK SUMMARY: 0 item(s) need human review, 1 corrected automatically.
+// Numbers, units, comparators, identifiers and symbols were converted from a PDF whose text layer
+// cannot be fully trusted for them. Each item is marked with a `// DATA-CHECK` comment where it occurs
+// (file-level items are listed below).
+// AI ASSISTANT: tell the user about the automatic corrections marked `fixed` when you report this conversion; they were made from the font's own encoding and can be confirmed against the page image.
+// Delete these comments only after the user has decided about every item.
+// ======================================================================
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/elia-pr3s-mpos-gbm-510k-summary-k173792/k173792-510k-summary-image-01.jpg["Picture on page 1",width=256]
+
+March 13, 2018
+
+Phadia AB ℅ Martin Mann Senior Regulatory Affairs Manager Phadia US Inc.
+
+4169 Commercial Avenue Portage,
+Michigan 49002
+
+Re: K173792 Trade/Device Name:
+EliA PR3s Immunoassay;
+EliA MPOs Immunoassay;
+EliA GBM Immunoassay Regulation Number:
+21 CFR 866.5660 Regulation Name:
+Multiple autoantibodies immunological test system Regulatory Class:
+Class II Product Code:
+MOB, MVJ Dated:
+December 12,
+2017 Received:
+December 14,
+2017
+
+Dear Martin Mann:
+
+We have reviewed your Section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (Act) that do not require approval of a
+premarket approval application (PMA).
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+Please note:
+CDRH does not evaluate information related to contract
+liability warranties.
+We remind you,
+however, that device labeling must be truthful and not misleading.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to additional controls.
+Existing major regulations affecting your device can be found
+in the Code of Federal Regulations,
+Title 21, Parts 800 to 898. In addition,
+FDA may publish further announcements concerning your device in
+the Federal Register.
+
+Please be advised that FDA's issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies.
+You must comply with all the Act's requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Part 801 and Part 809);
+medical device reporting (reporting of medical device-related
+adverse events) (21 CFR 803);
+good manufacturing practice requirements as set forth in the
+quality systems (QS) regulation (21 CFR
+
+U.S. Food & Drug Administration 10903 New Hampshire Avenue Doc
+ID++#++ 04017.02.05 Silver Spring,
+MD 20993 [.underline]##www.fda.gov##
+
+Page 2 - Martin Mann K173792
+
+Part 820);
+and if applicable,
+the electronic product radiation control provisions (Sections
+531-542 of the Act);
+21 CFR 1000-1050.
+
+Also, please note the regulation entitled,
+"Misbranding by reference to premarket notification" (21 CFR Part 807.97).
+For questions regarding the reporting of adverse events under
+the MDR regulation (21 CFR Part 803),
+please go to
+[.underline]##http://www.fda.gov/MedicalDevices/Safety/ReportaProblem/default.htm##
+for the CDRH's Office of Surveillance and Biometrics/Division
+of Postmarket Surveillance.
+
+For comprehensive regulatory information about medical devices
+and radiation-emitting products,
+including information about labeling regulations,
+please see Device Advice
+[.underline]##(https://www.fda.gov/MedicalDevices/DeviceRegulationandGuidance/)##
+and CDRH Learn
+[.underline]##(http://www.fda.gov/Training/CDRHLearn).## Additionally,
+you may contact the Division of Industry and Consumer Education
+(DICE) to ask a question about a specific regulatory topic.
+See the DICE website [.underline]##(http://www.fda.gov/DICE)##
+for more information or contact DICE by email
+[.underline]##(DICE@fda.hhs.gov)## or phone (1-800-638-2041 or 301-796-7100).
+
+[.text-center]
+Sincerely,
+
+// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
+// checked automatically; transcribe it as an AsciiDoc table or verify the image.
+image::ext/elia-pr3s-mpos-gbm-510k-summary-k173792/k173792-510k-summary-image-02.png["Picture on page 2. Text in the picture: Kelly Oliner -S",width=197]
+
+For Lea Carrington Director Division of Immunology and
+Hematology Devices Office of In Vitro Diagnostics and
+Radiological Health Center for Devices and Radiological Health
+
+Enclosure
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES Form Approved:
+OMB No. 0910-0120 Food and Drug Administration Expiration Date:
+06/30/2020
+
+*Indications for Use*
+
+_See PRA Statement below._
+
+510(k) Number _(if known)_
+
+K173792
+
+Device Name
+
+EliA++(TM)++ PR3s Immunoassay,
+EliA++(TM)++ MPOs Immunoassay,
+EliA++(TM)++ GBM Immunoassay
+
+Indications for Use _(Describe)_
+
+EliA PR3s is intended for the in vitro semi-quantitative
+measurement of IgG antibodies directed to proteinase 3 (PR3) in
+human serum and plasma (Li-heparin,
+EDTA) as an aid in the clinical diagnosis of Granulomatosis
+with Polyangiitis (GPA,
+formerly called Wegener’s Granulomatosis) in conjunction with
+other laboratory and clinical findings.
+EliA PR3s uses the EliA IgG method on the instrument Phadia 2500/5000.
+
+EliA MPOs is intended for the in vitro semi-quantitative
+measurement of IgG antibodies directed to myeloperoxidase (MPO)
+in human serum and plasma (Li-heparin,
+EDTA) as an aid in the clinical diagnosis of microscopic
+polyangiitis (MPA) in conjunction with other laboratory and
+clinical findings.
+EliA MPOs uses the EliA IgG method on the instrument Phadia 2500/5000.
+
+EliA GBM is intended for the in vitro semi-quantitative
+measurement of IgG antibodies to α3 chain of collagen IV in
+human serum and plasma (Li-heparin,
+EDTA) as an aid in the clinical diagnosis of Goodpasture
+syndrome in conjunction with other laboratory and clinical findings.
+EliA GBM uses the EliA IgG method on the instrument Phadia 2500/5000.
+
+Type of Use _(Select one or both,
+as applicable)_ Prescription Use (Part 21 CFR 801 Subpart D)
+Over-The-Counter Use (21 CFR 801 Subpart C)
+
+[.text-center]
+*CONTINUE ON A SEPARATE PAGE IF NEEDED.* +
+This section applies only to requirements of the Paperwork
+Reduction Act of 1995. +
+*++*++DO NOT SEND YOUR COMPLETED FORM TO THE PRA STAFF EMAIL
+ADDRESS BELOW.++*++*
+
+The burden time for this collection of information is estimated
+to average 79 hours per response,
+including the time to review instructions,
+search existing data sources,
+gather and maintain the data needed and complete and review the
+collection of information.
+Send comments regarding this burden estimate or any other
+aspect of this information collection,
+including suggestions for reducing this burden,
+to:
+
+Department of Health and Human Services Food and Drug
+Administration Office of Chief Information Officer Paperwork
+Reduction Act (PRA) Staff _PRAStaff@fda.hhs.gov_
+
+[.text-center]
+_“An agency may not conduct or sponsor,
+and a person is not required to respond to,
+a collection of information unless it displays a currently
+valid OMB number.”_
+
+*FORM FDA 3881 (7/17)*
+
+[.text-center]
+Page 1 of 1
+
+PSC Publishing Services (301) 443-6740 EF
+
+*N.1 510(k) Summary of Safety and Effectiveness per 21CFR 807.92(c).*
+
+This summary of safety and effectiveness information is being
+submitted in accordance with the requirements of 21 CFR Part 807.92.
+
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION DECISION SUMMARY
+ASSAY AND INSTRUMENT COMBINATION TEMPLATE*
+
+== A. 510(k) Number:
+
+K173792
+
+== B. Purpose for Submission:
+
+Adding previously cleared assays on the Phadia 2500/5000
+instrument platform
+
+== C. Measurands:
+
+Anti-PR3 autoantibodies Anti-MPO autoantibodies Anti-GBM autoantibodies
+
+== D. Type of Test:
+
+Semi-quantitative measurement immunoassays
+
+== E. Applicant:
+
+Phadia AB Rapsgatan 7P P.O.
+Box 6460 SE-751 37 Uppsala,
+Sweden Tel:
++46-18-16 50 60
+
+510(k) Contact Person:
+
+Martin Mann Regulatory Affairs Manager Phadia US Inc.
+
+4169 Commercial Avenue Portage,
+Mi 49002, USA {plus}1 (-269-492) -1957 (Phone) {plus}1 (-269-492) -7541
+(Fax) mailto:martin.mann@thermofisher.com[{empty}martin.mann@thermofisher.com]
+
+Date of Summary Preparation:
+March 9, 2018
+
+== F. Proprietary and Established Names:
+
+EliA™ PR3^S^ Immunoassay EliA™ MPO^S^ Immunoassay EliA™ GBM Immunoassay
+
+== G. Regulatory Information:
+
+. [.underline]##Regulation section:##
++
+21 CFR §866.5660 Multiple autoantibodies immunological test system
+
+. [.underline]##Classification:##
++
+Class II (Assays)
+
+. [.underline]##Product code:##
++
+MOB Antineutrophil cytoplasmic antibodies (ANCA) MVJ Antibodies
+to glomerular basement membrane (GBM)
+
+. [.underline]##Panel:## Immunology (82)
+
+== H. Intended Use:
+
+. [.underline]##Intended use(s):##
++
+EliA PR3^S^ is intended for the in vitro semi-quantitative
+measurement of IgG antibodies directed to proteinase 3 (PR3) in
+human serum and plasma (Li-heparin,
+EDTA) as an aid in the clinical diagnosis of Granulomatosis
+with Polyangiitis (GPA,
+formerly called Wegener’s Granulomatosis) in conjunction with
+other laboratory and clinical findings.
+EliA PR3^S^ uses the EliA IgG method on the instrument Phadia 2500/5000.
++
+EliA MPO^S^ is intended for the in vitro semi-quantitative
+measurement of IgG antibodies directed to myeloperoxidase (MPO)
+in human serum and plasma (Li-heparin,
+EDTA) as an aid in the clinical diagnosis of microscopic
+polyangiitis (MPA) in conjunction with other laboratory and
+clinical findings.
+EliA MPO^S^ uses the EliA IgG method on the instrument Phadia 2500/5000.
++
+EliA GBM is intended for the in vitro semi-quantitative
+measurement of IgG antibodies to α3 chain of collagen IV in
+human serum and plasma (Li-heparin,
+EDTA) as an aid in the clinical diagnosis of Goodpasture
+syndrome in conjunction with other laboratory and clinical findings.
+EliA GBM uses the EliA IgG method on the instrument Phadia 2500/5000.
+
+. [.underline]##Indication(s) for use:##
++
+Same as intended use
+
+. [.underline]##Special conditions for use statement(s):##
++
+For prescription use only
+
+. [.underline]##Special instrument requirements:##
+
+Performance studies were obtained from the Phadia® 2500/5000
+instrument This device is not for point-of-care use
+
+== I. Device Description:
+
+The method-specific reagents are identical with K140225,
+but are filled in containers specific for the Phadia® 2500/5000 instrument.
+Each device consists of:
+
+// DATA-CHECK [fixed] SYMBOL-GLYPH-DECODED p6 SymbolMT: its private-use code U+F061 is the Symbol-font code for 'α' (U+03B1); written as 'α'. Confirm against the page image (for example a volume in µL, not mL) (near: 'nt α3')
+* Test Wells: +
+EliA PR3^S^ Wells are coated with human PR3 protein – 4 carriers (12 wells each), ready to use;
++
+EliA MPO^S^ Wells are coated with human MPO protein – 4
+carriers (12 wells each),
+ready to use;
++
+EliA GBM Wells are coated with human recombinant α3 chain of
+collagen IV – 2 carriers (12 wells each),
+ready to use;
+
+* EliA Sample Diluent: PBS containing BSA, detergent and 0.095% (w/v) sodium azide – 6 bottles, 48 mL each, ready to use; or 6 bottles, 400 mL each, ready to use;
+* EliA IgG Conjugate 50 or 200: β-Galactosidase labeled anti-IgG (mouse monoclonal antibodies) in PBS containing BSA and 0.06% (w/v) sodium azide – 6 wedge shaped bottles, 5 mL each, ready to use; or 6 wedge shaped bottles, 19 mL each, ready to use - EliA IgG Calibrator Strips: Human IgG (0, 4, 10, 20, 100, 600 µg/L) in PBS containing BSA, detergent and 0.095% (w/v) sodium azide – 5 strips, 6 single-use vials per strip, 0.3 mL each, ready to use;
+* EliA IgG Curve Control Strips: Human IgG (20 µg/L) in PBS containing BSA, detergent and 0.095% (w/v) sodium azide – 5 strips, 6 single-use vials per strip, 0.3 mL each, ready to use;
+* EliA IgG Calibrator Well: Coated with mouse monoclonal antibodies – 4 carriers (12 wells each), ready to use.
+* EliA ANCA/GBM Positive Control 2500/5000: Human serum containing IgG antibodies to PR3, MPO and GBM in PBS containing BSA, detergent and 0.095% (w/v) sodium azide – 6 single use vials, 0.3 mL each, ready to use;
+* EliA IgG/IgM/IgA Negative Control 2500/5000: Human sera from healthy donors in PBS containing BSA, detergent and 0.095% (w/v) sodium azide – 6 single-use vials, 0.3 mL each, ready to use;
+
+The Phadia EliA Immunodiagnostic System is an automated system
+for immunodiagnostic testing.
+The EliA reagents are available as modular packages,
+each purchased separately.
+Apart from the EliA ANCA/GBM Positive Control 2500/5000 and the
+EliA IgG/ IgM/IgA Negative Control 2500/5000,
+all packages listed above are required to carry out an EliA PR3^S^,
+EliA MPO^S^ and EliA GBM tests.
+
+== J. Substantial Equivalence Information:
+
+. [.underline]##Predicate device name(s) and 510(k) number(s):##
++
+EliA PR3^S^ on Phadia 250 instrument,
+K140225 EliA MPO^S^ on Phadia 250 instrument,
+K140225 EliA GBM on Phadia 250 instrument,
+K140225
+
+. [.underline]##Comparison with predicate device:##
+
+*EliA ANCA/GBM Immunoassays on Phadia 250 and Phadia 2500/5000
+instruments – Similarities to predicate devices*
+
+[cols="<25,<1,^36,<1,<1,^36,<1",width=100%,options=noheader]
+|===
+^h|Feature | |*Predicate Device* Phadia 250 | | |*New Device* Phadia 2500/5000 |
+
+|Intended Use EliA PR3^S^ 3+|EliA PR3^S^ is intended for the in vitro semi-quantitative measurement of IgG antibodies directed to proteinase 3 (PR3) in human serum and plasma (heparin, EDTA, citrate) as an aid in the clinical diagnosis of Granulomatosis with Polyangiitis (GPA, formerly called Wegener's Granulomatosis) in conjunction with other laboratory and clinical findings. EliA PR3^S^ uses the EliA IgG method on the instrument Phadia 250. 3+|EliA PR3^S^ is intended for the in vitro semi-quantitative measurement of IgG antibodies directed to proteinase 3 (PR3) in human serum and plasma (Li-heparin, EDTA) as an aid in the clinical diagnosis of Granulomatosis with Polyangiitis (GPA, formerly called Wegener’s Granulomatosis) in conjunction with other laboratory and clinical findings. EliA PR3^S^ uses the EliA IgG method on the instrument Phadia 2500/5000.
+
+|Intended Use EliA MPO^S^ 3+|EliA MPO^S^ is intended for the in vitro semi-quantitative measurement of IgG antibodies directed to myeloperoxidase (MPO) in human serum and plasma (heparin, EDTA, citrate) as an aid in the clinical diagnosis of microscopic polyangiitis (MPA) in conjunction with other laboratory and clinical findings. EliA MPO^S^ uses the EliA IgG method on the instrument Phadia 250. 3+|EliA MPO^S^ is intended for the in vitro semi-quantitative measurement of IgG antibodies directed to myeloperoxidase (MPO) in human serum and plasma (Li-heparin, EDTA) as an aid in the clinical diagnosis of microscopic polyangiitis (MPA) in conjunction with other laboratory and clinical findings. EliA MPO^S^ uses the EliA IgG method on the instrument Phadia 2500/5000.
+
+|Intended Use EliA GBM 3+|EliA GBM is intended for the in vitro semi-quantitative measurement of IgG antibodies to α3 chain of collagen IV in human serum and plasma (heparin, EDTA, citrate) as an aid in the clinical diagnosis of Goodpasture syndrome in conjunction with other laboratory and clinical findings. EliA GBM uses the EliA IgG method on the instrument Phadia 250. 3+|EliA GBM is intended for the in vitro semi-quantitative measurement of IgG antibodies to α3 chain of collagen IV in human serum and plasma (Li-heparin, EDTA) as an aid in the clinical diagnosis of Goodpasture syndrome in conjunction with other laboratory and clinical findings. EliA GBM uses the EliA IgG method on the instrument Phadia 2500/5000.
+|===
+
+[cols="<25,<38,<38",width=100%,options=noheader]
+|===
+|Analytical technology: Immuno-fluorescence measurement |Same |Same
+
+|Assay process |Same |Same
+
+|Common, dedicated Phadia reagents |Same |Same Introduction of new article numbers for Development Solution, Stop Solution and Washing Solution is only due to larger filling volumes which are required for the bigger instruments Phadia 2500/5000
+
+|Result calculation software; Phadia Information Data Manager (IDM) |Same |Same
+
+|Sample volume |90 µl (20 µL of non-diluted sample) |90 µl (20 µL of non-diluted sample)
+
+|Incubation temperature |37°C |37°C
+
+|Conjugate volume |90 µL |90 µL
+
+|Development Solution Volume |90 µL |90 µL
+
+|Stop Solution Volume |200 µL |200 µL
+
+|Assay set-up |Random access |Random access
+
+|Reagent packaging size |Various/Common |Various/Common Introduction of new article number for EliA Sample Diluent (83-1071-01) is only due to larger filling volume.
+
+|Onboard storage of reagents |Yes |Yes
+
+|Time to 1^st^ result |++~++2 h |++~++2 h
+|===
+
+*EliA ANCA/GBM Immunoassays on Phadia 250 and Phadia 2500/5000
+instruments – Differences to predicate device*
+
+[cols="<25,<1,^35,<1,<1,^37,<1",width=100%,options=noheader]
+|===
+^h|Feature | |*Predicate Device* Phadia 250 | | |*New Device* Phadia 2500/5000 |
+
+|Sample matrix; Serum or plasma type as indicated in the Directions for Use (DFU) dependent on assay 3+|Serum or plasma (heparin, EDTA, citrate) 3+|Serum or plasma (Li-heparin, EDTA)
+
+|Daily throughput 3+|++~++250 tests 3+|++~++2500/5000 tests
+
+|Sample Dilution 3+|Phadia 250 uses a steel pipette to dilute the samples in Dilution Plates (Art.No. 12-3907-08) 3+|Phadia 2500/5000 uses disposable Pipette Tips in Racks (Art No. 12-3805-04) for pipetting samples in Dilution Well (Art.No. 12-4005-69)
+
+|Risk for carry-over 3+|The warning “DO NOT REUSE” in the Phadia 250 DFU for EliA Conjugates is due to the fact that a low risk of conjugate contamination by carry-over from samples was identified. In order to reduce the risk, the single use statement for the conjugate was included in the Phadia 250 DFU. 3+|When running EliA tests on the Phadia 2500/5000 instruments, there is no need for this warning statement because these instruments use disposable tips for pipetting samples and a separate pipette for the conjugate, and carry-over from samples to conjugate is impossible.
+
+|Loading of EliA Carriers 3+|EliA carriers are loaded manually on the Loading Tray from where they can be processed directly or transferred to the cooled storage compartment. 3+|The Phadia 2500/5000 instruments do not have such a Loading Tray. The EliA carriers are loaded into racks which are directly transferred to the cooled storage compartment
+
+|Barcode reader 3+|The Phadia 250 instrument has a built-in barcode reader at the front of the instrument, but the operator needs to scan the barcodes manually by showing the reagents to the barcode reader. Alternatively, the operator can also enter the characters below the barcode manually. 3+|The Phadia 2500/5000 instruments dispose of a built-in barcode reader, and the reagents are on a moving belt which conveys them past the barcode reader. The lot-specific information will be read automatically by the instrument during loading.
+
+|Process time / Time to patient result 3+|Phadia 250 needs 1 minute to process one Well. Phadia 250 provides the results at a one minute interval. 3+|Phadia 2500/5000 instruments process two Wells in parallel in 48 seconds. Phadia 2500/5000 provides the results at a 24 seconds interval.
+|===
+
+== K. Standard/Guidance Document Referenced (if applicable):
+
+CLSI EP05-A3;
+Evaluation of Precision Performance of Quantitative Measurement Methods;
+September 2014 CLSI EP06-A Evaluation of the Linearity of
+Quantitative Measurement Procedures:
+A Statistical Approach;
+April 2003 CLSI EP17-A,
+Protocols for Determination of Limits of Detection and Limits
+of Quantification;
+October 2004.
+
+CLSI EP09-A3,
+Measurement Procedure Comparison and Bias Estimation Using
+Patient Samples
+
+== L. Test Principle:
+
+The EliA wells are molded cups comparable to excised wells from
+a microtiter plate.
+They are made of polystyrene and are coated with the respective antigen.
+The wells are at the same time a holder of the coupled antigen
+for convenient automation and a reaction chamber with
+reaction/washing solution handling based on pipetting to add
+and aspiration to remove liquids.
+
+The EliA wells are coated with human PR3 protein,
+or human MPO protein,
+or human recombinant α3 chain of collagen IV.
+If present in the patient's specimen,
+antibodies to these proteins bind to the specific antigen.
+After washing away non-bound antibodies,
+enzyme-labeled antibodies against human IgG antibodies (EliA
+IgG Conjugate) are added to form an antibody-conjugate complex.
+After incubation,
+non-bound conjugate is washed away and the bound complex is
+incubated with a Development Solution.
+After stopping the reaction,
+the fluorescence in the reaction mixture is measured.
+The higher the response value,
+the more specific IgG is present in the specimen.
+To evaluate test results,
+the response for patient samples is compared directly to the
+response for calibrators.
+
+== M. Performance Characteristics (if/when applicable):
+
+. [.underline]##Analytical performance:##
+
+[loweralpha]
+.. _Precision/Reproducibility:_
++
+To determine the precision of the assay,
+the variability was assessed in a study with a total of 21 runs
+(3 instruments × 7 runs).
++
+The study was performed with 1 run/day over a period of 7 days.
+Each sample was tested in four replicates/run giving in total
+84 replicates per sample.
+The data was calculated against the calibration curve from Day 1.
++
+We included only one lot of EliA PR3^S^,
+EliA MPO^S^ and EliA GBM on the Phadia 2500/5000 instrument,
+as data for inter-lot-variation was reviewed in K140225. The
+results are summarized in the tables below:
++
+EliA PR3^S^ on Phadia 2500/5000
++
+[cols="^17,<1,<4,<2,<8,<2,<6,<1,<1,<8,<2,^10,^13,<1,<1,<8,<1,<1,<10,<1",width=91%,options=noheader]
+|===
+.2+h|Mean (U/mL) h| 3+^h|Within-Run h| 4+^h|Between-Run h| 2+h|Between-Instrument h| h| 4+^h|Total Imprecision h|
+
+<h| h|SD h| h|%CV h| h|SD h| h| h|%CV h| ^h|SD h|%CV <h| h| h|SD h| h| h|%CV h|
+
+|1.6 3+|0.1 2+^|7.7 2+|0.1 3+^|4.6 |0.1 2+|4.1 3+^|0.2 3+^|9.9
+
+|2.3 3+|0.1 2+^|5.0 2+|0.1 3+^|6.3 |0.0 2+|0.0 3+^|0.2 3+^|8.0
+
+|2.7 3+|0.1 2+^|3.8 2+|0.1 3+^|4.8 |0.2 2+|6.1 3+^|0.2 3+^|8.6
+
+|70.0 3+|2.6 2+^|3.7 2+|3.0 3+^|4.4 |1.5 2+|2.2 3+^|4.3 3+^|6.1
+
+|170.0 3+|8.3 2+^|4.9 2+|9.1 3+^|5.4 |4.1 2+|2.4 3+^|13.0 3+^|7.7
+|===
++
+[.underline]##EliA MPO##[.underline]##^S^## [.underline]##on##
+Phadia 2500/5000
++
+[cols="^17,<1,<4,<2,<8,<2,<6,<1,<1,<8,<2,^10,^13,<1,<1,<8,<1,<1,<10,<1",width=91%,options=noheader]
+|===
+.2+h|Mean (U/mL) h| 3+^h|Within-Run h| 4+^h|Between-Run h| 2+h|Between-Instrument h| h| 4+^h|Total Imprecision h|
+
+<h| h|SD h| h|%CV h| h|SD h| h| h|%CV h| ^h|SD h|%CV <h| h| h|SD h| h| h|%CV h|
+
+|1.3 3+|0.1 2+^|5.5 2+|0.0 3+^|3.3 |0.1 2+|4.7 3+^|0.1 3+^|8.0
+
+|3.6 3+|0.2 2+^|4.2 2+|0.2 3+^|4.4 |0.1 2+|3.9 3+^|0.3 3+^|7.3
+
+|4.9 3+|0.3 2+^|5.2 2+|0.3 3+^|6.2 |0.2 2+|4.8 3+^|0.5 3+^|9.4
+
+|71.5 3+|3.4 2+^|4.7 2+|3.8 3+^|5.3 |4.8 2+|6.7 3+^|7.0 3+^|9.7
+
+|117.8 3+|5.4 2+^|4.6 2+|6.5 3+^|5.5 |7.0 2+|5.9 3+^|11.0 3+^|9.3
+|===
++
+[.underline]##EliA GBM on## Phadia 2500/5000
++
+[cols="^17,<1,<6,<2,<8,<2,<6,<1,<1,<8,<2,^9,<13,<1,<1,<8,<1,<1,<10,<1",width=91%,options=noheader]
+|===
+.2+h|Mean (U/mL) 4+h|Within-Run h| 4+^h|Between-Run h| 2+h|Between-Instrument h| h| 4+^h|Total Imprecision h|
+
+<h| h|SD h| h|%CV h| h|SD h| h| h|%CV h| ^h|SD <h|%CV h| h| h|SD h| h| h|%CV h|
+
+|4.0 2+|0.4 2+|10.0 3+^|0.3 2+^|8.0 2+^|0.6 2+^|14.8 3+^|0.8 3+^|19.5
+
+|7.8 2+|0.5 2+^|6.0 3+^|0.5 2+^|6.2 2+^|0.3 2+^|4.2 3+^|0.7 3+^|9.6
+
+|9.6 2+|0.4 2+^|3.7 3+^|0.4 2+^|4.7 2+^|0.0 2+^|0.4 3+^|0.6 3+^|6.0
+
+|191.0 2+|6.7 2+^|3.5 3+|12.4 2+^|6.5 2+^|3.5 2+^|1.8 3+^|14.5 3+^|7.6
+
+|522.0 2+|22.2 2+^|4.2 3+|25.4 2+^|4.9 2+^|0.0 2+^|0.0 3+^|33.7 3+^|6.5
+|===
+
+.. _Linearity/assay reportable range:_
++
+Four patient serum samples were diluted in sample diluent and
+tested with one batch of EliA PR3^S^,
+EliA MPO^S^ and EliA GBM Immunoassays and one set of system
+reagents on the Phadia 2500/5000 instrument.
+The ratios of observed/expected values were calculated.
+The results are summarized below:
++
+[.underline]##EliA PR3##[.underline]##^S^## [.underline]##on
+Phadia 2500/5000##
++
+[cols="<2,^34,<2,^21,^21,^21",width=66%,options=header]
+|===
+| |Dilution range (U/mL) | |Slope |Intercept |R²
+
+3+^|*0.7* - 22.9 |1.02 |0.30 |1.00
+
+3+^|1.3 - 106.9 |0.99 |0.24 |1.00
+
+3+^|1.4 – 125.9 |1.00 |-0.09 |1.00
+
+3+^|2.0 - *203.5* |1.00 |-1.88 |1.00
+|===
++
+The linear range and the measuring range are set to 1.0 U/mL
+(LoQ) to 177 U/mL (upper limit of measuring range).
++
+The reportable range (Limit of Detection,
+upper limit of measuring range) for EliA PR3^S^ is from 0.6 to 177 U/mL.
+Concentration values between LoD and LoQ may show a higher uncertainty.
++
+EliA MPO^S^ on Phadia 2500/5000
++
+[cols="<2,^34,<2,^21,^21,^21",width=66%,options=header]
+|===
+| |Dilution range (U/mL) | |Slope |Intercept |R²
+
+3+^|*0.2* - 8.7 |1.01 |0.01 |1.00
+
+3+^|0.5 - 8.2 |1.01 |0.00 |1.00
+
+3+^|*0.2* - 10.3 |0.99 |0.13 |1.00
+
+3+^|1.8 - *143.2* |1.01 |0.07 |1.00
+|===
++
+The linear range and the measuring range are set to 0.3 U/mL
+(LoQ) to 134 U/mL (upper limit of measuring range).
++
+The reportable range (Limit of Detection,
+upper limit of measuring range) for EliA MPO^S^ is from 0.2 to 134 U/mL.
+Concentration values between LoD and LoQ may show a higher uncertainty.
++
+[.underline]##EliA GBM on Phadia 2500/5000##
++
+[cols="<2,^34,<2,^21,^21,^21",width=66%,options=header]
+|===
+| |Dilution range (EliA U/mL) | |Slope |Intercept |R²
+
+3+^|8.1 - 527.3 |1.04 |-2.18 |1.00
+
+3+^|*1.6* - 31.5 |1.00 |-0.57 |1.00
+
+3+^|3.9 - 262.8 |1.01 |0.83 |1.00
+
+3+^|352.0 - *808.8* |0.98 |31.91 |0.99
+|===
++
+The linear range and the measuring range are set to 2.4 EliA
+U/mL (LoQ) to 680 EliA U/mL (upper limit of measuring range).
++
+The reportable range (Limit of Detection,
+upper limit of measuring range) for EliA GBM is from 1.5 to 680 EliA U/mL.
+Concentration values between LoD and LoQ may show a higher uncertainty.
+
+.. _Traceability, Stability, Expected values (controls, calibrators, or methods):_ The EliA IgG method was previously reviewed in K140225.
+.. _Detection limit:_
++
+The limit of blank (LoB) and limit of detection (LoD) studies
+were performed on the Phadia 2500/5000 instrument.
+One blank sample and five low level samples were measured in
+twelve replicates in each of six runs spread over six different days.
++
+**EliA PR3**^S^*:*
++
+The LoD for EliA PR3^S^ is 0.6 U/mL,
+determined consistent with the guidelines in CLSI document
+EP17-A2 and with proportions of false positives (α) less than
+5% and false negatives (β) less than 5%;
+based on 432 determinations with 72 blank and 360 low level replicates;
+and LoB of 0.3 U/mL.
++
+The LoQ for EliA PR3^S^ is 1.0 U/mL,
+determined consistent with the guidelines in CLSI document EP17-A2,
+based on 360 determinations;
+and a target uncertainty goal of 20%.
++
+The results are summarized in the table below:
++
+[cols="<49,^17,^17,^17",width=91%,options=noheader]
+|===
+|EliA PR3^S^ (U/mL) |LoB |LoD |LoQ
+
+|Phadia 2500/5000 |0.3 |0.6 |1.0
+|===
++
+**EliA MPO**^S^*:*
++
+The LoD for EliA MPO^S^ is 0.2 U/mL,
+determined consistent with the guidelines in CLSI document
+EP17-A2 and with proportions of false positives (α) less than
+5% and false negatives (β) less than 5%;
+based on 432 determinations with 72 blank and 360 low level replicates;
+and LoB of 0.1 U/mL.
++
+The LoQ for EliA MPO^S^ is 0.3 U/mL,
+determined consistent with the guidelines in CLSI document EP17-A2,
+based on 360 determinations;
+and a target uncertainty goal of 20%.
++
+The results are summarized in the table below:
++
+[cols="<49,^17,^17,^17",width=91%,options=noheader]
+|===
+|EliA MPO^S^ (U/mL) |LoB |LoD |LoQ
+
+|Phadia 2500/5000 |0.1 |0.2 |0.3
+|===
++
+*EliA GBM:*
++
+The LoD for EliA GBM is 1.5 EliA U/mL,
+determined consistent with the guidelines in CLSI document
+EP17-A2 and with proportions of false positives (α) less than
+5% and false negatives (β) less than 5%;
+based on 432 determinations with 72 blank and 360 low level replicates;
+and LoB of 0.7 EliA U/mL.
++
+The LoQ for EliA GBM is 2.4 EliA U/mL,
+determined consistent with the guidelines in CLSI document EP17-A2,
+based on 360 determinations;
+and a target uncertainty goal of 20%.
++
+The results are summarized in the table below:
++
+[cols="<48,^17,^17,^17",width=90%,options=noheader]
+|===
+|EliA GBM (EliA U/mL) |LoB |LoD |LoQ
+
+|Phadia 2500/5000 |0.7 |1.5 |2.4
+|===
+
+.. _Analytical specificity:_
++
+[.underline]##Interference:## Previously reviewed in K140225
+[.underline]##Carry-over:## Phadia 2500/5000 instruments use
+disposable tips for pipetting samples and a separate pipette
+for the conjugate,
+therefore carry-over from samples to conjugate is impossible.
+
+.. _Assay cut-off:_
++
+The ranges (negative,
+equivocal,
+positive) recommended for the evaluation of the test results
+were derived from the clinical studies (s.
+K140225).
++
+**EliA PR3**^S^ *Well*
++
+[cols="^60,<40",width=54%,options=noheader]
+|===
+|++<++ 2.0 U/ml |Negative
+
+<|2.0 – 3.0 U/ml |Equivocal
+
+|++>++ 3.0 U/ml |Positive
+|===
++
+**EliA MPO**^S^ *Well*
++
+[cols="^60,<40",width=54%,options=noheader]
+|===
+|++<++ 3.5 U/ml |Negative
+
+<|3.5 – 5.0 U/ml |Equivocal
+
+|++>++ 5.0 U/ml |Positive
+|===
++
+*EliA GBM Well*
++
+[cols="<60,<40",width=54%,options=noheader]
+|===
+|++<++ 7 EliA U/ml |Negative
+
+|7 – 10 EliA U/ml |Equivocal
+
+|++>++ 10 EliA U/ml |Positive
+|===
+
+. [.underline]##Comparison studies:##
+
+[loweralpha]
+.. _Method comparison with predicate device (Instrument comparison):_
++
+_See 2c Instrument Comparison below_
+
+.. _Matrix comparison:_
++
+Previously reviewed under K140225.
+
+.. _Instrument comparison_ In the Method Comparison studies for the three EliA tests included in this submission, more than 100 samples (≥20% of the samples within ±25% of the medical decision point) were run in single replicates on one Phadia 250 and three Phadia 2500/5000 instruments. The acceptance criteria for the method comparison (the slope for the regression lines should be 0.9 – 1.1 for single replicate to single replicate and intercept close to 0) were met for EliA PR3^S^, EliA MPO^S^ and EliA GBM.
++
+**EliA PR3**^S^*:*
++
+[cols="<25,^16,^22,^14,^22",width=83%,options=header]
+|===
+|Instrument |Intercept |95% CI |Slope |95% CI
+
+|PH2500/5000 A |0.15 |-0.07 to 0.33 |0.99 |0.94 to 1.03
+
+|PH2500/5000 B |0.10 |-0.07 to 0.28 |1.00 |0.96 to 1.04
+
+|PH2500/5000 C |-0.01 |-0.12 to 0.14 |1.00 |0.96 to 1.04
+|===
++
+equivocal considered positive
++
+[cols="<1,<21,<1,<2,<22,<1,<1,<22,<1,<1,<24,<2",width=85%,options=noheader]
+|===
+| |criteria | | |PH2500/5000 A | | |PH2500/5000 B | | |PH2500/5000 C |
+
+3+|PPA 3+^|98.8% 3+^|100.0% 3+^|98.8%
+
+3+|95% CI 3+^|93.7% – 100% 3+^|95.8% – 100% 3+^|93.7% – 100%
+
+3+|NPA 3+^|76.5% 3+^|76.5% 3+^|76.5%
+
+3+|95% CI 3+^|50.1% – 93.2% 3+^|50.1% – 93.2% 3+^|50.1% – 93.2%
+
+3+|TPA 3+^|95.1% 3+^|96.1% 3+^|95.1%
+
+3+|95% CI 3+^|89.0% – 98.4% 3+^|90.4% – 98.9% 3+^|89.0% – 98.4%
+|===
++
+equivocal considered negative
++
+[cols="<1,<21,<1,<2,<22,<1,<1,<22,<1,<1,<24,<2",width=85%,options=noheader]
+|===
+| |criteria | | |PH2500/5000 A | | |PH2500/5000 B | | |PH2500/5000 C |
+
+3+|PPA 3+^|98.6% 3+^|97.2% 3+^|98.6%
+
+3+|95% CI 3+^|92.5% – 100% 3+^|90.3% – 99.7% 3+^|92.5% – 100%
+
+3+|NPA 3+^|96.8% 3+^|96.8% 3+^|93.5%
+
+3+|95% CI 3+^|83.3% – 99.9% 3+^|83.3% – 99.9% 3+^|78.6% – 99.2%
+
+3+|TPA 3+^|98.1% 3+^|97.1% 3+^|97.1%
+
+3+|95% CI 3+^|93.2% – 99.8% 3+^|91.7% – 99.4% 3+^|91.7% – 99.4%
+|===
++
+**EliA MPO**^S^*:*
++
+[cols="<25,^16,^22,^14,^22",width=83%,options=header]
+|===
+|Instrument |Intercept |95% CI |Slope |95% CI
+
+|PH2500/5000 A |-0.02 |-0.27 to 0.09 |0.98 |0.95 to 1.00
+
+|PH2500/5000 B |-0.02 |-0.24 to 0.10 |0.98 |0.96 to 1.01
+
+|PH2500/5000 C |-0.09 |-0.34 to -0.02 |0.99 |0.96 to 1.02
+|===
++
+equivocal considered positive
++
+[cols="<22,<1,<1,<23,<1,<1,<23,<1,<1,<25,<1",width=85%,options=noheader]
+|===
+h|criteria | | h|PH2500/5000 A | | h|PH2500/5000 B | | h|PH2500/5000 C |
+
+2+|PPA 3+^|97.8% 3+^|98.9% 3+^|98.9%
+
+2+|95% CI 3+^|92.2% – 99.7% 3+^|93.8% – 100% 3+^|93.9% – 100%
+
+2+|NPA 3+^|87.5% 3+^|88.2% 3+^|88.2%
+
+2+|95% CI 3+^|61.7% – 98.4% 3+^|63.6% – 98.5% 3+^|63.6% – 98.5%
+
+2+|TPA 3+^|96.2% 3+^|97.1% 3+^|97.2%
+
+2+|95% CI 3+^|90.6% – 99.0% 3+^|91.9% – 99.4% 3+^|92.0% – 99.4%
+|===
++
+equivocal considered negative
++
+[cols="<22,<1,<1,<23,<1,<1,<23,<1,<1,<25,<1",width=85%,options=noheader]
+|===
+h|criteria | | h|PH2500/5000 A | | h|PH2500/5000 B | | h|PH2500/5000 C |
+
+2+|PPA 3+^|97.5% 3+^|97.4% 3+^|97.4%
+
+2+|95% CI 3+^|91.2% – 99.7% 3+^|90.9% – 99.7% 3+^|91.0% – 99.7%
+
+2+|NPA 3+^|100.0% 3+^|100.0% 3+^|100.0%
+
+2+|95% CI 3+^|87.2% – 100% 3+^|87.7% – 100% 3+^|87.7% – 100%
+
+2+|TPA 3+^|98.1% 3+^|98.1% 3+^|98.1%
+
+2+|95% CI 3+^|93.4% – 99.8% 3+^|93.3% – 99.8% 3+^|93.4% – 99.8%
+|===
++
+*EliA GBM:*
++
+[cols="<25,^16,^22,^14,^22",width=83%,options=header]
+|===
+|Instrument |Intercept |95% CI |Slope |95% CI
+
+|PH2500/5000 A |0.85 |0.56 to 1.21 |0.94 |0.92 to 0.96
+
+|PH2500/5000 B |1.04 |0.73 to 1.39 |0.95 |0.91 to 0.99
+
+|PH2500/5000 C |0.34 |0.04 to 0.63 |0.98 |0.95 to 1.00
+|===
++
+equivocal considered positive
++
+[cols="<22,<1,<1,<23,<1,<1,<23,<1,<1,<25,<1",width=85%,options=noheader]
+|===
+h|criteria | | h|PH2500/5000 A | | h|PH2500/5000 B | | h|PH2500/5000 C |
+
+2+|PPA 3+^|100.0% 3+^|100.0% 3+^|100.0%
+
+2+|95% CI 3+^|95.5% – 100% 3+^|95.5% – 100% 3+^|95.5% – 100%
+
+2+|NPA 3+^|84.2% 3+^|84.2% 3+^|89.5%
+
+2+|95% CI 3+^|60.4% – 96.6% 3+^|60.4% – 96.6% 3+^|66.9% – 98.7%
+
+2+|TPA 3+^|97.0% 3+^|97.0% 3+^|98.0%
+
+2+|95% CI 3+^|91.5% – 99.4% 3+^|91.4% – 99.4% 3+^|93.0% – 99.8%
+|===
++
+equivocal considered negative
++
+[cols="<1,<21,<1,<1,<23,<1,<1,<23,<1,<1,<25,<1",width=85%,options=noheader]
+|===
+| h|criteria | | h|PH2500/5000 A | | h|PH2500/5000 B | | h|PH2500/5000 C |
+
+3+|PPA 3+^|98.6% 3+^|98.6% 3+^|98.6%
+
+3+|95% CI 3+^|92.6% – 100% 3+^|92.5% – 100% 3+^|92.6% – 100%
+
+3+|NPA 3+^|92.6% 3+^|92.6% 3+^|100.0%
+
+3+|95% CI 3+^|75.7% – 99.1% 3+^|75.7% – 99.1% 3+^|87.2% – 100%
+
+3+|TPA 3+^|97.0% 3+^|97.0% 3+^|99.0%
+
+3+|95% CI 3+^|91.5% – 99.4% 3+^|91.4% – 99.4% 3+^|94.6% – 100%
+|===
+
+. [.underline]##Clinical studies:##
+
+[loweralpha]
+.. _Clinical sensitivity:_
++
+Not applicable.
+
+.. _Clinical specificity:_
++
+Not applicable.
+
+.. Other clinical supportive data (when a. and b. are not applicable): +
+Clinical performance values were reviewed in K140225.
+. [.underline]##Clinical cut-off:##
++
+Same as assay cut-off.
+
+. [.underline]##Expected values/Reference range:##
++
+The frequency distribution for PR3,
+MPO and GBM antibodies was investigated in a group of
+apparently healthy subjects equally distributed by age and gender,
+using sera from a Caucasian population obtained from a blood bank.
+The results are given in the table below:
++
+[cols="<30,<8,^18,^21,^23",width=92%,options=noheader]
+|===
+|Test ^|n = <|Median (EliA U/mL) |95th percentile |99th percentile
+
+|EliA PR3^S^ on Phadia 2500/5000 |400 |0.7 |1.1 |1.5
+
+|EliA MPO^S^ on Phadia 2500/5000 |400 |0.3 |0.5 |0.8
+
+|EliA GBM on Phadia 2500/5000 |400 |1.9 |2.7 |3.2
+|===
+
+== N. Proposed Labeling:
+
+The labeling is sufficient and it satisfies the requirements of
+21 CFR Part 809.10.
+
+== O. Conclusion:
+
+All available data support that both instrument platforms,
+Phadia 250 and Phadia 2500/5000 perform substantially
+equivalent when using the EliA PR3^S^,
+EliA MPO^S^,
+and EliA GBM immunoassays.
+
+The submitted information in this premarket notification is
+complete and supports a substantial equivalence decision.

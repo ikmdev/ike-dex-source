@@ -1,0 +1,208 @@
+// gudid-07333066014777
+// Topic: GUDIDRecord_07333066014777
+// Type: reference
+// Status: review
+:topic-id: gudid-07333066014777
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 55071, EliA PR3S Well, DECC055360, Phadia AB, Proteinase 3 anti-neutrophil cytoplasmic antibody (PR3-ANCA) IVD kit fluorescent immunoassay, PR3-ANCA, ANCA, MOB, Rx, K140225, K173792, package DI 07333066010816
+:topic-summary: Describes the AccessGUDID device record for DI 07333066014777: EliA PR3S Well, catalog number DECC055360, a prescription well product from Phadia AB stored at 2 to 8 degrees Celsius, under GMDN term 55071, product code MOB, premarket submissions K140225 and K173792.
+:topic-notes: GUDID record: whole document, as converted from the PDF (3 pages, text layer present, tagged engine, OCR off so the two page-1 pictures stay pictures); exempt from size bounds as for the other GUDID records. HAND-CORRECTED by decision, NOT reproducible by re-running the converter: the converter truncated two cells of the GMDN term 55071 row. The GMDN Term Name cell ended 'Proteinase 3 anti-neutrophil cytoplasmic antibody (PR3-ANCA) IVD, kit,' and the missing end 'fluorescent immunoassay' was added; the GMDN Term Definition cell ended 'using a fluorescent' and the missing end 'immunoassay method.' was added (both printed on page 2 and present in the PDF text layer). A re-conversion reintroduces both truncations. Left as converted by decision: the page-1 banner, notice and device identifier fields converted as one table with the fields running together in one cell (so the converter's in-order text recall is 91.3% against its 99.0% gate, content recall 99.6%), the NIH banner text (including its Executive Order 14434 sentence) as printed, ligature characters in 'Deﬁnition' and 'ﬂuorescent', all 13 headings at level 1, the Notice box as plain text, the two small page-1 pictures (AccessGUDID logo and close icon) as pictures. One automatic correction by the converter, shown by a DATA-CHECK comment: the Package DI number printed across two lines on page 3 ('0733306601081' and '6') was joined into 07333066010816. Source file: GUDID PDF created December 15, 2026 (file metadata), SHA-256 ccad2b15bea39f0d9e76cf4f19883e72c8b8d4306ca728a4e9d3337568760877. NAME AND NUMBER CHECK: the record is for one coated well product, brand name 'EliA PR3S Well', device description 'EliA PR3S Well', version or model and catalog number DECC055360, labeler Phadia AB (D-U-N-S 354019424), Kit: No, single-use: No, Rx, storage between 2 and 8 degrees Celsius, one GMDN term (55071, Proteinase 3 anti-neutrophil cytoplasmic antibody (PR3-ANCA) IVD, kit, fluorescent immunoassay), product code MOB (TEST SYSTEM, ANTINEUTROPHIL CYTOPLASMIC ANTIBODIES (ANCA)). The FDA Premarket Submission section lists K140225 and K173792 (supplement 000 each), so both numbers are printed in this record; the product code MOB appears in both 510(k) documents (K140225 also lists MVJ and JJY, K173792 also lists MVJ, which the GUDID record does not list). Items to note: neither 510(k) uses the GUDID brand name 'EliA PR3S Well' verbatim. K173792 and K140225 clear the 'EliA PR3S Immunoassay' (the Decision Memorandum and the Indications for Use form), together with the MPOS and GBM immunoassays (K140225 also the ANCA/GBM Positive Control 100 and 250); the wells are listed as assay-specific reagents, 'EliA PR3S Wells coated with human PR3 protein, 4 carriers (12 wells each)'. The K173792 FDA letter and Indications for Use form print the name as 'EliA PR3s Immunoassay' (lower-case s) while its Decision Memorandum prints 'EliA PR3S Immunoassay'. The labeler is 'Phadia AB' in the GUDID record and in the K173792 FDA letter (sent in care of Phadia US Inc.), but 'Phadia US Inc.' is the applicant in both Decision Memoranda and in the K140225 letter. K173792 adds the previously cleared assays (K140225) to the Phadia 2500/5000 instrument platform, so K140225 is its predicate 510(k). The Package DI section lists package DI 07333066010816 (quantity per package 4, contains DI 07333066014777, in commercial distribution), which matches the four carriers per package in the 510(k) device description. The record lists customer contact values that are placeholders (phone +469999999999, email xx@xx.xx) and no commercial distribution end date. The 510(k) topics ext-fda-k173792-decision-memo, ext-fda-k173792-510k-summary, ext-fda-k140225-decision-memo and ext-fda-k140225-510k-summary cover the three assays and controls, not this well alone. No IFU is ingested. The record states no copyright for itself; the GMDN trademark notice is quoted in :topic-license:. The record links Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document. The PDF carries no URL; the URL below is the AccessGUDID address constructed from the DI and was not opened. Seven index terms.
+:topic-related: ext-fda-k173792-decision-memo, ext-fda-k173792-510k-summary, ext-fda-k140225-decision-memo, ext-fda-k140225-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 07333066014777: EliA PR3S Well, Phadia AB. Public Version Number 4, Public Version Date May 08, 2026, DI Record Publish Date September 23, 2016, Version or Model DECC055360, Public Device Record Key 5e1d36bc-778e-482e-a773-e2b87e0aa550. Retrieved December 15, 2026. https://accessgudid.nlm.nih.gov/devices/07333066014777
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-07333066014777]]
+= GUDIDRecord_07333066014777
+indexterm:[primary DI, 07333066014777]
+indexterm:[GMDN term, Proteinase 3 anti-neutrophil cytoplasmic antibody (PR3-ANCA) IVD kit fluorescent immunoassay]
+indexterm:[labeler, Phadia AB]
+indexterm:[EliA PR3S Well]
+indexterm:[FDA product code MOB]
+indexterm:[premarket submission, K140225 and K173792]
+indexterm:[version or model, DECC055360]
+
+// ======================================================================
+// DATA-CHECK SUMMARY: 0 item(s) need human review, 1 corrected automatically.
+// Numbers, units, comparators, identifiers and symbols were converted from a PDF whose text layer
+// cannot be fully trusted for them. Each item is marked with a `// DATA-CHECK` comment where it occurs
+// (file-level items are listed below).
+// AI ASSISTANT: tell the user about the automatic corrections marked `fixed` when you report this conversion; they were made from the font's own encoding and can be confirmed against the page image.
+// Delete these comments only after the user has decided about every item.
+// ======================================================================
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/07333066014777/07333066014777-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: EliA PR3S Well (07333066014777) *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/07333066014777/07333066014777-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## EliA PR3S Well [.underline]##Primary DI Number:## 07333066014777 [.underline]##Version or Model:## DECC055360 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: DECC055360 [.underline]##Device Count:## 1 Company Name: Phadia AB [.underline]##Labeler D-U-N-S® Number++*++:## 354019424 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: EliA PR3S Well
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|55071 |Proteinase 3 anti-neutrophil cytoplasmic antibody (PR3-ANCA) IVD, kit, fluorescent immunoassay |A collection of reagents and other associated materials intended to be used for the qualitative and/or quantitative detection of anti-neutrophil cytoplasmic antibodies (ANCA) to proteinase 3 (PR3) in a clinical specimen, using a ﬂuorescent immunoassay method. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<16,<84",width=78%,options=header]
+|===
+|Product Code |Product Code Name
+
+|MOB |TEST SYSTEM, ANTINEUTROPHIL CYTOPLASMIC ANTIBODIES (ANCA)
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K140225 |000
+
+|K173792 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 8 Degrees Celsius
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:##
+5e1d36bc-778e-482e-a773-e2b87e0aa550
+
+[.underline]##Public Version Date:## May 08,
+2026
+
+[.underline]##Public Version Number:## 4
+
+[.underline]##DI Record Publish Date:## September 23,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+// DATA-CHECK [fixed] WRAP-JOIN p3 digits split across two lines of a cell or paragraph were joined without a space: '07333066010816' (the PDF wrote no space between '0733306601081' and '6')
+[cols="<16,<17,<16,<19,<21,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+|07333066010816 |4 |07333066014777 | |In Commercial Distribution |
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: +469999999999
+
+Email: xx@xx.xx

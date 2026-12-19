@@ -1,0 +1,1992 @@
+// ext-fda-k140225-decision-memo
+// Topic: EliA PR3S MPOS GBM 510(k) Decision Memorandum K140225
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k140225-decision-memo
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K140225, decision memorandum, Phadia US, EliA PR3S, EliA MPOS, EliA GBM, ANCA/GBM Positive Control, fluoroenzyme immunoassay, ANCA, anti-GBM, MOB, MVJ, JJY, 21 CFR 866.5660, QUANTA Lite, substantial equivalence
+:topic-summary: Reproduces the FDA 510(k) Substantial Equivalence Determination Decision Memorandum for K140225: the new EliA PR3S, MPOS and GBM immunoassays and the EliA ANCA/GBM Positive Controls 100 and 250, with intended use, comparison with predicate ELISAs, and performance and clinical studies.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 24-page PDF is reproduced as converted. Not a DeX record, by decision (as for K190315, the same Phadia 'Assay Only Template' memorandum): page 1 is headed '510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION / DECISION MEMORANDUM', so the second detection signal of IKE-DEX-INGEST ('DECISION SUMMARY') is missing and the document fails the README 510(k) gate (signals 1 and 3 are present, 'A. 510(k) Number: K140225'); it is ingested as an ext/regulatory topic, not as a dex- record. Converted with the tagged engine (the converter's own title line was replaced by the topic title), OCR off, no pictures. Nothing hand-corrected. Left as converted by decision (the default; no fix was requested): the converter's fidelity text gates pass but the column gate fails as converted (ruled tables, among them the precision, linearity and cut-off tables from page 7 on, carry more columns in the AsciiDoc than the page draws), the rendering check reports 601 words of table cells it could not match, the tags make every lettered section value a heading, and one DATA-TOKEN-MISMATCH item (page 9, number '4.2': 5 in the PDF, 10 in the AsciiDoc); checked by decision: the three '4.2' values of the page 9 table are all present, and the extra hits are the '4.2+' column-span markers of the converter's table markup, so nothing is missing or wrong and no fix is needed; one FONT-EXPOSURE note: a symbol font (SymbolMT) used for 27 characters on pages 3, 4, 6 and 7 that the converter could not decode (compare with the page images). HAND-CORRECTED by user decision, NOT reproducible by re-running the converter: the converter read the trademark sign (printed as the TM symbol in a symbol font) after 'EliA' as the letter 'Ô' in 10 places of the Device Description (the ‘EliA™ uses a modular reagent system’ paragraph, the reagent bullets and the italic ‘EliA™ Method-Specific Reagents’ heading, checked against the page 3 image); all were replaced by '™', so a re-conversion reintroduces the 'Ô'. The same 'Ô' in the two predicate names 'QUANTA Lite™ PR-3 ELISA' and 'QUANTA Lite™ MPO IgG ELISA' on page 3 was replaced by '™' as well (12 replacements in all, checked against the page 3 image). Source file: 510(k) Decision Memorandum PDF created October 30, 2014 (file metadata, iTextSharp), SHA-256 448d126b9ac394435a1218c0b8a0e9db09ada4d74d6b94b1f2b03af97abbbab8. The applicant is Phadia US Inc. The predicate devices named are the QUANTA Lite PR-3 ELISA (K981328), the QUANTA Lite MPO IgG ELISA (K981330) and the Wielisa GBM (K974169). K173792 later added these assays to the Phadia 2500/5000 instruments and names K140225 as its predicate. The PDF asserts no copyright, trademark-ownership or license terms. The URL below is the FDA review-document address constructed from the K-number and was not opened. Retrieval date: no download date is recorded in the file, so the date the file was staged for ingest is used. Seven index terms.
+:topic-related: gudid-07333066014777, gudid-07333066014630, ext-fda-k140225-510k-summary, ext-fda-k173792-decision-memo, ext-fda-k173792-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Memorandum: K140225, EliA PR3S, MPOS and GBM Immunoassays and EliA ANCA/GBM Positive Controls 100 and 250. Applicant: Phadia US Inc. Document K140225, 24 pages, no date printed (PDF created October 30, 2014). Retrieved December 15, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K140225.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k140225-decision-memo]]
+= EliA PR3S MPOS GBM 510(k) Decision Memorandum K140225
+indexterm:[510(k) number, K140225]
+indexterm:[decision memorandum, EliA ANCA/GBM immunoassays]
+indexterm:[EliA ANCA/GBM Positive Control 100 and 250]
+indexterm:[predicate devices, QUANTA Lite ELISAs and Wielisa GBM]
+indexterm:[regulation, 21 CFR 866.5660]
+indexterm:[FDA product codes MOB, MVJ and JJY]
+indexterm:[fluoroenzyme immunoassay, semi-quantitative]
+
+== A. 510(k) Number:
+
+k140225
+
+== B. Purpose for Submission:
+
+New Device
+
+== C. Measurand:
+
+IgG antibodies specific for human PR3 protein,
+human MPO protein and human alpha3 chain
+
+of collagen IV
+
+== D. Type of Test:
+
+Fluoroenzyme immunoassay,
+Semi-quantitative
+
+== E. Applicant:
+
+Phadia US Inc.
+
+== F. Proprietary and Established Names:
+
+EliA™ PR3^S^ Immunoassay
+
+EliA™ MPO^S^ Immunoassay
+
+EliA™ GBM Immunoassay
+
+EliA™ ANCA/GBM Positive Control 100
+
+EliA™ ANCA/GBM Positive Control 250
+
+== G. Regulatory Information:
+
+. [.underline]##Regulation section:##
++
+21 CFR§866.5660 – Multiple autoantibodies immunological test system
++
+21 CFR§866.1660 – Quality Control Material (Assayed and Unassayed)
+
+. [.underline]##Classification:##
++
+Class II (assay)
++
+Class I (control)
+
+. [.underline]##Product code:##
++
+MOB, Test system,
+anti-neutrophil cytoplasmic antibodies (ANCA)
++
+MVJ, Devices,
+measure, antibodies to glomerular basement membrane (GBM)
++
+JJY, Multi-analyte controls,
+all kinds (assayed)
+
+. [.underline]##Panel:##
++
+Immunology (82)
++
+Clinical Chemistry (75)
+
+== H. Intended Use:
+
+. [.underline]##Intended use(s):##
++
+EliA PR3^S^ is intended for the in vitro semi-quantitative
+measurement of IgG antibodies
++
+directed to proteinase 3 (PR3) in human serum and plasma (heparin,
+EDTA, citrate) to
+
+[.text-center]
+aid in the clinical diagnosis of Glomerulonephritis with
+Polyangiitis (GPA;
+formerly
+
+known as Wegener's granulomatosis) in conjunction with other
+laboratory and clinical
+
+findings. EliA PR3^S^ uses the EliA IgG method on the instrument Phadia 100 and Phadia
+
+250.
+
+EliA MPO^S^ is intended for the in vitro semi-quantitative
+measurement of IgG antibodies
+
+directed to myeloperoxidase (MPO) in human serum and plasma (heparin,
+EDTA, citrate)
+
+as an aid in the clinical diagnosis of microscopic polyangiitis
+(MPA) in conjunction with
+
+[.text-center]
+other laboratory and clinical findings.
+EliA MPO^S^ uses the EliA IgG method on the
+
+instrument Phadia 100 and Phadia 250.
+
+EliA GBM is intended for the in vitro semi-quantitative
+measurement of IgG antibodies
+
+[.text-center]
+directed to alpha3 chain of collagen IV in human serum and
+plasma (heparin,
+EDTA,
+
+citrate) as an aid in the clinical diagnosis of Goodpasture
+syndrome in conjunction with
+
+[.text-center]
+other laboratory and clinical findings.
+EliA GBM uses the EliA IgG method on the
+
+instrument Phadia 100 and Phadia 250.
+
+EliA ANCA/GBM Positive Control 100 is intended for laboratory
+use in monitoring the
+
+performance of in vitro measurement of ANCA/GBM antibodies with
+Phadia 100 using
+
+the EliA IgG method.
+
+EliA ANCA/GBM Positive Control 250 is intended for laboratory
+use in monitoring the
+
+performance of in vitro measurement of ANCA/GBM antibodies with
+Phadia 250 using
+
+the EliA IgG method.
+
+[start=2]
+. [.underline]##Indication(s) for use:##
++
+Same as Intended Use
+
+. [.underline]##Special conditions for use statement(s):##
++
+Prescription use only
+
+. [.underline]##Special instrument requirements:##
++
+For use on the Phadia 100 and Phadia 250 instruments
+
+== I. Device Description:
+
+EliA™ uses a modular reagent system.
+The test specific,
+method specific and general
+
+reagents are packaged and purchased as separate units.
+The reagents on Phadia 100 and
+
+Phadia 250 are identical;
+they are only filled in different containers.
+
+_Test Specific Reagents consist of:_
+
+* EliA™ well, coated with antigen (human PR3 protein, human MPO protein, or human
++
+recombinant α3 chain of collagen IV)
+
+* EliA™ ANCA/GBM positive control, a multiparameter control containing IgG
++
+antibodies to PR3,
+MPO and GBM
+
+* EliA™ IgG/IgM/IgA Negative Control, a multiparameter control containing normal
++
+human serum from healthy donors.
+
+__EliA__™ _Method-Specific Reagents:_
+
+* EliA™ method-specific sample diluent (PBS containing BSA, detergent and 0.095%
++
+sodium azide);
+
+* EliA™ IgG conjugate (β-galactosidase labeled mouse monoclonal anti-IgG
++
+antibodies);
+
+* EliA™ IgG calibrators (human IgG in PBS at measured concentrations of 0, 4, 10, 20,
++
+100, 600 μg/L);
+
+* EliA™ IgG Curve Control;
+* EliA™ IgG Calibrator Well
+
+_General Reagents:_
+
+* Development Solution, Stop Solution, and Washing Solution
+
+== J. Substantial Equivalence Information:
+
+. [.underline]##Predicate device name(s)## and 510(k) number(s): +
+QUANTA Lite™ PR-3 ELISA (k981328)
++
+QUANTA Lite™ MPO IgG ELISA (k981330)
++
+Wielisa GBM (k974169)
+
+. [.underline]##Comparison with predicate:##
++
+[.underline]##EliA PR3##^S^
++
+[cols="<24,<39,<36",width=90%,options=header]
+|===
+3+^|Similarities
+
+^h|Item ^h|Device EliA PR3^S^ ^h|Predicate QUANTA Lite PR-3
+
+|Intended Use / Indication for Use |For the in vitro semi-quantitative measurement of IgG antibodies directed to proteinase 3 (PR3) in human serum and plasma (heparin, EDTA, citrate) to aid in the diagnosis of Granulomatosis with Polyangiitis (GPA, formally called Wegener's Granulomatosis) in conjunction with other laboratory and clinical findings. |For the semi-quantitative detection of IgG autoantibodies to serine protease 3 (PR-3) in human serum. This test is to be used in conjunction with other clinical findings to aid in assessment of certain autoimmune vasculitides such as Wegener’s granulomatosis.
+
+|Type of Test |Semi-quantitative |Same
+
+|Antigen Used |native purified human PR3 protein |Purified human PR-3
+
+|Solid Phase |Microwells |Same
+
+|Internal Controls |Positive and negative controls provided with the assay |Low and high positives, and negative controls included in the kit
+|===
++
+[cols="<29,<34,<37",width=90%,options=header]
+|===
+3+^|Differences
+
+^h|Item ^h|Device EliA PR3^S^ ^h|Predicate QUANTA Lite PR-3
+
+|Sample Matrix |Serum and plasma (Li-heparin, EDTA, citrate) |Serum
+
+|Assay type |Automated immunoassay |Manual ELISA
+
+|Instrumentation |Phadia 100 and 250 automated immunoassay analyzers |ELISA-Reader needed
+
+|Reaction Temperature |37°C controlled |20-26°C
+
+|Detection Antibody (conjugate) |β-galactosidase labeled anti-IgG (mouse monoclonal antibodies) |Horseradish peroxidase labeled anti-human IgG (goat)
+
+|Substrate |4-methylumbelliferyl-β-D-galactoside (MUG) |Tetramethylbenzidene (TMB)
+
+|Signal |Fluorescence |Optical density
+
+|Calibrators |6 levels |N/A
+
+|Calibration |Total IgG Calibration |1-point Calibration
+
+|Calibration curve |Option to store curve for up to 28 days and run curve controls in each assay for calibration |N/A
+
+|Sample Dilution |1:100 |1:101
+
+|Assay Cut-off /Interpretation |++<++2.0 U/mL, Negative 2.0 – 3.0 U/mL, Equivocal ++>++3.0 U/mL, Positive |≤ 20 U/mL, Negative 21 – 30 U/mL, Weak positive ++>++30 U/mL, Moderate to strong positive
+|===
++
+EliA MPO^S^
++
+[cols="<23,<38,<38",width=90%,options=header]
+|===
+3+^|Similarities
+
+^h|Item ^h|Device EliA MPO^S^ ^h|Predicate QUANTA Lite MPO IgG
+
+|Intended Use / Indication for Use |For the in vitro semi-quantitative measurement of IgG antibodies directed to myeloperoxidase (MPO) in human serum and plasma (heparin, EDTA, citrate) to aid in the diagnosis of microscopic polyangiitis (MPA) in conjunction with other laboratory and clinical findings. |For the semi- quantitative detection of IgG autoantibodies to myeloperoxidase (MPO) in human serum. This test is to be used in conjunction with other clinical findings to aid in assessment of certain autoimmune vasculitides such as microscopic polyarteritis, and crescentic glomerulonephritis.
+
+|Type of Test |Semi-quantitative |Same
+
+|Antigen Used |native human MPO protein |Same
+
+|Solid Phase |Microwells |Same
+
+|Internal Controls |Positive and negative controls provided with the assay |Low and high positives, and negative controls included in the kit
+|===
++
+[cols="<29,<34,<37",width=90%,options=header]
+|===
+3+^|Differences
+
+^h|Item ^h|Device EliA MPO^S^ ^h|Predicate QUANTA Lite MPO IgG
+
+|Sample Matrix |Serum and plasma (Li-heparin, EDTA, citrate) |Serum
+
+|Assay type |Automated immunoassay |Manual ELISA
+
+|Instrumentation |Phadia 100 and 250 automated immunoassay analyzers |ELISA-Reader needed
+
+|Reaction Temperature |37°C controlled |20-26°C, Room temperature
+
+|Detection Antibody (conjugate) |β-galactosidase labeled anti-IgG (mouse monoclonal antibodies) |Horse-Radish Peroxidase labeled anti-human IgG (goat)
+
+|Substrate |MUG |TMB
+
+|Signal |Fluorescence |Optical density
+
+|Calibrators |6 levels |N/A
+
+|Calibration |Total IgG Calibration |1-point Calibration
+
+|Calibration curve |Option to store curve for up to 28 days and run curve controls in each assay for calibration |N/A
+
+|Sample Dilution |1:50 |1:101
+
+|Assay Cut-off /Interpretation |++<++3.5 U/mL, Negative 3.5 – 5.0 U/mL, Equivocal ++>++5.0 U/mL, Positive |≤ 20 U/mL, Negative 21 – 30 U/mL, Weak positive ++>++ 30 U/mL, Moderate to strong positive
+|===
++
+[.underline]##EliA GBM##
++
+[cols="<24,<38,<37",width=91%,options=header]
+|===
+3+^|Similarities
+
+^h|Item ^h|Device EliA GBM ^h|Predicate Wielisa GBM
+
+|Intended Use /Indication for Use |For the in vitro semi-quantitative measurement of IgG antibodies to α3 chain of collagen IV in human serum and plasma (heparin, EDTA, citrate) to aid in the diagnosis of Goodpasture syndrome in conjunction with other laboratory and clinical findings. |For detection and semi-quantitation of IgG antibodies to glomerular basement membrane (GBM) in human sera. The assay is used to detect antibodies in a single serum specimen. The results of the assay are to be used as an aid to the diagnosis of Goodpasture syndrome. The analysis should be performed by trained laboratory professionals.
+
+|Type of Test |Semi-quantitative |Same
+
+|Antigen Used |Human recombinant α3 chain of collagen IV |GBM antigen (α3 chain)
+
+|Solid Phase |Microwells |Same
+
+|Internal Controls |Positive and negative controls provided with the assay |Low and high positives, and negative controls included in the kit
+|===
++
+[cols="<29,<33,<38",width=90%,options=header]
+|===
+3+^|Differences
+
+^h|Item ^h|Device EliA GBM ^h|Predicate Wielisa GBM
+
+|Sample Matrix |Serum and plasma (Li-heparin, EDTA, citrate) |Serum
+
+|Assay type |Automated immunoassay |Manual ELISA
+
+|Instrumentation |Phadia 100 and 250 automated immunoassay analyzers |Microplate-Reader (405 nm)
+
+|Reaction Temperature |37°C controlled |Room temperature, 20-26°C
+
+|Detection Antibody (conjugate) |β-galactosidase labeled anti-IgG (mouse monoclonal antibodies) |Alkaline phosphatase labeled anti-human IgG
+
+|Substrate |MUG |p-Nitrophenylphosphate (pNPP)
+
+|Signal |Fluorescence |Optical density
+
+|Calibrators |6 levels 0, 4, 10, 20, 100, 600 μg/l |5 levels 10, 40, 80, 160, 320 U/ml
+
+|Calibration |Total IgG calibration |Analyte-specific calibration
+
+|Calibration curve |Option to store curve for up to 28 days and run curve controls in each assay for calibration |5-point standard curve
+
+|Sample Dilution |1:100 |1:80
+
+|Assay Cut-off /Interpretation |++<++7 U/mL, Negative 7 – 10 U/mL, Equivocal ++>++10 U/mL, Positive |≤ 10 U/mL, Negative 10 – 20 U/mL, Weak positive ++>++20 U/mL, Moderate to strong positive
+|===
+
+== K. Standard/Guidance Document Referenced (if applicable):
+
+Not applicable
+
+== L. Test Principle:
+
+The EliA wells are molded cups comparable to excised wells from
+a microtiter plate.
+They
+
+are made of polystyrene and are coated with the respective antigen.
+The wells are at the
+
+same time a holder of the coupled antigen for convenient
+automation and a reaction chamber
+
+with reaction/washing solution handling based on pipetting to
+add and aspiration to remove
+
+liquids.
+
+The EliA wells are coated with human PR3 protein,
+or human MPO protein,
+or human
+
+recombinant α3 chain of collagen IV.
+If present in the patient's specimen,
+antibodies to these
+
+proteins bind to the specific antigen.
+After washing away non-bound antibodies,
+enzyme-
+
+labeled antibodies against human IgG antibodies (EliA IgG
+Conjugate) are added to form an
+
+antibody-conjugate complex.
+After incubation,
+non-bound conjugate is washed away and the
+
+bound complex is incubated with a Development Solution.
+After stopping the reaction,
+the
+
+fluorescence in the reaction mixture is measured.
+The higher the response value,
+the more
+
+specific IgG is present in the specimen.
+To evaluate test results,
+the response for patient
+
+samples is compared directly to the response for calibrators.
+
+== M. Performance Characteristics (if/when applicable):
+
+. [.underline]##Analytical performance:##
+
+[loweralpha]
+.. _Precision/Reproducibility:_
++
+[.underline]##EliA PR3##[.underline]##^S^##
+[.underline]##Assay:##
++
+__EliA PR3__^S^ _on Phadia 100_:
+The precision of the assay on the Phadia 100 instrument
++
+was evaluated on samples containing various concentrations of antibodies.
+Each
++
+sample was run on three instruments,
+four replicates per run,
+one run a day,
+for seven
++
+days with one reagent lot (total of 84 observations per sample).
+The results are
++
+summarized in the table below:
++
+[cols="^12,^13,^9,^8,^10,^10,^9,^10,^9,^10",width=87%,options=header]
+|===
+10+<|EliA PR3^S^ on Phadia 100
+
+.2+h|Sample .2+<h|Mean (U/mL) 2+h|Within-Run 2+h|Between-Run 2+h|Between-Instrument 2+h|Total
+
+h|SD h|CV (%) h|SD h|CV (%) h|SD h|CV (%) h|SD h|CV (%)
+
+h|1 |2.3 |0.2 |8.7 |0.1 |5.7 |0.2 |8.1 |0.3 |13.2
+
+h|2 |17.7 |1.1 |6.4 |0.8 |4.6 |0.5 |2.5 |1.5 |8.3
+
+h|3 |130.9 |10.4 |7.9 |8.9 |6.8 |12.5 |9.6 |18.5 |14.2
+
+h|4 |1.3 |0.1 |5.8 |0.1 |5.1 |0.0 |0.0 |0.1 |7.7
+
+h|6 |3.6 |0.2 |4.7 |0.2 |4.7 |0.0 |0.0 |0.2 |6.6
+
+h|5 |43.5 |2.6 |6.0 |2.0 |4.6 |0.4 |0.9 |3.3 |7.7
+|===
++
+__EliA PR3__^S^ _on Phadia 250_:
+The precision of the assay on the Phadia 250 instrument
++
+was evaluated on samples containing various concentrations of antibodies.
+Each
++
+sample was run on three instruments,
+four replicates per run,
+one run a day,
+for seven
++
+days with three reagent lots (total of 252 replicates per sample).
+Additional samples
++
+were tested with one reagent lots with a total of 84
+observations per sample.
+The
++
+results are summarized in the table below:
++
+[cols="^12,^11,<7,^8,^8,^8,^8,^8,^8,^8,^8,^9",width=88%,options=header]
+|===
+12+<|EliA [.underline]##PR3##[.underline]##^S^## [.underline]##on Phadia## 250
+
+.2+h|Sample .2+h|Mean (U/mL) 2+^h|Within-Run 2+h|Between-Run 2+h|Between-Instrument 2+h|Between-Lot++*++ 2+h|Total
+
+<h|SD h|CV (%) ^h|SD h|CV (%) h|SD h|CV (%) h|SD h|CV (%) h|SD h|CV (%)
+
+12+<h|n=252
+
+h|1 |2.2 |0.1 |4.2 |0.2 |7.7 |0.0 |2.0 |0.2 |9.1 |0.3 |12.8
+
+h|2 |17.5 |0.6 |3.5 |1.2 |6.8 |0.4 |2.2 |1.1 |6.1 |1.8 |10.0
+
+h|3 |120.7 |5.0 |4.2 |10.1 |8.3 |7.6 |6.3 |11.6 |9.6 |17.8 |14.8
+
+12+<h|n=84
+
+h|4 |1.4 |0.1 |6.9 |0.1 |4.2 |0.0 |0.0 <| <| |0.1 |8.1
+
+h|5 |3.5 |0.1 |3.9 |0.1 |3.7 |0.1 |2.9 <| <| |0.2 |6.1
+
+h|6 |43.3 |2.1 |4.9 |1.2 |2.8 |1.6 |3.6 <| <| |2.9 |6.7
+|===
++
+[.underline]##EliA MPO## [.underline]##^S^##
+[.underline]##Assay:##
++
+_EliA MPO_ ^S^ _on Phadia 100_:
+The precision of the assay on the Phadia 100 instrument
++
+was evaluated on three samples containing various
+concentrations of antibodies.
++
+Each sample was run on three instruments,
+four replicates per run,
+one run a day,
+for
++
+six days with one reagent lots (total of 72 replicates per sample).
+Three additional
++
+samples were tested with the same protocol for seven days
+(total of 84 observations
++
+per sample).
+The results are summarized in the table below:
++
+[cols="^12,^13,^9,^8,^10,^10,^9,^10,^9,^10",width=87%,options=header]
+|===
+10+<|EliA [.underline]##MPO##[.underline]##^S^## [.underline]##on Phadia## 100
+
+.2+h|Sample .2+<h|Mean (U/mL) 2+h|Within-Run 2+h|Between-Run 2+h|Between-Instrument 2+h|Total
+
+h|SD h|CV (%) h|SD h|CV (%) h|SD h|CV (%) h|SD h|CV (%)
+
+10+<h|n=72
+
+h|1 |4.1 |0.1 |1.9 |0.2 |4.0 |0.3 |6.9 |0.2 |4.4
+
+h|2 |11.1 |0.2 |2.1 |0.5 |4.8 |0.6 |5.4 |0.6 |5.3
+
+h|3++*++ |124.7 |6.1 |4.9 |7.6 |6.1 |5.4 |4.3 |9.8 |7.8
+
+10+<h|n=84
+
+h|4 |2.2 |0.1 |3.7 |0.1 |5.6 |0.1 |3.7 |0.2 |7.6
+
+h|5 |5.5 |0.1 |2.1 |0.3 |4.6 |0.1 |2.5 |0.3 |5.6
+
+h|6++*++++*++ |46.2 |2.2 |4.7 |2.3 |5.0 |0.0 |0.0 |3.2 |6.9
+|===
++
+++*++ n=71 (missing one observation due to instrument error)
++
+++*++++*++n=83 (missing one observation due to pipetting error)
++
+_EliA MPO_ ^S^ _on Phadia 250_:
+The precision of the assay on the Phadia 250 instrument
++
+was evaluated first on four samples containing various
+concentrations of antibodies.
++
+Each sample was run on three instruments,
+four replicates per run,
+one run a day,
+for
++
+six days with three reagent lots (total of 216 replicates per sample).
+Three additional
++
+samples were run with the same protocol for seven days but
+using one reagent lot for
++
+a total of 84 observations per sample.
+The combined the results are summarized in
++
+the table below:
++
+[cols="^12,^12,^8,^8,^7,^8,^8,^8,<7,^8,^8,^8",width=88%,options=header]
+|===
+12+<|EliA [.underline]##MPO## [.underline]##^S^## [.underline]##on Phadia## 250
+
+.2+h|Sample .2+h|Mean (U/mL) 2+h|Within-Run 2+h|Between-Run 2+h|Between-Ins[.underline]##trument## 2+^h|Between-Lot 2+h|Total
+
+h|SD h|CV (%) h|SD h|CV (%) h|SD h|CV (%) <h|SD h|CV (%) ^h|SD h|CV (%)
+
+12+<h|n=216
+
+h|1 |4.5 |0.1 |2.8 |0.1 |2.5 |0.1 |2.2 |0.1 |1.7 |0.2 |3.8
+
+h|2 |12.1 |0.4 |3.2 |0.3 |2.6 |0.2 |2.0 |0.2 |1.9 |0.5 |4.1
+
+h|3 |126.0 |5.1 |4.0 |6.3 |5.0 |2.6 |2.1 |5.2 |4.1 |8.1 |6.4
+
+h|4 |3.0 |0.1 |2.8 |0.1 |2.4 |0.0 |0.7 |0.1 |3.5 |0.1 |3.7
+
+12+<h|n=84
+
+h|5 |2.2 |0.1 |4.4 |0.1 |2.2 |0.0 |0.0 | <| |0.1 |4.9
+
+h|6 |5.8 |0.2 |3.8 |0.1 |2.3 |0.0 |0.0 | <| |0.3 |4.5
+
+h|7 |47.3 |2.2 |4.7 |1.2 |2.6 |1.2 |2.6 | <| |2.8 |6.0
+|===
++
+[.underline]##EliA GBM Assay##[.underline]##*:*##
+
+[.text-center]
+The precision of the EliA GBM assay on the Phadia 100 and Phadia 250 was
+
+evaluated on six samples containing various concentrations of antibodies.
+Each
+
+sample was run on three instruments,
+four replicates per run,
+one run a day,
+for seven
+
+days with one reagent lot (total of 84 observations per sample).
+The results are
+
+summarized in the table below:
+
+[cols="^12,^13,^9,^8,^10,^10,^9,^10,^9,^10",width=87%,options=header]
+|===
+10+<|EliA [.underline]##GBM on Phadia## 100
+
+.2+h|Sample .2+<h|Mean (U/mL) 2+h|Within-Run 2+h|Between-Run 2+h|Between-Instrument 2+h|Total
+
+h|SD h|CV (%) h|SD h|CV (%) h|SD h|CV (%) h|SD h|CV (%)
+
+h|1 |9.1 |0.7 |7.5 |0.5 |5.0 |0.4 |4.3 |0.9 |10.0
+
+h|2 |102.4 |5.3 |5.1 |3.3 |3.2 |4.8 |4.7 |7.8 |7.6
+
+h|3 |571.6 |22.9 |4.0 |25.2 |4.4 |50.3 |8.8 |60.5 |10.6
+
+h|4 |5.5 |0.2 |3.0 |0.2 |3.7 |0.2 |4.3 |0.4 |6.5
+
+h|5 |10.6 |0.2 |1.8 |0.3 |2.8 |0.2 |1.9 |0.4 |3.8
+
+h|6 |287.9 |13.8 |4.8 |10.8 |3.7 |0.0 |0.0 |17.5 |6.1
+|===
+
+[cols="^12,^13,^9,^8,^10,^10,^9,^10,^9,^10",width=87%,options=noheader]
+|===
+.2+h|Sample .2+<h|Mean (U/mL) 2+h|Within-Run 2+h|Between-Run 2+h|Between-Instrument 2+h|Total
+
+h|SD h|CV (%) h|SD h|CV (%) h|SD h|CV (%) h|SD h|CV (%)
+
+h|1 |9.1 |0.7 |7.7 |0.3 |0.8 |0.0 |0.0 |0.8 |8.4
+
+h|2 |109.4 |9.3 |8.5 |3.6 |3.3 |0.0 |0.0 |10.0 |9.1
+
+h|3 |623.4 |42.8 |6.9 |30.3 |4.9 |34.3 |5.5 |62.8 |10.1
+
+h|4 |5.2 |0.4 |6.6 |0.2 |2.8 |0.1 |1.8 |0.4 |7.4
+
+h|5 |10.4 |0.6 |5.3 |0.2 |2.1 |0.2 |1.4 |0.6 |5.9
+
+h|6 |270.5 |9.5 |3.5 |6.9 |2.6 |0.0 |0.0 |11.8 |4.4
+|===
+
+Lot-to-lot reproducibility for EliA GBM assay was tested on
+Phadia 100 with four
+
+samples with mean concentration of 0.2,
+13.1, 23.9,
+and 48.1 U/mL.
+Each sample
+
+was run with duplicate per run,
+one run a day on three instruments for six days with
+
+three lots of reagents for a total of 108 observations per sample.
+The results show the
+
+CV% between 3.6% and 8.4% for the lot-to-lot variation.
+
+[loweralpha]
+[start=2]
+. _Linearity/assay reportable range:_
++
+[.underline]##Linearity:## For each of EliA PR3^S^,
+EliA MPO^S^,
+and EliA GBM assays,
+at least five
++
+positive patient serum samples for each assay were serially
+diluted and tested for each
++
+assay. Each dilution was tested in triplicate on Phadia 100 and Phadia 250. The
+
+[.text-center]
+results of the dilutions were compared with their expected value.
+The linear
+
+regression analysis for each assay gives the following equation:
+
+[cols="<1,<10,<1,<1,<20,<1,<1,<23,<1,<1,<26,<1,<1,^8,<1",width=85%,options=header]
+|===
+15+^|Linearity of EliA PR3^S^
+
+| h|Sample | | h|Range (U/mL) | | h|Slope (95% CI) | | h|Intercept (95% CI) | | h|R^2^ |
+
+15+|_Phadia 100_
+
+3+^|1 3+|0.4 – 25.5 3+^|1.03 (0.98 – 1.07) 3+^|-0.28 (-0.76 – 0.20) 3+^|1.00
+
+3+^|2 3+^|1.2 – 101.9 3+^|1.02 (0.99 – 1.05) 3+^|-0.57 (-1.59 – 0.45) 3+^|1.00
+
+3+^|3 3+^|1.4 – 124.3 3+^|1.02 (0.98 – 1.05) 3+^|-0.30 (-1.18 – 1.78) 3+^|1.00
+
+3+^|4 3+^|1.1 – 112.6 3+^|1.00 (0.98 – 1.02) 3+^|0.98 (0.05 – 1.91) 3+^|1.00
+
+3+^|5 3+^|4.7 – 226.6 3+^|0.98 (0.96 – 1.00) 3+^|1.77 (-0.21 – 3.75) 3+^|1.00
+
+15+|_Phadia 250_
+
+3+^|1 3+|0.4 – 25.2 3+^|1.02 (0.98 – 1.06) 3+^|-0.21(-0.62 – 0.20) 3+^|1.00
+
+3+^|2 3+|1.2 – 96.7 3+^|1.01 (0.99 – 1.02) 3+^|-0.55 (-1.16 – 0.05) 3+^|1.00
+
+3+^|3 3+^|1.3 – 104.1 3+^|0.99 (0.97 – 1.01) 3+^|-0.86 (-1.82 – 0.09) 3+^|1.00
+
+3+^|4 3+^|1.3 – 113.1 3+^|1.02 (0.98 – 1.06) 3+^|1.02 (-0.75 – 2.79) 3+^|1.00
+
+3+^|5 3+^|2.0 – 222.3 3+^|0.96 (0.93 – 1.00) 3+^|2.28 (-1.05 – 5.61) 3+^|1.00
+|===
+
+The technical measuring range (detection limit,
+upper limit) for EliA is PR3^S^ from 0.7
+
+to ≥ 177 EliA U/mL.
+The upper limit of the reported results in EliA U/mL can vary
+
+due to a lot-specific conversion from μg/L to EliA U/mL.
+Results above the upper
+
+limit are reported as “above”.
+Linearity was shown for samples in the range from
+
+0.4–226.6 EliA U/mL.
+The labeling states that due to differing binding
+
+characteristics of the antibodies in patient samples,
+not all sera can be diluted linearly
+
+within the technical measuring range.
+
+[cols="<1,<10,<1,<1,<20,<1,<1,<23,<1,<1,<25,<1,<1,^8,<1",width=85%,options=header]
+|===
+15+^|Linearity of EliA MPO^S^
+
+| h|Sample | | h|Range (U/mL) | | h|Slope (95% CI) | | h|Intercept (95% CI) | | h|R^2^ |
+
+15+|_Phadia 100_
+
+3+^|1 3+^|1.2 – 104.2 3+^|1.03 (0.97 – 1.08) 3+^|1.60 (-0.40 – 3.60) 3+^|0.99
+
+3+^|2 3+|0.5 – 30.9 3+^|1.00 (0.98 – 1.02) 3+^|-0.10 (-0.30 – 0.09) 3+^|1.00
+
+3+^|3 3+|1.3 – 98.8 3+^|1.00 (0.99 – 1.01) 3+|-0.45 (-0.82 – -0.07) 3+^|1.00
+
+3+^|4 3+|0.9 – 88.2 3+^|0.99 (0.97 – 1.01) 3+^|-0.19 (-0.77 – 0.39) 3+^|1.00
+
+15+|
+
+| | | | | | | | | | | | | <| |
+
+3+^|5 3+^|1.5 – 153.5 3+^|1.00 (0.98 – 1.02) 3+^|0.99 (-0.52 – 2.49) 3+^|1.00
+
+3+^|6 3+|0.3 – 15.9 3+^|1.01 (0.98 – 1.05) 3+^|0.09 (-0.12 – 0.30) 3+^|1.00
+
+15+|_Phadia 250_
+
+3+^|1 3+|1.1 – 93.7 3+^|1.02 (0.99 – 1.05) 3+^|0.07 (-0.96 – 1.10) 3+^|1.00
+
+3+^|2 3+|0.6 – 36.3 3+^|1.02 (0.99 – 1.04) 3+^|-0.02(-0.40 – 0.36) 3+^|1.00
+
+3+^|3 3+^|1.4 – 104.4 3+^|0.99 (0.96 – 1.02) 3+^|-1.13(-2.27 – 0.01) 3+^|1.00
+
+3+^|4 3+|1.0 – 91.7 3+^|0.98 (0.96 – 1.01) 3+^|-0.14 (-1.07 – 0.79) 3+^|1.00
+
+3+^|5 3+^|1.6 – 146.4 3+^|0.98 (0.97 – 1.01) 3+^|-0.46 (-1.60 – 0.67) 3+^|1.00
+
+3+^|6 3+|0.4 – 17.0 3+^|1.01 (0.99 – 1.03) 3+^|0.04 (-0.10 – 0.19) 3+^|1.00
+|===
+
+The technical measuring range (detection limit,
+upper limit) for EliA MPO^S^ is from
+
+0.3 to ≥ 134 EliA U/mL.
+The upper limit of the reported results in EliA U/mL can
+
+vary due to a lot-specific conversion from μg/L to EliA U/mL.
+Results above the
+
+upper limit are reported as “above”.
+Linearity was shown for samples in the range
+
+[.text-center]
+from 0.3–153.5 EliA U/mL.
+The labeling states that due to differing binding
+
+characteristics of the antibodies in patient samples,
+not all sera can be diluted linearly
+
+within the technical measuring range.
+
+[cols="<1,<10,<1,<1,<20,<1,<1,<23,<1,<1,<26,<1,<1,^8,<1",width=86%,options=header]
+|===
+15+^|Linearity of EliA GBM
+
+| h|Sample | | h|Range (U/mL) | | h|Slope (95% CI) | | h|Intercept (95% CI) | | h|R^2^ |
+
+15+|_Phadia 100_
+
+3+^|1 3+|16.8 – 521.1 3+^|0.97 (0.93 – 1.01) 3+^|2.79 (-6.76 – 12.35) 3+^|1.00
+
+3+^|2 3+|1.6 – 49.1 3+^|0.98 (0.95 – 1.02) 3+^|1.03 (0.35 – 1.91) 3+^|1.00
+
+3+^|3 3+|16.4 – 510.0 3+^|0.96 (0.90 – 1.02) 3+^|1.03 (-12.6 – 14.7) 3+^|0.99
+
+3+^|4 3+|5.3 – 570.4 3+^|0.97 (0.93 – 1.00) 3+^|0.82 (-6.97 – 8.61) 3+^|1.00
+
+3+^|5 3+|20.5 – 932.1 3+^|0.99 (0.93 – 1.04) 3+|-5.26 (-27.14 – 16.61) 3+^|0.99
+
+3+^|6 3+|1.8 – 80.3 3+^|0.98 (0.93 – 1.04) 3+^|-1.31 (-3.14 – 0.53) 3+^|1.00
+
+15+|_Phadia 250_
+
+3+^|1 3+^|6.1 – 425.9 3+^|0.95 (0.91 – 1.01) 3+^|0.09 (-8.92 – 9.10) 3+^|0.99
+
+3+^|2 3+^|5.0 – 522.1 3+^|0.95 (0.90 – 1.01) 3+^|-2.96 (-14.19 – 8.27) 3+^|0.99
+
+3+^|3 3+^|8.8 – 422.8 3+^|0.97 (0.93 – 1.01) 3+^|0.76 (-6.50 – 8.02) 3+^|1.00
+
+3+^|4 3+^|8.4 – 390.5 3+^|0.96 (0.91 – 1.01) 3+^|2.12 (-6.45 – 10.70) 3+^|1.00
+
+3+^|5 3+^|18.3 – 875.1 3+^|0.97 (0.92 – 1.02) 3+|-6.74 (-25.88 – 12.40) 3+^|1.00
+
+3+^|6 3+^|1.2 – 109.7 3+^|0.99 (0.97 – 1.02) 3+^|-1.34 (-2.42 – -0.26) 3+^|1.00
+|===
+
+The technical measuring range (detection limit,
+upper limit) for EliA GBM is from
+
+1.9 to ≥ 680 EliA U/mL.
+The upper limit of the reported results in EliA U/ml can
+
+vary due to a lot-specific conversion from μg/L to EliA U/ml.
+Results above the
+
+upper limit are reported as “above”.
+Linearity was shown for samples in the range
+
+[.text-center]
+from 1.2–932.1 EliA U/mL.
+The labeling states that due to differing binding
+
+characteristics of the antibodies in patient samples,
+not all sera can be diluted linearly
+
+within the technical measuring range.
+
+[.underline]##Hook effect:## For each of three assays,
+hook effect was assessed by analyzing a high
+
+[.text-center]
+positive serum sample with antibody concentration above the
+upper limit of the
+
+measuring range of each assay.
+The results are summarized as follows:
+
+[cols="<21,<79",width=78%,options=header]
+|===
+|EliA PR3^S^ |No hook effect was observed up to 20,154 U/mL
+
+h|EliA MPO^S^ h|No hook effect was observed up to 23,823 U/mL
+
+|EliA GBM |No hook effect was observed up to 18,540 U/mL
+|===
+
+[loweralpha]
+[start=3]
+. _Traceability, Stability, Expected values (controls, calibrators, or methods):_
++
+[.underline]##Traceability:## There is no international
+reference standard for IgG antibodies that
+
+[.text-center]
+specifically recognize PR3,
+MPO or the human α3 chain of collagen IV.
+The
+
+instrument measures specific IgG concentrations in μg/L.
+By using a conversion
+
+[.text-center]
+factor given by the lot-specific code of the EliA™ test well,
+the results are +
+automatically converted to U/mL for EliA PR3^S^,
+EliA MPO^S^ and EliA GBM.
+
+[.underline]##Calibrators:## The EliA IgG calibration is a
+total IgG calibration.
+The IgG calibrators
+
+are traceable (via unbroken chain of calibrations) to the
+International Reference
+
+Preparation (IRP) 67/86 of Human Serum Immunoglobulins A,
+G and M from WHO.
+
+New batches of IgG calibrators are compared to a secondary
+standard (standardized
+
+[.text-center]
+with the IRP) or the IRP directly and adjusted accordingly to
+meet the correct +
+concentration.
+The standardization of the assay is based on a set of six WHO-
+
+standardized IgG Calibrators derived from human serum with the
+assigned values at
+
+0, 4,
+10, 20,
+100, 600 µg/mL.
+
+The calibrators are required to perform an initial calibration curve,
+which can be
+
+[.text-center]
+stored in the Phadia instrument and may be used for up to 28
+days on this and
+
+additional IgG assays.
+Each additional assay outside of a calibration run includes
+
+[.text-center]
+curve controls that have to fall within defined ranges to
+verify that the stored
+
+calibration curve is still valid.
+
+[.underline]##Controls:## Both EliA ANCA/GBM Positive Control
+100/250 and EliA IgG/IgM/IgA
+
+Negative Control 100/250 are for single use only.
+The EliA™ IgG/IgM/IgA Negative
+
+Control were cleared under k131821. The EliA ANCA/GBM Positive Control is
+
+prepared from selected pooled human sera and contains IgG
+antibodies specific to
+
+PR3, MPO and GBM.
+The mean values for every lot are determined with four
+
+consecutive control assays,
+each in six replicates.
+Ranges are calculated as respective
+
+mean ± 3SD.
+The target ranges for the EliA ANCA/GBM positive controls and EliA
+
+IgG/IgM/IgA negative control for each of EliA PR3^S^,
+EliA MPO^S^,
+and EliA GBM
+
+assays are shown below:
+
+[cols="^30,^31,^39",width=65%,options=header]
+|===
+3+<|EliA ANCA/GBM Positive Control
+
+h|Assay h|Instrument h|Range
+
+.2+|EliA PR3^S^ |Phadia 100 |9.3 – 21.8 U/mL
+
+|Phadia 250 |9.0 – 21.0 U/mL
+
+.2+|EliA MPO^S^ |Phadia 100 |25.1 – 58.6 U/mL
+
+|Phadia 250 |27.0 – 63.0 U/mL
+
+.2+|EliA GBM |Phadia 100 |22.6 – 52.7 U/mL
+
+|Phadia 250 |22.6 – 52.7 U/mL
+|===
+
+[cols="^30,^31,^39",width=65%,options=header]
+|===
+3+<|EliA IgG/IgM/[.underline]##IgA Negative Control##
+
+h|Assay h|Instrument h|Range
+
+.2+|EliA PR3^S^ |Phadia 100 .2+|++<++ 2.0 U/mL
+
+|Phadia 250
+
+.2+|EliA MPO^S^ |Phadia 100 .2+|++<++ 3.5 U/mL
+
+|Phadia 250
+
+.2+|EliA GBM |Phadia 100 .2+|++<++ 7.0 U/mL
+
+|Phadia 250
+|===
+
+[.underline]##Stability:##
+
+_Shelf life:_ :
+The stability of EliA PR3^S^ wells,
+EliA MPO^S^ wells and EliA GBM wells
+
+was evaluated with both the real time and accelerated/stress study.
+The results
+
+support stability of the kits under the recommended storage of
+2 – 8°C for up to 18
+
+months.
+
+The stability of EliA ANCA/GBM positive control was evaluated with real time
+
+stability study.
+The results support the stability of the EliA ANCA/GBM Positive
+
+Control up to 9 months at 2-8°C.
+
+_On-board stability:_ The on-board stability EliA PR3^S^,
+EliA MPO^S^ and EliA GBM
+
+carriers (containing the antigen coated wells) was tested over
+four weeks using three
+
+positive and two negative samples only on the Phadia 250
+instrument since Phadia
+
+100 reagents are stored off the instrument and are only loaded
+as needed for an assay.
+
+The on-board stability for the Phadia 250 instrument was
+determined to be 28 days at
+
+2-8°C.
+
+_Open vial stability:_ Stability of the foilbag containing the
+EliA PR3^S^ wells,
+EliA
+
+MPO^S^ wells and EliA GBM wells after first opening was tested
+and determined to be
+
+9 months at 2-8°C.
+
+[loweralpha]
+[start=4]
+. _Detection limit:_
++
+The limit of blank (LoB),
+limit of detection (LoD) and limit of quantitation (LoQ)
+
+[.text-center]
+study was modeled after CLSI EP17 by testing six blood donor samples from
+
+apparently healthy subjects on three Phadia 100 and two Phadia
+250 instruments.
+On
+
+each instrument system,
+each sample was tested in 12 replicates,
+one run a day for six
+
+days. The sample with the lowest signal was used to estimate the LoB
+while the other
+
+five samples with antibody concentration between the blank and
+up to 2.5X blank
+
+were used to determine the LoD.
+The results are summarized in the tables below:
+
+[cols="<23,^25,^25,^27",width=77%,options=header]
+|===
+|EliA PR3^S^ |LoB (U/mL) |LoD (U/mL) |LoQ(U/mL)
+
+h|Phadia 100 h|0.38 h|0.61 .2+h|0.7
+
+h|Phadia 250 h|0.24 h|0.32
+|===
+
+[cols="<23,^25,^22,^30",width=77%,options=header]
+|===
+|EliA MPO^S^ |LoB (U/mL) |LoD (U/mL) |LoQ (U/mL)
+
+h|Phadia 100 h|0.13 h|0.26 .2+h|0.3
+
+h|Phadia 250 h|0.09 h|0.14
+|===
+
+[cols="<23,^25,^22,^30",width=77%,options=header]
+|===
+|EliA GBM |LoB (U/mL) |LoD (U/mL) |LoQ (U/mL)
+
+h|Phadia 100 h|1.16 h|1.88 .2+h|1.9
+
+h|Phadia 250 h|0.52 h|0.97
+|===
+
+[loweralpha]
+[start=5]
+. _Analytical specificity:_
++
+[.underline]##Endogenous Interference:## For each assay,
+interferences were assessed by testing four
++
+serum samples:
+one negative,
+two positives with concentration levels around the cut-
++
+off, and one high positive sample.
+Each sample was spiked with the interference
++
+substances or substance-specific blank,
+and analyzed in two runs,
+three replicates per
++
+run (n=6) using one lot of EliA antigen wells and one lot of
+system reagents.
+The
++
+ratio of spiked and blank samples was calculated.
+The data demonstrated that the
++
+three analytes were not adversely affected by high levels of
+the following substances
++
+tested up to the concentrations listed in the table below:
++
+[cols="<2,<48,<3,^47",width=56%,options=header]
+|===
+4+|EliA PR3^S^Assay
+
+| h|Potential Interfering Substances | h|Concentration Tested
+
+3+|Bilirubin F |191 mg/dl
+
+3+|Bilirubin C |216 mg/dl
+
+3+|Hemoglobin |5190 mg/dl
+
+3+|Lipemic factor |1%
+
+3+|Rheumatoid factor |500 IU/ml
+|===
++
+[cols="<2,<47,<2,^49",width=55%,options=header]
+|===
+4+|EliA MPO^S^Assay
+
+| h|Potential Interfering Substances | h|Concentration Tested
+
+3+|Bilirubin F |191 mg/dl
+
+3+|Bilirubin C |216 mg/dl
+
+3+|Hemoglobin |4940 mg/dl
+
+3+|Lipemic factor |1%
+
+3+|Rheumatoid factor |500 IU/ml
+|===
++
+[cols="<1,<29,<1,<1,^31,<1,<1,^31,<1",width=79%,options=header]
+|===
+9+|EliA GBM Assay
+
+| h|Potential Interfering Substances | | h|Concentration Tested (for low positive) | | h|Concentration Tested (for high positive) |
+
+3+|Bilirubin F 3+^|191 mg/dl 3+^|193 mg/dl
+
+3+|Bilirubin C 3+^|216 mg/dl 3+^|210 mg/dl
+
+3+|Hemoglobin 3+^|5190 mg/dl 3+^|4700 mg/dl
+
+3+|Lipemic factor 3+^|1% 3+^|n.a.
+
+3+|Chyle 3+^|n.a. 3+^|19000 FTU
+
+3+|Rheumatoid factor 3+^|500 IU/ml 3+^|550 IU/ml
+|===
+
+. _Assay cut-off:_
++
+Based on the results of the expected values/reference range
+study described below in
++
+Section M.5,
+the cut-offs were setup so that:
+1) the 99^th^ percentile of the results from
++
+400 apparently healthy blood donor samples must be below the
+upper limit of the
++
+equivocal range for EliA PR3^S^s and EliA MPO^S^;
+and the 95th percentile below the
++
+lower limit of the equivocal range for EliA GBM;
+2) the lower limit of the equivocal
++
+range is equal or higher than the lowest positive calibrator;
+3) the upper limit of the
++
+equivocal range is at least 1.4 fold above the lower limit of
+the equivocal range.
+The
++
+assay cut-offs were set as follows:
++
+[cols="<2,<42,<2,<2,<50,<2",width=54%,options=noheader]
+|===
+6+|EliA PR3^S^
+
+| h|IgG Concentration | | h|Interpretation |
+
+3+|++<++ 2.0 U/mL 3+|Negative
+
+3+^|2.0 – 3.0 U/mL 3+|Equivocal
+
+3+|++>++ 3.0 U/mL 3+|Positive
+|===
++
+[cols="<2,<42,<2,<2,<50,<2",width=54%,options=noheader]
+|===
+6+|EliA MPO^S^
+
+| h|IgG Concentration | | h|Interpretation |
+
+3+|++<++ 3.5 U/mL 3+|Negative
+
+3+^|3.5 – 5.0 U/mL 3+|Equivocal
+
+3+|++>++ 5.0 U/mL 3+|Positive
+
+6+|EliA GBM
+
+| h|IgG Concentration | | h|Interpretation |
+
+3+|++<++ 7 U/mL 3+|Negative
+
+3+|7 – 10 U/mL 3+|Equivocal
+
+3+|++>++ 10 U/mL 3+|Positive
+|===
++
+Where samples yield equivocal results,
+the sponsor recommends retesting the patient
++
+again after 8-12 weeks.
+
+[start=2]
+. [.underline]##Comparison studies:##
+
+[loweralpha]
+.. _Method comparison with predicate device:_
++
+[.underline]##EliA PR3##[.underline]##^S^##
+[.underline]##Assay##[.underline]##*:*##
++
+A total of 455 samples used in the clinical validation study
+were tested with EliA for
++
+EliA PR3^S^ assay and predicate device QUANTA Lite PR-3. Among these samples,
++
+the 227 samples within the assay measuring range of both assays
+were included in the
++
+method comparison analysis.
+The results are summarized below:
++
+[cols="<20,<2,<20,<1,<2,<15,<2,<2,^18,<2,<2,^14,<2",width=72%,options=noheader]
+|===
+4.2+| | 7+^h|QUANTA Lite PR-3 |
+
+| |Positive | | ^|Negative | | ^|Total <|
+
+.4+h|EliA PR3^S^ | |Positive | 3+^|72 3+^|13 3+^|85
+
+| |Equivocal | 3+^|4 3+^|7 3+^|11
+
+| |Negative | 3+^|2 3+^|129 3+^|131
+
+| |Total | 3+^|78 3+^|149 3+^|227
+|===
++
+_Equivocal considered as positive:_
+
+[.text-center]
+Positive agreement:
+97.4% (95% CI:
+91.0 – 99.7%) +
+Negative agreement:
+86.6% (95% CI:
+80.0 – 91.6%) +
+Overall agreement:
+90.3% (95% CI:
+85.7 – 93.8%)
+
+_Equivocal considered as negative:_
+
+[.text-center]
+Positive agreement:
+92.3% (95% CI:
+84.0 – 97.1%) +
+Negative agreement:
+91.3% (95% CI:
+85.5 – 95.3%) +
+Overall agreement:
+91.6% (95% CI:
+87.2 – 94.9%)
+
+[.underline]##EliA MPO##[.underline]##^S^##
+[.underline]##Assay:##
+
+A total of 425 samples from the samples used in the clinical
+validation study were
+
+tested with EliA MPO^S^ assay and predicate device QUANTA Lite MPO IgG.
+Among
+
+these samples,
+the 284 samples within the assay measuring range of both assays were
+
+included in the method comparison analysis.
+The results are summarized below:
+
+[cols="<21,<2,<19,<2,<2,<15,<2,<2,<17,<2,<2,^15,<2",width=73%,options=noheader]
+|===
+4.2+| 9+^h|QUANTA Lite MPO
+
+| |Positive | | |Negative | | ^|Total |
+
+.4+h|EliA MPO^S^ | |Positive | 3+^|29 3+^|33 3+^|62
+
+| |Equivocal | 3+^|0 3+^|5 3+^|5
+
+| |Negative | 3+^|1 3+^|216 3+^|217
+
+| |Total | 3+^|30 3+^|254 3+^|284
+|===
+
+_Equivocal considered as positive:_
+
+[.text-center]
+Positive agreement:
+96.7% (95% CI:
+82.8 – 99.9%) +
+Negative agreement:
+85.0% (95% CI:
+80.0 – 89.2%) +
+Overall agreement:
+86.3% (95% CI:
+81.7 – 90.0%)
+
+_Equivocal considered as negative:_
+
+[.text-center]
+Positive agreement:
+96.7% (95% CI:
+82.8 – 99.9%) +
+Negative agreement:
+87.0% (95% CI:
+82.2 – 90.9%) +
+Overall agreement:
+88.0% (95% CI:
+83.7 – 91.6%)
+
+[.underline]##EliA GBM Assay##[.underline]##*:*##
+
+A total of 527 samples,
+including 460 samples from the samples used in the clinical
+
+validation study,
+were tested with EliA GBM assay and predicate Wielisa anti-GBM
+
+assay. Among these samples,
+the 295 samples within the assay measuring range of
+
+[.text-center]
+both assays were included in the method comparison analysis.
+The results are
+
+summarized below:
+
+[cols="<18,<1,<14,<1,<1,<14,<1,<1,<13,<1,<1,<14,<1,<1,^13,<1",width=81%,options=noheader]
+|===
+4.2+| | 10+^h|Wielisa Anti-GBM |
+
+| |Positive | | |Equivocal | | |Negative | | ^|Total |
+
+.4+h|EliA GBM | |Positive | 3+^|44 3+^|9 3+^|6 3+^|59
+
+| |Equivocal | 3+^|0 3+^|0 3+^|3 3+^|3
+
+| |Negative | 3+^|0 3+^|0 3+^|233 3+^|233
+
+| |Total | 3+^|44 3+^|9 3+^|242 3+^|295
+|===
+
+_Equivocal considered as positive:_
+
+[.text-center]
+Positive agreement:
+100.0% (95% CI:
+93.3 – 100%) +
+Negative agreement:
+96.3% (95% CI:
+93.1 – 98.3%) +
+Overall agreement:
+97.5% (95% CI:
+94.3 – 98.6%)
+
+_Equivocal considered as negative:_
+
+[.text-center]
+Positive agreement:
+100.0% (95% CI:
+92.0 – 100%) +
+Negative agreement:
+94.0% (95% CI:
+90.3 – 96.6%) +
+Overall agreement:
+94.9% (95% CI:
+91.8 – 97.1%)
+
+[loweralpha]
+[start=2]
+. _Matrix comparison:_
++
+Potential differences between sample matrices (serum,
+plasma heparin,
+plasma
++
+EDTA, and plasma citrate) were evaluated in each assay by testing 41 paired spiked
++
+samples containing different levels of analyte on Phadia 100.
+Sample concentrations
++
+spanned the assay ranges,
+but each set contained at least three negative samples and
++
+three equivocal samples.
+A Passing and Bablok analysis was performed and the
++
+results are presented in the following table:
++
+[cols="<1,<22,<18,<2,^22,<19,<1,<12,<1",width=82%,options=noheader]
+|===
+| 7+h|EliA PR3^S^ Assay |
+
+2+| |Test Range (U/mL) | |Slope (95% CI) |Intercept (95% CI) | 2+^|R^2^
+
+| |Serum vs. Heparin plasma 2+^|1.5 – 138.4 |1.01 (0.96 – 1.05) |-0.27 (-0.60 – 0.18) | 2+^|1.00
+
+| |Serum vs. EDTA plasma 2+^|1.3 – 127.4 |0.99 (0.96 – 1.02) |-0.10 (-0.46 – 0.09) | 2+^|0.99
+
+| |Serum vs. Citrate plasma 2+^|1.4 – 134 |0.99 (0.95 – 1.02) |-0.04 (-0.27 – 0.24) | 2+^|0.99
+|===
++
+[cols="<1,<22,<18,<2,^22,<19,<1,^14",width=82%,options=header]
+|===
+8+|EliA MPO^S^ Assay
+
+2+| |Test Range (U/mL) | |Slope (95% CI) |Intercept (95% CI) | |R^2^
+
+| |Serum vs. Heparin plasma 2+^|0.5 – 93.4 |0.99 (0.96 – 1.02) 2+|0.20 (-0.22 – 0.90) |1.00
+
+| |Serum vs. EDTA plasma 2+^|0.5 – 113.3 |1.11 (1.08 – 1.15) 2+^|-0.05 (0.83 – 0.24) |1.00
+
+| |Serum vs. Citrate plasma 2+^|0.6 – 98.2 |1.01 (0.98 – 1.08) 2+|0.19 (-0.29 – 0.85) |0.99
+|===
+// Cell spans were placed by where cells start; compare with the page.
++
+[cols="^1,<22,<18,<2,<22,<19,<1,<12,<1",width=82%,options=noheader]
+|===
+<| 7+h|EliA GBM Assay |
+
+<| | |Test Range (U/mL) | ^|Slope (95% CI) ^|Intercept (95% CI) | 2+^|R^2^
+
+<| |Serum vs. Heparin plasma 2+^|4.6 – 605.2 ^|1.01 (0.98 – 1.05) ^|-0.04 (-1.42 – 0.39) | 2+^|0.99
+
+<| |Serum vs. EDTA plasma 2+^|4.2 – 613.4 ^|1.04 (1.01 – 1.08) ^|-0.43 (-0.98 – 0.33) | 2+^|0.99
+
+<| |Serum vs. Citrate plasma 2+^|4.2 – 598.5 ^|1.03 (1.00 – 1.07) ^|-0.52 (-1.39 – -0.04) | 2+^|0.99
+|===
+
+[loweralpha]
+[start=3]
+. _Instrument comparison:_
++
+The performance of EliA PR3^S^,
+EliA MPO^S^ and EliA GBM was evaluated on the Phadia
+
+[.text-center]
+100 and Phadia 250 instruments using 32 positive and four
+negative samples.
+The +
+samples were analyzed in six runs in single replicate on three
+Phadia 100 and three +
+Phadia 250,
+with two runs on each instrument.
+The results of the Passing-Bablok
+
+regression analyses are summarized below:
+
+[cols="<25,<35,<40",width=60%,options=noheader]
+|===
+| h|Slope (95% CI) h|Intercept (95% CI)
+
+h|EliA PR3^S^ h|0.91 (0.89 – 0.94) h|-0.03 (-0.11 – 0.18)
+
+h|EliA MPO^S^ h|1.04 (1.02 – 1.08) h|0.20 (-0.08 – 0.41)
+
+|*EliA GBM* |1.09 (1.06 – 1.10) |-0.53 (-0.88 – -0.07)
+|===
+
+[start=3]
+. [.underline]##Clinical studies:##
+
+[loweralpha]
+.. _Clinical Sensitivity and Specificity:_
++
+[.underline]##EliA PR3##[.underline]##^S^##
+[.underline]##Assay:##
++
+A total of 455 samples were included in the clinical validation
+for the EliA PR3^S^
++
+assay. The validation set of samples includes 100 samples from
+patients diagnosed
++
+with glomerulonephritis with polyangiitis (GPA) and 355 samples
+from patients with
+
+[.text-center]
+other autoimmune diseases and infectious conditions.
+Clinical sensitivity and +
+specificity to aid in diagnosis of GPA are summarized in the
+following table:
+
+[cols="<21,<2,<20,<2,<2,<15,<2,<2,<15,<2,<2,^16,<2",width=75%,options=noheader]
+|===
+4.2+| | 7+^h|Clin[.underline]##ical Diagnosis## of GPA |
+
+| |Positive | | |Negative | | ^|Total |
+
+.4+h|EliA PR3^S^ | |Positive | 3+^|79 3+^|6 3+^|85
+
+| |Equivocal | 3+^|4 3+^|9 3+^|13
+
+| |Negative | 3+^|17 3+^|340 3+^|357
+
+| |Total | 3+^|100 3+^|355 3+^|455
+|===
+
+_Equivocal considered as positive:_
+
+Sensitivity:
+83.0% (95% CI:
+74.2 - 89.8%)
+
+Specificity:
+95.8% (95% CI:
+93.1 - 97.6%)
+
+_Equivocal considered as negative:_
+
+Sensitivity:
+79.0% (95% CI:
+69.7 – 86.5%)
+
+Specificity:
+98.3% (95% CI:
+96.4 – 99.4%)
+
+The table below shows the results for non-GPA samples tested
+with EliA PR3^S^:
+
+[cols="<1,<61,<1,<1,^7,<1,<1,<1,^23,<1",width=83%,options=header]
+|===
+10+^|Performance of EliA PR3^S^ on No[.underline]##n-GPA Samples##
+
+| h|Non-GPA Diseases | | h|N 2+| | h|No (%) Positive++*++ |
+
+3+|Microscopic Polyangiitis (MPA) 4+^|77 3+^|3 (4%)
+
+3+|Churg Strauss Syndrome (CSS) 4+^|23 3+^|0 (0%)
+
+3+|Non-ANCA Associated Vasculitis (NANCA) 4+^|20 3+^|0 (0%)
+
+3+|Crohn’s disease 4+^|30 3+^|2 (7%)
+
+3+|Ulcerative colitis (UC) 4+^|30 3+^|1 (3%)
+
+3+|Mixed Connective Tissue Disease (MCTD) 4+^|5 3+^|0 (0%)
+
+3+|Systemic Lupus Erythematosus (SLE) 4+^|32 3+^|0 (0%)
+
+3+|Sjögren’s Syndrome (SS) 4+^|8 3+^|0 (0%)
+
+3+|Rheumatoid Arthritis (RA) 4+^|20 3+^|0 (0%)
+
+3+|Acute renal failure 4+^|15 3+^|0 (0%)
+
+3+|Severe pneumonia 4+^|15 3+^|0 (0%)
+
+10+|
+
+| | | | 2+<| | | <| |
+
+3+|Asthma 4+^|15 3+^|0 (0%)
+
+3+|Sinusitis 4+^|15 3+^|0 (0%)
+
+3+|Hepatitis C virus infection (HCV) 4+^|3 3+^|0 (0%)
+
+3+|Hepatitis B virus infection (HBV) 4+^|23 3+^|0 (0%)
+
+3+|Human Immunodeficiency virus infection (HIV) 4+^|1 3+^|0 (0%)
+
+3+|Borrelia 4+^|5 3+^|0 (0%)
+
+3+|Yersinia 4+^|15 3+^|0 (0%)
+
+3+|Helicobacter pylori 4+^|2 3+^|0 (0%)
+
+3+|Toxoplasmosis 4+^|1 3+^|0 (0%)
+
+| h|TOTAL | | 2+h|355 | | h|6 (1.7%) |
+|===
+
+_++*++Equivocal considered as negative for this analysis_
+
+[.underline]##EliA MPO##[.underline]##^S^##
+[.underline]##Assay##[.underline]##*:*##
+
+A total of 425 samples were included in the clinical validation
+for the EliA MPO^S^
+
+assay. The validation set of samples includes 80 samples from patients diagnosed
+
+with Microscopic polyangiitis (MPA),
+and 345 samples from patients with other
+
+diseases including autoimmune and infectious disease.
+Clinical sensitivity and
+
+[.text-center]
+specificity to aid in diagnosis of MPA are summarized in the
+following tables:
+
+[cols="<20,<1,<20,<1,<1,<14,<2,<1,<14,<1,<1,^19,<2",width=78%,options=noheader]
+|===
+4.2+| | 7+^h|Cli[.underline]##nical Diagnosis## of MPA |
+
+| |Positive | | |Negative | | ^|Total |
+
+.4+h|EliA MPO^S^ | |Positive | 3+^|44 3+^|25 3+^|69
+
+| |Equivocal | 3+^|3 3+^|2 3+^|5
+
+| |Negative | 3+^|33 3+^|318 3+^|351
+
+| |Total | 3+^|80 3+^|345 3+^|425
+|===
+
+_Equivocal considered as positive:_
+
+Sensitivity:
+58.8% (95% CI:
+47.2– 69.6%)
+
+Specificity:
+92.2% (95% CI:
+88.8 – 94.8%)
+
+_Equivocal considered as negative:_
+
+Sensitivity:
+55.0% (95% CI:
+43.5 – 66.2%)
+
+Specificity:
+92.8% (95% CI:
+89.5 – 95.3%)
+
+[.underline]##The table below shows the results for non-MPA
+samples tested with EliA MPO##^S^:
+
+[cols="<65,^11,<1,^22,<1",width=82%,options=header]
+|===
+5+^|Performance of EliA MPO^S^ on Non-MPA Samples
+
+h|Diseases h|N | h|No (%) Positive++*++ |
+
+|Churg Strauss Syndrome (CSS) |60 3+^|11 (18%)
+
+|Necrotizing Crescentic Glomerulonephritis (NCGN) |12 3+^|8 (67%)
+
+|Glomerulonephritis with Polyangiitis (GPA) |18 3+^|4 (23.5%)
+
+|Non-ANCA Associated Vasculitis (NAAV) |22 3+^|0 (0%)
+|===
+
+[cols="<1,<62,<1,<1,<8,<1,<1,^22,<1",width=82%,options=noheader]
+|===
+9+|
+
+3+| 3+| | <| |
+
+3+|Ulcerative colitis (UC) 3+^|30 3+^|0 (0%)
+
+3+|Crohn’s disease 3+^|30 3+^|0 (0%)
+
+3+|Systemic Lupus Erythematosus (SLE) 3+^|40 3+^|0 (0%)
+
+3+|Progressive Systemic Scleroderma (PSS) 3+^|15 3+^|0 (0%)
+
+3+|Rheumatoid Arthritis (RA) 3+^|20 3+^|0 (0%)
+
+3+|Acute renal failure 3+^|15 3+^|0 (0%)
+
+3+|Severe pneumonia 3+^|15 3+^|1 (6.7%)
+
+3+|Asthma 3+^|15 3+^|0 (0%)
+
+3+|Sinusitis 3+^|15 3+^|0 (0%)
+
+3+|Helicobacter pylori 3+^|5 3+^|0 (0%)
+
+3+|Borrelia 3+^|5 3+^|0 (0%)
+
+3+|Parvovirus 3+^|10 3+^|0 (0%)
+
+3+|Human Immunodeficiency virus infection (HIV) 3+^|5 3+^|0 (0%)
+
+3+|Epstein-Barr virus (EBV) 3+^|10 3+^|1 (11%)
+
+3+|Yersinia 3+^|3 3+^|0 (0%)
+
+| h|TOTAL | | h|345 | | h|25 (7.2%) |
+|===
+
+_++*++Equivocal considered as negative for this analysis_
+
+[.underline]##EliA GBM Assay##[.underline]##*:*##
+
+A total of 460 samples were included in the clinical validation
+for the EliA GBM
+
+assay. The validation set of samples includes 69 samples from patients diagnosed
+
+with Goodpasture syndrome and 391 samples from patients with
+other autoimmune
+
+and infectious conditions.
+Clinical sensitivity and specificity to aid in diagnosis of
+
+Goodpasture Syndrome are summarized in the following tables:
+
+[cols="<20,<1,<18,<2,<1,^16,<2,<2,<15,<2,<1,^19,<2",width=76%,options=noheader]
+|===
+4.2+| | 7+h|Clinical Diagnosis of Goodpasture Syndrome |
+
+| ^|Positive | | |Negative <| | ^|Total |
+
+.4+h|EliA GBM | |Positive | 3+^|65 3+^|2 3+^|67
+
+| |Equivocal | 3+^|3 3+^|0 3+^|3
+
+| |Negative | 3+^|1 3+^|389 3+^|322
+
+| |Total | 3+^|69 3+^|391 3+^|460
+|===
+
+_Equivocal considered as positive:_
+
+Sensitivity:
+98.6% (95% CI:
+92.2 – 100%)
+
+Specificity:
+99.5% (95% CI:
+98.2 – 99.9%)
+
+_Equivocal considered as negative:_
+
+Sensitivity:
+94.2% (95% CI:
+85.8 – 98.4%)
+
+Specificity:
+99.5% (95% CI:
+98.2 – 99.9%)
+
+The table below shows the results for non-Goodpasture syndrome
+samples tested with
+
+EliA GBM:
+
+[cols="<1,<58,<1,<1,^9,<1,<1,^25,<1",width=81%,options=header]
+|===
+9+^|Performance of EliA GBM on Non-Goodpasture Syndrome Samples
+
+| h|Diseases | | h|N | | h|No (%) Positive |
+
+3+|Microscopic Polyangiitis (MPA) 3+^|52 3+^|2 (4%)
+
+3+|Glomerulonephritis with Polyangiitis (GPA) 3+^|50 3+^|0 (0%)
+
+3+|Systemic Lupus Erythematosus (SLE) 3+^|58 3+^|0 (0%)
+
+3+|Systemic sclerosis (SSc) 3+^|42 3+^|0 (0%)
+
+3+|Rheumatoid Arthritis (RA) 3+^|20 3+^|0 (0%)
+
+3+|Acute renal failure 3+^|15 3+^|0 (0%)
+
+3+|Diabetic nephropathy 3+^|20 3+^|0 (%)
+
+3+|Deep vein thrombosis 3+^|13 3+^|0 (0%)
+
+3+|Bacterial infection^1^ 3+^|19 3+^|0 (0%)
+
+3+|Viral infection^2^ 3+^|31 3+^|0 (0%)
+
+3+|Others^3^ (Non-Goodpasture syndrome) 3+^|71 3+^|0 (0%)
+
+| h|TOTAL | | <h|391 | | h|2 (0.5%) |
+|===
+
+[.text-center]
+^1^ _including 10 Yersinia,
+2 Mycoplasma,
+2 multibacterial infection,
+1 Acinetobacter_
+
+_baumannii,
+1 Staphylococcus aureus,
+1 Pseudomonia aureus,
+1 Enterococcus,
+and 1_
+
+_Helicobacter pylori_
+
+^2^ _including 8 HBV,
+11 HCV and 12 EBV_
+
+^3^ _patients suspected of Goodpasture Syndrome_
+
+[loweralpha]
+[start=2]
+. Other clinical supportive data (when a. and b. are not applicable): +
+Not applicable
+
+[start=4]
+. [.underline]##Clinical cut-off##[.underline]##*:*##
++
+See assay cut-off
+
+. [.underline]##Expected values/Reference range:##
++
+Four hundred (400) samples from apparently healthy Caucasian
+individuals with equally
++
+distributed by sex and age were measured with each of EliA PR3^S^,
+EliA MPO^S^ and EliA
++
+GBM assays.
+The results are shown in the following tables:
++
+EliA PR3^S^
++
+[cols="<36,^32,^32",width=61%,options=noheader]
+|===
+| h|Phadia 100 U/mL h|Phadia 250 U/mL
+
+h|Mean h|0.5 h|0.3
+
+h|Median h|0.4 h|0.3
+
+|Range |0.2 – 3.0 |0.1 – 4.1
+
+|95^th^ percentile |0.7 |0.6
+
+|99^th^ percentile |1.0 |0.7
+|===
++
+One sample was positive (++>++3 U/mL) on the Phadia 250 in this study,
+and one sample fell
++
+in the equivocal range on the Phadia 100. Expected values may
+vary depending on the
++
+population tested.
++
+EliA MPO^S^
++
+[cols="<52,^48",width=42%,options=noheader]
+|===
+| h|Phadia 250 U/mL
+
+h|Mean h|0.6
+
+|Media |0.5
+
+|Range |0.1 – 2.4
+
+|95^th^ percentile |0.9
+
+|99^th^ percentile |1.5
+|===
++
+No samples were positive (++>++5 U/mL) or equivocal (3.5 – 5 U/mL).
+Expected values may
++
+vary depending on the population tested.
++
+EliA GBM
++
+[cols="<52,^48",width=42%,options=noheader]
+|===
+| h|Phadia 100 U/mL
+
+h|Mean h|0.3
+
+|Media |0.2
+
+|Range |0 – 11.4
+
+|95^th^ percentile |0.9
+
+|99^th^ percentile |2.0
+|===
++
+One sample was positive (++>++10 U/mL) in this study,
+but no samples fell in the equivocal
++
+range. Expected values may vary depending on the population tested.
+
+== N. Proposed Labeling:
+
+The labeling is sufficient and it satisfies the requirements of
+21 CFR Part 809.10.
+
+== O. Conclusion:
+
+The submitted information in this premarket notification is
+complete and supports a
+
+substantial equivalence decision.

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>07333066014777</artifactId>
+    <packaging>pom</packaging>
+
+    <name>07333066014777: EliA PR3S Well</name>
+    <description>Assembly of the ingested source documents for device 07333066014777 (GUDID record, 510(k) K173792 and K140225 decision memoranda and 510(k) summaries). The DeX record is not yet ingested.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_07333066014777</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
