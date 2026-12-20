@@ -1,0 +1,242 @@
+// gudid-00382904439248
+// Topic: GUDIDRecord_00382904439248
+// Type: reference
+// Status: review
+:topic-id: gudid-00382904439248
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 58177, urine specimen collection kit IVD, BD Molecular Urine Transport Kit, Becton Dickinson and Company, 443924, LSL, MKZ, OUY, K182692, IVD
+:topic-summary: Describes the AccessGUDID device record for DI 00382904439248: BD Molecular Urine Transport Kit, version or model and catalog number 443924 (device count 1), from BECTON, DICKINSON AND COMPANY, a single-use, prescription-use IVD kit under GMDN term 58177 (Urine specimen collection kit IVD), FDA product codes LSL, MKZ and OUY and premarket submission K182692, in commercial distribution.
+:topic-notes: GUDID record, whole document, converted from the PDF and corrected as listed, exempt from size bounds as for the other GUDID records. Source PDF SHA-256 e69b39db630ad1cbd50870905ce3391e4b79fa146e2d791aca66fdb59a603513 (3 pages, real text layer, not a scan; a browser print created December 15, 2026; the PDF prints no date). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a 'Terms of Use' for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record prints the labeler D-U-N-S number, kept by decision. The PDF is a browser print that includes the site banner 'NIH Websites Are Changing' (with its Executive Order 14434 text and links), kept by decision, as is the 'Notice: Any discrepancies with this record compared to the label?' line; this is a deviation from a record-only reproduction. The AccessGUDID logo is kept as image-01; the small info icon beside the Notice, which has no text, is not reproduced. Data integrity: 0 items to review; 1 automatic WRAP-JOIN correction in the Package DI table (30382904439249, the PDF prints 3038290443924 and 9 on two lines) was checked against page 3 of the PDF and agrees with it. Layout follows the PAXgene record (gudid-04053727611659) and the user's GUDID conventions: 'DEVICE IDENTIFIER (DI) INFORMATION', 'DEVICE CHARACTERISTICS', 'DEVICE RECORD STATUS', 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS' and 'CUSTOMER CONTACT' are level 2 headings, 'GMDN' and the headings under the product, sterilization, storage, size and identifier groups are level 3, the banner is a one-column table of two rows, and the device and DI fields are separated by hard line breaks. The ligature characters of the converted text (Definitions, Definition, Identification, amplification) are written as plain letters. SOURCE DISCREPANCIES, accepted by the user and noted here: (1) the record names the device 'BD Molecular Urine Transport Kit' (catalog 443924, description 'Molecular Urine Transport Kit 96EA'), while premarket submission K182692, which the record cites, is the 510(k) for the BD MAX CTGCTV2 assay on the BD MAX System; the decision summary and the 510(k) summary name the collection device only as the ancillary 'BD MAX Urine Transport Kit' ('for testing with the BD MAX products') and never use the name 'Molecular Urine Transport Kit' or catalog number 443924, so the link of this record to K182692 rests on the record's own premarket number and the similar name; (2) the product codes in the record (LSL, MKZ, OUY) are those of the assay, not of a collection kit, and GMDN term 58177 describes a urine specimen collection kit, which fits the device named in the record but not the cleared assay. K182692 is already in the library as dex-k182692 (decision summary) and ext-fda-k182692-510k-summary (clearance letter, Indications for Use and applicant's summary), ingested with DI 00382904439040; the PDFs supplied with this record are byte-identical to the ones used there (SHA-256 5badc564c710900fe6a900f4ab0735f55d7c264e36369dd13e3e1a1ccd97ad4e and 7d4b796993fda90b47815dc3699b195837d7231fd6717f7be614dd746aa4c521), so those topics are reused and not ingested again. A sibling record of the same family, gudid-30382904439232 (BD Molecular LBC Sample Buffer Tubes), carries the same premarket number. Ten index terms.
+:topic-related: dex-k182692, ext-fda-k182692-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00382904439248: BD Molecular Urine Transport Kit, BECTON, DICKINSON AND COMPANY. Public Version Number 2, Public Version Date June 05, 2024, DI Record Publish Date May 16, 2024. Accessed December 18, 2026. https://accessgudid.nlm.nih.gov/devices/00382904439248
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-00382904439248]]
+= GUDIDRecord_00382904439248
+
+indexterm:[device identification, primary DI]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|===
+
+image:gudid/00382904439248/00382904439248-gudid-record-image-01.png["Picture
+on page 1",width=200]
+
+|===
+
+|DEVICE: BD Molecular Urine Transport Kit (00382904439248) | *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov].
+
+|===
+
+
+== DEVICE IDENTIFIER (DI) INFORMATION
+|===
+
+|
+
+[.underline]##Brand Name:## BD Molecular Urine Transport Kit +
+ [.underline]##Version or Model:## 443924 +
+  [.underline]##Commercial Distribution Status:## In Commercial Distribution +
+   Catalog Number: 443924 +
+    Company Name: BECTON, DICKINSON AND COMPANY +
+     Device Description: Molecular Urine Transport Kit 96EA
+
+    | [.underline]##Primary DI Number:## 00382904439248 +
+[.underline]##Issuing Agency:## GS1 +
+Commercial Distribution End Date: +
+[.underline]##Device Count:## 1 +
+[.underline]##Labeler D-U-N-S® Number++*++:## 122561087 ++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]
+
+|===
+
+
+== DEVICE CHARACTERISTICS
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |Yes
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+=== GMDN
+
+*GMDN©* Term Code,
+Names and Definitions
+(++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]):
+*GMDN®* is a registered trademark of The GMDN Agency.
+All rights reserved.
+Used under licence from The GMDN Agency Ltd.
+
+indexterm:[device identification, GMDN]
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Definition |GMDN Term Status |Implantable ?
+
+|58177 |Urine specimen collection kit IVD |A collection of noninvasive devices intended to be used for the collection, preservation, and transport of a urine specimen for culture, analysis, and/or other investigation. It typically consists of a primary urine collection receptacle (e.g., cup, conical tube, vessel), a urine preservation/transport tube ++[++typically evacuated, with or without additives++]++, and a transfer device for facilitating the aseptic transfer of a urine sample between receptacles; supportive devices for urine collection (e.g., wet wipes, absorbent pads, Foley catheter connector) and/or analysis ++[++e.g., microscope slides, tube rack++]++ may also be included in the kit. This is a single-use device. |Active |false
+|===
+
+=== FDA PRODUCT CODE
+
+indexterm:[device identification, FDA product code]
+
+[cols="<19,<81",width=67%,options=header]
+|===
+|Product Code |Product Code Name
+
+|LSL |DNA-REAGENTS, NEISSERIA
+
+|MKZ |DNA PROBE, NUCLEIC ACID AMPLIFICATION, CHLAMYDIA
+
+|OUY |Trichomonas vaginalis nucleic acid amplification test system
+|===
+
+=== FDA PREMARKET SUBMISSION
+
+indexterm:[device identification, premarket submission]
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K182692 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+=== STERILIZATION
+
+indexterm:[device identification, sterilization]
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+=== STORAGE AND HANDLING
+
+indexterm:[device identification, storage and handling]
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 33 Degrees Celsius
+|===
+
+=== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+indexterm:[device identification, record status and public version]
+
+[.underline]##Public Device Record Key:##
+e9954d3d-a34b-4414-966a-88e319caadca
+
+[.underline]##Public Version Date:## June 05,
+2024
+
+[.underline]##Public Version Number:## 2
+
+[.underline]##DI Record Publish Date:## May 16,
+2024
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+=== PACKAGE DI
+
+indexterm:[device identification, package DI]
+
+[cols="<16,<17,<16,<19,<21,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+|30382904439249 |96 |00382904439248 | |In Commercial Distribution |Shelfpack
+|===
+
+=== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+=== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+=== DIRECT MARKING (DM)
+
+indexterm:[device identification, direct marking]
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+=== PRODUCTION IDENTIFIER(S) IN UDI
+
+indexterm:[device identification, production identifiers]
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identification Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: +1(800)638-8663
+
+Email: Technical_services@bd.com

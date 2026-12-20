@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00382904439248</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00382904439248: BD Molecular Urine Transport Kit</name>
+    <description>Source documents for BD Molecular Urine Transport Kit (GUDID, and the 510(k) K182692 decision summary and 510(k) summary with clearance letter shared with the BD MAX CTGCTV2 kit, DI 00382904439040), rebuilt from the topic library. The package insert (IFU) and the DeX record are not yet ingested. OPEN NAME FLAG: the GUDID record says "BD Molecular Urine Transport Kit" (catalog 443924) while K182692 is the 510(k) for the BD MAX CTGCTV2 assay and names the collection device only as the "BD MAX Urine Transport Kit" (ancillary kit); the 510(k) does not link the two, so the match awaits human confirmation.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00382904439248</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
