@@ -1,0 +1,1196 @@
+// dex-k173498
+// Topic: 510kDecisionSum_K173498
+// Type: reference
+// Status: review
+:topic-id: dex-k173498
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K173498, Simplexa Bordetella Direct, MOL2750, Simplexa Bordetella Positive Control Pack, MOL2760, DiaSorin Molecular, Bordetella pertussis, Bordetella parapertussis, LIAISON MDX, OZZ, predicate K163626, substantial equivalence
+:topic-summary: Whole-document DeX record of K173498: the FDA 510(k) Decision Summary for the DiaSorin Molecular Simplexa Bordetella Direct (MOL2750) real-time PCR assay and the Simplexa Bordetella Positive Control Pack (MOL2760), used on the LIAISON MDX instrument to detect and differentiate Bordetella pertussis and Bordetella parapertussis DNA in nasopharyngeal swabs (product code OZZ, 21 CFR 866.3980, Class II), with the ARIES Bordetella Assay (K163626) predicate comparison, analytical and clinical performance data and the conclusion.
+:topic-notes: DeX record, whole document, size bounds exempt per IKE-DEX-INGEST. Page 1 carries the detection signals '510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION', 'DECISION SUMMARY' and 'A. 510(k) Number:'. The 22-page PDF is shared by two device records, the GUDID records for DI 20816101025620 (Simplexa Bordetella Direct, catalog number MOL2750) and DI 20816101025637 (Simplexa Bordetella Positive Control Pack, catalog number MOL2760); it was converted once and is shared by both device folders. File name 510kDecisionSum_K173498 follows the repository convention, not the DeXRecord_ name in IKE-DEX-INGEST. The template name 'Assay and Instrument Combination Template' comes only from the PDF's metadata title and is not printed on the page, so the title block has two lines. The retrieval date, December 18, 2026, was chosen by the user. The URL was fetched from the FDA site and the downloaded file's SHA-256 (5b2d67dcd4808a53a16401a7cdedfde47cf34da40e3dc632cdf1e94c013eb78b) equals that of the supplied PDF; the FDA 510(k) database page was not fetched, so no URL is recorded for it. The document states no copyright, license or use terms. Name and scope flags accepted by the user: the device is spelled 'Simplex Bordetella Direct' in sections B, M and other places and 'MOL 2760' with a space in section F and elsewhere, kept as printed; section G lists the product codes 'OZZ, OOI' while both GUDID records list only OZZ; section M names the positive control MOL2761 and calls the reaction mix MOL2750, while the 510(k) summary lists the reaction mix as MOL2751. Converted with the tagged engine; the converter stopped with exit status 3 for three HIDDEN-TEXT-DROPPED items on page 9 (Table 5), corrected from the page image by the user's decision: the printed page cuts off the column headers, which were completed as the sibling tables show ('%C' to '%CV' in the Inter-Day, Inter-Lot and Intra columns, 'Intra-' to 'Intra-Run/Lot', 'Mea n' to 'Mean Ct'); the three DATA-CHECK comments were removed. The two identifier-count items (K173498 4 in the PDF and 2 in the AsciiDoc, K163626 4 and 2) are the repeated header row of Table 1 on pages 5 and 6, which was not reproduced; checked, no data lost. Corrections made from the page images: the converter dropped the end of the Table 1 Intended Use cell ('treatment or other patient management decisions.') and the row label 'Assay Targets', which were restored; 'B.' was restored in the four sequencing assay sub-headings in section M.3 ('B. pertussis Sequencing Assay 1' and so on). Tables rebuilt to the page's column counts from the page images: Table 1 (three columns, the Intended Use cell merged across pages 4 and 5), Tables 3 and 4 (three columns, caption and banner rows kept), Table 5 (13 columns), Table 6 (nine columns), Table 14 (three columns); the other tables were checked and kept. List numbering follows the page: the clinical sub-lists use [loweralpha] with the printed letters (b to h in M.1; 'a.' for both method comparison and matrix comparison in M.2, as printed) and the 'Precision/Reproducibility' sub-item has no printed letter. Left as printed: the typos and oddities in the source (such as 'Table 9' and 'Table 10' cross-references that point to the wrong table, 'was is' in the Table 7 text, '97.9.%' in Table 12, the unclosed parenthesis in the materials list, 'probe s', 'holmseii', 'trachmomatis', 'diptheriae', 'GeneBank', 'Liquid Aimes', and the 'Negative' expected result printed for the A747 low positive sample in Table 4); the ++~++ before 95% in Tables 3 and 4 is the printed tilde. Footnote asterisks are plain '*'. The pages carry no picture. Twelve index terms.
+:topic-related: gudid-20816101025620, gudid-20816101025637, ext-fda-k173498-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary: K173498, Simplexa Bordetella Direct MOL2750 and Simplexa Bordetella Positive Control Pack MOL2760. Applicant: DiaSorin Molecular LLC. Document K173498, 22 pages, PDF created August 15, 2018. Accessed December 18, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K173498.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k173498]]
+= 510kDecisionSum_K173498
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY*
+
+== A. 510(k) Number:
+
+indexterm:[510(k) number, K173498]
+
+K173498
+
+== B. Purpose for Submission:
+
+To obtain a substantial equivalence determination for the
+Simplex Bordetella Direct assay system for the direct amplification,
+detection and differentiation of _Bordetella pertussis_ and
+_Bordetella parapertussis_ DNA from unprocessed nasopharyngeal swabs (NPS).
+
+== C. Measurand:
+
+indexterm:[measurand, Bordetella pertussis IS481 and Bordetella parapertussis IS1001 DNA]
+
+Target DNA sequences of _Bordetella pertussis_ insertion sequence,
+IS481 and _Bordetella parapertussis_ insertion sequence,
+IS1001.
+
+== D. Type of Test:
+
+indexterm:[type of test, qualitative real-time PCR]
+
+Qualitative real-time polymerase chain reaction assay
+
+== E. Applicant:
+
+indexterm:[applicant, DiaSorin Molecular LLC]
+
+DiaSorin Molecular LLC
+
+== F. Proprietary and Established Names:
+
+indexterm:[proprietary name, Simplexa Bordetella Direct]
+
+indexterm:[proprietary name, Simplexa Bordetella Positive Control Pack]
+
+Simplexa Bordetella Direct MOL2750
+
+Simplexa Bordetella Positive Control Pack MOL 2760
+
+== G. Regulatory Information:
+
+indexterm:[product code, OZZ]
+
+indexterm:[regulation, 21 CFR 866.3980]
+
+. [.underline]##Regulation section:##
++
+866.3980
++
+Respiratory viral panel multiplex nucleic acid assay
+
+. [.underline]##Classification:##
++
+Class II
+
+. [.underline]##Product code:##
++
+OZZ, OOI
+
+. [.underline]##Panel:##
++
+Microbiology (83)
+
+== H. Intended Use:
+
+indexterm:[intended use, qualitative detection of Bordetella pertussis and Bordetella parapertussis]
+
+. [.underline]##Intended use(s):##
++
+Simplexa Bordetella Direct MOL2750
++
+The DiaSorin Simplexa Bordetella Direct MOL2750 assay is an in
+vitro diagnostic test intended for use on the LIAISON MDX
+instrument for the qualitative detection and differentiation of
+_Bordetella pertussis_ and _Bordetella parapertussis_ nucleic
+acids from frozen nasopharyngeal (NPS) specimens from patients
+with signs and symptoms of Bordetella infection of the
+respiratory tract.
++
+The Simplexa Bordetella Direct MOL2750 assay is performed on
+the LIAISON MDX instrument and utilizes real-time PCR
+amplification to detect B. pertussis by targeting the IS481
+insertional element of the _B. pertussis_ genome and to detect
+_B. parapertussis_ by targeting the IS1001 insertional element
+of the _B. parapertussis_ genome.
+The IS481 insertional element can also be present in _B.
+holmesii_ and _B. bronchiseptica_.
+Specimens collected from patients with respiratory infection
+caused by _B. pertussis,
+B. holmesii or B. bronchiseptica_ may yield positive test
+results in IS481 assays. _B. holmesii_ infection may cause
+clinical illness similar to B. pertussis,
+and mixed outbreaks involving both _B. pertussis_ and _B.
+holmesii_ infection have been reported.
+Additional testing should be performed if necessary to
+differentiate _B. holmesii_ and _B. pertussis.
+B. bronchiseptica_ is a rare cause of infection in humans.
+When clinical factors suggest that _B. pertussis_ may not be
+the cause of respiratory infection,
+other clinically appropriate investigation(s) should be carried
+out in accordance with published guidelines.
++
+Negative results for the Simplexa Bordetella Direct MOL2750
+assay do not preclude Bordetella infection and positive results
+do not rule out co-infection with other respiratory pathogens.
+Results from the Simplexa Bordetella Direct assay MOL2750
+should be used with other clinical findings and epidemiological
+information as an aid in diagnosis of Bordetella infection.
+Test results should not be used as the sole basis for treatment
+or other patient management decisions.
++
+Simplexa Bordetella Positive Control Pack MOL2760
++
+The Simplexa Bordetella Positive Control Pack MOL2760 is
+intended to be used as a control with the Simplexa Bordetella Direct kit.
+This control is not intended for use with other assays or systems.
+
+. [.underline]##Indication(s) for use:##
++
+Same as intended use.
+
+. [.underline]##Special conditions for use statement(s):##
++
+For prescription use only.
++
+For in vitro diagnostic use only.
+
+. [.underline]##Special instrument requirements:##
++
+For use with the LIAISON MDX instrument.
+
+== I. Device Description:
+
+The device is a real time PCR assay that enables the direct amplification,
+detection and differentiation of _Bordetella pertussis_ and
+_Bordetella parapertussis_ DNA from unprocessed nasopharyngeal
+swabs without nucleic acid extraction.
+The system consists of the Simplexa Bordetella Direct assay,
+the Liaison MDX (with Liaison MDX Studio Software),
+the Direct Amplification Disc and associated accessories.
+Primers and fluorescent probes are used together to amplify and
+detect _Bordetella pertussis_,
+_Bordetella parapertussis_ and internal control targets.
+Insertion sequences IS481 and IS1001 are targeted to identify
+_Bordetella pertussis_ and _Bordetella parapertussis_ DNA
+respectively in the specimen.
+An internal control is used to detect PCR failure and/or inhibition.
+IS481 is also found in _Bordetella holmseii_ which can cause
+clinical symptoms similar to _Bordetella pertussis_.
+Additional testing should be performed if necessary to
+differentiate between _Bordetella holmesii_ and _Bordetella pertussis_.
+
+[.underline]##Materials required but not supplied:##
+
+. LIAISON MDX with LIAISON MDX Studio Software version 1.0 or higher.
+. Simplexa Bordetella Positive Control Pack (REF MOL2760).
+. 50 µL fixed volume pipette
+. Sterile, nuclease-free disposable pipette tips with filters (Extra Long tips ≥ 91 mm are recommended for pipetting directly from primary collection tubes.
+. Freezer (manual defrost) at -10 to -30°C (for kit components).
+. Refrigerator at 2 to 8°C (for specimens).
+. Disposable, powder-free gloves.
+. Freezer capable of -70°C (for specimens).
+. Vortex for mixing patient samples.
+
+== J. Substantial Equivalence Information:
+
+indexterm:[predicate device, K163626]
+
+. [.underline]##Predicate device name(s):##
++
+ARIES Bordetella Assay
+
+. [.underline]##Predicate 510(k) number(s):##
++
+K163626
+
+. [.underline]##Comparison with predicate:##
++
+.Table 1. Similarities with Predicate Device
+[caption="",cols="<22,<38,<40",width=97%,options=header]
+|===
+|Name |Predicate device (K163626): Aries Bordetella Assay for Aries Systems |Simplexa Bordetella Direct MOL2750 and Simplexa Bordetella Positive Control Pack MOL2760 (K173498)
+
+|Intended Use |The ARIES Bordetella Assay is a real-time polymerase chain reaction (PCR) based qualitative in vitro diagnostic test for the direct detection and identification of _Bordetella pertussis_ (_B. pertussis_) and _Bordetella parapertussis_ (_B. parapertussis_) nucleic acid in nasopharyngeal swab (NPS) specimens obtained from individuals suspected of having a respiratory tract infection attributable to _B. pertussis_ or _B. parapertussis_. The ARIES Bordetella Assay targets the _B. pertussis_ toxin promoter and the _B. parapertussis_ IS1001 insertion element in the genomes. When clinical factors suggest that _B. pertussis_ or _B. parapertussis_ may not be the cause of respiratory infection, other clinically appropriate investigation(s) should be carried out in accordance with published guidelines. Negative results for the ARIES Bordetella Assay do not preclude _B. pertussis_ or _B. parapertussis_ infection and positive results do not rule out co-infections with other respiratory pathogens. The direct detection and identification of _B. pertussis_ and _B. parapertussis_ nucleic acids from symptomatic patients aids in the diagnosis of _B. pertussis_ and _B. parapertussis_ respiratory infection in conjunction with other clinical findings and epidemiological information. The ARIES Bordetella Assay is indicated for use with the ARIES Systems. |Simplexa Bordetella Direct MOL2750:
+
+The DiaSorin Molecular Simplexa Bordetella Direct MOL2750 assay is an in vitro diagnostic test intended for use on the LIAISON MDX instrument for the qualitative detection and differentiation of _Bordetella pertussis_ and _Bordetella parapertussis_ nucleic acids from frozen nasopharyngeal (NPS) specimens from patients with signs and symptoms of Bordetella infection of the respiratory tract.
+
+The Simplexa Bordetella Direct MOL2750 assay is performed on the LIAISON MDX instrument and utilizes real-time PCR amplification to detect B. pertussis by targeting the IS481 insertional element of the _B. pertussis_ genome and to detect _B. parapertussis_ by targeting the IS1001 insertional element of the _B. parapertussis_ genome. The IS481 insertional element can also be present in _B. holmesii_ and _B. bronchiseptica_. Specimens collected from patients with respiratory infection caused by _B. pertussis, B. holmesii or B. bronchiseptica_ may yield positive test results in IS481 assays. _B. holmesii_ infection may cause clinical illness similar to B. pertussis, and mixed outbreaks involving both _B. pertussis_ and _B. holmesii_ infection have been reported. Additional testing should be performed if necessary to differentiate _B. holmesii_ and _B. pertussis. B. bronchiseptica_ is a rare cause of infection in humans. When clinical factors suggest that _B. pertussis_ may not be the cause of respiratory infection, other clinically appropriate investigation(s) should be carried out in accordance with published guidelines.
+
+Negative results for the Simplexa Bordetella Direct MOL2750 assay do not preclude Bordetella infection and positive results do not rule out co-infection with other respiratory pathogens. Results from the Simplexa Bordetella Direct MOL2750 assay should be used with other clinical findings and epidemiological information as an aid in diagnosis of Bordetella infection. Test results should not be used as the sole basis for treatment or other patient management decisions.
+
+Simplexa Bordetella Positive Control Pack MOL 2760:
+
+The Simplexa Bordetella Positive Control Pack MOL2760 is intended to be used as a control with the Simplexa Bordetella Direct kit. This control is not intended for use with other assays or systems.
+
+|Assay Targets |_B. pertussis_ Target _B. pertussis_ and _B. parapertussis_ toxin promoter (ptxA-pr), _B. parapertussis_ Target IS1001 insertion element |The Simplexa Bordetella Direct assay detects the following multi-copy insertion sequence targets: _Bordetella pertussis_ target IS481 and _Bordetella parapertussis_ target IS1001
+
+|Sample Types |Nasopharyngeal swabs in UTM, M5, M6 and ESwab |Nasopharyngeal swabs in Remel M5, Remel M6, UTM, and Liquid Aimes (ESwab)
+
+|Extraction Methods |None |None
+
+|Assay Methodology |Real-time system for detecting the presence / absence of _Bordetella pertussis_ and _Bordetella parapertussis_ DNA in clinical specimens. |PCR-based system for detecting the presence / absence of _Bordetella pertussis_ and _Bordetella parapertussis_ DNA in clinical specimens.
+
+|Detection Techniques |Different fluorescent reporter dyes for each target and melt analysis. |Multiplex assay using different reporter dyes for each target.
+
+|Optical Detection |Fluorescence Emissions and Detection |Fluorescence
+
+|Test Interpretation |Automated test interpretation and report generation. |Automated test interpretation and report generation.
+|===
++
+.Table 2. Differences between Predicate Device
+[caption="",cols="<23,<38,<39",width=96%,options=header]
+|===
+|Name |Aries Bordetella Assay for Aries Systems |Simplexa Bordetella Direct and Positive Control Pack
+
+|_B. pertussis_ target |Toxin promoter |IS481
+
+|Sample types |Not applicable |Remel M4, Remel M4RT, VTM
+
+|Instrument |ARIES System, ARIES M1 System |LIAISON MDX
+
+|Time to result |Less than 2 hours |Approximately 1 hour
+|===
+
+== K. Standard/Guidance Document Referenced (if applicable):
+
+Not applicable.
+
+== L. Test Principle:
+
+The Simplexa Bordetella Direct assay system is a real-time PCR
+assay that enables the direct amplification,
+detection and differentiation of _Bordetella pertussis_ and
+_Bordetella parapertussis_ DNA from unprocessed nasopharyngeal
+swabs (NPS) without nucleic acid extraction.
+The system consists of the Simplexa Bordetella Direct assay,
+the LIAISON MDX (with LIAISON MDX Studio Software),
+the Direct Amplification Disc and associated accessories.
+
+In the Simplexa Bordetella Direct assay,
+primers and fluorescent probes are used together to amplify and
+detect _Bordetella pertussis_,
+_Bordetella parapertussis_ and internal control targets.
+Insertion sequence regions of _Bordetella pertussis_ (IS481)
+and _Bordetella parapertussis_ (IS1001) are targeted to
+identify _Bordetella pertussis_ and _Bordetella parapertussis_
+DNA respectively in the specimen.
+An internal control is used to detect PCR failure and/or inhibition.
+IS481 is also found in _Bordetella holmesii_ which can cause
+clinical symptoms similar to _Bordetella pertussis_.
+Additional testing should be performed if necessary to
+differentiate between _Bordetella holmesii_ and _Bordetella pertussis_.
+
+== M. Performance Characteristics (if/when applicable):
+
+indexterm:[performance characteristics, analytical and clinical performance]
+
+. [.underline]##Analytical performance:##
++
+_Precision/Reproducibility:_ [.underline]##Reproducibility Study:##
++
+The Simplex Bordetella Direct assay was performed at three
+sites on five non-consecutive days per site.
+Each day of testing involved two runs with different operators
+between the runs.
+A panel of six parameters was assembled to complete this
+testing which consisted of a positive control,
+a negative NPS in UTM,
+and four contrived samples of analyte spiked into a negative matrix.
+The spiked samples included a low and medium level of detection
+for both _Bordetella_ species.
+Ninety replicates (3 replicates x 2 runs x 5 days x 3 sites)
+were tested for each sample panel member.
+The control sets,
+positive control and negative UTM,
+were tested twice a day per instrument.
+The results for the inter-operator,
+Intra-operator,
+Inter-site,
+and Intra-site reproducibility studies show that the total
+percent coefficient of variation of ≤ 6.4%. +
+Below are the summary result data:
++
+.Table 3. Qualitative Summary of Reproducibility
+[caption="",cols="<24,<38,<38",width=91%,options=noheader]
+|===
+3+h|Qualitative Summary of Reproducibility
+
+h|Sample Panel Member h|Expected Qualitative Result h|Observed Qualitative Result
+
+|_Bordetella pertussis_ A639 – LP |++~++95% of the replicates result into _Bordetella pertussis_ Positive |100.0% (90/90) Positive +
+95% CI: 95.9 to 100.0%
+
+|_Bordetella pertussis_ A639 – MP |100% of the replicates result into _Bordetella pertussis_ Positive |100.0% (90/90)* Positive +
+95% CI: 94.0 to 99.8%
+
+|_Bordetella parapertussis_ A747 – LP |++~++95% of the replicates result into _Bordetella parapertussis_ Positive |100.0% (90/90) Positive +
+95% CI: 95.9 to 100.0%
+
+|_Bordetella parapertussis_ A747 – MP |100% of the replicates result into _Bordetella parapertussis_ Positive |100.0% (90/90) Positive +
+95% CI: 95.9 to 100.0%
+
+|Native negative nasopharyngeal swab in UTM |100% of the replicates result into Bordetella Negative |100.0% (90/90) Negative +
+95% CI: 95.9 to 100.0%
+
+|Positive Control |100% of the replicates result into _Bordetella pertussis & Bordetella parapertussis_ Positive |100.0% (90/90) Positive +
+95% CI: 95.9 to 100.0%
+|===
++
+{asterisk}A dual detection was observed 1/90. _Bordetella
+parapertussis_ was observed in a sample spiked only with
+_Bordetella pertussis_.
++
+.Table 4. Qualitative Summary of Reaction Mix Inter-lot Reproducibility
+[caption="",cols="<24,<38,<38",width=91%,options=noheader]
+|===
+3+h|Qualitative Summary of Reaction Mix Inter-lot Reproducibility
+
+h|Frozen Panel Member h|Expected Qualitative Result h|Observed Qualitative Result
+
+|_Bordetella pertussis_ A639 – Low Positive |++~++95% of the tested replicates result into _Bordetella pertussis_ Positive |100.0% (36/36) BP Positive +
+95% CI: 90.4 to 100.0%
+
+|_Bordetella pertussis_ A639 – Medium Positive |100% of the tested replicates result into _Bordetella pertussis_ Positive |100.0% (36/36) BP Positive +
+95% CI: 90.4 to 100.0%
+
+|_Bordetella parapertussis_ A747 - Low Positive |++~++95% of the tested replicates result into _Bordetella parapertussis_ Negative |100.0% (36/36) BPP Positive +
+95% CI: 90.4 to 100.0%
+
+|_Bordetella parapertussis_ A747 - Medium Positive |100% of the tested replicates result into _Bordetella parapertussis_ Positive |100.0% (36/36) BPP Positive +
+95% CI: 90.4 to 100.0%
+
+|Negative |100% of the tested replicates result into _Bordetella Pertussis_ and _Bordetella parapertussis_ Negative |97.2% (35/36) Negative +
+95% CI: 85.5 to 99.9%
+
+|Positive Control |100% of the tested replicates result into _Bordetella Pertussis_ and _Bordetella parapertussis_ Positive |100.0% (36/36) Positive +
+95% CI: 90.4 to 100.0%
+|===
++
+[.underline]##Precision Study## +
+*Positive Control Inter-lot Precision Study:*
++
+Three positive controls are 10 aliquots per kit at 100 µL of
+inactivated Bordetella bacteria.
+Multiple lots were used to evaluate inter-lot reproducibility
+by performing 6 runs across three consecutive days with two
+runs per day by a single operator (.
+Each run included at least two replicates per positive control lot.
+A total of 37 runs were performed on four instruments.
+The results of this study provided 100% qualitative
+reproducibility.
+The inter-lot coefficient of variance is ≤ 4.2 %.
+The Simplexa Bordetella Positive Control Pack (MOL2760) may be
+used as an external control for QC testing,
+training or proficiency testing.
+Each laboratory should establish its own QC ranges and
+frequency of QC testing based on applicable local laws,
+regulations,
+and good laboratory practice.
+Typical Ct values for the positive control range between 21 to
+26. Detection of the Simplexa DNA internal Control is not
+required for a valid result.
+
+.Table 5. Mean Ct, SD and % CV for PC
+[caption="",cols="<16,<5,^7,^6,^6,^6,^6,^6,^6,^6,^6,^6,^6",width=93%,options=noheader]
+|===
+13+h|Quantitative Summary of PC Inter-Lot Reproducibility (Variance Components)
+
+.2+h|Analyte .2+h|N .2+h|Mean Ct 2+h|Inter-Day 2+h|Inter-Run 2+h|Inter-Lot 2+h|Intra-Run/Lot 2+h|Total
+
+h|SD h|%CV h|SD h|%CV h|SD h|%CV h|SD h|%CV h|SD h|%CV
+
+|_Bordetella pertussis_ (FAM) |36 |22.5 |0.0 |0.0 |0.0 |0.0 |0.88 |3.9 |0.16 |0.7 |0.89 |4.0
+
+|_Bordetella parapertussis_ (CFR610) |36 |22.7 |0.0 |0.0 |0.0 |0.0 |0.96 |4.2 |0.12 |0.5 |0.96 |4.3
+
+|IC (Q670) |36 |29.6 |0.12 |0.4 |0.0 |0.0 |0.29 |1.0 |0.18 |0.6 |0.36 |1.2
+|===
+
+*Inter-lot Precision Studies:*
+
+The Simplexa Bordetella Direct assays was evaluated for
+lot-to-lot variability of the Simplexa Bordetella Direct Reaction Mix.
+Three lots of Reaction Mix were used to test six sample panel members,
+specifically a positive control,
+a negative NPS pooled UTM,
+and four contrived positive samples in negative matrix.
+The contrived samples were low and medium positive _B.
+pertussis_ (strain A639) and low and medium positive _B.
+parapertussis_ (strain A747).
+Each sample panel member was tested in duplicate with each
+Reaction mix for two runs per day for three non-consecutive days.
+In addition,
+a total of twelve sets of daily external controls were tested
+across four instruments during the study.
+A summary table of results is presented below:
+
+.Table 6. Inter-lot Statistics of PC
+[caption="",cols="<14,<8,<8,<10,<10,<10,<10,<10,<10",width=93%,options=noheader]
+|===
+9+h|Descriptive Statistics of Ct Values by PC Lot & Overall
+
+.2+h|Positive Control Lot ++#++ h| 7+h|_Bordetella pertussis_ Ct
+
+h|N h|N h|Mean h|SD h|%CV h|Min h|Max h|Range
+
+h|R31259 |12 |12 |21.3 |0.2 |1.0 |21 |21.6 |0.8
+
+h|R31261 |12 |12 |23.1 |0.3 |1.2 |23 |23.7 |0.9
+
+h|R31371 |12 |12 |23.0 |0.3 |1.5 |23 |23.7 |1.2
+
+h|All |36 |36 |22.5 |0.9 |3.9 |21 |23.7 |2.9
+|===
+
+[loweralpha,start=2]
+.. _Linearity/assay reportable range:_
++
+Not applicable because the Simplexa Bordetella Direct assay is qualitative.
+
+[loweralpha,start=3]
+.. _Traceability, Stability, Expected values (controls, calibrators, or methods):_
++
+The negative control for this device/assay is a non-templated
+control NPS sample and is not included in the kit.
+The Positive Control (MOL2761),
+which is the only component of the Simplexa Bordetella Positive
+Control Pack (MOL2760),
+shelf life was determined to be 12 months.
+Testing was conducted every 3 months past date of manufacture
+up to 12 months and one-month past expiration dating (OMPE).
+The same testing strategy was employed for the Simplexa
+Bordetella Reaction Mix (MOL2750) and all data supported
+12-month stability for these reagents.
+
+[loweralpha,start=4]
+.. _Limit of detection:_
++
+The LoD for the Simplexa Bordetella Direct assay was determined
+on two _B. pertussis_ strains (A639 and BAA-589) and two _B.
+parapertussis_ strains (A747 and E595).
+Samples were prepared using quantified stocks serially diluted
+into native negative nasopharyngeal swab matrix in Universal
+Transport Media (UTM).
+The LoD was defined as the lowest concentration at which 95% of
+replicates were positive for the respective species of _Bordetella_.
+For each strain,
+eight different concentrations of bacteria were spiked into UTM.
+Each concentration was tested in at least 32 replicates in a
+total of 201 runs over 17 non-consecutive days.
+A summary of the results for each species evaluated is provided
+in Table 7 below:
++
+.Table 7. Limits of Detection in CFU/mL
+[caption="",cols="<31,^35,^34",width=95%,options=header]
+|===
+|Bordetella species |Bordetella strain |LoD Concentration (CFU/mL)
+
+.2+h|_Bordetella pertussis_ |A639 |14.7
+
+^|BAA-589 |20.9
+
+.2+h|_Bordetella parapertussis_ |A747 |347.3
+
+^|E595 |239.0
+|===
++
+The results of the LoD experiments showed that the LoD of the
+Simplexa Bordetella Direct assay for detection of _B.
+pertussis_ is 14.7 and 20.9 CFU/mL for strains A639 and BAA-589,
+respectively.
+The LoD for _B. parapertussis_ was is 347.3 and 239.0 CFU/mL
+for strains A747 and E595,
+respectively.
+
+[loweralpha,start=5]
+.. _Analytical Reactivity/Inclusivity:_
++
+The Simplexa Bordetella Direct assay was evaluated for
+analytical reactivity to 18 Bordetella strains (12 _B.
+pertussis_ and 6 _B. parapertussis_) not tested in the LoD study.
+Samples were prepared by spiking each strain into negative NPS
+matrix at 2x LoD.
+All 18 strains were detected as positive for _B. pertussis_ at
+or below 80 CFU/mL and for _B. parapertussis_ at or below 590
+CFU/mL. _In silico_ BLAST analysis demonstrated that the assay
+should detect at least 294 additional _B. pertussis_ strains
+and 5 additional _B. parapertussis_ strains.
++
+.Table 8. Inclusivity Results for _B. pertussis_
+[caption="",cols="<45,<19,^37",width=89%,options=header]
+|===
+|Bordetella Strain |Concentration |_Bordetella pertussis_ (IS481) Result (++#++ detected/++#++ tested)
+
+|_Bordetella pertussis_ BAA-1335 |35.6 CFU/mL |3/3
+
+|_Bordetella pertussis_ ATCC 8467 |35.6 CFU/mL |3/3
+
+|_Bordetella pertussis_ ATCC 9306 |79.7 CFU/mL |3/3
+
+|_Bordetella pertussis_ ATCC 12742 |35.6 CFU/mL |3/3
+
+|_Bordetella pertussis_ ATCC 51445 |35.6 CFU/mL |3/3
+
+|_Bordetella pertussis_ ATCC 53894 |79.7 CFU/mL |3/3
+
+|_Bordetella pertussis_ ATCC 8478 |35.6 CFU/mL |3/3
+
+|_Bordetella pertussis_ ATCC 12743 |35.6 CFU/mL |3/3
+
+|_Bordetella pertussis_ ATCC 9340 |35.6 CFU/mL |3/3
+
+|_Bordetella pertussis_ ATCC 9797 |35.6 CFU/mL |3/3
+
+|_Bordetella pertussis_ ATCC 10380 |35.6 CFU/mL |3/3
+
+|_Bordetella pertussis_ E431 |35.6 CFU/mL |3/3
+|===
++
+.Table 9. Inclusivity Results for _B. parapertussis_
+[caption="",cols="<45,<19,<36",width=89%,options=header]
+|===
+|Bordetella Strain |Concentration |_Bordetella parapertussis_ (IS1001) Result (++#++ detected/++#++ tested)
+
+|_Bordetella parapertussis_ ATCC 15311 |586.3 CFU/mL |3/3
+
+|_Bordetella parapertussis_ ATCC 15237 |586.3 CFU/mL |3/3
+
+|_Bordetella parapertussis_ ATCC 15989 |586.3 CFU/mL |3/3
+
+|_Bordetella parapertussis_ BAA-587 |586.3 CFU/mL |3/3
+
+|_Bordetella parapertussis_ C510 |586.3 CFU/mL |3/3
+
+|_Bordetella parapertussis_ E838 |586.3 CFU/mL |3/3
+|===
+
+[loweralpha,start=6]
+.. _Analytical Specificity:_
++
+Cross-Reactivity:
++
+The Simplex Bordetella Direct was evaluated for potential cross
+reactivity with organisms that are closely related,
+cause similar clinical symptoms,
+or are present as normal flora in the nasopharynx.
+Microorganisms listed in Table 9 below were spiked at high
+concentrations into negative samples.
+Ninety-seven samples were tested with no cross-reactivity
+except for _Bordetella holmesii_ which is expected to cross
+react since this species of _Bordetella_ has the IS481 element
+present in _Bordetella pertussis_.
++
+.Table 10. Cross-reactivity Results
+[caption="",cols="<34,^20,^21,^25",width=96%,options=header]
+|===
+|Organism |Concentration |_Bordetella pertussis_ (IS481) % Detection (++#++ Detected/++#++ Tested) |_Bordetella parapertussis_ (IS1001) % Detection (++#++ Detected/++#++ Tested)
+
+|Baseline |N/A |100% (45/45) |100% (45/45)
+
+|_Acinetobacter baumannii_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Acinetobacter lwoffi_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|Adenovirus 1 |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|Adenovirus 31 |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|_Arcanobacterium haemolyticum_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Bacillus cereus_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Bacteroides fragilis_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Bordetella avium_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Bordetella bronchiseptica_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Bordetella hinzi_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Bordetella holmseii_ F061 |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Bordetella petri_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Bordetella trematum_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Burkholderia cenocepacia_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Burkholderia cepacia_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Burkholderia multivorans_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Burkholderia thailandensis_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Candida albicans_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Candida glabrata_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Chlamydia pneumoniae_ |1 x 10^6^ IFU/mL |100% (3/3) |100% (3/3)
+
+|_Chlamydia trachmomatis_ |1 x 10^6^ IFU/mL |100% (3/3) |100% (3/3)
+
+|_Citrobacter freundii_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Clostridium difficile_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|Coronavirus 229E |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|Coronavirus NL63* |1 x 10^4^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|Coronavirus OC43 |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|_Corynebacterium diptheriae_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|Coxsackievirus A16 |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|Coxsackievirus B4 |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|Cytomegalovirus |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|Echovirus 6 |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|Echovirus 7 |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|Echovirus 9 |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|Echovirus 11 |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|_Enterobacter aerogenes_ Z052 |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Enterobacter cloacae_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Enterococcus faecalis_ vanB |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|Enterovirus 70 |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|Enterovirus 71 |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|Epstein-Barr Virus |1 x 10^5^ copies/mL |100% (3/3) |100% (3/3)
+
+|_Escherichia coli_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Fusobacterium necrophorum_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Haemophilus influenzae_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Haemophilus parainfluenzae_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|HSV-1 (MacIntyre) |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|HSV-2 (G) |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|Influenza A/Swine/Iowa/15/30 H1N1* |1 x 10^4^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|Influenza B/Malaysia/2506/04* |1 x 10^4^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|_Klebsiella oxytoca_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Klebsiella pneumoniae_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Lactobacillus acidophilus_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Lactobacillus plantarum_ 17-5 |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Legionella longbeachae_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Legionella pneumophila_ (Philadelphia) |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Listeria monocytogenes_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|Measles |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|Metapneumovirus-9 |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|_Moraxella catarrhalis_ Ne 11 |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Morganella morganii_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|Mumps |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|_Mycobacterium avium_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Mycobacterium tuberculosis_ (genomic DNA) |1 x 10^6^ genome copies/mL |100% (3/3) |100% (3/3)
+
+|_Mycoplasma hominis_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Mycoplasma pneumoniae_ Strain M129 |1 x 10^6^ CCU/mL |100% (3/3) |100% (3/3)
+
+|_Neisseria elongata_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Neisseria gonorrhoeae_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Neisseria meningitidis_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Neisseria mucosa_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|Parainfluenza 1 |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|Parainfluenza 2 |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|Parainfluenza 3* |1 x 10^4^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|Parainfluenza 4* |1 x 10^4^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|_Parvimonas micra_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Peptostreptococcus anaerobius_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Proteus mirabilis_ Z050 |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Proteus vulgaris_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Pseudomonas aeruginosa_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Pseudomonas fluorescens_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|Rhinovirus 1A* |1 x 10^4^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|RSV A |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|RSV B WV/14617/85 |1 x 10^5^ TCID~50~/mL |100% (3/3) |100% (3/3)
+
+|_Serratia liquefaciens_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Serratia marcescens_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Staphylococcus aureus_ (MRSA) |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Staphylococcus epidermidis_ (MRSE) |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Stenotrophomonas maltophilia_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Streptococcus anginosus_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Streptococcus canis_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Streptococcus dysgalactiae_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Streptococcus intermedius_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Streptococcus mitis_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Streptococcus mutans_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Streptococcus pneumoniae_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Streptococcus pyogenes_ M1 |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Streptococcus salivarius_ |1 x 10^6^ CFU/mL |100% (3/3) |100% (3/3)
+
+|_Ureaplasma urealyticum_ |1 x 10^6^ CCU/mL |100% (3/3) |100% (3/3)
+
+|Varicella Zoster Virus* |1 x 10^4^ TCID~50~/mL |100% (3/3) |100% (3/3)
+|===
++
+[.underline]##Interfering Substances##:
++
+Sixteen potentially interfering endogenous and exogenous
+substances were evaluated for potential interference with the
+Simplexa Bordetella Direct assay.
+The substances tested were Albuterol sulfate,
+Ampicillin powder,
+Azithromycin powder,
+Beclomethasone dipropionate,
+Blood, Chloraseptic sore throat spray,
+Ciprofloxacin,
+Erythromycin,
+Flonase Nasal Spray,
+Mucin, Mupirocin,
+Rifampicin,
+Robitussin DM,
+Saline Nasal spray,
+Sudafed PE,
+and Zicam spray.
+Each substance was evaluated in contrived samples that
+contained _Bordetella pertussis_ and _Bordetella parapertussis_
+at low positive concentrations (approximately 1-2 x LoD) and
+moderate positive concentrations (approximately 2-4 x LoD).
+Results of the study demonstrated that there was no evidence of
+interference caused by the substances at the concentrations listed,
+both high and low concentrations.
++
+[.underline]##Competitive Interference:##
++
+The Simplexa Bordetella Direct assay was evaluated for
+competitive interference by testing whether the presence of a
+clinically relevant high concentration of either _B. pertussis
+or B. parapertussis_ could affect detection of the other
+targeted _Bordetella_ species when present at a low level.
+A low positive sample was contrived for each target by spiking
+B. _pertussis_ or _B. parapertussis_ separately (at
+approximately 2x LoD) into nasopharyngeal swab matrix in
+universal transport media (UTM) and a baseline Ct value was
+determined for each sample.
+High concentrations of the other _Bordetella_ strain were then
+spiked into the low-level sample and tested.
+No competitive interference was observed.
+The results as shown in Table 10 below showed that a low level
+of _B. pertussis_ was detected in the presence of a high level
+of _B. parapertussis_;
+similarly a low level of _B. parapertussis_ was detected in the
+presence of a high level of _B. pertussis_.
++
+.Table 11. Competitive Interference Results
+[caption="",cols="<15,^14,<18,^18,^18,^18",width=100%,options=noheader]
+|===
+2+^h|Baseline (Low Concentration) 2+^h|Competitive Interferent (High Concentration) .2+h|_Bordetella pertussis_ (IS481) (++#++Detected/++#++Total ) .2+h|_Bordetella parapertussis_ (IS1001) (++#++Detected/++#++Total)
+
+^h|Species h|2 X LoD CFU/mL ^h|Species h|CFU/mL
+
+|_Bordetella pertussis_ |29.4 CFU/mL |_Bordetella parapertussis_ <|2x10^7^ CFU/mL |3/3 |3/3
+
+|_Bordetella parapertussis_ |694.6 CFU/mL |_Bordetella pertussis_ |1X10^7^ CFU/mL |3/3 |3/3
+|===
+
+[loweralpha,start=7]
+.. _Carry-Over/Cross-contamination Study:_
++
+The Simplexa Bordetella Direct assay was evaluated for the
+presence of contamination due to carry over in known negative
+specimens by alternating high positive samples with negative samples.
+No evidence of carry-over contamination was observed.
+
+.. _Assay cut-off:_
++
+The Simplex Bordetella Direct Ct cut-off for _Bordetella
+pertussis_ and _Bordetella parapertussis_ detection was
+determined during feasibility and verification studies.
+The preliminary Ct cut-off for IS481 target (_Bordetella
+pertussis_) and IS1001 target (_Bordetella parapertussis_) for
+analysis was set at 40 cycles.
+However, during verification,
+all studies were performed to 45 cycles for informational use.
+When verification data were evaluated,
+limit of detection (LoD) and clinical agreement results
+confirmed the setting of the Ct cut-off for both IS481 and
+IS1001 at 40 cycles.
+The verification LoD study detected all _Bordetella pertussis_
+and _Bordetella parapertussis_ LoD concentration replicates
+prior to cycle 40. In addition,
+the verification clinical agreement study detected all
+_Bordetella pertussis_ and _Bordetella parapertussis_ positive
+clinical samples prior to cycle 40.
++
+Based on the results of verification studies,
+the final Ct cut-off was established at 40 cycles for both
+IS481 (_Bordetella pertussis_) and IS1001 (_Bordetella
+parapertussis_) targets.
+Furthermore,
+the PCR cycling protocol was finalized at 40 cycles.
+The target Ct cut-offs and cycling protocol are stored in the
+Simplexa Bordetella Direct assay definition.
+
+[start=2]
+. [.underline]##Comparison studies:##
+
+[loweralpha]
+.. _Method comparison with predicate device:_
++
+Not applicable
+
+[loweralpha]
+.. _Matrix comparison:_
++
+The Simplexa Bordetella Direct assay was evaluated for
+performance with five different collection and transport media types.
+The study also evaluated sample stability following multiple
+freeze-thaw cycles as well as extended storage in refrigerated
+and frozen states.
+The study was performed using eight LIAISON MDX instruments,
+and a single lot of Positive Control across 18 non-consecutive days.
+A total of 336 experimental runs were performed by four operators.
+Of these 336 runs,
+194 were with contrived samples and 142 were for daily controls.
++
+For this study,
+all samples were contrived in one of the following types of
+transport media:
+Copan Universal Transport Media (UTM;
+also known as Universal Viral Transport (BD UVT)),
+Remel M4, Remel M4RT,
+Remel M5 and Remel M6. For each media type,
+42 samples were contrived at various concentrations from 2x LoD up to 50x LoD,
+for _Bordetella pertussis_ and/or _Bordetella parapertussis_.
++
+Results from the study demonstrated that _Bordetella pertussis_
+and/or _Bordetella parapertussis_ were detected appropriately
+in each sample,
+in each collection and transport media type at each time point.
+There was no difference in the detectability of the samples
+between the media types.
+Detection of _Bordetella pertussis_ and _Bordetella
+parapertussis_ in samples prepared at 2x LoD was confirmed in
+all five collection and transport media types and across all
+storage conditions tested.
++
+*Fresh vs. Frozen*
++
+The Simplexa Bordetella Direct assay was evaluated for
+performance with five different collection and transport media types.
+Multiple freeze thaw cycles,
+as well as extended storage in refrigerated and frozen states,
+were evaluated for their performance on the assay.
+The types of media examined include:
+Copan Universal Transport Media,
+Remel M4, Remel M4RT,
+Remel M5, and Remel M6. For each media type 42 samples were contrived at
+various concentrations from 2x LoD up to 50x LoD for both _B.
+pertussis_ and _B. parapertussis_.
+Samples were tested immediately following preparation,
+fresh, subjected to refrigeration for up to seven days followed by
+storage at -70°C for at least 30 days and then freeze-thawed four times.
+The results of this study showed no statistically significant
+effect due to the storage conditions and/or sample collection
+and transport media based on the two sided 95% confidence
+interval of the percent detection observed.
++
+Liquid Amies media was also evaluated on the Simplexa
+Bordetella Direct assay.
+This study examined multiple freeze-thaw cycles as well as
+extended storage in refrigerated and frozen states.
+Samples were contrived with Copan Universal Transport Media or
+liquid Amies medium spiked with various concentrations from 2x
+LoD up to 50x LoD for both _B. pertussis_ and _B.
+parapertussis._ A total of 136 experimental runs were performed
+by four operators over seven non-consecutive days.
+Samples were tested immediately following preparation,
+fresh, subjected to refrigeration for up to 7 days followed by storage
+at -70°C for at least 30 days and then freeze-thawed four times.
+The overall results of this study indicate a slightly increased
+average Ct value for samples in liquid Amies medium compared to
+samples in UTM;
+however, among the samples in Amies medium there was no effect due to
+the storage conditions.
+
+[start=3]
+. [.underline]##Clinical studies:##
++
+Prospective Study:
++
+A total of one thousand one hundred thirteen (1,113) unique
+prospectively collected frozen nasopharyngeal swab specimens
+were obtained from female and male patients having signs and
+symptoms of _Bordetella pertussis_ or _Bordetella
+parapertussis_ from six (6) clinical sites.
+The Simplexa test was performed at each of the clinical sites
+while the comparator was performed at one central laboratory.
+All samples were tested within 72 hours of collection.
+The performance of the assay was compared to a composite
+reference method consisting of two well-characterized real-time
+PCR assays (for each bacterial pathogen) followed by
+confirmation of positive PCR amplification products with
+bi-directional sequencing.
+Samples were characterized as negative if both comparator PCR
+assays were negative.
++
+_B. pertussis_ Sequencing Assay 1
++
+The assay targets the IS481 repeat element,
+nucleotides 740 to 1,050 of GeneBank sequence ID AB473880.
+AB473880 is 1,055 base pairs.
+The _Bordetella pertussis_ Sequencing Assay 1 region is
+upstream from the IS481 region targeted by the Simplexa
+Bordetella Direct assay.
+There is no detection region overlap between _Bordetella
+pertussis_ Sequence Assay 1 and the Simplexa Bordetella Direct assay.
++
+_B. parapertussis_ Sequencing Assay 1
++
+The assay targets the IS1001 repeat element,
+nucleotides 834 to 1,145 of GeneBank sequence ID JX013521.
+JX013521 is 1,190 base pairs.
+The probe and primers utilized by the comparator method assay
+for IS1001 do not overlap with the Simplexa Bordetella Direct assay.
++
+_B. pertussis_ Sequencing Assay 2
++
+The assay targets the IS481 repeat element,
+nucleotides 224 to 542 of GeneBank sequence ID AB473880.
+AB473880 is 1,055 base pairs. _Bordetella pertussis_ Sequencing
+Assay 2 region is upstream from the region targeted by the
+Simplexa Bordetella Direct assay.
+There is no detection region overlap between _Bordetella
+pertussis_ Sequencing Assay 2 and the Simplexa Bordetella Direct assay.
++
+_B. parapertussis_ Sequencing Assay 2
++
+The assay targets the IS1001 repeat element,
+nucleotides 377 to 679 of GeneBank sequence ID JX013521.
+JX013521 is 1,190 base pairs. _Bordetella parapertussis_
+Sequencing Assay 2 region is downstream from the region
+targeted by the Simplexa Bordetella Direct assay.
+There is no detection region overlap between BPP Sequence Assay
+2 and Simplexa Bordetella Direct assay.
++
+Discrepant analysis was performed for _B. pertussis_ samples
+using a FDA cleared NAAT.
+The invalid rate for the prospective clinical study using
+Simplexa Bordetella Direct was 1.73% (30/1740 runs).
++
+Contrived Specimen Study:
++
+For _B. parapertussis_,
+56 contrived specimens were evaluated at clinical study sites.
+Specimens were prepared at various concentrations across the
+clinical range of the assay (2-50 x LoD).
+Results are shown in Table 13.
++
+The tables below show the agreement of Simplexa Bordetella
+Direct versus Bi-directional Sequencing.
++
+Clinical Performance for _Bordetella pertussis_:
++
+.Table 12. Simplexa Bordetella Direct Assay performance for _B. pertussis_
+[caption="",cols="<27,^10,^11,^12,<14,^11,^16",width=96%,options=header]
+|===
+|Specimen Description 2+|PPA |95%CI 2+|NPA |95% CI
+
+|Prospective Banked (Frozen) |68/74 |91.9% |83.4% - 96.2% |1026/1039 |98.7% |97.9.% - 99.3%
+
+|Contrived (containing only _Bordetella parapertussis)_ |0/0 |N/A |N/A |112/112 |100.0% |96.7% - 100.0%
+|===
++
+Clinical Performance for _Bordetella parapertussis_:
++
+.Table 13. Simplexa Bordetella Direct Assay performance for _Bordetella parapertussis_
+[caption="",cols="<27,^10,<11,^12,^14,^11,^16",width=96%,options=header]
+|===
+|Specimen Description 2+|PPA |95%CI 2+|NPA |95% CI
+
+|Prospective Banked (Frozen) |13/13 |100.0% |77.2% - 100.0% |1096/1100 |99.6% |99.1% - 99.9%
+
+|Contrived |56/56 |100.0% |93.6% - 100.0% |0/56 |0.0% |N/A
+|===
++
+The overall positivity observed in the prospective clinical
+study with the Simplex Bordetella Direct Assay was 6.1% and
+1.2% for _Bordetella pertussis_ and _Bordetella parapertussis_,
+respectively.
+The range for positivity from site to site was 0.0% to 33.3%
+for _Bordetella pertussis_ and 0.0% to 2.1% for _Bordetella
+parapertussis_ (reference lab had contrived samples equivalent to 50.0%).
+
+. Clinical Cut-off
++
+Not applicable
+
+. Expected Values/Reference Ranges
++
+The observed positivity for Bordetella in the prospective
+population during the Simplexa Bordetella Direct clinical
+studies varied between institutions.
+Results are shown in the following tables.
+The percent positivity with the Simplexa Bordetella Direct at
+each site varied from 3.3% and 9.4% for _Bordetella pertussis_
+to 0.0% and 2.4% for _Bordetella parapertussis._
++
+.Table 14. Total Enrolled Specimens
+[caption="",cols="<34,^33,^33",width=77%,options=header]
+|===
+|Prevalence |_Bordetella pertussis_ |_Bordetella parapertussis_
+
+|Overall |7.2%(82/1134) |1.5%(19/1310)
+|===
++
+.Table 15. Enrolled Specimens by Site
+[caption="",cols="^26,^36,^37",width=77%,options=header]
+|===
+|Site |_Bordetella pertussis_ |_Bordetella parapertussis_
+
+|1 |9.4% (20/213) |2.4% (7/288)
+
+|2 |5.9% (3/51) |1.7% (1/59)
+
+|3 |7.9% (29/369) |1.2% (5/406)
+
+|4 |N/A |N/A
+
+|5 |3.3% (4/122) |0.7% (1/140)
+
+|6 |6.9% (26/379) |1.2% (5/405)
+
+|7 |N/A |0.0% (0/12)
+|===
+
+== N. Instrument Name:
+
+indexterm:[instrument, LIAISON MDX]
+
+LIAISON MDX
+
+== O. System Descriptions:
+
+. [.underline]##Modes of Operation:##
++
+Does the applicant’s device contain the ability to transmit
+data to a computer,
+webserver,
+or mobile device?
++
+Yes
++
+Does the applicant’s device transmit data to a computer,
+webserver,
+or mobile device using wireless transmission?
++
+No
+
+. [.underline]##Software:##
++
+FDA has reviewed applicant’s Hazard Analysis and software
+development processes for this line of product types:
++
+Yes
+
+. [.underline]##Specimen Identification:##
++
+The QR barcode card contains a digital representation of all
+the assay parameters required to load the assay definition onto the system.
+It also contains lot specific information.
+The Assay Definition information is scanned into the software
+by using the card or by importing the Assay Definition file
+into the database.
+Valid assay definition files may be pre-loaded into the
+database or loaded at the time of installation by DiaSorin
+Molecular Customer Service personnel.
+
+. [.underline]##Specimen Sampling and Handling:##
++
+Nasopharyngeal swab specimens are used to collect a
+nasopharyngeal sample which is then placed in transport media
+(list the claimed transport media here).
+Samples are loaded on the DAD consumable and run on the LIAISON MDX machine.
+
+. [.underline]##Calibration:##
++
+The assay does not require calibration.
+The assay contains an internal control for PCR function.
+DiaSorin Molecular offers optional external QC materials that
+are intended for use with the assay.
+Controls are packaged in single use aliquots and stored frozen,
+once thawed the controls are stable for 30 minutes at
+laboratory temperature.
+
+. [.underline]##Quality Control:##
++
+The Simplexa Bordetella Direct assay,
+primers and fluorescent probe s are used together to amplify
+and detect _B. pertussis_ and _B. parapertussis_ and internal
+control targets.
+Insertion sequences IS481 and IS1001 are targeted to identify
+_B. pertussis_ and _B. parapertussis_,
+respectively,
+in the specimen.
+An internal control is used to detect PCR failure and/or inhibition.
++
+Describe the external controls here or refer to the above
+section where the external control kit is described.
+
+== P. Other Supportive Instrument Performance Characteristics Data Not Covered In The “Performance Characteristics” Section above: N/A
+
+== Q. Proposed Labeling:
+
+The labeling supports the finding of substantial equivalence
+for this device.
+
+== R. Conclusion:
+
+The submitted information in this premarket notification is
+complete and supports a substantial equivalence decision.
