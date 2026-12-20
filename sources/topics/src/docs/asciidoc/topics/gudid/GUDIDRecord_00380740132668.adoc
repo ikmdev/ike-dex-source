@@ -1,0 +1,238 @@
+// gudid-00380740132668
+// Topic: GUDIDRecord_00380740132668
+// Type: reference
+// Status: review
+:topic-id: gudid-00380740132668
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 44435, Alinity, Alinity c Hemoglobin A1c Controls, Abbott GmbH, 08P4310, JJX, glycated haemoglobin, HbA1c, control, IVD, prescription use, in commercial distribution
+:topic-summary: Describes the AccessGUDID device record for DI 00380740132668: Alinity c Hemoglobin A1c Controls, brand Alinity, version or model and catalog number 08P4310, from Abbott GmbH, a prescription-use kit under GMDN term 44435 (Glycated haemoglobin (HbA1c) IVD, control) and FDA product code JJX, stored at 2 to 8 degrees Celsius, exempt from premarket submission with no 510(k) number printed, in commercial distribution.
+:topic-notes: GUDID record, whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. Source PDF 00380740132668_GUDID_record.pdf, 3 pages, SHA-256 ce1de76b6bba73ba82b5804fdb02116bb0c9642af0cbcb0017e04d854afdeff4 (browser print created December 15, 2026 per the PDF metadata; the PDF prints no date; real text layer, not a scan). The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a 'Terms of Use' for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record prints the labeler D-U-N-S number, kept as converted by decision. The retrieval date, December 18, 2026, is the date chosen by the user. The URL is the AccessGUDID device page for the DI; it is not printed in the PDF, and the page was fetched on December 18, 2026 and shows the same brand, GMDN term, public version number and public version date. The PDF is a browser print that includes the site banner 'NIH Websites Are Changing' (with its Executive Order 14434 text and links), kept by decision; this is a deviation from a record-only reproduction. SOURCE DISCREPANCIES, accepted by the user and recorded here: (1) the record prints 'Premarket Submission Number Not Available/Not Released' and 'Device Exempt from Premarket Submission: Yes', so it cites no 510(k); the link to 510(k) K130255 (dex-k130255, ext-fda-k130255-510k-summary) is a reviewer-assigned association, not printed in this record; (2) the record's brand name is 'Alinity' and its device description names the Alinity c Controls, while K130255 names the ARCHITECT c 8000 System and the word 'Alinity' does not appear in it, so whether K130255 covers this Alinity c product is not confirmed by the documents; (3) the record's company name is Abbott GmbH, while the K130255 applicant is Abbott Laboratories; (4) the record's product code JJX (Single (specified) analyte controls (assayed and unassayed)) and GMDN term 44435 (Glycated haemoglobin (HbA1c) IVD, control) fit a control and match the control product code printed in K130255. The K130255 topics were ingested earlier with DI 00380740135591 (another contributor's topics, not changed here); the same K130255 documents also apply to the sister record gudid-00380740135584. Converted with the tagged engine (the converter's own title line was replaced by the topic title). Data integrity: 0 items to review. Fidelity: the in-order text gate failed (91.8% against 99%; content recall 100%) only because page 1 is a table in which the title runs into the Notice line; no words were lost. Ligature characters were replaced by plain letters. The AccessGUDID logo is kept as image-01; the banner icons and the small info icon (image-02) are dropped. The headings follow the layout of the 23andMe record (gudid-00859462006095) and the PAXgene record (gudid-04053727611659): DEVICE IDENTIFIER (DI) INFORMATION, DEVICE CHARACTERISTICS, DEVICE RECORD STATUS, ALTERNATIVE AND ADDITIONAL IDENTIFIERS and CUSTOMER CONTACT at level 2, GMDN and the product, sterilization, storage, size and identifier groups at level 3; the device and DI fields are separated by hard line breaks. The customer contact email prints as the placeholder xx@xx.xx. Ten index terms.
+:topic-related: dex-k130255, ext-fda-k130255-510k-summary, gudid-00380740135584
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00380740132668: Alinity, Abbott GmbH. Public Version Number 3, Public Version Date February 21, 2024, DI Record Publish Date April 08, 2019. Accessed December 18, 2026. https://accessgudid.nlm.nih.gov/devices/00380740132668
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-00380740132668]]
+= GUDIDRecord_00380740132668
+
+indexterm:[device identification, primary DI]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|===
+
+image:gudid/00380740132668/00380740132668-gudid-record-image-01.png["AccessGUDID
+logo",width=200]
+
+|===
+
+|DEVICE: Alinity (00380740132668) | *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov].
+
+|===
+
+== DEVICE IDENTIFIER (DI) INFORMATION
+
+|===
+
+|[.underline]##Brand Name:## Alinity +
+[.underline]##Version or Model:## 08P4310 +
+[.underline]##Commercial Distribution Status:## In Commercial Distribution +
+Catalog Number: 08P4310 +
+Company Name: Abbott GmbH +
+Device Description: Alinity c Hemoglobin A1c Controls
+
+|[.underline]##Primary DI Number:## 00380740132668 +
+[.underline]##Issuing Agency:## GS1 +
+Commercial Distribution End Date: +
+[.underline]##Device Count:## 1 +
+[.underline]##Labeler D-U-N-S® Number++*++:## 315786293 ++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]
+
+|===
+
+== DEVICE CHARACTERISTICS
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+=== GMDN
+
+GMDN *GMDN©* Term Code,
+Names and Definitions
+(++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]):
+*GMDN®* is a registered trademark of The GMDN Agency.
+All rights reserved.
+Used under licence from The GMDN Agency Ltd.
+
+indexterm:[device identification, GMDN]
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Definition |GMDN Term Status |Implantable ?
+
+|44435 |Glycated haemoglobin (HbA1c) IVD, control |A material which is used to verify the performance of an assay intended to be used for the qualitative and/or quantitative detection of glycated haemoglobin (HbA1c), also known as glycosylated haemoglobin, in a clinical specimen. |Active |false
+|===
+
+=== FDA PRODUCT CODE
+
+indexterm:[device identification, FDA product code]
+
+[cols="<19,<81",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|JJX |Single (specified) analyte controls (assayed and unassayed)
+|===
+
+=== FDA PREMARKET SUBMISSION
+
+indexterm:[device identification, premarket submission]
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+2+|Premarket Submission Number Not Available/Not Released
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## Yes
+
+=== STERILIZATION
+
+indexterm:[device identification, sterilization]
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+=== STORAGE AND HANDLING
+
+indexterm:[device identification, storage and handling]
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Special Storage Condition, Specify: Do not freeze
+
+|Storage Environment Temperature: between 2 and 8 Degrees Celsius
+
+|Handling Environment Temperature: less than 30 Degrees Celsius
+|===
+
+=== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+indexterm:[device identification, record status and public version]
+
+[.underline]##Public Device Record Key:##
+c1c1fe89-591d-4fad-aa68-684fcae9c728
+
+[.underline]##Public Version Date:## February 21,
+2024
+
+[.underline]##Public Version Number:## 3
+
+[.underline]##DI Record Publish Date:## April 08,
+2019
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+=== PACKAGE DI
+
+indexterm:[device identification, package DI]
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+=== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+=== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+=== DIRECT MARKING (DM)
+
+indexterm:[device identification, direct marking]
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+=== PRODUCTION IDENTIFIER(S) IN UDI
+
+indexterm:[device identification, production identifiers]
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identification Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: +1(877)422-2688 +
+Email: xx@xx.xx
