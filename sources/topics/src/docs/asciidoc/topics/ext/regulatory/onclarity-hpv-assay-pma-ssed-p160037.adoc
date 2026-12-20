@@ -1,0 +1,4377 @@
+// ext-fda-p160037-pma-ssed
+// Topic: BD Onclarity HPV Assay PMA Summary of Safety and Effectiveness Data P160037
+// Type: reference
+// Status: review
+:topic-id: ext-fda-p160037-pma-ssed
+:topic-type: reference
+:topic-status: review
+:topic-keywords: SSED, summary of safety and effectiveness data, PMA P160037, BD Onclarity HPV Assay, Becton Dickinson and Company, human papillomavirus, cervical cancer screening, HPV genotyping, analytical performance, clinical study BD-USHPV, ASC-US triage, product code MAQ
+:topic-summary: Reproduces the 70-page FDA Summary of Safety and Effectiveness Data for PMA P160037, the BD Onclarity HPV Assay of Becton Dickinson and Company (approved February 12, 2018): indications for use, device description, nonclinical studies (C95, analytical specificity, interference, reproducibility, precision, carry-over, stability), the primary clinical study (performance in the ASC-US, adjunct and primary screening populations, subgroup analyses), supplemental analyses, benefit-risk conclusions and the CDRH decision.
+:topic-notes: Whole-document topic (70-page PDF, text layer, not a scan), size bounds exempt as for whole-document records; decomposing it was not requested. Not a 510(k) and not a DeX decision-summary record: it is the PMA Summary of Safety and Effectiveness Data. The retrieval date, December 18, 2026, is the date chosen by the user; the PDF's own metadata gives a creation date of February 12, 2018 (PDF title 'Summary of Safety and Effectivness (SSED)Template', author 'MAY'). The source PDF is byte-identical (SHA-256 c9ded4e3...) to the file served at the direct FDA URL in the citation, and the FDA PMA database page for P160037 was read and matches (BD ONCLARITY HPV ASSAY, Becton, Dickinson and Company, decision 02/12/2018, product code MAQ). Name flag, accepted by the user: the GUDID record for DI 00382904419905 names the BD Onclarity HPV Assay Reagent Pack, a component of the assay system, while this SSED names the whole assay and lists the HPV Reagent Pack among the reagents in Table 12. Storage: Table 12 (page 16, checked on the page image) gives 2-8°C and 249 days for the HPV Reagent Pack, as does the approval order; the GUDID record gives between 2 and 33 degrees Celsius; this is source data and was left as printed. Converted with the tagged engine; the converter title taken from the PDF metadata was replaced by the topic title and the SSED title line is kept as the first line. Data checks, decided by the user (correct from the page images): the hidden letters on page 7 ('l' after 'Bifidobacterium longum ssp.', 'l' after 'Enterobacter cloacae ssp.', 'Nl' after 'Fusobacterium nucleatum ssp.') and the hidden 'N' and 'P' letters on page 38 do not appear on the page images and were deleted (no text added); the underlined '>' on page 18 is a greater-than-or-equal sign in the first inclusion criterion ('Female subjects who are ≥21 years of age') while 'Women > 65 years of age' is a plain '>' as printed; nine '>' signs with a rule under them in Table 10 (page 15: '2 cells/mL ≥94% Negative', '50 cells/mL ≥94% Positive', '150 cells/mL ≥98% Positive' and the HeLa and MS751 rows) are ≥ on the page image and were written as ≥; the converter's number-count mismatches on pages 10, 13, 15, 21, 22, 23, 30, 32, 38, 40, 44, 64 and 66 were checked: the numbers in the rows compared on pages 13 and 15 match the page images, and a count of the numeric tokens of the whole PDF against the AsciiDoc finds none missing apart from page numbers, the P160037 footer and superscript exponents (the extra tokens on pages 21 to 23 come from the flowchart text typed from the images), so no value was changed. Hand corrections: the Roman-numeral headings II to V, VII, VIII and XIV, which the converter had turned into list items, are real headings; the underline wrappers in headings were removed and the non-lettered underlined labels are plain label paragraphs; item 2 of section IX.A ('C95 Determination') is a list item again; 7 paragraphs split by page breaks were re-joined; the address block uses hard breaks; the 'o' sub-bullets of the inclusion criteria on page 18 (garbled in the text layer) were typed from the page image as 'Cytology result from the BD SurePath Collection Vial' and 'At least one LBC aliquot for BD Viper LT testing'; table captions are block titles; the page-4 repeated header row was removed from the genotype table, whose icons are the small images 01 to 06 (the minus icons are not extractable and are not shown). The flowcharts on pages 22 and 23, which the converter had split into partial pictures plus run-on text, are typed from the page images as bulleted text (their partial image files are not used); the flowchart on page 21 stays a picture (image-07) and Figures 1 and 2 (pages 40 and 41) stay pictures with descriptive alt text; the words 'Indentified' (page 23 flowchart) and 'sceeening' (section X.C.2) are printed typos and were left as printed. Tables: empty spacer rows were removed from 22 tables (196 rows) and an empty spacer first column from 13 tables by script, with the grid checked after each change; the following were rebuilt from the page images: Table 1 (header), Table 21 (two empty spacer columns removed), Table 26 and Table 32 (value and confidence-interval rows joined), Table 28 (header), Table 30 (page 36-37 fragments merged; the converter had put '92.4' in the wrong cell), Table 45 (page draws 7 columns), Table 52, Tables 53 to 56 (percent-agreement tables rebuilt as one table each with the genotype label spanning its five rows; in Table 54 the garbled HPV 59/56/66 row, whose Negative cell carried a stray extra 0, was corrected to Positive 116, Negative 4, Invalid 0, Total 120; the last group of Table 54, printed as '11 Other' on page 50 and 'HPV' with a superscript a on page 51, is labelled '11 Other HPV' with a; Table 56's last group is completed from page 53), Table 58 (the converter had split it at the page break and moved the confidence intervals of the last rows into separate tables), Tables 63 and 64 (group label spanning the metric rows), Table 65 (five columns; the printed row label 'NP' is kept) and Table 77 (split at the page break into three fragments). Left as converted, with the converter's 'Cell spans could not be recovered' comment kept above it: Table 62, whose five columns and values were not compared cell by cell with the page image and should be reviewed. The other tables keep the converter's layout (rowspans and spans as recovered) and their values were not compared cell by cell with the page images; the fidelity checker's remaining column-count differences are listed in the report to the user. 'Table N' captions inside sentences are ordinary text. Fidelity checker (final run): text content recall 99.6%, with in-order recall (93.7%) below its 99% gate because of the typed flowchart text and the rebuilt tables, whose cell order differs from the PDF text layer; the table check lists six column-count differences (pages 40, 46, 51, 52, 59 and 60), of which those on pages 40, 46 and 59 were compared with the page images and match the AsciiDoc (the checker counts merged or shaded cells differently, or matched the wrong table), and the continuation tables on pages 51 and 52 are the page-split halves of Tables 55 and 56; the rendering check was skipped (asciidoctor is not installed). The PDF asserts no copyright, trademark-ownership or license terms. Seven index terms. The device's IFU is deferred and not ingested.
+:topic-related: gudid-00382904419905, ext-fda-p160037-pma-approval-order
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Becton Dickinson and Company. PMA P160037: FDA Summary of Safety and Effectiveness Data (SSED), BD Onclarity HPV Assay. Applicant: Becton Dickinson and Company, 7 Loveton Circle, Sparks, MD 21152. Date of FDA Notice of Approval February 12, 2018; 70 pages; PDF creation date February 12, 2018. Accessed December 18, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf16/P160037B.pdf (PMA database page: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P160037)
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-p160037-pma-ssed]]
+= BD Onclarity HPV Assay PMA Summary of Safety and Effectiveness Data P160037
+
+*SUMMARY OF SAFETY AND EFFECTIVENESS DATA (SSED)*
+
+== I. GENERAL INFORMATION
+
+Device Generic Name:
+Human Papillomavirus (HPV) DNA detection kit
+
+Device Trade Name:
+BD Onclarity HPV Assay
+
+Device Procode:
+MAQ
+
+Applicant’s Name and Address:
+Becton Dickinson and Company +
+7 Loveton Circle +
+Sparks, MD 21152
+
+Date(s) of Panel Recommendation:
+Not applicable
+
+Premarket Approval Application (PMA) Number:
+P160037
+
+Date of FDA Notice of Approval:
+February 12,
+2018
+
+Priority Review:
+Not applicable
+
+== II. INDICATIONS FOR USE
+
+indexterm:[indications for use, BD Onclarity HPV Assay]
+
+The BD Onclarity HPV Assay is a qualitative _in vitro_ test for
+the detection of Human Papillomavirus in cervical specimens
+collected by a clinician using an endocervical brush/spatula
+combination or broom and placed in a BD SurePath vial.
+The test utilizes amplification of target DNA by Polymerase
+Chain Reaction (PCR) and nucleic acid hybridization for the
+detection of 14 high-risk (HR) HPV types in a single analysis.
+The test specifically identifies types 16,
+18 and 45 while concurrently detecting the other HR HPV types
+that include 31,
+33, 35,
+39, 51,
+52, 56,
+58, 59,
+66 and 68.
+
+*The BD Onclarity HPV Assay is indicated:*
+
+[loweralpha]
+. In women 21 years and older with ASC-US (atypical squamous cells of undetermined significance) cervical cytology test results, the BD Onclarity HPV Assay can be used to determine the need for referral to colposcopy.
+. In women 21 years and older with ASC-US cervical cytology test results, the BD Onclarity HPV assay can be used to detect high-risk HPV genotypes 16, 18 and 45. This information together with physician’s assessment of screening history, other risk factors, and professional guidelines, may be used to guide patient management. The results of this test are not intended to prevent women from proceeding to colposcopy.
+. In women 30 years and older, the BD Onclarity HPV Assay can be used together with cervical cytology to adjunctively screen to detect high risk HPV types. This information, together with the physician’s assessment of screening history, other factors, and professional guidelines, may be used to guide patient management.
+. In women 30 years and older, the BD Onclarity HPV Assay can be used to detect high-risk HPV genotypes 16, 18 and 45. This information, together with the physician’s assessment of screening history, other factors, and professional guidelines, may be used to guide patient management.
+. In women 25 years and older, the BD Onclarity HPV Assay can be used as a first-line primary cervical cancer screening test to detect high risk HPV, including 16 and 18. Women who test negative for the high risk HPV types by the BD Onclarity HPV Assay should be followed up in accordance with the physician’s assessment of screening and medical history, other risk factors, and professional guidelines. Women who test positive for HPV genotypes 16 and/or 18 by the BD Onclarity HPV Assay should be referred to colposcopy. Women who test high risk HPV positive and 16 and 18 negative by the BD Onclarity HPV Assay (12 other HR HPV Positive) should be evaluated by cervical cytology to determine the need for referral to colposcopy.
+
+== III. CONTRAINDICATIONS
+
+There are no known contraindications.
+
+== IV. WARNINGS AND PRECAUTIONS
+
+The warnings and precautions can be found in the BD Onclarity
+HPV Assay labeling.
+
+== V. DEVICE DESCRIPTION
+
+indexterm:[device description, BD Onclarity HPV Assay genotyping]
+
+The BD Onclarity HPV Assay is based on two major processing steps:
+1) automated specimen preparation to homogenize the matrix,
+lyse cells,
+and release cellular DNA;
+and 2) PCR amplification of target DNA sequences using primers
+and fluorescently-labeled detector probes for both HPV and
+human beta globin.
+The human beta globin gene serves as an internal control for
+the entire test by concurrently assessing specimen processing,
+extraction,
+and amplification.
+The primers and probes of the BD Onclarity HPV Assay target
+regions in the E6/E7 oncogenes.
+
+The automated specimen preparation for the BD Onclarity HPV
+Assay is completed by the BD Pre-Warm Heater and the BD Viper LT System.
+Cervical specimens collected in BD SurePath collection vials
+are extracted using BD FOX Extraction to release cellular DNA.
+The purified cellular DNA solution from each extracted specimen
+is transferred into PCR tubes containing reagents which are
+then sealed to prevent contamination.
+
+The BD Onclarity HPV Assay reagents are dried in three
+individual PCR tubes.
+Each of the three PCR tubes contains specific oligonucleotide
+sets to detect HPV genotype DNA and an oligonucleotide set to
+detect a region of the human beta globin gene.
+These HR HPV genotypes are reported either individually (16,
+18, 45) or as a genotype group (31,
+51, 52,
+33/58, 59/56/66,
+and 35/39/68).
+
+The BD Onclarity HPV Assay uses real-time PCR technology.
+The detection of the target DNA is accomplished using TaqMan DNA probes,
+which include a fluorescent dye at the 5’ end and a quenching
+molecule at the 3’ end of the oligonucleotide.
+The BD Onclarity HPV Assay utilizes fifteen probes labeled with
+one of four fluorescent dyes.
+Each dye is paired with one of two Black Hole Quencher
+molecules (BHQ Dye).
+Fluorescent detection of amplification occurs in four separate
+optical channels on the BD Viper LT System.
+
+[.underline]##Interpretation of Results:##
+
+All calculations are performed automatically by the BD Viper LT software.
+The presence or absence of clinically relevant HPV DNA is
+determined by the PCR cycle (Ct) at which the signal crosses a
+pre-established threshold.
+The assay will extract,
+amplify, and detect a fragment of the human beta globin gene as an
+internal control to assess specimen processing,
+extraction,
+amplification,
+and to indicate the presence of PCR inhibitors.
+If the HPV-specific signal is greater than a cycle threshold,
+the internal control is utilized by the algorithm in the
+interpretation of the result.
+If the HPV-specific signal is less than or equal to a cycle threshold,
+the internal control is ignored by the algorithm.
+
+[.underline]##Interpretation of High Risk HPV Genotype## HPV
+Test Results for the BD Onclarity HPV Assay:
+
+[cols="<12,<31,<24,<33",width=100%,options=header]
+|===
+|_High Risk HPV Result_ ^|_Interpretation_ ^|_Result_ ^|_Report_
+
+|HR |Positive for High Risk HPV types |HPV HR Positive |HPV DNA detected by PCR.
+
+|HR |Negative for High Risk HPV types |HPV HR Negative |HPV DNA not detected by PCR.
+
+| |HPV DNA, if present, is not detectable |Internal Control Failure |Internal Control Failure. Repeat test from initial specimen tube or obtain another specimen for testing.
+
+| |HPV DNA, if present, is not detectable |Extraction Transfer Failure |Extraction Transfer Failure. Repeat test from initial specimen tube or obtain another specimen for testing.
+
+| |HPV DNA, if present, is not detectable. |Liquid Level Failure |Liquid Level Failure. Repeat test from initial specimen tube or obtain another specimen for testing.
+
+| |HPV DNA, if present, is not detectable. |Error |Error. Repeat test from initial specimen tube or obtain another specimen for testing.
+|===
+
+[.underline]##Interpretation of Specific HPV Genotype Test
+Results for the## BD Onclarity HPV Assay:
+
+[cols="<20,<38,<41",width=100%,options=noheader]
+|===
+^h|_HPV Genotype Result_ ^h|_Interpretation_ ^h|_Result_
+
+|16 image:ext/onclarity-hpv-assay-pma-ssed-p160037/p160037-pma-ssed-image-01.png["Positive result icon",width=21] |Positive for HPV type 16 |HPV type 16 Positive
+
+|16 |Negative for HPV type 16 |HPV type 16 Negative
+
+|18 image:ext/onclarity-hpv-assay-pma-ssed-p160037/p160037-pma-ssed-image-02.png["Positive result icon",width=21] |Positive for HPV type 18 |HPV type 18 Positive
+
+|18 |Negative for HPV type 18 |HPV type 18 Negative
+
+|45 image:ext/onclarity-hpv-assay-pma-ssed-p160037/p160037-pma-ssed-image-03.png["Positive result icon",width=21] |Positive for HPV type 45 |HPV type 45 Positive
+
+|45 |Negative for HPV type 45 |HPV type 45 Negative
+
+|GT image:ext/onclarity-hpv-assay-pma-ssed-p160037/p160037-pma-ssed-image-04.png["Positive result icon",width=21] |Positive HPV Genotype result(s) for HPV 31, 33, 35, 39, 51, 52, 56, 58, 59, 66, and/or 68 |Positive HPV Genotype result(s) other than HPV 16, 18, or 45
+
+|GT |Negative HPV Genotype result(s) for HPV 31, 33, 35, 39, 51, 52, 56, 58, 59, 66, and/or 68 |Negative HPV Genotype result(s) masked
+
+|image:ext/onclarity-hpv-assay-pma-ssed-p160037/p160037-pma-ssed-image-05.png["Icon for genotype result available for unmasking",width=29] |HPV genotype result is available for unmasking |Genotype result is masked
+
+|image:ext/onclarity-hpv-assay-pma-ssed-p160037/p160037-pma-ssed-image-06.png["Icon for genotype result not available for unmasking",width=29] |HPV genotype result is not available for unmasking |HPV Negative result, Internal Control failure, Liquid Level failure or Extraction Transfer failure
+|===
+
+== VI. ALTERNATIVE PRACTICES AND PROCEDURES
+
+There are several alternatives for the detection of cervical
+cancer precursors,
+including testing by cytology alone,
+co-testing with HPV alongside or as a follow-up to cytology,
+or HPV testing as a first line screening test for cervical cancer.
+Each alternative has its own advantages and disadvantages.
+A woman should fully discuss these alternatives with her
+physician to select the method that best meets expectations and lifestyle.
+
+The woman’s age,
+medical history and thorough physical examination will provide
+further information on the risk of cervical disease,
+as well as the need for referral to colposcopy.
+The BD Onclarity HPV Assay should only be used in conjunction
+with this clinical information in accordance with appropriate
+clinical patient management guidelines.
+
+== VII. MARKETING HISTORY
+
+The BD Onclarity HPV Assay is marketed as an _in vitro_
+diagnostic assay in the following countries:
+Australia,
+New Zealand,
+India, Korea,
+Turkey, Saudi Arabia,
+Brazil, Mexico,
+Guatemala,
+and countries within the European Union,
+including Austria,
+Belgium, Luxemburg,
+Denmark, France,
+Germany, Italy,
+Poland, Romania,
+and Spain.
+It has not been withdrawn from these markets for any reason
+related to the device’s safety or effectiveness.
+
+== VIII. PROBABLE ADVERSE EFFECTS OF THE DEVICE ON HEALTH
+
+The following section outlines the potential adverse effects (e.g.,
+complications) associated with the use of the BD Onclarity HPV Assay.
+As with any _in vitro_ diagnostic test,
+the potential adverse effects are associated with incorrect
+test results or result interpretations.
+Failure of this device to perform as expected or failure to
+correctly interpret results may lead to incorrect HPV test
+results and subsequently,
+improper patient management decisions in cervical cancer screening.
+False negative results may lead to delays in the timely
+diagnosis of cervical cancer,
+allowing an undetected condition to worsen and potentially
+increasing morbidity and mortality.
+False positive results could lead many women to unnecessarily
+undergo more frequent screening and potentially invasive
+procedures such as colposcopy and biopsy.
+
+== IX. SUMMARY OF NONCLINICAL STUDIES
+
+indexterm:[nonclinical studies, analytical performance]
+
+=== A. Laboratory Studies
+
+[start=1]
+. Clinical Cutoff Determination
++
+The preliminary clinical cutoff determination for the BD
+Onclarity HPV Assay was established based on a series of
+studies with remnant clinical specimens from a screening
+population of patients with normal cytology.
+Further evaluation of the preliminary cutoff was evaluated with
+clinical specimens and in independent,
+published studies designed to compare performance of multiple HPV assays.
+ROC curves were generated to determine a cutoff allowing for
+maximal sensitivity and specificity.
+The methods used for cutoff selection were prioritized to
+achieve the maximum sensitivity for detecting ≥CIN2 disease
+while maintaining a clinically acceptable level of specificity.
+Based on these studies,
+the clinical cutoff was set at a Ct of 38.3 for HPV16 and 34.2
+for all other genotypes.
+
+[start=2]
+. C95 Determination at the Clinical Cutoff
++
+The C95 determination at the clinical cutoff was determined for
+the BD Onclarity HPV Assay using the following HPV positive cell lines:
+SiHa (HPV 16),
+HeLa (HPV 18) and MS751 (HPV 45).
+The C95 is the level of HPV DNA in the specimen that yields a
+positive result at least 95% of the time using the clinical cutoff.
+In addition,
+cloned plasmid DNA containing the sequences for the following
+HPV genotypes was also used:
+HPV 16, 18,
+31, 33,
+35, 39,
+45, 51,
+52, 56,
+58, 59,
+66, and 68. These cells and plasmids were diluted in BD SurePath
+media containing an HPV-negative cell line (C33A) for the
+preparation of at least five dilution levels.
+Plasmids and cell lines were diluted to concentrations below,
+above and at the expected C95 levels.
+A matrix equivalency study was performed between this contrived
+background and negative clinical matrix to demonstrate
+equivalent C95s for HPV types 16,
+18 and 45 using either background.
+A minimum of forty-five replicates were tested for each of the
+HPV positive cell lines and each of the HPV16,
+HPV18, and HPV45 plasmids.
+Twenty replicates were tested for each of the remaining 11
+other high risk HPV plasmids.
+Three lots of reagents were utilized across three BD Viper LT Systems.
+Probit analysis was performed for the determination of C95 for
+each genotype and each lot.
+The C95 for each sample was the maximum C95 value which was
+produced among the three reagent lots.
+Table 1 lists the C95s determined for the HPV plasmids and cell lines tested.
+
+.Table 1: C95 Determination at Clinical Cutoff
+[caption="",cols="^30,^25,^22,^23",width=100%,options=noheader]
+|===
+.2+^h|Target .2+^h|C95 (Cells or Copies/mL) 2+^h|95% Confidence Interval
+
+^h|Lower ^h|Upper
+
+|*SiHa cells (HPV 16)* ^|50 (cells/mL) ^|37 ^|67
+
+|*HeLa cells (HPV 18)* ^|199 (cells/mL) ^|154 ^|256
+
+|*MS751 cells (HPV 45)* ^|862 (cells/mL) ^|669 ^|1111
+
+|*HPV 16* ^|251 ^|193 ^|326
+
+|*HPV 18* ^|1083 ^|1000 ^|1267
+
+|*HPV 45* ^|1261 ^|1154 ^|1358
+
+|*HPV 31* ^|830 ^|718 ^|879
+
+|*HPV 33* ^|1665 ^|1495 ^|2030
+
+|*HPV 35* ^|1550 ^|1472 ^|1655
+
+|*HPV 39* ^|1794 ^|1617 ^|1862
+
+|*HPV 51* ^|1522 ^|1315 ^|1613
+
+|*HPV 52* ^|814 ^|776 ^|951
+
+|*HPV 56* ^|1090 ^|937 ^|1185
+
+|*HPV 58* ^|2369 ^|2231 ^|6631
+
+|*HPV 59* ^|1000 ^|942 ^|1152
+
+|*HPV 66* ^|862 ^|823 ^|916
+
+|*HPV 68* ^|2392 ^|2227 ^|2646
+|===
+
+To verify that the BD Onclarity HPV Assay is capable of
+accurately detecting all target HPV high risk genotypes,
+the C95 at the HPV clinical cutoff was confirmed using SiHa (HPV 16),
+HeLa (HPV 18) and MS751 (HPV 45) cell lines as well as cloned
+plasmid DNA containing the sequences for the following HPV genotypes:
+HPV 16, 18,
+31, 33,
+35, 39,
+45, 51,
+52, 56,
+58, 59,
+66, and 68 in BD SurePath media containing an HPV-negative cell line (C33A).
+Twenty replicates of each cell line/plasmid diluted to the C95
+concentrations were tested with one reagent lot on one BD Viper LT System.
+Table 2 lists the confirmed C95 for each cell line and plasmid.
+
+.Table 2: C95 Confirmation
+[caption="",cols="^35,^26,^18,^20",width=87%,options=header]
+|===
+|Target |C95 (Cells or Copies/mL) |Ratio POS to Total |Positivity Rate (%)
+
+|SiHa cells (HPV 16) |50 (cells/mL) |20/20 |100
+
+|HeLa cells (HPV 18) |208 (cells/mL) |19/20 |95
+
+|MS751 cells (HPV 45) |862 (cells/mL) |20/20 |100
+
+|16 |251 |19/20 |95
+
+|18 |1083 |19/20 |95
+
+|45 |1261 |19/20 |95
+
+|31 |830 |20/20 |100
+
+|33 |1665 |20/20 |100
+
+|35 |1550 |20/20 |100
+
+|39 |1794 |20/20 |100
+
+|51 |1522 |20/20 |100
+
+|52 |814 |20/20 |100
+
+|56 |1131 |19/20 |95
+
+|58 |2294 |19/20 |95
+
+|59 |1000 |20/20 |100
+
+|66 |862 |20/20 |100
+
+|68 |2367 |20/20 |100
+|===
+
+[start=3]
+. Analytical Specificity
++
+A panel of bacteria,
+yeast, and cultured viruses,
+including those found in female urogenital specimens,
+as well as cloned plasmid DNA containing high-risk and low-risk
+HPV target sequences,
+was used to evaluate the analytical specificity of the BD
+Onclarity HPV Assay on the BD Viper LT System.
+Each potential cross-reactant was tested in BD SurePath media
+containing an HPV-negative cell line (C33A).
+The microorganisms are described in Table 3. Bacteria and yeast
+were tested at ≥ 1x10^6^ CFU/mL,
+HPV plasmid DNA was tested at ≥ 1x10^6^ copies/mL and non-HPV
+viruses were tested at ≥ 1x10^6^ vp/mL.
+The BD Onclarity HPV Assay did not exhibit cross-reactivity
+with any of the microorganisms tested or any non-targetted HPV types.
++
+.Table 3: Panel of Potential Cross Reactants for Analytical Specificity Study
+[caption="",cols="^28,^36,^36",width=100%,options=noheader]
+|===
+|_Actinomyces israelii_ |_Proteus vulgaris_ |HPV 56
+
+|_Atopobium vaginae_ |_Providencia stuartii_ |HPV 58
+
+|_Bacteroides fragilis_ |_Pseudomonas aeruginosa_ |HPV 59
+
+|_Bacteroides ureolyticus_ |_Staphylococcus aureus_ |HPV 66
+
+|_Bifidobacterium adolescentis_ |_Staphylococcus epidermidis_ |HPV 68
+
+|_Bifidobacterium breve_ |_Streptococcus agalactiae_ |HPV 16
+
+<|_Bifidobacterium longum_ ssp. |_Streptococcus pyogenes_ |HPV 6
+
+|_Chlamydia trachomatis_ |_Ureaplasma urealyticum_ |HPV 11
+
+|_Clostridium perfringens_ |_Candida albicans_ |HPV 26
+
+<|_Corynebacterium genitalium_ |_Trichomonas vaginalis_ |HPV 30
+
+|_Enterobacter cloacae_ ssp. |Adenovirus, type 5 |HPV 34
+
+|_Enterococcus faecalis_ |HCMV, AD169 Strain |HPV 53
+
+|_Enterococcus faecium_ |HSV1 |HPV 67
+
+|_Escherichia coli_ |HSV2 |HPV 69
+
+|_Fusobacterium nucleatum_ ssp. |EBV-1, B95-8 Strain |HPV 70
+
+|_Gardnerella vaginalis_ |HIV-1 |HPV 73
+
+|_Klebsiella pneumonia_ ssp. |HPV 16 |HPV 82
+
+|_Lactobacillus acidophilus_ |HPV 18 |HPV 97
+
+|_Mycobacterium smegmatis_ |HPV 31 <|
+
+|_Mycoplasma genitalium_ |HPV 33 <|
+
+|_Neisseria gonorrhoeae_ |HPV 35 <|
+
+|[.underline]##_Peptostreptococcus anaerobius_## |HPV 39 <|
+
+|_Prevotella bivia_ |HPV 45 <|
+
+|_Prevotella disiens_ |HPV 51 <|
+
+|_Proteus mirabilis_ |HPV 52 <|
+|===
+
+. Interfering Substances
++
+[.underline]##Endogenous and Exogenous##
++
+Contrived HPV negative and positive specimens were tested in
+the presence or absence of each potential interferent that may
+be present in clinical cervical specimens.
+The concentrations of exogenous and endogenous substances
+tested in this study represent concentrations that could
+potentially occur during specimen collection.
+All contrived specimens were prepared from a BD SurePath matrix
+containing a cellular background of C33A cells.
+HPV negative contrived specimens contained only the C33A
+cellular background.
+HPV positive specimens for this study contained cell lines
+positive for HPV 16 (SiHa),
+HPV 18 (HeLa) or HPV 45 (MS751) at 3 x C95. Interfering
+substances reported in % w/v were weighted and dissolved in the
+appropriate amount of HPV positive or negative contrived matrix.
+Vortex and/or incubation in a warm bath were applied as necessary.
+The potential interfering substances were added to HPV positive
+or negative contrived matrix and the mixtures were vortexed as necessary.
+For final sample preparation,
+a 0.5 mL aliquot from each sample was added to an HPV LBC Diluent tube.
+Twelve replicates were tested for each interferent.
++
+The tested substances are described in Table 4. The
+concentrations represent the highest level of substance that
+did not show any interference in the BD Onclarity HPV Assay:
++
+[[table-4]]
+.Table 4: Interference Testing Results with Endogenous and Exogenous Substances
+[caption="",cols="^44,^28,^28",width=86%,options=noheader]
+|===
+|*Potential Interfering Substance* >|*Concentration Tested* |Interference Observed
+
+|KY Vaginal Lubricant |6% (w/v) |None
+
+|VCF Vaginal Contraceptive Film |10% (w/v) |None
+
+|VCF Vaginal Contraceptive Foam |10% (w/v) |None
+
+|Conceptrol Contraceptive Gel |10% (w/v) |None
+
+|Monistat 3 |2% (w/v) |None
+
+|Clotrimazole 7 |10% (w/v) |None
+
+|Vagistat-1 Tioconazole |2% (w/v) |None
+
+|Clindamycin Vaginal Cream |8% (w/v) |None
+
+|Summer’s Eve Douche |10% (v/v) |None
+
+|Zovirax (Acyclovir) Cream |7% (w/v) |None
+
+<|Vandazole Gel (Metronidazole) Vaginal Gel, 0.75%) |10% (w/v) |None
+
+|Summer’s Eve Deodorant |3% (w/v) |None
+
+|Bovine Mucin |8% (v/v) |None
+
+|Progesterone |20 ng/mL |None
+
+|Estradiol |1.2 ng/mL |None
+
+|Whole Blood |4% (v/v) |None
+
+|Leukocytes |1x10^6^ cells/mL |None
+
+|Semen |10% (v/v) |None
+
+|Replens |10%(w/v) |None
+|===
++
+There were four substances that yielded false negative results
+when tested at concentrations higher than described in Table 4: Whole Blood,
+Mucin, Zovirax Cream (Acyclovir) and Clindamycin Vaginal Cream.
++
+[.underline]##Competing Targets:##
++
+A study was performed to test whether high concentrations of HR
+HPV DNA could interfere with the genotyping capability of HPV types 16,
+18 and 45. For the competing target conditions,
+the appropriate plasmids representing the competing HR
+genotypes were spiked into positive and negative contrived
+matrix at a concentration of 1 x 10^6^ copies/mL in the
+SurePath specimen.
+A 0.5 mL aliquot from each competing target condition was added
+to 1.7 mL of HPV Diluent.
+No interference was observed from the competing targets.
+As a control,
+a portion of the HPV positive and negative contrived
+matrix__,__ devoid of any interfering substances or competing
+target plasmid__,__ was assayed in the same manner as the test conditions.
+This matrix control was run once per matrix preparation.
+External negative and positive run controls were included with each run.
+No competitive interference among any of the targets was identified.
+
+. Reproducibility
++
+Studies were conducted with panels consisting of contrived
+samples in negative clinical matrix and pooled clinical specimens.
+For the contrived panel members,
+HPV positive cell lines for genotypes 16,
+18, and 45 (SiHa,
+HeLa and MS7541,
+respectively) were spiked into negative clinical matrix at
+three different concentrations representing a high negative (i.e.,
+the C5 concentration),
+low positive (i.e.,
+the C95 concentration),
+and moderate positive (i.e.,
+3 x C95). Additionally,
+six different clinical pools that were positive for either HPV 16,
+18, 45,
+31, 33/58 or 52 were also tested,
+as well as a sample containing pooled clinical matrix that was
+negative for all genotypes.
+These panels were tested at three clinical sites over the
+course of nine days for each site.
+Three reagent lots were utilized (each lot was tested for 3 days).
+Two runs were performed at each site with 3 replicates per run.
+Two operators per site participated in the study.
+The total number of replicates per panel member was 162 (54
+replicates per site).
+Invalid results due operator error,
+a negative control failure,
+and an extraction error on the BD Viper LT system were excluded
+from calculation of negativity and positivity rates and from
+the analysis of the numeric Ct values,
+resulting in a total of 156-159 replicates per panel member.
++
+All valid test results were included for calculation of
+negativity or positivity rates.
+There were no false positive results in 158 tests performed on
+the negative panel members.
+Percent positive results along with 95% confidence intervals
+for the negative and positive panel members are shown in Tables 5 and 6,
+respectively.
++
+.Table 5: Results by Sample Type for High Negative and Negative Panel Members for Lot and Site/Instrument:
+[caption="",cols="^16,^15,^7,<8,^7,^15,^6,^14,<12",width=100%,options=noheader]
+|===
+<| 3+<h| 5+h|Number Neg[.underline]##ative/Total Number of Results##
+
+<| <h| <h| h| 2+h|Lot 2+h|Site/Instrument h|
+
+h|Sample Type h|Panel Member h|Ct SD h|Ct %CV h|ID h|Percent Negative h|ID h|Percent Negative ^h|95% CI
+
+.4+|SiHa cell line .4+|HPV 16 High Negative (2 cells/mL) .4+|0.47 .4+^|1.2 |1 |96.1 (49/51) |1 |92.6 (50/54) |
+
+|2 |83.3 (45/54) |2 ^|98.1 (53/54) <|
+
+|3 |92.6 (50/54) |3 ^|80.4 (41/51) <|
+
+|All |90.6 (144/159) <|All ^|90.6 (144/159) |85.0-94.2
+
+.4+|HeLa cell line .4+|HPV 18 High Negative (23 cells/mL) .4+|0.95 .4+^|2.6 |1 |100.0 (54/54) |1 |100.0 (54/54) |
+
+|2 |100.0 (51/51) |2 ^|100.0 (51/51) <|
+
+|3 |100.0 (51/51) |3 ^|100.0 (51/51) <|
+
+|All |100.0 (156/156) <|All ^|100.0 (156/156) <|97.6 - 100.0
+
+.4+|MS751 cell line .4+|HPV 45 High Negative (90 cells/mL) .4+|0.72 .4+^|2.0 |1 |100.0 (54/54) |1 |100.0 (54/54) |
+
+|2 |100.0 (51/51) |2 ^|100.0 (51/51) <|
+
+|3 |100.0 (51/51) |3 ^|100.0 (51/51) <|
+
+|All |100.0 (156/156) <|All ^|100.0 (156/156) <|97.6 - 100.0
+
+.4+|Pooled negative clinical sample .4+|Negative <| | |1 |100.0 (51/51) |1 |100.0 (53/53) |
+
+|NA |NA |2 ^|100.0 (53/53) |2 |100.0 (54/54) <|
+
+<| <| |3 ^|100.0 (54/54) |3 |100.0 (51/51) <|
+
+<| <| |All ^|100.0 (158/158) <|All |100.0 (158/158) <|97.6 – 100.0
+|===
+
+[[table-6]]
+.Table 6: Results by Sample Type for Positive Panel Member for Lot and Site/Instrument
+[caption="",cols="^20,^22,^8,^16,^7,^16,<10",width=100%,options=noheader]
+|===
+<| <h| 5+h|Number Positive/Total Number of Results
+
+2+<| 2+h|Lot 2+h|Site/Instrument h|
+
+h|Sample Type h|Panel Member h|ID h|Percent Positive h|ID h|Percent Positive ^h|95% CI
+
+.4+|SiHa cell line .4+|HPV 16 Low Positive (50 cells/mL) |1 |100.0 (51/51) |1 |100.0 (54/54) |
+
+|2 |98.1 (53/54) |2 |98.1 (53/54) <|
+
+|3 |100.0 (54/54) |3 |100.0 (51/51) <|
+
+|All |99.4 (158/159) |All |99.4 (158/159) <|96.5 - 99.9
+
+.2+|SiHa cell line .3+|HPV 16 Moderate Positive (150 cells/mL) |1 |100.0 (50/50) |1 |100.0 (53/53) |
+
+|2 |100.0 (54/54) |2 |100.0 (54/54) <|
+
+<| |3 |100.0 (54/54) |3 |100.0 (51/51) <|
+
+<| <h| 5+h|Number Positive/Total Number of Results
+
+<| <h| 5+h|Number Positive/Total Number of Results
+
+2+<| 2+h|Lot 2+h|Site/Instrument h|
+
+2+<| 2+h|Lot 2+h|Site/Instrument h|
+
+h|Sample Type h|Panel Member h|ID h|Percent Positive h|ID h|Percent Positive ^h|95% CI
+
+<| <| |All |100.0 (158/158) |All |100.0 (158/158) |97.6 – 100.0
+
+.4+|HeLa cell line .4+|HPV 18 Low Positive (208 cells/mL) |1 |96.3 (52/54) |1 |100.0 (54/54) |
+
+|2 |100.0 (51/51) |2 |96.1 (49/51) <|
+
+|3 |98.0 (50/51) |3 |98.0 (50/51) <|
+
+|All |98.1 (153/156) |All |98.1 (153/156) <|94.5 - 99.3
+
+.4+|HeLa cell line .4+|HPV 18 Moderate Positive (623 cells/mL) |1 |100.0 (54/54) |1 |100.0 (54/54) |
+
+|2 |100.0 (51/51) |2 |100.0 (51/51) <|
+
+|3 |100.0 (51/51) |3 |100.0 (51/51) <|
+
+|All |100.0 (156/156) |All |100.0 (156/156) <|97.6 - 100.0
+
+.4+|MS751 cell line .4+|HPV 45 Low Positive (862 cells/mL) |1 |96.3 (52/54) |1 |94.4 (51/54) |
+
+|2 |96.1 (49/51) |2 |94.1 (48/51) <|
+
+|3 |94.1 (48/51) |3 |98.0 (50/51) <|
+
+|All |95.5 (149/156) |All |95.5 (149/156) <|91.0 - 97.8
+
+.4+|MS751 cell line .4+|HPV 45 Moderate Positive (2586 cells/mL) |1 |98.1 (53/54) |1 |100.0 (54/54) |
+
+|2 |100.0 (51/51) |2 |98.0 (50/51) <|
+
+|3 |100.0 (51/51) |3 |100.0 (51/51) <|
+
+|All |99.4 (155/156) |All |99.4 (155/156) <|96.5 - 99.9
+
+.4+|Pooled clinical sample .4+|HPV 16 |1 |100.0 (51/51) |1 |98.1 (53/54) |
+
+|2 |100.0 (54/54) |2 |96.3 (52/54) <|
+
+|3 |94.4 (51/54) |3 |100 (51/51) <|
+
+|All |98.1 (156/159) |All |98.1 (156/159) <|94.6 – 99.4
+
+.4+|Pooled clinical sample .4+|HPV 18 |1 |100.0 (54/54) |1 |100.0 (54/54) |
+
+|2 |100.0 (51/51) |2 |100.0 (51/51) <|
+
+|3 |100.0 (51/51) |3 |100.0 (51/51) <|
+
+|All |100.0 (156/156) |All |100.0 (156/156) <|97.6 - 100.0
+
+.4+|Pooled clinical sample .4+|HPV 45 |1 |57.4 (31/54) |1 |55.6 (30/54) |
+
+|2 |66.7 (34/51) |2 |68.6 (35/51) <|
+
+|3 |60.8 (31/51) |3 |60.8 (31/51) <|
+
+|All |61.5 (96/156) |All |61.5 (96/156) <|53.7 - 68.8
+
+.4+|Pooled clinical sample .4+|HPV 31 |1 |64.8 (35/54) |1 |74.1 (40/54) |
+
+|2 |74.5 (38/51) |2 |76.5 (39/51) <|
+
+|3 |76.5 (39/51) |3 |64.7 (33/51) <|
+
+|All |71.8 (112/156) |All |71.8 (112/156) <|64.3 - 78.3
+
+h|Sample Type h|Panel Member h|ID h|Percent Positive h|ID h|Percent Positive ^h|95% CI
+
+.4+|Pooled clinical sample .4+|HPV 33/58 |1 |96.3 (52/54) |1 |96.3 (52/54) |
+
+|2 |100.0 (51/51) |2 |96.1 (49/51) <|
+
+|3 |96.1 (49/51) |3 |100.0 (51/51) <|
+
+|All |97.4 (152/156) |All |97.4 (152/156) <|93.6 - 99.0
+
+.4+|Pooled clinical sample .4+|HPV 52 |1 |100.0 (54/54) |1 |100.0 (54/54) |
+
+|2 |100.0 (51/51) |2 |100.0 (51/51) <|
+
+|3 |100.0 (51/51) |3 |100.0 (51/51) <|
+
+|All |100.0 (156/156) |All |100.0 (156/156) <|97.6 - 100.0
+|===
+
+The overall mean,
+standard deviation and coefficients of variation for cycle
+threshold (Ct) for positive panel members is summarized in
+Table 7. Analysis of variance of the Ct score from the valid
+tests performed on positive panel members yielded % CV ranges
+of 1.7% to 1.8% for SiHa cells,
+1.3% to 1.9% for HeLa cells,
+and 1.7% to 1.8% for MS751 cells.
+The overall % CV for pooled HPV positive clinical specimens
+ranged from 2.9% to 5.6%.
+
+[[table-7]]
+.Table 7: Overall Mean, Standard Deviation, and Coefficients of Variation (%) for Cycle Threshold
+[caption="",cols="^10,^14,<4,<6,^6,<4,<5,<4,<6,<5,<6,<4,^6,<4,<6,<4,<5,<4",width=100%,options=noheader]
+|===
+<| 3+<h| 14+h|Stand De[.underline]##viation (SD) and Percent Coefficient of Variation (%CV)##
+
+4+<| 2+h|Within Run 2+h|Between Run 2+^h|Between Operator 2+^h|Between Site 2+h|Between Lot 2+^h|Between Day 2+^h|Total
+
+h|Sample Type h|Panel Member h|N h|Mean h|SD h|CV h|SD h|CV ^h|SD h|CV ^h|SD h|CV h|SD h|CV ^h|SD h|CV h|SD h|CV
+
+.3+|*SiHa cell line* |HPV 16 Low Positive (50 cells/mL) |159 |36.36 |0.60 |1.7 |0.00 |0.0 |0.13 |0.4 |0.23 |0.6 |0.07 |0.2 |0.00 |0.0 |0.64 |1.8
+
+|HPV 16 Moderate Positive (150 cells/mL) <|158 |35.03 ^|0.56 <|1.6 |0.00 |0.0 |0.00 |0.0 |0.12 |0.3 ^|0.13 <|0.4 |0.00 |0.0 |0.58 |1.7
+
+|HPV 16 High Negative (2 cells/mL) <|35 |38.24 ^|0.36 <|0.9 |0.25 |0.7 |0.00 |0.0 |0.13 |0.3 ^|0.00 <|0.0 |0.11 |0.3 |0.47 |1.2
+
+.3+|*HeLa cell line* |HPV 18 Low Positive (208 cells/mL) |156 |33.16 |0.60 |1.8 |0.00 |0.0 |0.13 |0.4 |0.11 |0.3 |0.01 |0.0 |0.00 |0.0 |0.61 |1.9
+
+|HPV 18 Moderate Positive (623 cells/mL) <|156 |31.71 ^|0.34 <|1.1 |0.15 |0.5 |0.17 |0.5 |0.13 |0.4 ^|0.07 <|0.2 |0.00 |0.0 |0.42 |1.3
+
+|HPV 18 High Negative (23 cells/mL) <|153 |36.40 ^|0.92 <|2.5 |0.00 |0.0 |0.00 |0.0 |0.26 |0.7 ^|0.03 <|0.1 |0.00 |0.0 |0.95 |2.6
+
+.3+|*MS751 cell line* |HPV 45 Low Positive (862 cells/mL) |156 |32.90 |0.54 |1.6 |0.08 |0.2 |0.00 |0.0 |0.26 |0.8 |0.12 |0.4 |0.00 |0.0 |0.60 |1.8
+
+|HPV 45 Moderate Positive (2586 cells/mL) <|156 |31.41 ^|0.51 <|1.6 |0.00 |0.0 |0.21 |0.7 |0.05 |0.1 ^|0.00 <|0.0 |0.00 |0.0 |0.55 |1.7
+
+|HPV 45 High Negative (90 cells/mL) <|155 |36.47 ^|0.64 <|1.7 |0.00 |0.0 |0.25 |0.7 |0.29 |0.8 ^|0.04 <|0.1 |0.00 |0.0 |0.72 |2.0
+
+.6+|*Clinical Specimen Pools* |HPV 16 |159 |35.22 |1.52 |4.3 |0.00 |0.0 |0.00 |0.0 |0.00 |0.0 |0.29 |0.8 |0.32 |0.9 |1.57 |4.5
+
+|HPV 18 <|156 |30.47 ^|1.08 <|3.5 |0.00 |0.0 |0.08 |0.3 |0.30 |1.0 ^|0.00 <|0.0 |0.00 |0.0 |1.11 |3.6
+
+|HPV 45 <|156 |33.35 ^|1.78 <|5.3 |0.34 |1.0 |0.00 |0.0 |0.25 |0.8 ^|0.00 <|0.0 |0.00 |0.0 |1.83 |5.5
+
+|HPV 31 <|156 |33.21 ^|1.81 <|5.4 |0.00 |0.0 |0.00 |0.0 |0.00 |0.0 ^|0.51 <|1.5 |0.00 |0.0 |1.86 |5.6
+
+|HPV 33/58 <|156 |30.73 ^|1.38 <|4.5 |0.20 |0.7 |0.00 |0.0 |0.12 |0.4 ^|0.19 <|0.6 |0.00 |0.0 |1.41 |4.6
+
+|HPV 52 <|156 |30.08 ^|0.79 <|2.6 |0.24 |0.8 |0.00 |0.0 |0.33 |1.1 ^|0.00 <|0.0 |0.00 |0.0 |0.87 |2.9
+|===
+
+NOTE: Only replicates with detected viral load (Ct score ++<++40.0) were included in the variance components analysis.
+
+[start=6]
+. Precision
++
+An in-house precision study was performed using the same panel
+members as described in the Reproducibility study.
+Testing was performed over the course of 12 days with 4 instruments,
+3 operators and 3 lots.
+Each operator tested the panel with two runs per day per lot.
+Three replicates per panel member were performed for each run.
+Tables 8 and 9 show the agreement results for the contrived and
+clinical panel members,
+respectively,
+with the BD Onclarity Assay on the BD Viper LT system.
+The total number of measurments per panel member was 214-216.
+Tables 10 and 11 summarize the variance component analysis
+results for the contrived and pooled clinical panel members,
+respectively.
+The overall %CV ranged from 1.4% to 1.8% for SiHa cells,
+0.9% to 2.1% for HeLa cells,
+and 0.9% to 1.5% for MS751 cells.
+The overall %CV for pooled HPV positive clinical specimens
+ranged from 2.0% to 5.6%.
++
+[[table-8]]
+.Table 8: Summary of Precision Panel Contrived Specimens and Agreement Rates
+[caption="",cols="^16,^12,^14,^9,^11,^16,^10,^12",width=96%,options=noheader]
+|===
+.2+h|HPV Genotype .2+h|HPV Target Source .2+h|HPV Panel Level (cells/mL) .2+h|Total Tested .2+h|Total Correct .2+h|Percent Agreement 2+h|95% CI
+
+h|Lower h|Upper
+
+|HPV16 |SiHa cells |2 |214 |205 |95.79% Negative |92.20% |97.77%
+
+|HPV16 |SiHa cells |50 |216 |207 |95.83% Positive |92.27% |97.79%
+
+|HPV16 |SiHa cells |150 |215 |213 |99.07% Positive |96.67% |99.74%
+
+|HPV18 |HeLa cells |23 |216 |214 |99.07% Negative |96.69% |99.75%
+
+|HPV18 |HeLa cells |208 |216 |216 |100.00% (Positive) |98.25% |100.00%
+
+|HPV18 |HeLa cells |623 |214 |214 |100.00% (Positive) |98.24% |100.00%
+
+|HPV45 |MS751 cells |90 |214 |212 |99.07% (Negative) |96.66% |99.74%
+
+|HPV45 |MS751 cells |862 |216 |214 |99.07% (Positive) |96.69% |99.75%
+
+|HPV45 |MS751 cells |2586 |216 |216 |100.00% (Positive) |98.25% |100.00%
+|===
++
+.Table 9: Summary of Precision Panel Pooled Clinical Specimens and Agreement Rates
+[caption="",cols="^13,^16,<10,^10,^10,^11,^13,<9,^9",width=100%,options=noheader]
+|===
+.2+h|HPV Genotype .2+h|HPV Target Source .2+^h|HPV Panel Level .2+h|Mean HPV Ct Score .2+h|Total Tested .2+h|Total Correct .2+<h|Percent Agreement 2+^h|95% CI
+
+<h|Lower h|Upper
+
+|*HPV16* |Pooled Clinical |Negative |N/A |216 |216 |100.00% |98.25% |100.00%
+
+|*HPV18* |Pooled Clinical |Negative |N/A |216 |216 |100.00% |98.25% |100.00%
+
+|*HPV31* |Pooled Clinical |Negative |N/A |216 |216 |100.00% |98.25% |100.00%
+
+|*HPV33/58* |Pooled Clinical |Negative |N/A |216 |216 |100.00% |98.25% |100.00%
+
+|*HPV39/68/35* |Pooled Clinical |Negative |N/A |216 |216 |100.00% |98.25% |100.00%
+
+|*HPV45* |Pooled Clinical |Negative |N/A |216 |216 |100.00% |98.25% |100.00%
+
+|*HPV51* |Pooled Clinical |Negative |N/A |216 |216 |100.00% |98.25% |100.00%
+
+|*HPV52* |Pooled Clinical |Negative |N/A |216 |216 |100.00% |98.25% |100.00%
+
+|*HPV59/56/66* |Pooled Clinical |Negative |N/A |216 |216 |100.00% |98.25% |100.00%
+
+|*HPV16* |Pooled Clinical 16 |Positive |34.75 |216 |216 |100.00 |98.25% <|100.00
+
+|*HPV18* |Pooled Clinical 18 |Positive |30.60 |216 |216 |100.00% |98.25% |100.00%
+
+|*HPV31* |Pooled Clinical 31 |Positive |32.92 |216 |182 |84.26% |78.81% |88.51%
+
+|*HPV33/58* |Pooled Clinical 33/58 |Positive |30.34 |216 |216 |100.00% |98.25% |100.00%
+
+|*HPV45* |Pooled Clinical 45 |Positive |32.48 |216 |173 |80.09% |74.26% |84.87%
+
+|*HPV52* |Pooled Clinical 52 |Positive |31.58 |216 |216 |100.00% |98.25% |100.00%
+|===
++
+[[table-10]]
+.Table 10: Variance Component Analysis Results for Contrived Specimens
+[caption="",cols="^10,^11,^7,<5,<5,<5,^5,<5,^5,<5,^5,<5,^5,<5,^5,<5,^5",width=100%,options=noheader]
+|===
+.2+<h|HPV Cell Lines (cells/mL) .2+h|Description .2+h|Mean Ct Score 2+^h|Between-Operator 2+^h|Between-Instrument 2+^h|Between-Reagent 2+^h|Between-Day 2+^h|Between-Run 2+h|Within-run 2+^h|Total
+
+<h|SD <h|% CV <h|SD ^h|% CV h|SD ^h|% CV <h|SD ^h|% CV <h|SD ^h|% CV <h|SD ^h|% CV <h|SD ^h|% CV
+
+.3+|SiHa |2 cells/mL ≥94% Negative |38.42 |0.00 |0.00 |0.29 |0.75 |0.00 |0.00 |0.00 |0.00 |0.23 |0.59 |0.40 |1.04 |0.54 |1.41
+
+<|50 cells/mL ≥94% Positive |36.59 <|0.10 |0.28 |0.11 ^|0.30 <|0.08 ^|0.22 <|0.00 ^|0.00 <|0.00 ^|0.00 <|0.65 ^|1.78 <|0.67 ^|1.84
+
+|150 cells/mL ≥98% Positive |34.98 <|0.00 |0.00 |0.12 ^|0.33 <|0.03 ^|0.09 <|0.00 ^|0.00 <|0.17 ^|0.50 <|0.55 ^|1.56 <|0.59 ^|1.68
+
+.3+|HeLa |23 cells/mL ≥94% Negative |35.48 |0.00 |0.00 |0.00 |0.00 |0.00 |0.00 |0.09 |0.27 |0.30 |0.85 |0.67 |1.88 |0.74 |2.08
+
+|208 cells/mL ≥94% Positive |32.29 <|0.00 |0.00 |0.08 ^|0.26 <|0.00 ^|0.01 <|0.00 ^|0.00 <|0.08 ^|0.26 <|0.26 ^|0.81 <|0.29 ^|0.89
+
+|623 cells/mL ≥98% Positive |30.87 <|0.00 |0.00 |0.00 ^|0.00 <|0.03 ^|0.09 <|0.00 ^|0.00 <|0.19 ^|0.62 <|0.20 ^|0.65 <|0.28 ^|0.90
+
+.3+|MS751 |90 cells/mL ≥94% Negative |35.53 |0.00 |0.00 |0.00 |0.00 |0.00 |0.01 |0.00 |0.00 |0.19 |0.52 |0.51 |1.44 |0.54 |1.53
+
+|862 cells/mL ≥94% Positive |32.02 <|0.00 |0.00 |0.09 ^|0.27 <|0.03 ^|0.09 <|0.00 ^|0.00 <|0.16 ^|0.51 <|0.27 ^|0.84 <|0.33 ^|1.02
+
+|2586 cells/mL ≥98% Positive |30.54 <|0.00 |0.00 |0.08 ^|0.27 <|0.00 ^|0.00 <|0.00 ^|0.00 <|0.12 ^|0.38 <|0.23 ^|0.77 <|0.27 ^|0.90
+|===
++
+[[table-11]]
+.Table 11: Variance Component Analysis Results for Pooled Clinical Specimens
+[caption="",cols="^9,<7,^6,^6,^6,^7,^6,^6,^6,^6,<5,^6,<5,^7,^6,^7",width=100%,options=noheader]
+|===
+.2+h|HPV Panel Member .2+h|Mean Ct. Score 2+h|Between-Operator 2+h|Between-Instrument 2+h|Between-Reagent Lot 2+h|Between-Day 2+h|Between-Run 2+^h|Within-Run 2+h|Total
+
+h|SD ^h|%CV h|SD h|%CV h|SD h|%CV h|SD h|%CV <h|SD h|%CV h|SD h|%CV ^h|SD h|%CV
+
+|Clinical Positive 16 |34.75 |0.0 |00 |0.25 |0.72 |0.0 |0.0 |0.0 |0.0 |0.0 |0.0 |1.56 |4.49 |58 |4.54
+
+|Clinical Positive 18 |30.60 |0.0 |0.0 |0.0 |0.0 <|0.12 |0.38 |0.13 |0.42 |0.0 |0.0 |1.16 |3.78 |1.17 |3.83
+
+|Clinical Positive 31 |32.92 <|0.06 |0.18 |0.12 |0.36 <|0.18 |0.54 |0.0 |0.0 |0.0 |0.0 |1.68 |5.09 |1.69 |5.13
+
+|Clinical Positive 33/58 |30.34 |0.0 |0.0 |0.04 |0.12 |0.0 |0.0 |0.12 |0.38 |0.0 |0.0 |0.60 |1.97 |0.61 |2.01
+
+|Clinical Positive 45 |32.48 <|0.23 |0.69 |0.35 |1.07 <|0.18 |0.56 |0.0 |0.0 |0.0 |0.0 |1.77 |5.46 |1.83 |5.63
+
+|Clinical Positive 52 |31.58 <|0.24 |0.76 |0.09 |0.28 |0.0 |0.0 |0.19 |0.61 |0.0 |0.0 |1.39 |4.40 |1.43 |4.51
+|===
+
+. Carry-over/Cross Contamination
++
+A study was performed to evaluate the risk of producing a false
+positive result in either the same run (within run carry-over)
+or in a subsequent run (between run carry-over carry-over) on
+the BD Viper LT System.
+One run was performed per day over five days on each of three
+instruments comprising a total of 675 test replicates.
+Each run, arranged in an alternating checkerboard pattern,
+consisted of specimens containing an HPV negative cell line
+(C33A) with and without SiHa cells (i.e.,
+an HPV 16 positive cell line) spiked at 1.0 x 10^5^ cells/mL in
+BD SurePath media.
+There were zero false positive results among 675 results for
+the HPV negative samples and the contamination rate with BD
+SurePath media was 0% (0/675) with 95% CI:
+0.0% to 0.6%.
++
+Because the BD Onclarity HPV Assay can be run on a
+post-cytology specimen after processing on the PrepMate
+Cytology Processor,
+a carry-over/cross-contamination study was also performed on
+the PrepMate to ensure no upstream specimen processing events
+could cause false positive results.
+An HPV16 positive cell line was spiked in SurePath media
+containing a background of HPV negative C33A cells.
+The HPV16 positive cell line was spiked at a concentration that
+represented the amount of target necessary to achieve an HPV16
+Ct in the 5^th^ percentile from the clinical study.
+For each run,
+six of these HPV16 high positive samples were run with six
+HPV16 negative samples in a checkerboard pattern on the PrepMate.
+Twelve consecutive runs on the PrepMate were performed on one
+PrepMate system,
+for a total of 72 replicates.
+No false positive results among 72 results for the HPV negative
+samples were found in this study and the contamination rate was
+0% (0/72) with 95% CI:
+0.0% to 5.1%.
+
+. Reagent Stability
++
+The BD Onclarity Assay consists of five reagents.
+Table 12 lists each of the reagents along with their
+corresponding shelf life and storage temperature,
+as supported by the results of real time stability studies:
++
+.Table 12: Reagent Stability
+[caption="",cols="<33,^33,^33",width=91%,options=header]
+|===
+|_BD Onclarity HPV Assay Reagents_ <|_Shelf Life Dating in days (approximate months)_ <|_Storage Temperature_
+
+|HPV Reagent Pack |249 (++~++8 months) |2-8°C
+
+|HPV Positive/Negative Control |528 (++~++18 months) |2-33°C
+
+|HPV LBC Diluent Tube |249 (++~++8 months) |2-25°C
+
+|HPV PCR Reagent Trough |249 (++~++8 months) |2-33°C
+
+|HPV Extraction Tube |249 (++~++8 months) |2-33°C
+|===
++
+The change in Ct value between baseline and the maximum storage
+duration was ≤1 for all temperatures.
+
+. Specimen Stability
+
+Specimen stability studies demonstrated that for the BD
+Onclarity HPV Assay,
+cervical specimens can be stored in SurePath media at 2-30 °C
+for up to 30 days,
+2-8 °C for 180 days,
+or at -20 °C for 180 days from the date of collection to the
+time of transfer to the HPV LBC Diluent tube.
+After transfer to a BD Onclarity HPV LBC Diluent tube,
+the diluted specimen can be stored at 2–30 °C for up to 15 days,
+or up to 90 days when stored at -20 °C.
+After pre-warming,
+the specimens may be stored for up to 7 days at 2-30 °C.
+The change in Ct value between baseline and the maximum storage
+duration was ≤1 for all temperatures.
+
+=== B. Animal Studies
+
+Not Applicable
+
+=== C. Additional Studies
+
+Not applicable
+
+== X. SUMMARY OF PRIMARY CLINICAL STUDY
+
+indexterm:[clinical study, BD-USHPV]
+
+The applicant performed a clinical study to establish a
+reasonable assurance of safety and effectiveness of high risk
+HPV type nucleic acid detection with the BD Onclarity HPV Assay
+for routine cervical cancer screening in the US.
+Data from this clinical study were the basis for the PMA
+approval decision.
+A summary of the clinical study is presented below.
+
+=== A. Study Design
+
+Subjects were enrolled between August 2013 and June 2015. The
+database for this PMA reflected data collected through June
+2015 and included 33,858 women.
+There were 31 investigational sites.
+Specific entrance criteria were structured to qualify subjects,
+specimens,
+and test results.
+
+The multicenter,
+prospective clinical study was conducted to evaluate the
+performance of the BD Onclarity HPV Assay for the following
+three indications:
+1. As a triage test to stratify women aged 21 with ASC-US
+cytology results for colposcopy;
+2. As an adjunctive test to cervical cytology to guide
+management decisions in women aged ≥30;
+and 3. As a first-line primary test for cervical cancer
+screening in women aged ≥25. Women aged ≥21 undergoing routine
+cervical cancer screening were enrolled from 31 collection
+sites between August 2013 and June 2015. Following written
+informed consent,
+demographic and gynecologic histories were obtained.
+Two liquid based cytology (LBC) specimens were collected from each woman,
+the first being collected in SurePath collection media,
+and the second in PreservCyt collection media.
+The cytology results from the first collected SurePath specimen
+were evaluated at one of three central laboratories and
+classified according to the 2001 Bethesda System.
+BD Onclarity HPV Assay testing was performed on LBC specimen
+aliquots removed prior to cytology testing (i.e.,
+“prequots”) at one of four testing laboratories.
+A post-cytology aliquot (i.e.,
+“postquot”) was also removed from the first collected SurePath
+specimen for a subset of randomly selected women and tested
+with the BD Onclarity Assay.
+The second collected PreservCyt specimen was tested with the BD
+Onclarity Assay and an FDA-approved HPV assay.
+Clinical performance of the BD Onclarity assay was evaluated
+using the pre-cytology aliquot from the first-collected
+SurePath specimen.
+
+Women ≥21 years old with ≥ASC-US cytology and women ≥25 years
+old with unsatisfactory cytology were invited to undergo colposcopy.
+In addition,
+all women ≥25 years old with a positive test result for high
+risk HPV DNA by the BD Onclarity HPV Assay in either SurePath
+or PreservCyt and/or the FDA-approved HPV test,
+as well as a randomly selected subset of women (approximately
+10%) with NILM cytology and negative HR HPV DNA results (by
+both the BD Onclarity HPV assay and the FDA-approved HPV DNA
+test) were invited to proceed to colposcopy.
+In order to avoid bias in the evaluation of HPV and cytology testing,
+both study participants and colposcopists were blinded to all
+HPV test and cytology results until after the colposcopy
+procedure was completed.
+Colposcopy was conducted according to a standardized protocol
+in which biopsies were obtained on all visible lesions or
+acetowhite areas.
+Endocervical curettage was performed in all patients,
+and a single random cervical biopsy was obtained if no lesions
+or acetowhite areas were visible.
+All biopsies were examined by a Central Pathology Review (CPR)
+Panel consisting of three expert pathologists.
+Discordant histology results were adjudicated according to a
+pre-defined protocol.
+
+The slides that were prepared from the biopsies and reviewed by
+the CPR panel were stained with hematoxylin and eosin (H&E).
+In addition,
+recommendations outlined in the 2012 Lower Anogenital Squamous
+Terminology (LAST) guidelines^1^ were adapted in selecting
+certain H&E stained slides to also be evaluated using p16
+immunohistochemistry assistance.
+The criteria in selecting slides to be read with p16 assistance
+were established based on the LAST committee recommendations,
+where p16 assistance should be used as a supplement to H&E only
+for slides where the H&E architecture is equivocal in nature.
+Based on these recommendations,
+the following criteria were established for using p16
+assistance after the reading of H&E stained slides:
+1. at least of one the expert CPR adjudicators reported a CIN2
+diagnosis for the histologic specimen,
+and 2. there was disagreement among the diagnoses of the reviewers,
+whereby at least one of the reviewers reported a diagnosis of
+≥CIN2 and at least one of the reviewers reported a diagnosis of
+++<++CIN2. This approach to the evaluation of slides resulted
+in two sets of clinical diagnoses:
+1. diagnoses based on H&E staining alone for all cases (i.e. “H&E alone”),
+and 2. diagnoses based on H&E{plus}p16 assistance for slides
+meeting the LAST-adapted criteria and H&E alone for all other slides (i.e.,
+H&E {plus}p16 (LAST)).
+The clinical performance of the BD Onclarity HPV Assay was
+evaluated against the CPR histology diagnoses for each
+histologic endpoint (H&E alone and H&E{plus}p16
+assistance(LAST)).
+
+. [.underline]##Clinical Inclusion and Exclusion Criteria##
+
+Enrollment in the BD-USHPV clinical study was limited to
+patients who met the following inclusion criteria:
+
+* Female subjects who are ≥21 years of age
+* Women > 65 years of age may be included following USPSTF recommendations.
+* Female subjects who provide informed consent.
+* Female subjects who have received the HPV vaccine (approximately 10% of total enrollment)
+* Subjects who have the following minimum specimen results:
+** Cytology result from the BD SurePath Collection Vial
+** At least one LBC aliquot for BD Viper LT testing
+
+Patients were [.underline]##not## permitted to enroll in the
+BD-USHPV study if they met any of the following exclusion criteria:
+
+* Subjects known to be pregnant.
+* Subjects who had a cervical cytology specimen collected within the last 4 months.
+* Subjects with prior complete or partial hysterectomy involving removal of cervix.
+* Subjects with an application of chemical compounds to the cervical area 24 hour prior to study entry- acetic acid, iodine, spermicide, douche, or anti-fungal meds.
+* Subjects on whom conization, LEEP, cervical laser surgery or cryosurgery on the cervix has been performed in the last twelve months.
+* Subjects who have been previously enrolled in a cervical disease diagnostic trial since 2007.
+
+[start=2]
+. [.underline]##Follow-up Schedule##
++
+All women with abnormal cytology results (i.e.,
+≥ASC-US), unsatisfactory cytology results,
+women who were HPV positive by either the BD Onclarity or
+FDA-approved HPV assay,
+as well as a subset of women with normal cytology who were HPV
+negative by both HPV assays were invited to undergo the
+colposcopy procedure within approximately three months.
++
+For the primary screening indication,
+all women aged ≥25 years who had undergone colposcopy and
+biopsy in the baseline phase but did not receive treatment as
+well as approximately 10% of NILM women (≥25 years) with HR HPV
+negative results and no baseline biopsy or treatment were
+invited to proceed to the three year Follow-up Phase of the study.
+Approximately 8,900 women from the baseline phase are eligible
+for the three-year follow-up study,
+where they will undergo annual cytology and HPV DNA testing
+with the BD Onclarity HPV Assay.
+Those women with abnormal cytology will be invited to proceed to colposcopy.
+Colposcopy and biopsies will be performed in a standardized
+manner as described above.
+All cervical tissue will be examined by the Central Pathology Review Panel.
+An exit colposcopy with biopsy and endocervical curettage (ECC)
+will be offered to all women in Year 3. All women,
+regardless of cytology or histology result,
+will be followed through the duration of the study.
+Women who receive treatment procedures will exit the study.
+The three-year follow-up study is currently underway and will
+be submitted as a post-approval study as a condition of
+approval for the primary screening claim.
++
+Adverse events and complications were recorded at all visits.
+
+. [.underline]##Clinical Endpoints##
+
+With regards to safety,
+as an _in vitro_ diagnostic test,
+the BD Onclarity HPV Assay involves sampling cells from the
+cervix using an endocervical brush/spatula or broom.
+The test, therefore,
+presents no more safety hazard to an individual being tested
+than other tests where cervical cells are sampled in this manner (i.e.,
+cervical cytology).
+Safety issues regarding false positive and negative test
+results are discussed in section VIII.
+
+With regards to effectiveness,
+the following are the clinical endpoints for each indication:
+
+*ASC-US Triage (≥21 years) indication:* The clinical
+performance of the BD Onclarity HPV Assay was evaluated against
+CPR panel histology diagnoses,
+with ≥CIN2 and ≥CIN3 as the disease endpoints for all women
+aged ≥21 with ASC-US cytology.
+
+*Adjunct (NILM* ≥*30 years) indication:* Clinical performance
+of the BD Onclarity HPV Assay was evaluated against CPR panel
+histology diagnoses,
+with ≥CIN2 and ≥CIN3 as the disease endpoints for all women
+aged ≥30 years with NILM cytology.
+Baseline risks for both ≥CIN2 and ≥CIN3 were evaluated for each
+BD Onclarity HPV result.
+
+*Primary Screening (≥25 years) indication:* The clinical
+performance of the BD Onclarity HPV Assay in the baseline phase
+was evaluated against CPR panel histology diagnoses,
+with ≥CIN2 and ≥CIN3 as the disease endpoints for all women
+aged **≥**25 years.
+The performance of the primary screening algorithm was compared
+to two different screening algorithms,
+one based on current practice and the other based on cytology alone.
+Risks for ≥CIN2 and ≥CIN3 were evaluated according to the
+baseline HPV status (as determined by the BD Onclarity HPV
+assay) for each BD Onclarity HPV assay readout as well as
+different HPV genotype and cytology combinations.
+
+=== B. Accountability of PMA Cohort
+
+A total of 33,858 subjects were enrolled in this study.
+Of the enrolled subjects,
+33,634 subjects had evaluable cytology.
+Subject age and cytology result were used to group the enrolled
+subjects into the following intended use populations:
+
+[.underline]##ASC-US Population (≥21 years)##
+
+Women ≥21 years with ASC-US cytology were evaluated for the
+ASC-US triage indication.
+A total of 1,960 (5.8%) subjects out of 33,634 subjects with
+evaluable cytology had an ASC-US cytology result and were
+invited to proceed to the colposcopy/biopsy procedure,
+of which, 1,618 attended.
+Out of the 1,618 subjects,
+two had specimen collection errors/issues,
+leaving 1,616 subjects with biopsy results.
+Three of these subjects had unsatisfactory adjudicated results,
+and six had missing BD Onclarity results,
+leaving a total of 1,607 evaluable subjects.
+
+image::ext/onclarity-hpv-assay-pma-ssed-p160037/p160037-pma-ssed-image-07.png["Flowchart of the ASC-US population (page 21): ASCUS n=1,960; exited study n=342; attended V2 n=1,618; exit study n=2; biopsy results n=1,616; non-evaluable n=9; evaluable results n=1,607; ≥CIN2=105",width=624]
+
+[.underline]##Adjunct Population (≥30 years)##
+
+Women ≥30 years with NILM cytology were evaluated for the
+Adjunct indication.
+Out of the 33,634 subjects women with evaluable cytology,
+30,489 had NILM cytology.
+Of these, 22,383 subjects were 30 years or older.
+Of these, 1,991 women with an HPV positive result and 1,228 randomly
+selected women who were HPV negative by both the Onclarity and
+FDA approved tests were invited to proceed to the
+colposcopy/biopsy procedure,
+for a total of 3,219 subjects.
+Of these 3,219 women,
+2,610 attended the colposcopy visit and 2,603 had biopsy results.
+Six subjects had adjudicated results of unsatisfactory and were
+not used in the data analysis,
+and six had either missing or invalid HPV results.
+Evaluable histology and HPV results were obtained for 2,591 subjects.
+
+Flowchart text,
+NILM (≥30 years) adjunct population,
+as drawn on page 22:
+
+* NILM, n=30,489, leads to ≥30 Years, n=22,383, and <30 Years, n=8,106.
+* ≥30 Years, n=22,383, leads to ≥30 Years Selected for Colpo, n=3,219.
+* ≥30 Years Selected for Colpo, n=3,219, divides into Randomized to colpo/HPV negative, n=1,228, and HPV Positive (any assay), n=1,991.
+* Both groups lead to Subjects who Attended V2, n=2,610, with a dashed arrow to Exited Study, n=609: 1. Lost to follow up (373); 2. Specimen Collection Error/Issue (1); 3. PI Decision (2); 4. Pregnant (21); 5. Hysterectomy (4); 6. Withdraw consent (208).
+* Subjects who Attended V2, n=2,610, leads to Subjects with Biopsy Results, n=2,603, with a dashed arrow to Exit Study, n=7: Specimen Collection Error/Issue (7).
+* Subjects with Biopsy Results, n=2,603, leads to Subjects with Evaluable Results (Histology and BD Onclarity HPV), n=2,591, with a dashed arrow to Non-evaluable Subjects, n=12: 1. Unsatisfactory adjudicated pathology n=6; 2. Missing BD Onclarity HPV Results n=6.
+* Subjects with Evaluable Results (Histology and BD Onclarity HPV), n=2,591, leads to ≥ CIN2=80.
+
+[.underline]##Primary Screening Population (≥25 years)##
+
+All women **≥**25 years with valid cytology results were
+evaluated for the primary screening indication.
+Out of the 33,634 subjects with evaluable cytology,
+29,690 were over the age of 25. Fifty-seven of these subjects
+had unsatisfactory cytology results and were excluded,
+for a total of 29,633 subjects in the primary screening population.
+This represented about 88.1% of the enrolled subjects.
+Of these, 27,152 subjects had NILM,
+1,625 subjects had ASC-US,
+and 856 subjects had ++>++ASC-US cytology.
+A total of 6,803 subjects were invited to return for the
+colposcopy/biopsy procedure because they either had an abnormal
+cytology result (2,481),
+were HPV positive NILM (2,861),
+or were a random selection of HPV negative NILM (1,461).
+Of these, 5,568 attended the colposcopy visit and 5,557 had biopsy results.
+Ten subjects had unsatisfactory results and were not included
+in the data analysis.
+Of the 5,547 women with evaluable adjudicated results,
+13 had missing HPV Onclarity test results,
+leaving a total of 5,534 women in the primary screening
+population with evaluable histology and HPV results.
+
+Flowchart text,
+primary screening population (≥25 years),
+as drawn on page 23:
+
+* Subjects ≥25 Years with Evaluable Cytology, n=29,633, divides into >ASCUS, n=856; ASCUS, n=1,625; and NILM, n=27,152.
+* NILM, n=27,152, leads to ≥25 NILM Years Selected for Colp, n=4,322, which divides into HPV pos (any assay), n=2,861, and HPV neg, n=1,461.
+* >ASCUS, ASCUS, HPV pos (any assay) and HPV neg lead to Subjects Indentified for V2 Colp Biopsy, n=6,803, with a dashed arrow to Exited Study, n=1,235: 1. Lost to follow up (802); 2. Specimen Collection Error/Issue (1); 3. PI Decision (6); 4. Pregnant (68); 5. Hysterectomy (10); 6. Withdraw consent (345); 7. Other (3).
+* Subjects Indentified for V2 Colp Biopsy, n=6,803, leads to Subjects who Attended V2, n=5,568, with a dashed arrow to Exit Study, n=11: Specimen Collection Error/Issue.
+* Subjects who Attended V2, n=5,568, leads to Subjects with Biopsy Results, n=5,557, with a dashed arrow to Non-evaluable Subjects, n=23: 1. Unsatisfactory adjudicated pathology n=10; 2. Missing BD Onclarity HPV Results n=13.
+* Subjects with Biopsy Results, n=5,557, leads to Subjects with Evaluable Results (Histology and BD Onclarity HPV), n=5,534, which leads to ≥CIN2=352.
+
+=== C. Study Population Demographics and Baseline Parameters
+
+The demographics of the study population shown in Table 13 are
+typical for a cervical cancer screening study performed in the US.
+
+[[table-13]]
+.Table 13: Study Demographics for Each Intended Use Population
+[caption="",cols="^17,^25,^20,^19,^20",width=97%,options=header]
+|===
+2+|_Demographics_ |_ASC-US_ |_Adjunct_ |_Primary Screening_
+
+.5+|*_Age at Consent (years)_* |_Mean_ |36.2 |43.9 |40.7
+
+|_Standard Deviation_ |11.5 |9.6 |10.9
+
+|_Median_ |34.0 |43.0 |39.0
+
+|_(Min, Max)_ |21, 82 |30, 83 |25, 83
+
+|_Total (n)_ |1960 |22383 |29633
+
+.2+|*_Ethnicity (%)_* |_Hispanic or Latino_ |15.5 303/1960 |20.5 4592/22383 |19.9 5887/29633
+
+|_Not Hispanic or Latino_ |84.5 1657/1960 |79.5 17789/22383 |80.1 23744/29633
+
+<| |_Ethnicity data missing_ |0 0/1960 |0.0 2/22383 |0.0 2/29633
+
+.3+|*_Race (%)_* |_American Indian or Alaskan Native_ |0.4 7/1960 |0.4 97/22383 |0.5 149/29633
+
+|_Asian_ |1.0 20/1960 |1.5 336/22383 |1.4 416/29633
+
+|_Black or African American_ |23.4 459/1960 |16.6 3722/22383 |18.0 5340/29633
+
+<| |_Native Hawaiian or Other Pacific Islander_ |0.2 4/1960 |0.3 60/22383 |0.2 73/29633
+
+<| |_White_ |73.8 1446/1960 |80.4 17988/22383 |79.0 23400/29633
+
+<| |_Other_ |1.2 24/1960 |0.8 180/22383 |0.9 255/29633
+|===
+
+The median age of the eligible women was 37,
+with 28.0% of women in the 21-29 years age group,
+28.3 % in the 30-39 age group,
+and 43.7% of women in the ≥ 40 years age group.
+A total of 90.6% of women had NILM cytology,
+5.8% had ASC-US cytology,
+3.3% had ++>++ASC-US cytology,
+and 0.2% had unsatisfactory cytology.
+The percent of final non-reportable BD Onclarity assay results
+was 0.24% (79/33,570).
+Not included in this calculation are specimens that did not
+yield a result (64/33,634) due to specimen labeling,
+processing,
+and volume issues.
+
+Table 14 shows HPV positivity of the BD Onclarity HPV Assay by
+testing site and study population.
+HPV prevalence was 39.1% in the ASC-US (≥ 21 years) population,
+7.9% in the NILM (≥ 30 years) population and 12.7% in the
+Primary Screening (≥ 25 years) population.
+
+.Table 14: Summary of HPV Positivity of the BD Onclarity HPV Assay by Testing Sites and Study Population
+[caption="",cols="^18,^26,^26,^30",width=91%,options=header]
+|===
+4+|BD Onclarit[.underline]##y HPV Assay HR Positivity Rate##
+
+|*Testing Site* |*ASC-US (**_≥_* *21 years)* |*NILM (**_≥_* *30 years)* |*Primary Screening (**_≥_* *25 years)*
+
+|*1* |39.5% (234/592) |9.3% (644/6921) |14.2% (1306/9167)
+
+|*2* |36.7% (126/343) |7.4% (369/4962) |12.0% (757/6300)
+
+|*3* |33.3% (259/778) |7.1% (372/5219) |12.7% (941/7434)
+
+|*4* |60.0% (144/240) |7.3% (376/5182) |11.3% (744/6612)
+
+|*Total* |39.1% (763/1953) |7.9% (1761/22284) |12.7% (3748/29513)
+|===
+
+Table 15 shows HPV positivity rates by the BD Onclarity HPV
+Assay by age and study population.
+HPV positivity decreased with age in each study population.
+
+.Table 15: Summary of HPV Positivity Rates of the BD Onclarity HPV Assay by Age and Study Population
+[caption="",cols="^21,^23,^24,^32",width=92%,options=header]
+|===
+4+|BD Onclarit[.underline]##y HPV Assay HR Positivity Rate##
+
+|*Age Group* |*ASC-US (**_≥_* *21 years)* |*NILM (**_≥_* *30 years)* |*Screening (**_≥_* *25 years)*
+
+|*21 - 29* |54.6% (398/729) |N/A |22.4% (1216/5432)
+
+|*30 - 39* |39.2% (204/521) |10.3% (889/8663) |13.8% (1310/9477)
+
+|*_≥_* *40* |22.9% (161/703) |6.4% (872/13621) |8.4% (1222/14604)
+
+|*Total* |39.1% (763/1953) |7.4% (1761/22284) |12.7% (3748/29513)
+|===
+
+The BD Onclarity HPV Assay results stratified by age are
+outlined in Table 16 for the ASC-US population (_≥_ 21 years),
+in Table 17 for the NILM population (_≥_ 30 years),
+and in Table 18 for the primary screening population (_≥_ 25 years).
+In all populations,
+the 11 other HPV HR positive results were more frequent than HPV16,
+HPV18, and HPV45 positive results in general and within age groups.
+HPV positivity rates for each category decreases with age in
+all three populations.
+
+.Table 16: BD Onclarity HPV Assay Result by Age Group for ASC-US (_≥_ 21 years) Population
+[caption="",cols="^12,^17,^16,^16,^19,^20",width=100%,options=header]
+|===
+6+|BD Oncl[.underline]##arity HPV Assay Result##
+
+|*Age Group* |*HPV16{plus}* |*HPV18{plus}* |*HPV45{plus}* |[.underline]##*11 Other HPV HR {plus}*## |*HPV -*
+
+|*21 - 29* |10.6% (77/729) |3.4% (25/729) |3.2% (23/729) |45.8% (334/729) |45.4% (331/729)
+
+|*30 - 39* |7.7% (40/521) |2.5% (13/521) |2.1% (11/521) |31.1% (162/521) |60.8% (317/521)
+
+|*_≥_* *40* |3.8% (27/703) |1.4% (10/703) |1.8% (13/703) |18.9% (133/703) |77.1% (542/703)
+
+|*Total* |7.4% (144/1953) |2.5% (48/1953) |2.4% (47/1953) |32.2% (629/1953) |60.9% (1190/1953)
+|===
+
+NOTE: For this table, women with mixed infections were counted for each HPV type they were infected with (i.e., if a woman was infected with both HPV16 and 18, then she was included in both the HPV16{plus} and HPV18{plus} analysis).
+
+.Table 17: BD Onclarity HPV Assay Result by Age Group for NILM (_≥_ 30 years) Population
+[caption="",cols="^11,^18,^16,^16,^18,^20",width=100%,options=header]
+|===
+6+|BD Oncl[.underline]##arity HPV Assay Result##
+
+h|Age Group h|HPV16{plus} h|HPV18{plus} h|HPV45{plus} h|11 Other HPV HR h|HPV -
+
+|*30 - 39* |2.0% (173/8663) |0.5% (45/8663) <|0.8% (68/8663) |7.7% (671/8663) |89.7% (7774/8663)
+
+|*_≥_* *40* <|1.2% (157/13621) |0.4% (53/13621) |0.4% (56/13621) <|4.9% (671/13621) |93.6% (12749/13621)
+
+|*Total* <|1.5% (330/22284) |0.4% (98/22284) |0.6% (124/22284) |6.0% (1342/22284) |92.1% (20523/22284)
+|===
+
+NOTE: For this table, women with mixed infections were counted for each HPV type they were infected with (i.e., if a woman was infected with both HPV16 and 18, then she was included in both the HPV16{plus} and HPV18{plus} analysis).
+
+[[table-18]]
+.Table 18: BD Onclarity HPV Assay Result by Age Group for Screening (_≥_ 25 years) Population
+[caption="",cols="^13,^21,^20,^21,^25",width=94%,options=noheader]
+|===
+|*Age Group* |*HPV16{plus}* |*HPV18{plus}* |[.underline]##*12 Other HPV HR {plus}*## |*HPV -*
+
+|*25 - 29* |4.5% (246/5432) |1.2% (63/5432) |18.9% (1025/5432) |77.6%(4216/5432)
+
+|*30 - 39* |2.9% (274/9477) |0.8% (78/9477) |11.2% (1063/9477) |86.2% (8167/9477)
+
+|*_≥_* *40* |1.5% (223/14604) |0.6% (84/14604) |6.9% (1010/14604) |91.6% (13382/14604)
+
+|*Total* |2.5% (743/29513) |0.8% (225/29513) |10.5% (3098/29513) |87.3% (25765/29513)
+|===
+
+NOTE: For this table, women with mixed infections were counted for each HPV type they were infected with (i.e., if a woman was infected with both HPV16 and 18, then she was included in both the HPV16{plus} and HPV18{plus} analysis).
+
+[.underline]##*Safety and Effectiveness Results*##
+
+. [.underline]##Safety Results##
+
+As an _in vitro_ diagnostic test,
+the BD Onclarity HPV Assay involves sampling cells from the
+cervix using an endocervical brush/spatula combination or broom.
+Collection of the sample,
+therefore,
+presents no more safety hazard to an individual being tested
+than other tests where cervical cells are sampled in this
+manner (such as cervical cytology).
+
+[.underline]##*Adverse effects that occurred in the PMA
+clinical study:*##
+
+All serious adverse events (AE) reported during the study were
+captured in the subjects’ chart and in the electronic database.
+The adverse events collected during this study were only those
+events related to the study-required colposcopy and biopsy procedure.
+Each AE was assigned a severity criterion (mild,
+moderate, marked) by the principal investigator or designee.
+Each AE was also evaluated for determination as a Serious
+Adverse Event by the principal investigator or designee.
+During the clinical study,
+there were 37 events reported,
+28 of which were adverse events and 9 were serious adverse events.
+
+Twenty-two subjects out of the 33,858 enrolled in the study
+(0.06%) reported a total of 28 adverse events.
+Of the 28 adverse events,
+8 were assigned an unlikely relationship to the procedure,
+8 were assigned a possible relationship to the procedure and 12
+were assigned a probable relationship to the procedure.
+The adverse events with a possible relationship to the
+procedure were comprised of 1 bacterial vaginosis,
+3 abdominal cramps or lower abdominal pain,
+1 low grade fever,
+2 vaginal bleeding and 1 urinary tract infection.
+The 12 adverse events with a probable relationship to the
+procedure were comprised of 3 cervical or vaginal bleeding,
+3 uterine contractions or cramping,
+2 vaginal or cervical pain,
+1 abdominal bloating,
+2 syncopal episodes and 1 fall with a laceration due to the
+syncopal episode.
+All the adverse events with a possible or probable relationship
+to the procedure resolved within 33 days of event onset.
+
+Of the 9 serious adverse events,
+all were unlikely to have been a result of the BD HPV Assay or
+the investigational procedure.
+The serious adverse events were comprised of 6 cancers,
+1 myomectomy,
+1 reported death due to a prescription overdose,
+and 1 diverticulitis and sepsis resulting in death.
+Five of the 9 serious adverse events were resolved within 58 days of onset.
+Four serious adverse events remained unresolved at the study closure.
+
+[start=2]
+. [.underline]##Effectiveness Results##
+
+The analysis of effectiveness was based on the data in the
+following sections for each claimed indication.
+The clinical performance data in this section are based on
+histology diagnoses using H&E+p16 assistance for slides meeting
+the LAST-adapted criteria and H&E alone for all other slides.
+For clinical performance estimates using H&E alone as the
+histologic endpoint for all slides,
+please see section XI:
+Summary of Supplemental Clinical Information.
+It should be noted that no significant differences in
+performance were apparent when using either histologic endpoint
+for any of the three indications.
+
+[.underline]##*PERFORMANCE CHARACTERISTICS IN THE ASC-US
+POPULATION (≥21 YEARS)*##
+
+Study enrollment was completed in June 2015 with a total of
+33,858 subjects.
+Of the total enrollment,
+1,960 subjects ≥21 years of age had ASC-US cytology results.
+All subjects were referred to the colposcopy/biopsy visit,
+of which 1,619 returned.
+Satisfactory histological diagnoses were determined for 1,613 subjects.
+Six subjects (all ++<++CIN2) had non-evaluable BD Onclarity HPV Assay results,
+leaving 1,607 evaluable subjects for estimating assay
+performance in support of the proposed ASC-US claim.
+Table 19 summarizes the BD Onclarity HPV Assay results
+stratified by CPR panel adjudicated histology diagnoses.
+
+.Table 19: BD Onclarity HPV Assay Results and CPR Panel diagnoses in the ASC-US Population
+[caption="",cols="^36,^11,^11,^11,^11,^11,^11",width=94%,options=noheader]
+|===
+<| 5+|*Central Pathology Review Panel Diagnosis* <|
+
+|*BD Onclarity HPV Assay Result* |*NEG* |*CIN1* |*CIN2* |*_≥_* *CIN3* |*Unknown Disease Status* |*Total*
+
+|*Positive* |423 |116 |58 |32 |134 |763
+
+|*Negative* |888 |75 |12 |3 |212 |1190
+
+|*Invalid/Missing** |6 |0 |0 |0 |1 |7
+
+|*Total* |1317 |191 |70 |35 |347** |1960
+
+7+<|Note: * Invalid/Missing results include mislabeled specimens, instrument errors and non-reportable results. Percent of Invalid/Missing results was 0.36% (7/1960). ** 341 women did not return or were no longer eligible for a colposcopy procedure. Three women had unsatisfactory histology results and three women had biopsy specimen collection errors.
+|===
+
+Of the 1,607 evaluable subjects,
+105 subjects had ≥CIN2 (prevalence of 6.5%) and 35 had ≥CIN3
+(prevalence of 2.2%).
+
+The performance of the BD Onclarity HPV Assay in detecting
+high-grade cervical disease (≥CIN2 and ≥CIN3) is presented in
+Table 20. The sensitivity and specificity of the test for
+detecting ≥CIN2 histology were 85.7% (90/105) and 64.1% (963/1,502),
+respectively.
+The positive likelihood ratio (PLR) was estimated as 2.39,
+which indicates a positive BD Onclarity HPV Assay result is
+2.39 times more likely in women with ≥CIN2 than in women with
+++<++CIN2. The negative likelihood ratio (NLR) was estimated as 0.2,
+which indicates that a negative BD Onclarity HPV Assay result
+is 5 (1/0.2) times more likely in women with ++<++CIN2 than in
+women with ≥CIN2.
+
+The sensitivity and specificity of the BD Onclarity HPV Assay
+for detecting ≥CIN3 histology were 91.4% (32/35) and 62.0% (975/1,572),
+respectively.
+The PLR and NLR using ≥CIN3 as an endpoint was 2.41 and 0.14,
+respectively.
+
+.Table 20: Performance of the BD Onclarity HPV Assay in the ASC-US Population (≥21 years)
+[caption="",cols="^32,^32,^36",width=88%,options=noheader]
+|===
+.2+|*Performance* |*≥CIN2* |*≥CIN3*
+
+2+|*Central Pathology Review Panel Diagnosis*
+
+.3+|*Sensitivity (%) (95% CI)* |85.7 |91.4
+
+|90/105 |32/35
+
+|(77.8, 91.1) |(77.6, 97.0)
+
+.3+|*Specificity (%) (95% CI)* |64.1 |62.0
+
+|963/1502 |975/1572
+
+|(61.7, 66.5) |(59.6, 64.4)
+
+.3+|*PPV (%) (95% CI)* |14.3 |5.1
+
+|90/629 |32/629
+
+|(13.0, 15.5) |(4.3, 5.6)
+
+.3+|*NPV (%) (95% CI)* |98.5 |99.7
+
+|963/978 |975/978
+
+|(97.6, 99.0) |(99.2, 99.9)
+
+.2+|*PLR (95% CI)* |2.39 |2.41
+
+|(2.13, 2.63) |(2.03, 2.64)
+
+.2+|*NLR (95% CI)* |0.22 |0.14
+
+|(0.14, 0.35) |(0.05, 0.36)
+
+.2+|*Disease Prevalence (%)* |6.5 |2.2
+
+|105/1607 |35/1607
+|===
+
+Out of the 15 subjects with ≥CIN2 who were negative by the BD Onclarity,
+9 were negative by both the FDA approved test and
+PCR/sequencing,
+3 were negative by the FDA approved test and positive by
+PCR/sequencing for HR HPV,
+and 3 were positive by the FDA approved test and negative by
+PCR/sequencing.
+These latter three subjects were identified by sequencing as
+positive for low-risk HPV types 67 and/or 82.
+
+Out of the 3 subjects with ≥CIN3 that were negative by the BD Onclarity,
+1 was negative by both the FDA approved test and PCR/sequencing,
+1 was negative by the FDA approved test and positive by
+PCR/sequencing for HR HPV,
+and 1 was positive by the FDA approved test and negative by
+PCR/sequencing.
+This latter subject was identified by sequencing as positive
+for low risk HPV type 67.
+
+The performance of the BD Onclarity HPV Assay in detecting
+high-grade cervical disease (≥CIN2 and ≥CIN3) and the
+performance of the FDA approved HPV test is presented in Table
+21. The sensitivity for detecting ≥CIN2 histology was 85.7%
+(90/105) for the BD Onclarity HPV Assay and 82.9% (87/105) for
+the FDA approved HPV test.
+The specificity for detecting ≥CIN2 histology was 64.1%
+(959/1,496) for the BD Onclarity HPV Assay and 61.4%
+(919/1,496) for the FDA approved HPV test.
+
+The sensitivity for detecting ≥CIN3 histology was 91.4% (32/35)
+for the BD Onclarity HPV Assay and 85.7% (30/35) for the FDA
+approved HPV test.
+The specificity for detecting ≥CIN3 histology was 62.0%
+(971/1,566) for the BD Onclarity HPV Assay and 59.5%
+(932/1,566) for the FDA approved HPV test.
+
+.Table 21: Performance of the BD HPV Assay and an FDA Approved HPV Test in the ASC-US Population (≥21 years)
+[caption="",cols="^24,^19,^18,^19,^20",width=100%,options=noheader]
+|===
+.2+|*Performance Metrics* 2+|*BD Onclarity HPV Assay* 2+|*FDA Approved HPV Test*
+
+|*Estimate* |*95% CI* |*Estimate* |*95% CI*
+
+5+|*≥CIN2;* [.underline]##*Prevalence 6.6% (105/1601)*##
+
+|*Sensitivity (%)* |85.7 (90/105) |(77.8, 91.1) |82.9 (87/105) |(74.5, 88.9)
+
+|*Specificity (%)* |64.1 (959/1496) |(61.6, 66.5) |61.4 (919/1496) |(58.9, 63.9)
+
+|*PPV (%)* |14.4 (90/627) |(13.0, 15.6) |13.1 (87/664) |(11.8, 14.3)
+
+|*NPV (%)* |98.5 (959/974) |(97.6, 99.0) |98.1 (919/937) |(97.2, 98.7)
+
+|*PLR* |2.39 |(2.13, 2.63) |2.15 |(1.90 2.37)
+
+|*NLR* |0.22 |(0.14, 0.35) |0.28 |(0.18, 0.42)
+
+5+|*≥CIN3; Prevalence 2.2% (35/1601)*
+
+|*Sensitivity (%)* |91.4 (32/35) |(77.6, 97.0) |85.7 (30/35) |(70.6, 93.7)
+
+|*Specificity (%)* |62.0 (971/1566) |(59.6, 64.4) |59.5 (932/1566) |(57.1, 61.9)
+
+|*PPV (%)* |5.1 (32/627) |(4.3, 5.6) |4.5 (30/664) |(3.7, 5.0)
+
+|*NPV (%)* |99.7 (971/974) |(99.2, 99.9) |99.5 (932/937) |(98.9, 99.8)
+
+|*PLR* |2.41 |(2.03, 2.64) |2.12 |(1.73, 2.37)
+
+|*NLR* |0.14 |(0.05, 0.36) |0.24 |(0.11, 0.49)
+|===
+
+NOTE: This table is a paired analysis of specimens with a valid BD Onclarity HPV assay and FDA approved HPV test result. Six women (++<++CIN2) with a BD Onclarity result but no FDA approved HPV test result were excluded in this analysis.
+
+The performance of the BD Onclarity HPV Assay for detecting
+≥CIN2 and ≥CIN3 evaluated by age group is presented in Table 22 below.
+The sensitivity for detecting ≥CIN2 was 93.6% (44/47) in the
+21-29 age group,
+83.3% (35/42) in the 30-39 age group,
+and 68.8% (11/16) in the 40 age group.
+The specificity was highest in the ≥40 age group,
+with an estimate of 78.1% (447/572).
+
+The sensitivity for detecting ≥CIN3 was 92.9% (13/14) in the
+21-29 age group,
+92.9% (13/14) in the 30-39 age group,
+and 85.7% (6/7) in the ≥40 age group.
+Specificity was highest in the ≥40 age group,
+with an estimate of 77.6% (451/581).
+
+.Table 22: Performance of the BD Onclarity HPV Assay and an FDA Approved HPV Test by Age Group in the ASC-US (≥21 years) Population
+[caption="",cols="^14,^14,^15,^14,^15,^14,^15",width=100%,options=noheader]
+|===
+.2+h|Performance Metrics h|BD HPV h|FDA Approved HPV Test h|BD HPV h|FDA Approved HPV Test h|BD HPV h|FDA Approved HPV Test
+
+2+h|21 - 29 Years 2+h|30 – 39 Years 2+h|≥40 Years
+
+7+|*≥CIN2*
+
+|*Sensitivity (%) 95% CI* |93.6 44/47 (82.8%, 97.8%) |91.5 43/47 (80.1%, 96.6%) |83.3 (35/42) (69.4%, 91.7%) |78.6 (33/42) (64.1%, 88.3%) |68.8 (11/16) (44.4%, 85.8%) |68.8 (11/16) (44.4%, 85.8%)
+
+|*Specificity (%) 95% CI* |49.5 260/525 (45.3%, 53.8%) |45.9 241/525 (41.7%, 50.2%) |63.2 (254/402) (58.4%, 67.8%) |60.7 (244/402) (55.8%, 65.3%) |78.2 (445/569) (74.6%, 81.4%) |76.3 (434/569) (72.6%, 79.6%)
+
+.3+|*PPV (%) 95% CI* |14.2 |13.1 |19.1 |17.3 |8.1 |7.5
+
+|44/309 |(43/327) |(35/183) |(33/191) |(11/135) |(11/146)
+
+|(12.6%, 15.6%) |(11.5%, 14.4%) |(16.0%, 21.9%) |(14.2%, 20.0%) |(5.3%, 10.6%) |(4.9%, 9.7%)
+
+.3+|*NPV (%) 95% CI* |98.9 |98.4 |97.3 |96.4 |98.9 |98.9
+
+|(260/263) |(241/245) |(254/261) |(244/253) |(445/450) |(434/439)
+
+|(97.0%, 99.6%) |(96.2%, 99.4%) |(95.2%, 98.6%) |(94.1%, 98.0%) |(98.0%, 99.5%) |(98.0%, 99.5%)
+
+.2+|*PLR (95% CI)* |1.85 |1.69 |2.26 |2.00 |3.15 |2.90
+
+|(1.61, 2.06) |(1.46, 1.88) |(1.82, 2.69) |(1.59, 2.39) |(1.99, 4.20) |(1.83, 3.84)
+
+|*NLR (95% CI)* |0.13 (0.04, 0.35) |0.19 (0.07, 0.44) |0.26 (0.13, 0.49) |0.35 (0.19, 0.60) |0.40 (0.18, 0.71) |0.41 (0.19, 0.73)
+
+|*≥CIN2* [.underline]##*prevalence (%)*## 2+|8.2 (47/572) 2+|9.5 (42/444) 2+|2.7 (16/585)
+
+7+|*≥CIN3*
+
+.3+|*Sensitivity (%) 95% CI* |92.9 |92.9 |92.9 |85.7 |85.7 |71.4
+
+|(13/14) |(13/14) |(13/14) |(12/14) |(6/7) |(5/7)
+
+|(68.5%, 98.7%) |(68.5%, 98.7%) |(68.5%, 98.7%) |(60.1%, 96.0%) |(48.7%, 97.4%) |(35.9%, 91.8%)
+
+.3+|*Specificity (%) 95% CI* |47.0 |43.7 |60.5 |58.4 |77.7 |75.6
+
+|(262/558) |(244/558) |(260/430) |(251/430) |(449/578) |(437/578)
+
+|(42.8%, 51.1%) |(39.7%, 47.9%) |(55.8%, 65.0%) |(53.7%, 62.9%) |(74.1%, 80.9%) |(71.9%, 78.9%)
+
+.3+|*PPV (%) 95% CI* |4.2 |4.0 |7.1 |6.3 |4.4 |3.4
+
+|(13/309) |(13/327) |(13/183) |(12/191) |(6/135) |(5/146)
+
+|(3.1%, 4.7%) |(2.9%, 4.4%) |(5.3%, 8.1%) |(4.4%, 7.4%) |(2.5%, 5.5%) |(1.7%, 4.6%)
+
+.3+|*NPV (%) 95% CI* |99.6 |99.6 |99.6 |99.2 |99.8 |99.5
+
+|(262/263) |(244/245) |(260/261) |(251/253) |(449/450) |(437/439)
+
+|(98.3%, 99.9%) |(98.2%, 99.9%) |(98.3%, 99.9%) |(97.8%, 99.8%) |[.underline]##(99.2%, 100.0%)## |(99.0%, 99.9%)
+
+.2+|*PLR (95% CI)* |1.75 |1.65 |2.35 |2.06 |3.84 |2.93
+
+|(1.28, 1.96) |(1.21, 1.84) |(1.71, 2.72) |(1.42, 2.45) |(2.15, 4.80) |(1.45, 3.99)
+
+|*NLR (95% CI)* |0.15 (0.03, 0.67) |0.16 (0.03, 0.72) |0.12 (0.02, 0.52) |0.24 (0.07, 0.69) |0.18 (0.03, 0.66) |0.38 (0.11, 0.85)
+
+|*≥CIN3* [.underline]##*prevalence (%)*## 2+|2.4 (14/572) 2+|3.2 (14/444) 2+|1.2 (7/585)
+|===
+
+[.underline]##*ASC-US (≥21 Years) Population-Likelihood Ratios
+and Risk Estimates*##
+
+Table 23 below summarizes the CPR adjudicated histology
+diagnoses reported by all possible BD Onclarity HPV Assay
+results for the ASC-US (≥21 years) population.
+The BD Onclarity HPV result is categorized hierarchically based
+on detected genotype (positive) in the order of HPV 16,
+HPV 18, HPV 45,
+11 Other HPV HR,
+and HPV negative.
+Women with multiple genotypes detected were categorized in the
+earliest genotype listed (i.e.,
+women positive for HPV 16 and HPV 18 was categorized as HPV 16).
+
+.Table 23: Summary of BD Onclarity HPV Assay Results and Adjudicated Histology Diagnoses in the ASC-US (≥21 years) Population
+[caption="",cols="^36,^10,^10,^10,^11,^13,^10",width=100%,options=noheader]
+|===
+.2+|*_BD Onclarity HPV Assay Genotyping Results_* 6+|*_Central Pathology_* [.underline]##*_Review Panel_*## *_Diagnosis_*
+
+|_NEG_ |_CIN1_ |_CIN2_ |_≥CIN3_ |_Undetermined_ |_Total_
+
+|_HPV16 Pos, HPV18 Pos, HPV45 Neg, Other HPV Pos_ |1 |2 |0 |0 |1 |4
+
+|_HPV16 Pos, HPV18 Pos, HPV45 Neg, Other HPV Neg_ |1 |0 |0 |0 |1 |2
+
+|_HPV16 Pos, HPV18 Neg, HPV45 Pos, Other HPV Pos_ |0 |1 |0 |0 |0 |1
+
+|_HPV16 Pos, HPV18 Neg, HPV45 Pos, Other HPV Neg_ |1 |0 |0 |0 |0 |1
+
+|_HPV16 Pos, HPV18 Neg, HPV45 Neg, Other HPV Pos_ |29 |8 |4 |5 |13 |59
+
+|_HPV16 Pos, HPV18 Neg, HPV45 Neg, Other HPV Neg_ |31 |5 |11 |13 |17 |77
+
+|_HPV16 Neg, HPV18 Pos, HPV45 Neg, Other HPV Pos_ |5 |5 |3 |0 |2 |15
+
+|_HPV16 Neg, HPV18 Pos, HPV45 Neg, Other HPV Neg_ |17 |3 |2 |1 |4 |27
+
+|_HPV16 Neg, HPV18 Neg, HPV45 Pos, Other HPV Pos_ |9 |6 |1 |1 |1 |18
+
+|_HPV16 Neg, HPV18 Neg, HPV45 Pos, Other HPV Neg_ |18 |4 |1 |0 |4 |27
+
+|_HPV16 Neg, HPV18 Neg, HPV45 Neg, Other HPV Pos_ |311 |82 |36 |12 |91 |532
+
+|_HPV16 Neg, HPV18 Neg, HPV45 Neg, Other HPV Neg_ |888 |75 |12 |3 |212 |1190
+
+|_Total_ |1311 |191 |70 |35 |346^a^ |1953
+|===
+
+^a^ 340 women did not return or were no longer eligible for the
+colposcopy procedure.
+Three women had unsatisfactory histology results and three
+women had biopsy specimen collection errors.
+
+The likelihood ratios,
+along with 95% confidence intervals,
+for a given HPV type by the Onclarity HPV Assay test result and
+histologic determination are presented in Table 24.
+
+.Table 24: Likelihood Ratios by BD Onclarity HPV Assay Result in the ASC-US (≥21 years) Population
+[caption="",cols="^40,^30,^30",width=100%,options=noheader]
+|===
+.2+h|BD Onclarity HPV Assay Test Results 2+h|Likelihood Ratio (95% CI)
+
+h|≥ CIN2 vs. ++<++ CIN2 h|≥ CIN3 vs. ++<++ CIN3
+
+|*HPV HR Positive* |2.39 (2.13, 2.63) |2.41 (2.03, 2.64)
+
+|*HPV 16 Positive* |5.98 (4.15, 8.42) |8.60 (5.69, 12.08)
+
+|*HPV 18 Positive* |2.86 (1.24, 6.45) |1.28 (0.22, 6.74)
+
+|*HPV 45 Positive* |1.16 (0.38, 3.42) |1.15 (0.20, 6.03)
+
+|*HPV 16 and/or HPV 18 and/or HPV 45 Positive* |4.12 (3.07, 5.38) |5.35 (3.72, 7.07)
+
+|*11 Other HPV HR Positive* |1.75 (1.38, 2.15) |1.26 (0.76, 1.88)
+
+|*HPV HR Negative* |0.22 (0.14, 0.35) |0.14 (0.05, 0.36)
+|===
+
+For the ≥CIN2 endpoint,
+the likelihood ratio for an HPV HR positive result was 2.39 (95% CI 2.13,
+2.63), indicating that an HPV positive result was 2.39 times more
+likely to be associated with a woman with ≥CIN2. Of the
+individual genotypes identified and reported by the BD
+Onclarity HPV Assay,
+a positive HPV 16 result had the highest positive likelihood
+ratio of 5.98 (95% CI 4.15,
+8.42), indicating that a positive result is 5.98 times more likely to
+come from a subject with ≥CIN2 than without.
+The likelihood ratio of a combined HPV 16/18/45 test outcome
+was 4.12 (95% CI 3.07,
+5.38). The likelihood ratio for an 11 other result was 1.75 (95% CI 1.38,
+2.15). For an HPV HR negative result,
+the likelihood ratio was 0.22 (95% CI 0.14,
+0.35), indicating that the negative result was 4.55 (1/0.22) times
+more likely to come from a subject without disease (i.e.,
+++<++CIN2) than with disease.
+
+For the ≥CIN3 endpoint,
+the likelihood ratio for an HPV HR positive result was 2.41 (95% CI 2.03,
+2.64). Of the individual genotypes identified and reported by the BD
+Onclarity HPV Assay,
+a positive HPV 16 result had the highest positive likelihood
+ratio of 8.60 (95% CI 5.69,
+12.08). The likelihood ratio of a combined HPV 16/18/45 test outcome
+was 5.35 (95% CI 3.72,
+7.07). For an HPV HR negative result,
+the likelihood ratio was 0.14 (95% CI 0.05,
+0.36), indicating that the negative result was 7.1 (1/0.14) times more
+likely to come from a subject without disease ++<++CIN3,
+than with disease.
+
+[.underline]##*ASC-US (≥21 Years) Population-Absolute and
+Relative Risk Estimates*##
+
+The risk of disease is the probability of having disease given
+an HPV test result.
+Table 25 summarizes the absolute risk of disease for each BD
+Onclarity HPV result.
+For the ≥CIN2 disease endpoint,
+the pre-test risk was 6.5% regardless of HPV test result (i.e.,
+out of 1,607 evaluable subjects,
+105 had ≥CIN2).
+A positive HPV HR test result increased this risk of disease to
+14.3% (95% CI 13.0,
+15.5). A positive HPV16 result yielded the highest risk of ≥CIN2,
+which was 29.5% (95% CI 22.5,
+37.0). For women with a negative HPV HR result,
+the risk of ≥CIN2 was 1.5% (95% CI 1.0,
+2.4), which was significantly lower than the pre-test risk.
+
+For the ≥CIN3 disease endpoint,
+the pre-test risk was 2.2% (i.e.,
+out of 1607 evaluable subjects,
+35 had ≥CIN3).
+A positive HPV HR test result increased the risk of disease to
+5.1% (95% CI 4.3,
+5.6). A positive HPV16 result yielded the highest risk of ≥CIN3,
+which was 16.1% (95% CI 21.2,
+
+21.2). For women with a negative HPV HR result,
+the risk of ≥CIN3 was 0.3% (95% CI 0.1,
+0.8), which was significantly lower than the pre-test risk.
+
+.Table 25: Absolute Risk of Disease by BD Onclarity HPV Assay Result in the ASC-US (≥21 years) Population
+[caption="",cols="^39,^31,^30",width=97%,options=header]
+|===
+|_BD Onclarity HPV Assay Test Results_ 2+|_Absolute Risk of Disease (%) (95% CI)_
+
+<| h|_≥CIN2 prevalence_: 6.5% (105/1607) h|_≥CIN3 prevalence: 2.2% (35/1607)_
+
+|_HPV HR Positive_ |14.3 90/629 (13.0, 15.5) |5.1 32/629 (4.3, 5.6)
+
+|_HPV 16 Positive_ |29.5 33/112 (22.5, 37.0) |16.1 18/112 (11.2, 21.2)
+
+|_HPV 18 Positive_ |16.7 6/36 (7.9, 31.1) |2.8 1/36 (0.5, 13.0)
+
+|_HPV 45 Positive_ |7.5 3/40 (2.6, 19.3) |2.5 1/40 (0.4, 11.8)
+
+|_HPV 16 and/or HPV 18 and/or HPV 45 Positive_ |22.3 42/188 (17.7, 27.3) |10.6 20/188 (7.7, 13.6)
+
+|_11 Other HPV HR Positive_ |10.9 48/441 (8.8, 13.1) |2.7 12/441 (1.7, 4.0)
+
+|_HPV HR Negative_ |1.5 15/978 (1.0, 2.4) |0.3 3/978 (0.1, 0.8)
+|===
+
+The relative risks of ≥CIN2 and ≥CIN3 were calculated between
+subjects with different HPV test results.
+These risks along with the 95% confidence intervals are
+outlined in Table 26. For the ≥CIN2 endpoint,
+all subjects with an HPV HR positive vs. negative result were
+significantly more likely to be associated with disease.
+The relative risk of a HPV HR positive vs. negative result was
+9.33 (95% CI 5.49,
+15.88), indicating that a woman with an HPV HR positive result was 9.33
+more likely to have ≥CIN2 histology than a woman with an HPV
+negative result.
+When the HPV HR result is stratified by genotype,
+the relative risk of ≥CIN2 for a combined 16/18/45 result
+versus an HPV negative result is 14.57 (95% CI 8.30,
+25.52). The relative risk for an HPV 11 other result vs. HPV negative
+is 7.10 (95% CI 4.05,
+12.45).
+
+Similar trends were observed when using ≥CIN3 as an endpoint.
+An overall HPV HR positive result was 16.59 times more likely
+to be associated with disease than an HPV negative result (i.e.
+relative risk of 16.59 with a lower bound of 5.42).
+A combined 16/18/45 positive result or HPV 11 other result was
+34.68 (95% CI 11.09,
+108.53) and 8.87 (95% CI 2.70,
+29.14) times more likely to be associated with ≥CIN3 than a
+negative result,
+respectively.
+
+.Table 26: Relative Risk of Disease by BD Onclarity HPV Assay Result in the ASC-US (≥21 years) Population
+[caption="",cols="^40,^30,^30",width=100%,options=noheader]
+|===
+.2+h|BD Onclarity HPV Assay Test Results 2+h|Relative Risk of Disease (95% CI)
+
+h|≥ CIN2 h|≥ CIN3
+
+|*HPV HR Positive vs. HPV HR Negative* |9.33 (5.49, 15.88) |16.59 (5.42, 50.86)
+
+|*HPV 16/18/45 Positive vs. HPV HR Negative* |14.57 (8.30, 25.52) |34.68 (11.09, 108.53)
+
+|*HPV 16/18/45 Positive vs. 11 Other HPV HR Positive* |2.05 (1.41, 2.98) |3.91 (1.98, 7.73)
+
+|*11 Other HPV HR Positive vs. HPV HR Negative* |7.10 (4.05, 12.45) |8.87 (2.70, 29.14)
+|===
+
+The relative risks associated with different HPV results were
+also calculated by age group and are outlined in Table 27 below.
+For all age groups,
+a positive HPV HR result and a combined HPV 16/18/45 positive
+result were both significantly more likely to be associated
+with disease (either ≥CIN2 or ≥CIN3) than an HPV negative result.
+
+.Table 27: Relative Risk of Disease by BD Onclarity HPV Assay Result in the ASC-US (≥21 years) Population
+[caption="",cols="^10,^40,^25,^25",width=97%,options=noheader]
+|===
+.2+|*Age (years)* .2+|*BD Onclarity HPV Assay Test Results* 2+|*Relative Risk of Disease (95% CI)*
+
+|*≥CIN2* |*≥CIN3*
+
+.2+|*21 - 29* |HPV HR Positive vs. HPV HR Negative |12.54 (4.20, 37.85) |11.11 (1.89, 66.16)
+
+|HPV 16/18/45 Positive vs. HPV HR Negative |21.32 (6.96, 65.83) |24.37 (4.01, 148.82)
+
+<| <|HPV 16/18/45 Positive vs. 11 Other HPV HR Positive |2.34 (1.37, 3.96) |4.10 (1.44, 11.61)
+
+<| |11 Other HPV HR Positive vs. HPV HR Negative |9.11 (2.97, 28.26) |5.94 (0.93, 38.22)
+
+.2+|*30 - 39* |HPV HR Positive vs. HPV HR Negative |7.13 (3.32, 15.45) |18.54 (3.15, 110.21)
+
+|HPV 16/18/45 Positive vs. HPV HR Negative |10.11 (4.44, 22.90) |35.39 (5.84, 215.31)
+
+<| <|HPV 16/18/45 Positive vs. 11 Other HPV HR Positive |1.77 (0.98, 3.14) |3.36 (1.20, 9.39)
+
+<| |11 Other HPV HR Positive vs. HPV HR Negative |5.71 (2.53, 12.95) |10.52 (1.65, 67.52)
+
+.2+|*≥40* |HPV Positive vs. HPV HR Negative |7.31 (2.69, 19.82) |19.94 (3.18, 125.42)
+
+|HPV 16/18/45 Positive vs. HPV HR Negative |10.76 (3.40, 33.10) |43.05 (6.54, 281.50)
+
+<| <|HPV 16/18/45 Positive vs. 11 Other HPV HR Positive |1.87 (0.63,5.42) |4.48 (0.99, 20.27)
+
+<| |11 Other HPV HR Positive vs. HPV HR Negative |5.77 (1.89, 17.40) |9.62 (1.27, 72.82)
+|===
+
+[.underline]##*PERFORMANCE CHARACTERISTICS IN THE ADJUNCT (NILM
+≥30) POPULATION:*##
+
+Subjects with NILM cytology results that were ≥30 years old
+were evaluated in support of the proposed Adjunct indication.
+Of the total enrollment,
+22,383 subjects were 30 years or older and had NILM cytology results.
+All subjects with a positive HPV result from either the BD
+Onclarity or FDA-approved HPV test (1,991) and a subset of
+subjects with negative HPV results from both molecular test
+results (1,228) were invited to proceed to colposcopy,
+for a total of 3,219 subjects.
+Of these subjects,
+2,591 subjects had evaluable histological diagnoses and BD
+Onclarity HPV results for estimating assay performance in
+support of the proposed Adjunct claim.
+
+Verification bias adjustment was performed for the subsequent
+analyses to account for the study design in which not all
+subjects were referred to colposcopy.
+For these calculations,
+the likely number of disease cases that would have been found
+if all the subjects had undergone colposcopy/biopsy was calculated.
+
+BD Onclarity HPV Assay results in the Adjunct population,
+compared to CPR adjudicated histology,
+are summarized in Table 28. From the subjects with NILM
+cytology and evaluable histology,
+2,385 had negative histology,
+130 had CIN1,
+34 had CIN2,
+and 46 had ≥CIN3. Six specimens had invalid or missing BD
+Onclarity HPV Assay results.
+
+.Table 28: BD Onclarity HPV Assay Result and CPR Panel diagnosis in the NILM (≥30 years) Population
+[caption="",cols="<,<,<,<,<,<,<",options=noheader]
+|===
+| 5+^h|Central Pathology Review Panel Diagnosis |
+
+^|*BD IUO HPV Assay Results* ^|*NEG* ^|*CIN1* ^|*CIN2* ^|*++>++=CIN3* ^|*Unknown Disease Status* ^|*Total*
+
+^|HPV 16 ^|153 ^|9 ^|4 ^|18 ^|146 ^|330
+
+^|HPV 18 ^|70 ^|5 ^|1 ^|2 ^|15 ^|93
+
+^|HPV 45 ^|89 ^|2 ^|1 ^|1 ^|22 ^|115
+
+^|11 Other ^|886 ^|77 ^|21 ^|22 ^|217 ^|1223
+
+^|Negative ^|1184 ^|36 ^|7 ^|3 ^|19293 ^|20523
+
+|Invalid/Missing^a^ ^|5 ^|1 ^|0 ^|0 ^|93 ^|99
+
+^|Total ^|2387 ^|130 ^|34 ^|46 ^|19786^b^ ^|22383
+|===
+
+^a^ Invalid/Missing results include mislabeled specimens,
+instrument errors and non-reportable results.
+Percent of Missing/Invalid Results was 0.44% (99/22383)
+
+^b^ 19,164 women were not assigned to the colposcopy visit. 609
+women did not return or were no longer eligible for a
+colposcopy procedure.
+Six women had unsatisfactory histology results and 7 women had
+biopsy specimen collection errors.
+
+[.underline]##*NILM (≥30 years) Population- Performance Evaluation*##
+
+The performance of the BD Onclarity HPV Assay in detecting high
+grade cervical disease is presented in Table 29. For the ≥CIN2 endpoint,
+the unadjusted (i.e. crude) estimates of sensitivity and
+specificity for detection of ≥CIN2 are 87.5% (95% CI 78.5,
+93.1) and 48.6% (95% CI 46.6,
+50.5), respectively.
+The positive likelihood ratio for the detection of ≥CIN2 was
+1.70 (crude) and 5.86 (adjusted).
+The negative likelihood ratio for the detection of ≥CIN2 was
+
+0.26 (crude) and 0.60 (adjusted).
+Verification bias adjusted sensitivity and specificity for
+≥CIN2 are 44.4% (95% CI 27.2,
+76.2) and 92.4% (95% CI 92.1,
+92.8), respectively.
+
+For the ≥CIN3 endpoint,
+unadjusted estimates of sensitivity and specificity for the
+detection of ≥CIN3 are 93.5% (95% CI 82.5,
+97.8) and 48.2% (95% CI 46.3,
+50.2), respectively.
+The positive likelihood ratio for the detection of ≥CIN3 was
+1.81 (unadjusted) and 9.02 (adjusted).
+The negative likelihood ratio was 0.3 (adjusted).
+Verification bias adjusted sensitivity and specificity for the
+detection of ≥CIN3 are 69.3% (95% CI 42.0,
+100.0) and 92.3% (95% CI 92.0,
+92.7), respectively.
+
+.Table 29: Performance of the BD Onclarity HPV Assay in the NILM (≥30 years) Population
+[caption="",cols="^22,^20,^19,^21,^18",width=99%,options=noheader]
+|===
+.3+h|Performance 4+h|Central Pathology Review Panel Diagnosis
+
+2+h|≥ CIN2 2+h|≥ CIN3
+
+h|Unadjusted Estimate h|Adjusted Estimate h|Unadjusted Estimate h|Adjusted Estimate
+
+.3+|*Sensitivity % (95% CI)* |87.5 |44.4 |93.5 |69.3
+
+|70/80 <| |43/46 <|
+
+|(78.5, 93.1) |(27.7, 76.2) |(82.5, 97.8) |(42.0, 100.0)
+
+.3+|*Specificity % (95% CI)* |48.6 |92.4 |48.2 |92.3
+
+|1220/2511 <| |1227/2545 <|
+
+|(46.6, 50.5) |(92.1, 92.8) |(46.3, 50.2) |(92.0, 92.7)
+
+.3+|*PPV % (95% CI)* |5.1 |5.1 |3.2 |3.0
+
+|70/1361 <| |43/1361 <|
+
+|(4.6, 5.5) |(3.9, 6.3) |(2.8, 3.4) |(2.1, 3.9)
+
+.3+|*NPV % (95% CI)* |99.2 |99.5 |99.8 |99.9
+
+|1220/1230 <| |1227/1230 <|
+
+|(98.6, 99.5) |(99.0, 99.9) |(99.3, 99.9) |(99.7, 100.0)
+
+.2+|*PLR (95% CI)* |1.70 |5.86 |1.81 |9.02
+
+|(1.52, 1.83) |(3.63, 10.11) |(1.59, 1.92) |(5.48, 13.21)
+
+.2+|*NLR (95% CI)* |0.26 |0.60 |0.14 |0.33
+
+|(0.14, 0.44) |(0.26, 0.78) |(0.05, 0.36) |(0, 0.63)
+
+.2+|*Disease Prevalence (%)* |3.1 |0.9 |1.8 |0.3
+
+|80/2591 |(0.5, 1.4) |46/2591 |(0.2, 0.6)
+|===
+
+The Performance of the BD Onclarity HPV Assay as well as the
+FDA approved test for detecting ≥CIN2 and ≥CIN3 is presented in Table 30.
+
+.Table 30: Performance of the BD Onclarity HPV Assay and an FDA Approved HPV Assay in the NILM (≥30 years) Population
+[caption="",cols="^20,^20,^20,^20,^20",width=82%,options=noheader]
+|===
+.3+h|Performance 4+h|Central Pathology Review Panel Diagnosis
+
+2+h|Unadjusted Estimates 2+h|Adjusted Estimates
+
+h|BD HPV h|FDA Approved HPV test h|BD HPV h|FDA Approved HPV test
+
+5+h|≥CIN2; unadjusted prevalence 3.1%, adjusted prevalence 0.9%
+
+|*Sensitivity % (95% CI)* |87.5 70/80 (78.5, 93.1) |82.5 66/80 (72.7, 89.3) |44.1 (27.7, 77.8) |40.3 (25.2, 69.0)
+
+|*Specificity % (95% CI)* |48.6 1220/2508 (46.7, 50.6) |52.3 1312/2508 (50.4, 54.3) |92.4 (92.1, 92.8) |93.4 (93.1, 93.8)
+
+|*PPV % (95% CI)* |5.2 70/1358 (4.6, 5.5) |5.2 66/1262 (4.6, 5.7) |5.0 (3.9, 6.1) |5.3 (4.1, 6.5)
+
+|*NPV % (95% CI)* |99.2 1220/1230 (98.6, 99.5) |98.9 1312/1326 (98.4, 99.4) |99.5 (98.9, 99.9) |99.4 (98.9, 99.8)
+
+|*PLR (95% CI)* |1.70 (1.52, 1.84) |1.73 (1.52, 1.90) |5.82 (3.65, 10.19) |6.14 (3.83, 10.59)
+
+|*NLR (95% CI)* |0.26 (0.14, 0.44) |0.33 (0.20, 0.52) |0.61 (0.24, 0.78) |0.64 (0.33, 0.80)
+
+5+h|≥CIN3; unadjusted prevalence 1.8%, adjusted prevalence 0.3%
+
+|*Sensitivity % (95% CI)* |93.5 43/46 (82.5, 97.8) |87.0 40/46 (74.3, 93.9) |69.5 (42.8, 100.0) |63.3 (38.7, 94.9)
+
+|*Specificity % (95% CI)* |48.3 1227/2542 (46.3, 50.2) |51.9 1320/2542 (50.0, 53.9) |92.3 (92.0, 92.7) |93.3 (93.0, 93.7)
+
+|*PPV % (95% CI)* |3.2 43/1358 (2.8, 3.4) |3.2 40/1262 (2.7, 3.5) |3.0 (2.2, 4.0) |3.2 (2.3, 4.2)
+
+|*NPV % (95% CI)* |99.8 1227/1230 (99.3, 99.9) |99.5 1320/1326 (99.1, 99.8) |99.9 (99.7, 100.0) |99.9 (99.7, 100.0)
+
+|*PLR (95% CI)* |1.81 (1.59, 1.92) |1.81 (1.54, 1.98) |9.05 (5.52, 13.19) |9.49 (5.82, 14.42)
+
+|*NLR (95% CI)* |0.14 (0.05, 0.36) |0.25 (0.12, 0.49) |0.33 (0, 0.62) |0.39 (0.06, 0.66)
+|===
+
+NOTE: This table is a paired analysis of specimens with a valid BD Onclarity HPV assay and FDA approved HPV test result. Three women with BD Onclarity results but without FDA approved test results were not included in the analysis.
+
+[.underline]##*NILM (≥30 years) Population-Likelihood Ratios
+and Risk Estimates*##
+
+Table 31 presents all the possible BD Onclarity assay results
+in the NILM ≥30 years evaluable population together with the
+CPR panel diagnosis.
+
+.Table 31: BD HPV Assay Genotype Results and Adjudication Results in the NILM Population
+[caption="",cols="^45,^8,^8,^8,^8,^13,^9",width=100%,options=noheader]
+|===
+.2+|*_BD Onclarity HPV Assay Genotyping Result_* 6+|**__Centr__**[.underline]##*_al Pathology Review Panel Diagnosis_*##
+
+|_NEG_ |_CIN1_ |_CIN2_ |_≥ CIN3_ |_Undetermined_ |_Total_
+
+<|_HPV16 Pos, HPV18 Pos, HPV45 Pos, Other HPV_ |0 |0 |0 |0 |1 |1
+
+|_HPV16 Pos, HPV18 Pos, HPV45 Neg, Other HPV_ |0 |0 |0 |0 |1 |1
+
+|_HPV16 Pos, HPV18 Pos, HPV45 Neg, Other HPV_ |1 |2 |0 |0 |0 |3
+
+|_HPV16 Pos, HPV18 Neg, HPV45 Pos, Other HPV_ |1 |0 |0 |0 |1 |2
+
+|_HPV16 Pos, HPV18 Neg, HPV45 Pos, Other HPV_ |3 |0 |0 |0 |0 |3
+
+|_HPV16 Pos, HPV18 Neg, HPV45 Neg, Other HPV_ |45 |2 |1 |4 |8 |60
+
+|_HPV16 Pos, HPV18 Neg, HPV45 Neg, Other HPV_ |103 |5 |3 |14 |135 |260
+
+|_HPV16 Neg, HPV18 Pos, HPV45 Pos, Other HPV_ |0 |0 |0 |0 |1 |1
+
+|_HPV16 Neg, HPV18 Pos, HPV45 Pos, Other HPV_ |2 |0 |0 |0 |0 |2
+
+|_HPV16 Neg, HPV18 Pos, HPV45 Neg, Other HPV_ |17 |0 |0 |1 |6 |24
+
+|_HPV16 Neg, HPV18 Pos, HPV45 Neg, Other HPV_ |51 |5 |1 |1 |8 |66
+
+|_HPV16 Neg, HPV18 Neg, HPV45 Pos, Other HPV_ |24 |1 |1 |0 |4 |30
+
+|_HPV16 Neg, HPV18 Neg, HPV45 Pos, Other HPV_ |65 |1 |0 |1 |18 |85
+
+|_HPV16 Neg, HPV18 Neg, HPV45 Neg, Other HPV_ |886 |77 |21 |22 |217 |1223
+
+|_HPV16 Neg, HPV18 Neg, HPV45 Neg, Other HPV_ |1184 |36 |7 |3 |19293 |20523
+
+|_Total_ |2382 |129 |34 |46 |19693* |22284
+|===
+
+^a^ Combined results of the 11 other HPV genotypes detected,
+but not differentiated,
+in the BD HPV assay.
+
+{asterisk}Note:
+19,073 women were not identified for colposcopy. 607 women did
+not return or were no longer eligible for a colposcopy procedure.
+Six women had unsatisfactory histology results and seven women
+had biopsy specimen collection errors.
+
+Unadjusted and adjusted estimates of likelihood ratios along
+with 95% CIs for HPV 16,
+18, 45 and 11 other positive and HPV HR negative for the NILM (≥ 30
+years) population is presented in Table 32. Using the adjusted
+estimates for the ≥CIN2 and ≥CIN3 endpoints,
+an HPV HR positive result was 5.86 and 9.02 times,
+respectively,
+more likely to be associated with disease than without.
+An HPV16 positive result had the highest likelihood ratio for
+both the ≥CIN2 and ≥CIN3 endpoints (11.27 and 21.42,
+respectively).
+Similar likelihood ratio patterns were obtained using the crude estimates.
+
+.Table 32: Likelihood Ratio by the BD Onclarity HPV Assay Result in the NILM Population (≥30)
+[caption="",cols="^36,^16,^16,^16,^16",width=100%,options=noheader]
+|===
+.3+h|BD Onclarity HPV Assay Test Results (%, 95% CI) 4+h|Central Pathology Review Panel Diagnosis
+
+2+h|≥ CIN2 vs. ++<++ CIN2 2+h|≥ CIN3 vs. ++<++ CIN3
+
+h|Unadjusted h|Adjusted h|Unadjusted h|Adjusted
+
+|*HPV HR Positive* |1.70 (1.52, 1.83) |5.86 (3.63, 10.11) |1.81 (1.59, 1.92) |9.02 (5.48, 13.21)
+
+|*HPV 16 Positive* |4.26 (2.85, 6.12) |11.27 (5.92, 21.08) |6.00 (3.95, 8.52) |21.42 (11.10, 38.33)
+
+|*HPV 18 Positive* |1.26 (0.42, 3.58) |4.41 (0, 11.90) |1.46 (0.40, 4.97) |7.64 (0, 22.64)
+
+|*HPV 45 Positive* |0.69 (0.19, 2.43) |2.42 (0, 7.18) |0.60 (0.11, 3.17) |3.16 (0, 12.28)
+
+|*HPV 16/18/45 Positive* |2.58 (1.84, 3.49) |8.06 (4.48, 14.46) |3.48 (2.42, 4.66) |14.92 (8.19, 25.88)
+
+|*11 Other HPV HR Positive* |1.40 (1.11, 1.69) |4.92 (3.00, 8.51) |1.24 (0.88, 1.61) |6.49 (3.59, 10.98)
+
+|*HPV HR Negative* |0.26 (0.14, 0.44) |0.60 (0.26, 0.78) |0.14 (0.05, 0.36) |0.33 (0, 0.63)
+|===
+
+[.underline]##*NILM (≥30 years) Population-Absolute Risk and
+Relative Risk Estimates*##
+
+Estimates of absolute risk of ≥CIN2 and ≥CIN3 for the BD
+Onclarity Assay results are presented in Table 33. The
+estimates were calculated with and without adjusting for
+verification bias.
+Using the adjusted estimates,
+for a NILM woman with a HPV HR positive result,
+the absolute risks of ≥CIN2 and ≥CIN3 are 5.1% (95% CI 3.9,
+6.3) and 3.0% (95% CI 2.1,
+3.9), respectively.
+An HPV16 result had the highest absolute risk of disease,
+which was 9.3% (95% CI 5.5,
+13.7) for ≥CIN2,
+and 6.9% (95% CI 3.9,
+9.9) for ≥CIN3. For a NILM woman who is HPV negative,
+the absolute risks for ≥CIN2 and ≥CIN3 are 0.5% (95% CI 0.1,
+1.0) and 0.1% (95% CI 0.0,
+0.3), respectively.
+
+.Table 33: Absolute Risk of Disease by BD Onclarity HPV Assay Result in the NILM Population (≥30 years)
+[caption="",cols="^27,^18,^19,^19,^18",width=95%,options=noheader]
+|===
+.3+h|BD Onclarity HPV Assay Test Results (%, 95% CI) 4+h|Central Pathology Review Panel Diagnosis
+
+2+h|≥CIN2 (%) 2+h|≥CIN3 (%)
+
+h|Unadjusted h|Adjusted h|Unadjusted h|Adjusted
+
+|*HPV HR Positive* |5.1 70/1361 (4.6, 5.5) |5.1 (3.9, 6.3) |3.2 43/1361 (2.8, 3.4) |3.0 (2.1, 3.9)
+
+|*HPV 16 Positive* |12.0 22/184 (8.3, 16.3) |9.3 (5.5, 13.7) |9.8 18/184 (6.7, 13.3) |6.9 (3.9, 9.9)
+
+|*HPV 18 Positive* |3.8 3/78 (1.3, 10.2) |3.9 (0.0, 8.4) |2.6 2/78 (0.7, 8.2) |2.6 (0.0, 6.4)
+
+|*HPV 45 Positive* |2.2 2/93 (0.6, 7.2) |2.2 (0.0, 5.4) |1.1 1/93 (0.2, 5.4) |1.1 (0.0, 3.4)
+
+|*HPV 16/18/45 Positive* |7.6 27/355 (5.5, 10.0) |6.8 (4.4, 9.7) |5.9 21/355 (4.2, 7.8) |4.9 (3.0, 6.9)
+
+|*11 Other HPV HR Positive* |4.3 43/1006 (3.4, 5.1) |4.3 (3.1, 5.5) |2.2 22/1006 (1.6, 2.8) |2.2 (1.4, 3.2)
+
+|*HPV HR Negative* |0.8 10/1230 (0.5, 1.4) |0.5 (0.1, 1.0) |0.2 3/1230 (0.1, 0.7) |0.1 (0.0, 0.3)
+|===
+
+The relative risk of disease given one reported BD Onclarity
+HPV Result compared to another result is summarized in Table
+34. Using the adjusted estimates,
+subjects with a positive HR HPV result were 9.31 (95% CI 4.5,
+38.3) and 26.36 (95% CI 8.51,
+inf) times more likely to be associated with ≥CIN2 or ≥CIN3,
+respectively,
+than a NILM woman with an HPV negative result.
+Women who have a positive result for any combination of HPV
+16/18/45 by the BD Onclarity HPV Assay were 12.56 (95% CI 5.62,
+49.57) and 42.78 (95% CI 13.16,
+inf) times more likely to be associated with ≥CIN2 or ≥CIN3,
+respectively,
+than a NILM woman with an HPV negative result.
+
+.Table 34: Relative Risk of Disease by the BD Onclarity HPV Assay Result in the NILM Population (≥30)
+[caption="",cols="^36,^16,^16,^16,^15",width=99%,options=noheader]
+|===
+.3+h|BD Onclarity HPV Assay Test Results (95% CI) 4+h|Central Pathology Review Panel Diagnosis
+
+2+h|Unadjusted Estimates 2+h|Adjusted Estimates
+
+h|≥CIN2 h|≥CIN3 h|≥CIN2 h|≥CIN3
+
+|*HPV HR Positive vs. HPV HR Negative* |6.33 (3.32, 12.09) |12.95 (4.28, 39.33) |9.31 (4.50, 38.03) |26.36 (8.51, Inf)
+
+|*HPV 16/18/45 Positive vs. HPV HR Negative* |9.35 (4.64, 18.86) |24.25 (7.76, 75.94) |12.56 (5.62, 49.57) |42.78 (13.16, Inf)
+
+|*HPV 16/18/45 Positive vs. 11 Other HPV HR Positive* |1.78 (1.12, 2.82) |2.70 (1.52, 4.81) |1.59 (0.97, 2.57) |2.24 (1.22, 4.05)
+
+.2+<|*11 Other HPV HR Positive vs. HPV HR Negative* |5.26 |8.97 |7.88 |19.14
+
+|(2.69, 10.29) |(2.87, 28.07) |(3.81, 32.06) |(5.83, Inf)
+|===
+
+[.underline]##*PERFORMANCE CHARACTERISTICS IN THE PRIMARY
+SCREENING POPULATION (≥25 YEARS)*##
+
+The BD Onclarity HPV Assay primary screening strategy utilizes
+HPV genotype differentiation of 16/18 with reflex cytology.
+Women who test negative by the BD Onclarity HPV Assay should be
+followed up in accordance with the physicians’ assessment of
+screening and medical history,
+other risk factors and professional guidelines (routine screening).
+Women who test positive for BD Onclarity HPV Assay genotypes
+16/18 should be referred to colposcopy.
+Women who test BD Onclarity 12 Other HPV HR positive should be
+evaluated by cervical cytology to determine the need for
+referral to colposcopy.
+Subjects with ≥ASCUS cytology are referred to colposcopy.
+Subjects with NILM cytology are referred to follow up.
+A definition of primary screening strategy positive and
+negative results is presented below in Figure 1 and Table 40.
+
+.Figure 1: Primary Screening Algorithm
+[caption=""]
+image::ext/onclarity-hpv-assay-pma-ssed-p160037/p160037-pma-ssed-image-10.jpg["Primary screening algorithm flowchart (page 40): Viper LT HPV Test; HPV- leads to Follow-Up; HPV 16/18+ leads to Colposcopy; HPV+ 12 Others leads to Cytology; Cytology NILM leads to Follow-Up and ≥ASCUS leads to Colposcopy",width=421]
+
+.Table 40: Summary of Colposcopy Referral Population: Primary Screening Algorithm
+[caption="",cols="<32,<17,^17,^17,^17",width=80%,options=noheader]
+|===
+.2+h|_BD Onclarity HPV Results_ .2+h|_++>++ASC-US_ .2+h|_ASC-US_ 2+h|_NILM_
+
+^|_≥30_ ^|_25-29_
+
+^|_HPV 16/18_ 4+^|{plus}
+
+|_12 Other HPV HR Pos_ 2+^|{plus} 2+|-
+
+|_HPV HR Neg_ 4+^|-
+|===
+
+NOTE: “+” denotes women sent immediately to colposcopy.
+
+Two clinical screening algorithms were used to compare against
+the primary screening algorithm.
+The first is consistent with the currently recommended cervical
+cancer screening paradigm (i.e.,
+the “current practice algorithm”),
+which involves HPV triage of ASC-US cytology results in women
+less than 30 years of age and co-testing with HPV and cytology
+in women 30 and older.
+In this paradigm,
+women with cytology results ++>++ASC-US,
+women who are ASC-US and HPV positive,
+and women with NILM cytology who are 30 or older and are
+positive for HPV 16 and/or HPV18 should proceed immediately to colposcopy.
+This screening paradigm is outlined in Table 41:
+
+[[table-41]]
+.Table 41: Summary of Colposcopy Referral Population: Current Practice Screening Algorithm
+[caption="",cols="<29,^17,^18,^17,^18",width=89%,options=noheader]
+|===
+.2+h|_BD Onclarity HPV Results_ .2+h|_++>++ASCUS_ .2+h|_ASCUS_ 2+h|_NILM_
+
+^|_≥30_ |_25-29_
+
+|_HPV 16/18_ 3+|{plus} |-
+
+|_12 Other HPV HR Pos_ 2+|{plus} 2+|-
+
+|_HPV HR Neg_ |{plus} 3+|-
+|===
+
+“+” denotes women sent immediately to colposcopy.
+
+The second algorithm is cytology screening alone,
+as this is currently an acceptable screening practice.
+This algorithm reflects longstanding clinical practice,
+is appropriate for all screening age groups and is independent
+of any HPV test result.
+This algorithm is used as a benchmark for evaluating the
+primary screening indications but is not intended to represent
+clinical optimal performance.
+It is a benchmark intended to represent clinically acceptable
+performance levels.
+This algorithm is consistent with the 2006 Consensus Guidelines
+for the Management of Women with Abnormal Cervical Cancer Screening.
+This algorithm is outlined in Figure 2 and Table 42:
+
+.Figure 2: Cytology Screening Algorithm
+[caption=""]
+image::ext/onclarity-hpv-assay-pma-ssed-p160037/p160037-pma-ssed-image-11.png["Cytology screening algorithm flowchart (page 41): Cytology NILM leads to Follow-Up; Cytology ≥ASCUS leads to Colposcopy",width=376]
+
+.Table 42: Summary of Colposcopy Referral Population: Cytology Alone Screening Algorithm
+[caption="",cols="^31,^15,^15,<17,<22",width=90%,options=noheader]
+|===
+.2+<h|_BD Onclarity HPV Results_ .2+h|_++>++ASC-US_ .2+h|_ASC-US_ 2+^h|_NILM_
+
+|_≥30_ |_25-29_
+
+|_HPV 16/18_ |{plus} |{plus} | |
+
+|_12 Other HPV HR Pos_ |{plus} |{plus} | |
+
+|_HPV HR Neg_ |{plus} |{plus} | |
+|===
+
+“+” denotes women sent immediately to colposcopy.
+
+[.underline]##Definition of Positive and Negative Results and
+their Interpretations:##
+
+As described above,
+“positive” results for the screening algorithms are defined as
+women sent immediately to colposcopy. “Negative” results for
+the screening algorithms indicate that a woman will not be sent
+immediately to colposcopy.
+Any additional follow-up procedures are not directly assessed.
+Therefore,
+the BD Onclarity HPV Assay primary screening algorithm is being
+evaluated regarding its performance in directing immediate
+follow-up decisions.
+Longer-term follow-up decisions (i.e.,. subsequent screening
+visits) are not directly assessed.
+
+Note that algorithm positive and negative results are distinct
+from the “disease positive” and “disease negative” results
+referred to in the clinical performance sections below,
+which are defined as women diagnosed with or without high grade CIN,
+respectively (results are presented for both ≥CIN2 and ≥CIN3).
+Therefore,
+when probability (i.e.,
+risk) of disease is described in this document it refers to the
+probability that a woman has disease at the time of HPV testing.
+
+[.underline]##*Performance Evaluation in the Primary Screening Population:*##
+
+A total of 29,633 women ≥ 25 years were enrolled in the study,
+of which 29,513 had evaluable cytology and BD Onclarity HPV results.
+A total of 5,534 women ≥25 years completed the colposcopy
+procedure with a valid CPR histology diagnosis and BD Onclarity HPV result.
+The number of women with adjudicated histology results for each
+combination of BD Onclarity HPV and cytology results is shown in Table 43.
+
+.Table 43: Number of Subjects in Primary Screening Population (≥25 years) with Adjudicated Histology Results
+[caption="",cols="^15,^24,^13,^17,^16,^15",width=100%,options=noheader]
+|===
+.2+h|BD Onclarity HPV Result .2+h|Subjects 3+h|Cytology .2+h|Total
+
+h|++>++ASC-US h|ASC-US h|NILM
+
+.2+|*HPV 16/18 Pos* |*Total* |199 |140 |609 |948
+
+<|*Total With Adjudicated Histology* |164 |116 |382 |662
+
+.2+<|*12 Other HPV HR Pos* |*Total* |434 |420 |1946 |2800
+
+<|*Total With Adjudicated Histology* |360 |358 |1596 |2314
+
+.2+|*HPV HR Neg* |*Total* |223 |1060 |24482 |25765
+
+<|*Total With Adjudicated Histology* |180 |881 |1497 |2558
+
+.2+|*Total* |*Total* |856 |1620 |27037 |29513
+
+<|*Total With Adjudicated Histology* |704 |1355 |3475 |5534
+|===
+
+NOTE: In women ≥25 years, there were 57 women with unsatisfactory cytology results who were excluded from the primary sceeening clinical performance analyses. These women were referred to colposcopy and their cervical disease statuses were ++<++CIN2. Performance of the BD Onclarity HPV assay was calculated for women with satisfactory cytology results..
+
+A correction of verification bias was applied due to the
+different rate of disease adjudication in each category,
+in particular the NILM HPV negative category.
+Cases of disease were imputed for the women without histology
+results using the data from the women with histology diagnoses
+in different categories defined by HPV results,
+cytology results,
+and age.
+
+Performance of the primary screening algorithm (HPV 16/18
+Genotyping with reflex to
+
+Cytology) and the two comparator algorithms (Current Practice
+and Cytology alone) was evaluated in the primary screening
+population by estimating the sensitivity,
+specificity,
+Positive Likelihood Ratio (PLR),
+Negative Likelihood Ratio (NLR),
+Prevalence,
+Positive Predictive Value (PPV),
+and Negative Predictive Value (NPV) in the identification of
+high-grade cervical disease.
+Results comparing the primary screening algorithm to the
+current practice and the cytology alone algorithms are outlined
+in Tables 44 and 45,
+respectively.
+For both the ≥CIN2 and ≥CIN3 endpoints,
+the primary screening algorithm had significantly higher sensitivity,
+specificity,
+PPV, NPV,
+and PLR and a significantly lower NLR as compared to the
+current practice and cytology alone screening algorithms.
+The colposcopy referral rate for the primary screening
+algorithm was significantly lower than the cytology alone
+algorithm (2.3% reduction) and similar to the current practice algorithm.
+
+.Table 44: Performance of the Primary Screening Algorithm Compared to the Current Practice Screening Algorithm in Women ≥25 years
+[caption="",cols="^14,^14,^14,^14,^14,^14,^14",width=100%,options=noheader]
+|===
+.2+|*Performance Metrics* 3+|*≥CIN2; Prevalence (Adjusted) = 1.9%* 3+|*≥CIN3;* [.underline]##*Prevalence (Adjusted)*## *= 0.8%*
+
+|*Primary Screening Algorithm* |*ASCUS Triage and Co-Testing Algorithm* |*Difference* |*Primary Screening Algorithm* |*ASCUS Triage and Co-Testing Algorithm* |*Difference*
+
+|*Sensitivity % (95% CI)* |53.72 (44.18, 65.52) |50.33 (41.32, 61.17) |3.38^a^ (1.00, 6.00) |64.24 (50.59, 79.65) |57.72 (45.19, 72.41) |6.53 ^a^ (3.06, 10.93)
+
+|*Specificity % (95% CI)* |94.80 (94.53, 95.06) |94.61 (94.34, 94.88) |0.19 ^a^ (0.05, 0.32) |94.39 (94.11, 94.66) |94.21 (93.94, 94.49) |0.18 ^a^ (0.05, 0.30)
+
+|*PPV % (95% CI)* |16.48 (14.58, 18.48) |15.13 (13.39, 17.07) |1.35 ^a^ (0.58, 2.13) |8.98 (7.70, 10.49) |7.90 (6.63, 9.39) |1.07 ^a^ (0.56, 1.61)
+
+|*NPV % (95% CI)* |99.08 (98.66, 99.41) |99.01 (98.61, 99.34) |0.07 ^a^ (0.02, 0.12) |99.68 (99.44, 99.85) |99.62 (99.38, 99.80) |0.06 ^a^ (0.03, 0.09)
+
+|*PLR (95% CI)* |10.34 (8.36, 12.76) |9.34 (7.59, 11.49) |1.00 ^a^ (0.42, 1.62) |11.46 (8.99, 14.22) |9.97 (7.84, 12.61) |1.49 ^a^ (0.79, 2.37)
+
+|*NLR (95% CI)* |0.49 (0.36, 0.59) |0.52 (0.41, 0.62) |-0.04 ^a^ (-0.06, -0.01) |0.38 (0.22, 0.52) |0.45 (0.29, 0.58) |-0.07 ^a^ (-0.12, -0.03)
+
+|*Colposcopy Rate* |6.11 (5.83, 6.38) |6.23 (5.94, 6.53) |-0.13 (-0.24, 0.02) |6.11 (5.83, 6.38) |6.23 (5.94, 6.53) |-0.13 (-0.24, 0.02)
+|===
+
+^a^Indicates statistically significant difference at the 0.05 level
+
+.Table 45: Performance of the Primary Screening Algorithm Compared to the Cytology Alone Screening Algorithm in Women ≥25 years
+[caption="",cols="^16,^14,^14,^14,^14,^14,^14",width=100%,options=noheader]
+|===
+.2+h|Performance Metrics 3+h|≥CIN2; Prevalence (Adjusted) = 1.9% 3+h|≥CIN3; Prevalence (Adjusted) = 0.8%
+
+h|Primary Screening Algorithm h|Cytology Screening Algorithm h|Difference h|Primary Screening Algorithm h|Cytology Screening Algorithm h|Difference
+
+|*Sensitivity % (95% CI)* |53.72 (44.18, 65.52) |47.42 (39.31, 57.77) |6.30 ^a^ (2.39, 10.51) |64.24 (50.59, 79.65) |49.20 (38.31, 62.64) |15.05 ^a^ (9.12, 22.26)
+
+|*Specificity % (95% CI)* |94.80 (94.53, 95.06) |92.36 (92.03, 92.67) |2.45 ^a^ (2.17, 2.74) |94.39 (94.11, 94.66) |91.96 (91.63, 92.27) |2.43 ^a^ (2.15, 2.72)
+
+|*PPV % (95% CI)* |16.48 (14.58, 18.48) |10.59 (9.34, 12.00) |5.89 ^a^ (4.67, 7.16) |8.98 (7.70, 10.49) |5.00 (4.09, 5.98) |3.97 ^a^ (3.14, 4.88)
+
+|*NPV % (95% CI)* |99.08 (98.66, 99.41) |98.92 (98.53, 99.27) |0.15 ^a^ (0.07, 0.24) |99.68 (99.44, 99.85) |99.53 (99.28, 99.71) |0.15 ^a^ (0.09, 0.20)
+
+|*PLR (95% CI)* |10.34 (8.36, 12.76) |6.20 (5.06, 7.62) |4.13 ^a^ (3.18, 5.50) |11.46 (8.99, 14.22) |6.12 (4.74, 7.82) |5.34 ^a^ (4.00, 7.09)
+
+|*NLR (95% CI)* |0.49 (0.36, 0.59) |0.57 (0.46, 0.66) |-0.08 ^a^ (-0.12, -0.04) |0.38 (0.22, 0.52) |0.55 (0.41, 0.67) |-0.17 ^a^ (-0.25, -0.11)
+
+|*Colposcopy Rate* |6.11 (5.83, 6.38) |8.39 (8.08, 8.72) |-2.28 ^a^ (-2.58, -2.00) |6.11 (5.83, 6.38) |8.39 (8.08, 8.72) |-2.28 ^a^ (-2.58, -2.00)
+|===
+
+^a^Indicates statistically significant difference at the 0.05 level
+
+The clinical performance for detection of ≥CIN3 for all three
+screening algorithms stratified by age group is summarized in Table 46:
+
+.Table 46: Performance of the BD Onclarity HPV Assay by Age Group in the Primary Screening, Cytology Alone and Current Practice Algorithms (≥CIN3)
+[caption="",cols="^15,^14,^14,^14,^14,^15,^15",width=100%,options=noheader]
+|===
+<h|Performance Metrics for ≥CIN3 h|Primary Screening Algorithm h|Cytology Screening Algorithm h|ASCUS Triage and Co-Testing Algorithm h|Primary Screening Algorithm h|Cytology Screening Algorithm h|ASCUS Triage and Co-Testing Algorithm
+
+|*Subgroup* 3+|*25-29 Years* 3+|*30-39 Years*
+
+|*Sensitivity (%)* |60.42 (37.66, 87.52) <|41.76 (24.38, 65.31) |40.40 (23.23, 62.78) |60.95 (40.74, 81.29) |47.36 (30.52, 66.09) |60.95 (40.74, 81.29)
+
+|*Specificity (%)* |89.62 (88.81, 90.38) <|87.98 (87.13, 88.79) |91.72 (91.02, 92.45) |93.97 (93.50, 94.41) |91.89 (91.36, 92.42) |93.15 (92.68, 93.62)
+
+|*PPV (%)* |8.77 (6.29, 11.43) |5.43 (3.56, 7.49) |7.46 (4.89, 10.55) |11.03 (8.44, 13.62) |6.68 (5.01, 8.26) |9.85 (7.62, 12.20)
+
+|*NPV (%)* |99.28 (98.32, 99.83) <|98.92 (97.98, 99.55) |98.94 (98.02, 99.53) |99.49 (98.94, 99.81) |99.30 (98.74, 99.66) |99.49 (98.93, 99.81)
+
+|*PLR* |5.82 (3.49, 8.68) |3.48 (1.99, 5.56) |4.88 (2.78, 7.80) |10.10 (6.81, 13.76) |5.84 (3.77, 8.24) |8.90 (5.99, 12.07)
+
+|*NLR* |0.44 (0.14, 0.70) |0.66 (0.39, 0.86) |0.65 (0.41, 0.84) |0.42 (0.20, 0.63) |0.57 (0.37, 0.75) |0.42 (0.20, 0.64)
+
+|*Colposcopy Rate* |11.19 (10.38, 11.98) <|12.50 (11.65, 13.33) |8.80 (8.06, 9.54) |6.70 (6.23, 7.15) |8.59 (8.05, 9.15) |7.50 (7.02, 7.99)
+
+|*Subgroup* 3+|*40-49 Years* 3+|*≥50 Years*
+
+|*Sensitivity (%)* |77.98 (60.40, 92.63) <|66.72 (47.02, 86.30) |81.63 (64.32, 95.61) |82.40 (58.14, 100.00) |65.74 (32.98, 91.01) |82.40 (58.14, 100.00)
+
+|*Specificity (%)* |95.72 (95.28, 96.18) <|92.44 (91.84, 93.03) |95.03 (94.54, 95.53) |97.12 (96.76, 97.50) |94.50 (94.00, 95.02) |96.58 (96.20, 96.99)
+
+|*PPV (%)* |7.39 (4.20, 10.90) |3.73 (1.99, 5.52) |6.72 (3.93, 9.83) |5.14 (2.25, 8.38) |2.21 (0.76, 3.65) |4.36 (1.87, 7.16)
+
+|*NPV (%)* |99.90 |99.84 |99.92 |99.97 |99.93 |99.97
+
+<h|Performance Metrics for ≥CIN3 h|Primary Screening Algorithm h|Cytology Screening Algorithm h|ASCUS Triage and Co-Testing Algorithm h|Primary Screening Algorithm h|Cytology Screening Algorithm h|ASCUS Triage and Co-Testing Algorithm
+
+<| |(99.81, 99.97) <|(99.73, 99.95) |(99.83, 99.98) |(99.91, 100.00) |(99.85, 99.98) |(99.91, 100.00)
+
+|*PLR* |18.21 (13.74, 22.56) |8.83 (6.19, 11.54) |16.42 (12.89, 19.82) |28.62 (19.36, 37.40) |11.95 (6.08, 17.11) |24.08 (16.25, 31.24)
+
+|*NLR* |0.23 (0.08, 0.41) |0.36 (0.15, 0.57) |0.19 (0.05, 0.37) |0.18 (0.00, 0.43) |0.36 (0.10, 0.71) |0.18 (0.00, 0.44)
+
+|*Colposcopy Rate* |4.60 (4.11, 5.06) |7.82 (7.21, 8.45) |5.31 (4.79, 5.83) |3.03 (2.64, 3.39) |5.61 (5.09, 6.11) |3.57 (3.15, 3.96)
+|===
+
+[.underline]##*Primary Screening (≥25) Population- Baseline
+Risks of High-Grade Cervical Disease*##
+
+Follow-up data will be obtained during the longitudinal
+follow-up phase of the clinical study,
+which will allow estimation of cumulative disease risk up to 3 years.
+The baseline risk data is presented with this original PMA submission.
+The baseline risks of disease for several subject
+sub-populations with BD Onclarity HPV Assay HPV HR positive
+results were estimated using crude analysis since all HPV
+positive subjects were assigned to colposcopy by study design.
+For sub-populations consisting of BD HPV negative subjects,
+verification bias adjusted estimates were used due to the study design.
+Table 47 summarizes these baseline risks.
+Women who were HPV 16/18 positive and 12 other positive with
+≥ASC-US cytology accounted for 3.21% and 2.89%,
+respectively,
+of the primary screening population and were referred for
+immediate colposcopy by the primary screening algorithm.
+The ≥CIN3 risks for these two populations were 12.25% (95% CI 10.05%,
+14.54%) and 5.35% (95% CI 3.70%,
+7.15%), respectively.
+Women who were NILM and 12 other HPV positive accounted for
+6.59% of the primary screening population and had a ≥CIN3 risk
+of 1.94% (95% CI 1.27%,
+2.65%). The majority (87.3%) of women were HR HPV negative and had a
+≥CIN3 risk of 0.20% (95% CI 0.03%,
+0.45%). Similar patterns were seen using ≥CIN2 as the endpoint.
+
+.Table 47: Baseline Risks of Disease in the Primary Screening Population (≥25 years)
+[caption="",cols="^36,^15,^24,^24",width=100%,options=noheader]
+|===
+|*Subgroup* |*Percentage with result* |**__≥__***CIN2 Risk (95% CI)* |**__≥__***CIN3 Risk (95% CI)*
+
+|*HPV HR POS* |12.70 |10.40 (9.35, 11.46) |5.32 (4.60, 6.13)
+
+|*HPV 16/18* |3.21 |19.35 (16.37, 22.32) |12.25 (10.05, 14.54)
+
+|*HPV 16{plus}* |2.52 |21.54 (18.08, 25.18) |14.20 (11.50, 17.21)
+
+|*HPV 18{plus}* |0.69 |11.42 (7.10, 16.27) |5.16 (2.27, 8.82)
+
+|*HPV 12 Other HPV HR + and ≥ASC-US* |2.89 |13.30 (10.98, 15.78) |5.35 (3.70, 7.15)
+
+|*HPV 12 Other HPV HR + and NILM* |6.59 |4.76 (3.76, 5.73) |1.94 (1.27, 2.65)
+
+|*HPV HR NEG (adjusted)* |87.30 |0.63 (0.29, 1.07) |0.20 (0.03, 0.45)
+|===
+
+The risks of ≥CIN2 and ≥CIN3 by age group for the primary
+screening algorithm are presented in Table 48. The risk of
+≥CIN3 ranges from 4.26%-14.79% for women positive for HPV 16/18
+and women positive for 12 other HPV and ≥ASC-US cytology.
+The risk of ≥CIN3 ranges from 0.02%-0.60% for women with a
+negative HPV result.
+
+.Table 48: Baseline Risks of Disease in the Primary Screening Population (≥25 years) by Age Group
+[caption="",cols="^23,^12,^13,^13,^13,^13,^13",width=100%,options=noheader]
+|===
+.2+h|Subgroup 3+h|Central Pathology Review Panel Diagnosis 25-29 years 3+h|Central Pathology Review Panel Diagnosis 30-39 years
+
+h|% with Result h|≥CIN2 Risk (95% CI) h|≥CIN3 Risk (95% CI) h|% with Result h|≥CIN2 Risk (95% CI) h|≥CIN3 Risk (95% CI)
+
+.2+|*HPV HR{plus}* .2+|22.39 |11.44 |5.19 .2+|13.82 |13.32 |6.93
+
+|(9.50, 13.45) |(3.79, 6.67) |(11.33, 15.26) |(5.48, 8.25)
+
+|*HPV 16/18* |5.52 |22.91 (17.49, 28.71) |13.41 (9.19, 18.16) |3.64 |23.16 (17.84, 28.69) |14.79 (10.82, 18.79)
+
+|*12 Other HPV ≥ASC-US* |5.67 |10.58 (6.85, 14.28) |4.26 (1.95, 6.93) |3.06 |18.20 (13.52, 22.83) |6.55 (3.49, 9.73)
+
+|*12 Other HPV NILM* |11.19 |6.23 (4.25, 8.32) |1.60 (0.61, 2.88) |7.12 |6.19 (4.31, 8.06) |3.08 (1.74, 4.49)
+
+|*hrHPV NEG (Adjusted)* |77.61 |0.72 (0.09, 1.81) |0.60 (0.03, 1.68) |86.18 |0.71 (0.16, 1.46) |0.29 (0.01, 0.85)
+
+h|Subgroup 3+h|Central Pathology Review Panel Diagnosis 40-49 years 3+h|Central Pathology Review Panel Diagnosis ≥50 years
+
+.2+|*HPV HR{plus}* .2+|9.72 |7.99 |4.33 .2+|6.98 |3.68 |2.47
+
+|(5.80, 10.21) |(2.76, 6.17) |(1.98, 5.63) |(1.10, 3.96)
+
+|*HPV 16/18* |2.39 |15.50 (9.73, 21.18) |9.47 (4.55, 14.49) |1.75 <|6.25 (2.17, 11.34) |5.26 (1.74, 9.81)
+
+|*12 Other HPV ≥ASC-US* |2.21 |11.76 (6.75, 17.41) |5.16 (1.62, 9.56) |1.28 <|8.88 (2.90, 15.57) <|4.99 (1.08, 10.40)
+
+|*12 Other HPV NILM* |5.12 |2.84 (1.07, 4.96) |1.57 (0.32, 3.10) |3.95 |0.85 (0.00, 2.17) |0.42 (0.00, 1.39)
+
+|*hrHPV NEG (Adjusted)* |90.28 |0.45 (0.07, 1.19) |0.02 (0.00, 0.06) |93.02 |0.67 (0.02, 1.65) |0.02 (0.00, 0.05)
+|===
+
+The baseline risk of disease in the primary screening
+population was compared between women with a NILM cytology result,
+women with a negative BD Onclarity HPV result,
+and NILM women with a negative HPV result (i.e.,
+a negative co-test) and is summarized in Table 49. Women with a
+negative BD Onclarity HPV result had a 0.21% baseline risk of
+__≥__CIN3 compared to 0.47% for those with NILM cytology.
+The addition of a NILM cytology result to a negative BD
+Onclarity HPV result decreased the __≥__CIN3 risk from 0.21% to 0.19%.
+
+.Table 49: Baseline risk comparisons between cytology negative, HPV negative and co-testing negative
+[caption="",cols="^28,^19,^26,^26",width=93%,options=noheader]
+|===
+|*Subgroup* |*Percentage with result* |*≥CIN3 Risk (95% CI)* |*≥CIN2 Risk (95% CI)*
+
+|*NILM* |91.61 |0.47 (0.29, 0.72) |1.08 (0.73, 1.47)
+
+|*HPV HR NEG* |87.30 |0.20 (0.03, 0.45) |0.63 (0.29, 1.07)
+
+|*HPV HR NEG and NILM* |82.95 |0.19 (0.01, 0.46) |0.56 (0.20, 1.01)
+|===
+
+[.underline]##*Primary Screening (≥25) Population- Benefit and
+Risk of Screening Strategies*##
+
+The benefit (number of CIN2 or ≥CIN3 cases detected) and risk
+(number of CIN2 or ≥CIN3 cases missed and number of
+__++<++__CIN2 sent to colposcopy) per 10,000 women in the
+primary screening,
+current practice and cytology algorithms were evaluated and are
+summarized in Table 50. The primary screening algorithm
+detected more cases of ≥CIN2 (101 for primary screening vs. 89
+for cytology alone and 94 for current practice) with fewer
+colposcopies (611 for primary screening vs. 839 for cytology
+alone and 623 for current practice).
+Additionally,
+fewer cases of ≥CIN2 were missed by the primary screening
+algorithm (87 vs. 98 for cytology alone and 93 for current practice).
+Moreover, fewer women with ++<++CIN2 were sent to colposcopy with the
+primary screening algorithm (510 vs. 750 for cytology and 529
+for current practice).
+
+[[table-50]]
+.Table 50: Benefit and Risk of the Screening Algorithms Normalized to 10,000 Women
+[caption="",cols="^18,^26,^18,^19,^19",width=100%,options=header]
+|===
+<| <| |Primary Screening Algorithm |Cytology Algorithm |Current Practice
+
+.3+|*Number of Tests and Procedures* |*Cytology tests* |949 |10000 |10000
+
+|*BD Onclarity HPV tests* |10000 |0 |8100
+
+|*Colposcopies* |611 |839 |623
+
+.2+|*Benefits* |*CIN2 detected* |46 |47 |45
+
+|*≥CIN3 detected* |55 |42 |49
+
+.3+|*Risks* |*CIN2 missed* |56 |55 |57
+
+|*≥CIN3 missed* |31 |43 |36
+
+|**__++<++__***CIN2 sent to colposcopy* |510 |750 |529
+
+2+|*Number of FP to 1 TP ≥CIN3* |1:9.3 |1:17.9 |1:10.8
+|===
+
+The benefit and risk per 100 colposcopies for the different
+screening algorithms was evaluated and is presented in Table
+51. The primary screening algorithm detected a larger number of
+≥CIN2 cases than either comparator algorithm (17 vs. 11 for
+cytology alone and 15 for current practice) with a lower number
+of ++<++CIN2 women sent to colposcopy (84 for primary screening vs.
+
+89 for cytology and 85 for current practice).
+While the primary screening algorithm missed fewer ≥CIN2 cases
+than the current practice algorithm (14 for primary screening
+vs. 15 for current practice),
+more ≥CIN2 cases were missed compared to the cytology alone
+algorithm (12).
+This is mainly due to more CIN2 cases being missed by primary
+screening than cytology alone (9 for primary screening vs. 7
+for cytology alone).
+Both screening algorithms missed the same number of CIN3 cases (5).
+The rate of disease in women not referred to colposcopy was
+slightly lower by the primary screening algorithm (0.9%,
+14/1,538) compared to the cytology algorithm (1.1%,
+12/1,092) and the current practice algorithm (1.0%,
+15/1,505).
+Additionally,
+a larger number of women were screened by the primary screening
+algorithm than by cytology alone in order to identify 100
+colposcopy procedures (1,638 for primary screening vs. 1,192 for cytology).
+
+Ta[.underline]##ble 51: Benefit and Risk of the Screening
+Algorithms Normalized to 100## Colposcopies
+
+[cols="^30,^25,^23,^23",width=90%,options=header]
+|===
+|Count |Primary Screening Algorithm |Cytology Algorithm |ASCUS Triage / Co-Testing Algorithm
+
+|*Cytology tests* |155 |1192 |1605
+
+|*BD Onclarity HPV tests* |1638 |0 |1300
+
+|*Colposcopies* |100 |100 |100
+
+|*CIN2 detected* |8 |6 |7
+
+|*≥CIN3 detected* |9 |5 |8
+
+|*CIN2 missed* |9 |7 |9
+
+|*≥CIN3 missed* |5 |5 |6
+
+<|**__++<++__***CIN2 sent to colposcopy* |84 |89 |85
+|===
+
+[.underline]##*AGREEMENT WITH A COMPOSITE COMPARATOR IN THE
+ASC-US ≥21 AND NILM ≥30 POPULATIONS*##
+
+A subset of the enrolled subjects were analyzed by a composite
+comparator (CC),
+consisting of two components:
+1. An FDA approved HPV test,
+and 2. PCR amplification,
+WAVE-dHPLC separation,
+and bi-directional sequencing for HR HPV types.
+This study evaluated the agreement between the BD Onclarity
+Assay and the CC in detecting the presence or absence of HR HPV nucleic acid.
+Positive CC results require positive results from both the
+approved HPV test and PCR/sequencing.
+Negative CC results require negative results from both the
+approved HPV test and PCR/sequencing.
+Disagreement between the FDA approved test and PCR/sequencing
+results are considered indeterminate.
+PCR/sequencing results were determined to be positive if the
+genotype detection was one of the 14 high-risk HPV types
+identified by the BD Onclarity HPV Assay.
+These analyses were conducted for the ASC-US (≥21 years) and
+Adjunct (NILM ≥30 years) intended use populations.
+
+A subset of 1120 subjects with ASC-US cytology (≥21 years) was
+randomly selected for CC analysis.
+There were a total of 105 specimens with indeterminate results,
+resulting in 1015 specimens for CCM analysis.
+
+A stratified random subset of 1,118 subjects with NILM (≥30
+years) cytology results were selected for CC analysis.
+A total of 266 specimens were indeterminate within the CC,
+resulting in 852 concordant specimens by which agreement with
+the BD Onclarity HPV Assay was calculated.
+
+Table 52 summarizes the agreement of the BD Onclarity HPV Assay
+with the CC for both populations.
+In the ASC-US population,
+positive percent agreement with the CCM was 97.4% (95% CI 95.5,
+98.6). Negative percent agreement with the CCM was 98.5% (95% CI 97.1,
+99.2). In the NILM ≥30 years population,
+the crude and adjusted positive percent agreement estimates of
+the BD Onclarity HPV Assay with the CC were 92.2% (95% CI 89.4,
+94.3) and 92.0% (95% CI 89.8,
+94.0), respectively.
+Negative percent agreement was 87.4% (95% CI 83.6,
+90.4) and 99.4% (95% CI 99.3,
+99.6) for the crude and adjusted estimates,
+respectively.
+
+.Table 52: Percent Agreement of the BD Onclarity HPV Assay vs. the Composite Comparator in the ASC-US (≥21 years) and NILM (≥30 years) Populations
+[caption="",cols="^12,^11,^9,^9,^12,^8,^11,^10,^9,^9",width=100%,options=noheader]
+|===
+10+^h|_Composite Comparator Results_
+
+^h|Population ^h|BD Onclarity HPV Assay ^h|Positive ^h|Negative ^h|Indeterminate ^h|Total ^h|Unadjusted PPA (%) (95% CI) ^h|Unadjusted NPA (%) (95% CI) ^h|Adjusted PPA (%) (95% CI) ^h|Adjusted NPA (%) (95% CI)
+
+.3+^|*ASC-US ≥21 Years* |Positive |417 |9 |25 |451 .3+|97.4 417/428 (95.5,98.6) .3+|98.5 578/587 (97.1,99.2) 2.3+^|N/A
+
+|Negative |11 |578 |80 |669
+
+|Total |428 |587 |105 |1120
+
+.3+^|*NILM ≥30 Years* |Positive |448 |46 |182 |676 .3+|92.2 448/486 (89.4,94.3) .3+|87.4 320/366 (83.6,90.4) .3+|92.0 (89.8,94.0) .3+|99.4 (99.3,99.6)
+
+|Negative |38 |320 |84 |442
+
+|Total |486 |366 |266 |1118
+|===
+
+Positive and negative percent agreement of the BD Onclarity HPV
+Assay with PCR/bi-directional sequencing for specific genotypes
+was evaluated from randomly selected specimens.
+Negative results for the BD Onclarity HPV Assay are presented as “Negative”,
+and stratified as “Negative,
+Virus Not Detected”,
+and “Negative,
+Virus Detected”.
+A “Negative” result is the total of any result that was above
+the clinical cutoff. “Negative,
+virus detected” indicates that there was genotype specific
+amplification detected that fell outside the clinical cutoff,
+whereas “negative,
+virus not detected” demonstrated no amplification.
+The PCR/bidirectional sequencing method used for comparison had
+no assigned cutoff and therefore identified the presence of HPV
+at low viral loads that may or may not be clinically relevant.
+
+Table 53 summarizes the agreement study results in the ASC-US
+(≥21 years) population for the 16,
+18 and 45 genotypes.
+HPV 16 had the highest positive percent agreement with
+sequencing results,
+which was 98.7% (95% CI 93.2,
+99.8). Amplification of HPV 16 by the BD Onclarity HPV Assay was
+detected for the one subject negative by the Onclarity clinical
+cutoff but positive by sequencing,
+likely as a result of low viral load.
+Positive percent agreement for HPV 18 and HPV 45 was 88.0% (95% CI 70.0,
+95.8) and 76.7 (95% CI 59.1,
+88.2), respectively.
+Negative percent agreement for HPV 16,
+18, and 45 was 98.9% (95% CI 98.1,
+99.4), 99.8% (95% CI 99.3,
+99.9), and 100.0% (95% CI 99.6,
+100.0), respectively.
+PPA and NPA for the 11 other readout as well as the individual
+11 other genotypes is provided in Table 54. PPA and NPA for the
+combined 11 other result was 89.0% (95% CI 85.6,
+91.6) and 98.7% (95% CI 97.6,
+99.3), respectively.
+
+.Table 53: Percent Agreement of the BD Onclarity HPV Assay with the Sequencing Comparator for HPV Types 16, 18 and 45 in the ASC-US (≥21 years) Population
+[caption="",cols="^13,^26,^9,^10,^9,^9,^12,^12",width=100%,options=noheader]
+|===
+2.2+^h|_BD HPV Assay_ 6+^h|_Sequencing Results_
+
+^h|_Positive_ ^h|_Negative_ ^h|_Invalid_ ^h|_Total_ ^h|_PPA_ % (95% CI) ^h|_NPA_ % (95% CI)
+
+.5+^|*_HPV 16_* |_Positive_ |78 |11 |0 |89 | |
+
+|_Negative_ |1 |1030 |0 |1031 .3+|98.7 78/79 (93.2, 99.8) .3+|98.9 1030/1041 (98.1, 99.4)
+
+|_Negative, Virus not Detected_ |1 |1028 |0 |1029
+
+|_Negative, Virus Detected_ |0 |2 |0 |2
+
+|_Total_ |79 |1041 |0 |1120 | |
+
+.5+^|*_HPV 18_* |_Positive_ |22 |2 |0 |24 | |
+
+|_Negative_ |3 |1093 |0 |1096 .3+|88.0 22/25 (70.0, 95.8) .3+|99.8 1093/1095 (99.3, 99.9)
+
+|_Negative, Virus not Detected_ |1 |1089 |0 |1090
+
+|_Negative, Virus Detected_ |2 |4 |0 |6
+
+|_Total_ |25 |1095 |0 |1120 | |
+
+.5+^|*_HPV 45_* |_Positive_ |23 |0 |0 |23 | |
+
+|_Negative_ |7 |1090 |0 |1097 .3+|76.7 23/30 (59.1, 88.2) .3+|100.0 1090/1090 (99.6, 100.0)
+
+|_Negative, Virus not Detected_ |0 |1087 |0 |1087
+
+|_Negative, Virus Detected_ |7 |3 |0 |10
+
+|_Total_ |30 |1090 |0 |1120 | |
+|===
+
+.Table 54: Percent Agreement of the BD Onclarity HPV Assay with the Sequencing Comparator for HPV 11 other in the ASC-US (≥21 years) Population
+[caption="",cols="^13,^26,^9,^10,^9,^9,^12,^12",width=100%,options=noheader]
+|===
+2.2+^h|_BD HPV Assay_ 6+^h|_Sequencing Results_
+
+^h|_Positive_ ^h|_Negative_ ^h|_Invalid_ ^h|_Total_ ^h|_PPA_ % (95% CI) ^h|_NPA_ % (95% CI)
+
+.5+^|*_HPV 31_* |_Positive_ |44 |1 |0 |45 | |
+
+|_Negative_ |6 |1068 |0 |1074 .3+|88.0 44/50 (76.2, 94.4) .3+|99.9 1068/1069 (99.5, 100.0)
+
+|_Negative, Virus not Detected_ |3 |1062 |0 |1065
+
+|_Negative, Virus Detected_ |3 |6 |0 |9
+
+|_Total_ |50 |1069 |0 |1119 | |
+
+.5+^|*_HPV 33/58_* |_Positive_ |40 |2 |0 |42 | |
+
+|_Negative_ |11 |1066 |0 |1077 .3+|78.4 40/51 (65.4, 87.5) .3+|99.8 1066/1068 (99.3, 99.9)
+
+|_Negative, Virus not Detected_ |5 |1063 |0 |1068
+
+|_Negative, Virus Detected_ |6 |3 |0 |9
+
+|_Total_ |51 |1068 |0 |1119 | |
+
+.5+^|*_HPV 52_* |_Positive_ |83 |6 |0 |89 | |
+
+|_Negative_ |5 |1025 |0 |1030 .3+|94.3 83/88 (87.4, 97.5) .3+|99.4 1025/1031 (98.7, 99.7)
+
+|_Negative, Virus not Detected_ |4 |1019 |0 |1023
+
+|_Negative, Virus Detected_ |1 |6 |0 |7
+
+|_Total_ |88 |1031 |0 |1119 | |
+
+.5+^|*_HPV 51_* |_Positive_ |60 |3 |0 |63 | |
+
+|_Negative_ |10 |1046 |0 |1056 .3+|85.7 60/70 (75.7, 92.1) .3+|99.7 1046/1049 (99.2, 99.9)
+
+|_Negative, Virus not Detected_ |4 |1038 |0 |1042
+
+|_Negative, Virus Detected_ |6 |8 |0 |14
+
+|_Total_ |70 |1049 |0 |1119 | |
+
+.5+^|*_HPV 39/68/35_* |_Positive_ |118 |2 |0 |120 | |
+
+|_Negative_ |33 |966 |0 |999 .3+|78.1 118/151 (70.9, 84.0) .3+|99.8 966/968 (99.2, 99.9)
+
+|_Negative, Virus not Detected_ |12 |948 |0 |960
+
+|_Negative, Virus Detected_ |21 |18 |0 |39
+
+|_Total_ |151 |968 |0 |1119 | |
+
+.5+^|*_HPV 59/56/66_* |_Positive_ |116 |4 |0 |120 | |
+
+|_Negative_ |30 |969 |0 |999 .3+|79.5 116/146 (72.2, 85.2) .3+|99.6 969/973 (98.9, 99.8)
+
+|_Negative, Virus not Detected_ |12 |952 |0 |964
+
+|_Negative, Virus Detected_ |18 |17 |0 |35
+
+|_Total_ |146 |973 |0 |1119 | |
+
+.5+^|**__11 Other HPV__**^a^ |_Positive_ |371 |9 |0 |380 | |
+
+|_Negative_ |46 |694 |0 |740 .3+|89.0 371/417 (85.6, 91.6) .3+|98.7 694/703 (97.6, 99.3)
+
+|_Negative, Virus not Detected_ |21 |666 |0 |687
+
+|_Negative, Virus Detected_ |25 |28 |0 |53
+
+|_Total_ |417 |703 |0 |1120 | |
+|===
+^a^ Combined results of the 11 other HPV genotypes detected,
+but not differentiated,
+in the BD HPV assay.
+
+Positive and negative percent agreement of the BD Onclarity HPV
+Assay for specific genotypes was calculated from the 1,118
+Adjunct subjects with NILM cytology randomly selected for
+PCR/bidirectional sequencing.
+Agreement results for the individual BD Onclarity HPV Assay
+reported genotypes (16,
+18 and 45) are summarized in Table 55. Crude and adjusted
+estimates for positive percent agreement for HPV 16 was 96.0% (95% CI 88.9,
+98.6) and 86.5% (95% CI 59.4,
+97.3), respectively.
+Crude and adjusted estimates for positive percent agreement for
+HPV 18 was 79.1% (95% CI 64.8,
+88.6) and 61.9% (95% CI 30.4,
+81.7), respectively.
+Crude and adjusted estimates for positive percent agreement for
+HPV 45 was 89.5% (95% CI 78.9,
+95.1) and 72.2% (95% CI 39.3,
+89.6), respectively.
+Negative percent agreement was ≥ 99.6 % for both crude and
+adjusted estimates.
+PPA and NPA for the 11 other readout as well as the individual
+11 other genotypes is provided in Table 56. Crude and adjusted
+estimates for positive percent agreement for the combined 11
+other result was 88.8% (95% CI 85.9,
+91.1) and 61.6 (95% CI 50.4,
+72.7), respectively.
+The NPA for the combined 11 other result was 93.1 (95% CI 90.6,
+94.9) (crude) and 99.6 (95% CI 99.5,
+99.7) (adjusted).
+
+.Table 55: Percent Agreement of the BD Onclarity HPV Assay with the Sequencing Comparator for HPV Types 16, 18 and 45 in the NILM (≥30 years) Population
+[caption="",cols="^8,^20,^7,^7,^8,^8,^11,^11,^10,^10",width=100%,options=noheader]
+|===
+2.3+^h|_BD HPV Assay_ 4+^h|_Sequencing Results_ 4+^h|_Percent Agreement_
+
+.2+^h|_Pos._ .2+^h|_Neg._ .2+^h|_Invalid_ .2+^h|_Total_ 2+^h|_Unadjusted_ 2+^h|_Adjusted_
+
+^h|_PPA_ % (95% CI) ^h|_NPA_ % (95% CI) ^h|_PPA_ % (95% CI) ^h|_NPA_ % (95% CI)
+
+.5+^|*_HPV 16_* |_Positive_ |72 |17 |0 |89 | | | |
+
+|_Negative_ |3 |1026 |0 |1029 .3+|96.0 72/75 (88.9, 98.6) .3+|98.4 1026/1043 (97.4, 99.0) .3+|86.5% (59.4, 97.3) .3+|99.6% (99.5, 99.8)
+
+|_Negative, Virus not Detected_ |1 |1023 |0 |1024
+
+|_Negative, Virus Detected_ |2 |3 |0 |5
+
+|_Total_ |75 |1043 |0 |1118 | | | |
+
+.5+^|*_HPV 18_* |_Positive_ |34 |5 |0 |39 | | | |
+
+|_Negative_ |9 |1070 |0 |1079 .3+|79.1 34/43 (64.8, 88.6) .3+|99.5 1070/1075 (98.9, 99.8) .3+|61.9 (30.4, 81.7) .3+|99.9 (99.9, 100.0)
+
+|_Negative, Virus not Detected_ |3 |1062 |0 |1065
+
+|_Negative, Virus Detected_ |6 |8 |0 |14
+
+|_Total_ |43 |1075 |0 |1118 | | | |
+
+.5+^|*_HPV 45_* |_Positive_ |51 |2 |0 |53 | | | |
+
+|_Negative_ |6 |1059 |0 |1065 .3+|89.5 51/57 (78.9, 95.1) .3+|99.8 1059/1061 (99.3, 99.9) .3+|72.2 (39.3, 89.6) .3+|100.0 (99.9, 100.0)
+
+|_Negative, Virus not Detected_ |2 |1056 |0 |1058
+
+|_Negative, Virus Detected_ |4 |3 |0 |7
+
+|_Total_ |57 |1061 |0 |1118 | | | |
+|===
+
+.Table 56: Percent Agreement of the BD Onclarity HPV Assay with the Sequencing Comparator for HPV 11 Other in the NILM (≥30 years) Population
+[caption="",cols="^8,^20,^7,^7,^8,^8,^11,^11,^10,^10",width=100%,options=noheader]
+|===
+2.3+^h|_BD HPV Assay_ 4+^h|_Sequencing Results_ 4+^h|_Percent Agreement_
+
+.2+^h|_Pos._ .2+^h|_Neg._ .2+^h|_Invalid_ .2+^h|_Total_ 2+^h|_Unadjusted_ 2+^h|_Adjusted_
+
+^h|_PPA_ % (95% CI) ^h|_NPA_ % (95% CI) ^h|_PPA_ % (95% CI) ^h|_NPA_ % (95% CI)
+
+.5+^|*_HPV 31_* |_Positive_ |64 |1 |0 |65 | | | |
+
+|_Negative_ |12 |1040 |0 |1052 .3+|84.2 64/76 (74.4, 90.7) .3+|99.9 1040/1041 (99.5, 100.0) .3+|53.2 (30.0, 77.1) .3+|100.0 (99.9, 100.0)
+
+|_Negative, Virus not Detected_ |7 |1030 |0 |1037
+
+|_Negative, Virus Detected_ |5 |10 |0 |15
+
+|_Total_ |76 |1041 |0 |1117 | | | |
+
+.5+^|*_HPV 33/58_* |_Positive_ |68 |11 |0 |79 | | | |
+
+|_Negative_ |15 |1023 |0 |1038 .3+|81.9 68/83 (72.3, 88.7) .3+|98.9 1023/1034 (98.1, 99.4) .3+|56.1 (31.3, 77.7) .3+|99.9 (99.8, 99.9)
+
+|_Negative, Virus not Detected_ |13 |1019 |0 |1032
+
+|_Negative, Virus Detected_ |2 |4 |0 |6
+
+|_Total_ |83 |1034 |0 |1117 | | | |
+
+.5+^|*_HPV 52_* |_Positive_ |93 |18 |0 |111 | | | |
+
+|_Negative_ |8 |999 |0 |1007 .3+|92.1 93/101 (85.1, 95.9) .3+|98.2 999/1017 (97.2, 98.9) .3+|79.5 (52.7, 92.2) .3+|99.9 (99.8, 99.9)
+
+|_Negative, Virus not Detected_ |2 |987 |0 |989
+
+|_Negative, Virus Detected_ |6 |12 |0 |18
+
+|_Total_ |101 |1017 |0 |1118 | | | |
+
+.5+^|*_HPV 51_* |_Positive_ |32 |3 |0 |35 | | | |
+
+|_Negative_ |14 |1069 |0 |1083 .3+|69.6 32/46 (55.2, 80.9) .3+|99.7 1069/1072 (99.2, 99.9) .3+|58.0% (31.0, 76.0) .3+|100.0 (99.9, 100.0)
+
+|_Negative, Virus not Detected_ |5 |1056 |0 |1061
+
+|_Negative, Virus Detected_ |9 |13 |0 |22
+
+|_Total_ |46 |1072 |0 |1118 | | | |
+
+.5+^|*_HPV 39/68/ 35_* |_Positive_ |149 |8 |0 |157 | | | |
+
+|_Negative_ |43 |918 |0 |961 .3+|77.6 149/192 (71.2, 82.9) .3+|99.1 918/926 (98.3, 99.6) .3+|55.4 (38.5, 71.0) .3+|99.9 (99.8, 100.0)
+
+|_Negative, Virus not Detected_ |4 |902 |0 |906
+
+|_Negative, Virus Detected_ |39 |16 |0 |55
+
+|_Total_ |192 |926 |0 |1118 | | | |
+
+.5+^|*_HPV 59/56/ 66_* |_Positive_ |147 |12 |0 |159 | | | |
+
+|_Negative_ |22 |936 |0 |958 .3+|87.0 147/169 (81.1, 91.2) .3+|98.7 936/948 (97.8, 99.3) .3+|54.0 (35.6, 72.9) .3+|99.9 (99.8, 99.9)
+
+|_Negative, Virus not Detected_ |11 |918 |0 |929
+
+|_Negative, Virus Detected_ |11 |18 |0 |29
+
+|_Total_ |169 |948 |0 |1117 | | | |
+
+.5+^|**__11 Other__**^a^ *_hrHPV_* |_Positive_ |507 |38 |0 |545 | | | |
+
+|_Negative_ |64 |509 |0 |573 .3+|88.8 507/571 (85.9, 91.1) .3+|93.1 509/547 (90.6, 94.9) .3+|61.6 (50.4, 72.7) .3+|99.6 (99.5, 99.7)
+
+|_Negative, Virus not Detected_ |23 |478 |0 |501
+
+|_Negative, Virus Detected_ |41 |31 |0 |72
+
+|_Total_ |571 |547 |0 |1118 | | | |
+|===
+^a^ Combined results of the 11 other HPV genotypes detected,
+but not differentiated,
+in the BD HPV assay.
+
+[start=3]
+. [.underline]##Additional Subgroup Analyses##
++
+The following preoperative characteristics were evaluated for
+potential association with outcomes:
++
+[.underline]##*Vaccinated vs. Non-vaccinated Subjects:*##
++
+The clinical sites enrolled both HPV vaccinated and
+unvaccinated women,
+with a vaccinated enrollment limit of approximately 10%.
+The final vaccinated rate in the study was 9.1%,
+with an additional 1.4% unknown or missing vaccination status;
+vaccination status was self-reported.
++
+The first HPV vaccine was introduced in 2006 and the clinical
+study occurred from 2013-2015,
+thus a majority of the vaccinated women in the study were under
+the age of 30 (3,064 vaccinated subjects overall,
+2,625 under 30).
+The performance of the BD Onclarity HPV assay in vaccinated and
+unvaccinated women (excluding women with unknown or missing
+vaccination status) is shown in Tables 57 and 58 for women with
+ASC-US cytology (21-29 years old) and the primary screening
+population (25-29 years old),
+respectively.
+Performance was not stratified by vaccine status for the
+Adjunct population because of the very small number of
+vaccinated women over 30 years with disease.
++
+.Table 57: Performance of the BD Onclarity HPV Assay in the ASC-US (21-29 years) Population Stratified by Vaccine Status
+[caption="",cols="^21,^20,^20,^19,^20",width=85%,options=noheader]
+|===
+.3+|*Performance Metrics* 4+|*≥CIN2*
+
+2+|*Unvaccinated (prevalence 7.8%)* 2+|*Vaccinated (prevalence 9.7%)*
+
+|*Estimate* |*95% CI* |*Estimate* |*95% CI*
+
+|*Sensitivity* |100.0% (31/31) |(89.0%, 100.0%) |80.0% (12/15)* |(54.8%, 93.0%)
+
+|*Specificity* |48.9% (180/368) |(43.8%, 54.0%) <|52.1% (73/140) |(43.9%, 60.2%)
+
+|*PPV* |14.2% (31/219) |(13.3%, 15.5%) |15.2% (12/79) |(10.7%, 18.8%)
+
+|*NPV* |100.0% (180/180) |(98.1%, 100.0%) |96.1% (73/76) |(91.3%, 98.6%)
+
+|*PLR* |1.96 |(1.82, 2.17) |1.67 |(1.11, 2.16)
+
+|*NLR* |0 |(0, 0.23) |0.38 |(0.13, 0.89)
+
+<| 4+|*≥CIN3*
+
+<| 2+|*Unvaccinated (prevalence 2.0%)* 2+|*Vaccinated (prevalence 3.2%)*
+
+<| |*Estimate* |*95% CI* |*Estimate* |*95% CI*
+
+|*Sensitivity* |100.0% (8/8) |(67.6%, 100.0%) |80.0% (4/5)** |(37.6%, 96.4%)
+
+|*Specificity* |46.0% (180/391) |(41.2%, 51.0%) <|50.0% (75/150) |(42.1%, 57.9%)
+
+|*PPV* |3.7% (8/219) |(3.6%, 4.0%) |5.1% (4/79) |(2.4%, 6.6%)
+
+|*NPV* |100.0% (180/180) |(98.6%, 100.0%) |98.7% (75/76) |(95.9%, 99.8%)
+
+|*PLR* |1.85 |(1.82, 2.04) |1.60 |(0.74, 2.12)
+
+|*NLR* |0 |(0, 0.71) |0.40 |(0.07, 1.28)
+|===
++
+{asterisk}Out of the three ≥CIN2 subjects who were negative by
+the BD Onclarity Assay,
+2 were also negative by PCR sequencing and an FDA approved HPV test.
+One was negative by PCR sequencing and positive by an FDA approved test.
+This subject was found to be positive for the low risk HPV type 67.
++
+{asterisk}{asterisk}The one CIN3+ subject who was negative by
+the BD Onclarity Assay was negative for HR HPV by
+PCR/sequencing and positive by an FDA approved test.
+This subject was found to be positive for the low risk HPV type 67.
++
+.Table 58: Performance of the BD Onclarity HPV Assay in the Primary Screening Population (25-29) Stratified by Vaccine Status
+[caption="",cols="^22,^20,^20,^19,^19",width=100%,options=noheader]
+|===
+.2+h|Performance 2+h|Unadjusted Estimate 2+h|Adjusted Estimate
+
+h|Unvaccinated h|Vaccinated h|Unvaccinated h|Vaccinated
+
+5+h|≥CIN2
+
+|*Sensitivity % (95% CI)* |67.05 59/88 (56.69, 75.97) |60.00 15/25 (40.74, 76.60) |58.85 (41.92, 76.31) |59.26 (39.57, 76.83)
+
+|*Specificity % (95% CI)* |68.86 690/1002 (65.93, 71.65) |79.64 223/280 (74.54, 83.94) |89.39 (88.39, 90.33) |93.78 (92.35, 95.43)
+
+|*PPV % (95% CI)* |15.90 59/371 (13.54, 18.15) |20.83 15/72 (14.46, 27.29) |15.97 (12.11, 19.79) |20.18 (10.83, 30.54)
+
+|*NPV % (95% CI)* |95.97 690/719 (94.75, 97.03) |95.71 223/233 (93.74, 97.45) |98.45 (97.00, 99.27) |98.86 (98.07, 99.44)
+
+|*PLR (95% CI)* |2.15 (1.78, 2.53) |2.95 (1.89, 4.20) |5.54 (3.80, 7.43) |9.53 (6.04, 14.24)
+
+|*NLR (95% CI)* |0.48 (0.35, 0.63) |0.50 (0.29, 0.75) |0.46 (0.26, 0.65) |0.43 (0.25, 0.65)
+
+|*Colpo Rate (95% CI)* | | |12.21 (11.24, 13.23) |7.59 (5.84, 9.11)
+
+|*Prevalence (95% CI)* | | |3.31 (2.39, 4.67) |2.58 (1.65, 3.69)
+
+5+h|≥CIN3
+
+|*Sensitivity % (95% CI)* |81.58 31/38 (66.58, 90.78) |61.54 8/13 (35.52, 82.29) |58.48 (31.62, 92.66) |61.35 (34.93, 86.50)
+
+|*Specificity % (95% CI)* |67.68 712/1052 (64.79, 70.44) |78.08 228/292 (72.99, 82.45) |88.59 (87.57, 89.54) |93.17 (91.77, 94.93)
+
+|*PPV % (95% CI)* |8.36 31/371 (6.83, 9.54) |11.11 8/72 (6.51, 15.54) |8.12 (5.43, 11.07) |11.20 (4.58, 19.77)
+
+|*NPV % (95% CI)* |99.03 712/719 (98.24, 99.51) |97.85 228/233 (96.44, 99.00) |99.20 (97.80, 99.90) |99.42 (98.87, 99.88)
+
+|*PLR (95% CI)* |2.52 (2.03, 2.92) |2.81 (1.57, 4.13) |5.12 (2.68, 8.28) |8.98 (4.86, 14.76)
+
+|*NLR (95% CI)* |0.27 (0.14, 0.49) |0.49 (0.23, 0.83) |0.47 (0.08, 0.77) |0.41 (0.14, 0.69)
+
+|*Colpo Rate (95% CI)* | | |12.21 (11.24, 13.23) |7.59 (5.84, 9.11)
+
+|*Prevalence (95% CI)* | | |1.70 (0.92, 2.97) |1.39 (0.68, 2.25)
+|===
++
+[.underline]##*PreQuot vs. PostQuot:*##
++
+An agreement study was performed to compare the performance of
+the BD Onclarity HPV Assay with a cervical specimen aliquoted
+for testing prior to (PreQuot) or after (PostQuot) normal
+cytology processing.
++
+A total of 3,879 subjects were enrolled in the PreQuot vs.
+PostQuot study.
+During the Baseline Study,
+0.5 mL of the cervical specimen stored in BD SurePath
+collection vial was transferred into a BD Onclarity HPV LBC
+Diluent tube (PreQuot).
+After normal processing per the BD PrepMate labeling,
+0.5 mL of the residual specimen in the BD SurePath collection
+vial was transferred into a BD Onclarity HPV LBC Diluent tube (PostQuot).
+The results and comparative performance of the PreQuot to the
+PostQuot sample when tested with the BD Onclarity HPV Assay are
+shown in Tables 59 and 60:
++
+[[table-59]]
+.Table 59: BD Onclarity HPV Assay PreQuot vs. PostQuot Results
+[caption="",cols="^23,^9,^9,^9,^10,^9,<8,^11,^11",width=81%,options=noheader]
+|===
+.3+h|BD HPV Assay PostQuot Result 8+h|BD HPV Ass[.underline]##ay PreQuot Result##
+
+2+|*ASC-US* **__≥__***21* 2+|*++>++ASC-US* **__≥__***21* 2+|*NILM* **__≥__***30* 2+|*All Subjects* **__≥__***25*
+
+<|*POS* <|*NEG* <|*POS* <|*NEG* <|*POS* <|*NE G* ^|*POS* |*NEG*
+
+|*Positive* |73 |3 |83 |0 |160 ^|18 |353 |30
+
+|*Negative* |0 |129 |2 |19 |26 |2431 |35 |3052
+
+|*Total* |73 |132 |85 |19 |186 |2449 |388 |3082
+|===
++
+.Table 60: Agreement Results of the BD Onclarity HPV Assay in the PreQuot vs. PostQuot
+[caption="",cols="^23,^26,^26,^26",width=97%,options=header]
+|===
+|Population |Positive Percent Agreement (95%CI) |Negative Percent Agreement (95%CI) |Overall Percent Agreement (95%CI)
+
+|*NILM ≥30 yrs* |86.0% (80.3%, 90.3%) |99.3% (98.8%, 99.5%) |98.3% (97.8%, 98.8%)
+
+|*ASC-US ≥21 yrs* |100.0% (95.0%, 100.0%) |97.7% (93.5%, 99.2%) |98.5% (95.8%, 99.5%)
+
+|*++>++ASC-US ≥21 yrs* |97.6% (91.8%, 99.4%) |100.0% (83.2%, 100.0%) |98.1% (93.3%, 99.5%)
+
+|*All subjects ≥25 yrs* |91.0% (87.7%, 93.4%) |99.0% (98.6%, 99.3%) |98.1% (97.6%, 98.5%)
+|===
++
+Levels of disagreement for the ASC-US (≥21 years) and NILM (≥30
+years) populations were evaluated with regard to clinical significance.
+Regression analyses of the numeric Ct values and an analysis of
+closeness of the samples to the cutoff show that the levels of
+disagreement were clinically acceptable.
++
+[.underline]##*Cytology Blinding vs. Unblinding Study*##
++
+In clinical practice and in the context of primary screening,
+cytologists and/or pathologists may be informed of the HPV
+status of the patient when interpreting cytology slides.
+In the clinical study,
+cytology slides were read by cytologists and,
+when applicable,
+pathologists without the knowledge of any HPV result.
+In order to assess the performance of the BD HPV Assay as a
+primary screen for cervical disease,
+a subset of archived cytology slides from women 25 years or
+older who were enrolled in the clinical study were re-read with
+knowledge of the patient’s HPV status.
+Sample selection for this study included cytology slides from
+women 25 years and older with a high risk HPV positive result,
+but were negative for HPV types 16 and 18. In addition,
+a random selection of cytology slides from subjects 25 years or
+older with high risk HPV negative results (irrespective of
+histology result),
+and HPV 16/18 positive results (++<++CIN2 or ≥CIN2 by H&E
+alone) were also re-read to mimic a routine real-world setting,
+where cytologists and/or pathologists read cytology slides from
+patients who are being screened with other cervical disease
+screening algorithms (i.e.
+ASCUS triage).
+The effects of unblinding of these slides,
+however, were not included in the analyses.
++
+Cytology slides from 2,804 women 25 years or older with a valid
+cytology result who were 12 Other HPV positive were included in this study.
+Cytology slides from 251 subjects with HPV16/18 positive
+results and 100 slides from subjects with HPV negative results
+were re-read unblinded to HPV results as well but were not
+included in the analyses.
+Table 61 summarizes how cytology results changed in the blinded
+vs. unblinded scenarios:
++
+[[table-61]]
+.Table 61: Comparison of Cytology Results that were Blinded vs. Unblinded to HPV Results
+[caption="",cols="^14,^26,^15,^16,^11,^18",width=100%,options=noheader]
+|===
+.2+h|_Unblinded:_ 5+h|_Blinded:_
+
+h|_++>++ASCUS_ h|_ASCUS_ h|_NILM_ h|_UNSAT_ h|_Total_
+
+|_++>++ASCUS_ |288 |61 |29 |0 |378 (13.5%)
+
+|_ASCUS_ |86 |147 |131 |1 |365 (13.0%)
+
+|_NILM_ |59 |212 |1783 |0 |2054 (73.3%)
+
+|_UNSAT_ |1 |0 |3 |3 |7 (0.2%)
+
+|_Total_ |434 (15.5%) <|420 (15.0%) <|1946 (69.4%) <|4 (0.1%) <|2804 (100.0%)
+|===
++
+For cytology slides,
+knowledge of HPV status (12 Other HPV positive) changes the
+percent of ≥ASC-US cytology results by 0.87 times (743/854).
+Table 62 shows performance of the primary screening algorithm
+in both blinded and unblinded scenarios:
++
+// Cell spans could not be recovered from the page borders; row layout may differ.
+.Table 62: Performance of the Primary Screening Algorithm when Cytology Results were Blinded vs. Unblinded to HPV Results
+[caption="",cols="<,<,<,<,<",options=noheader]
+|===
+^|*_Performance_* ^|*_CIN2+ Unblinded_* ^|*_CIN2+ Blinded_* ^|*_CIN3+ Unblinded_* ^|*_CIN3+ Blinded_*
+
+|_Sensitivity_ ^|52.78 ^|53.84 ^|66.19 ^|64.24
+
+|_Specificity_ ^|95.17 ^|94.81 ^|94.79 ^|94.40
+
+^|_PPV_ ^|17.23 ^|16.49 ^|9.86 ^|8.98
+
+^|_NPV_ ^|99.06 ^|99.08 ^|99.69 ^|99.68
+
+^|_PLR_ ^|10.93 ^|10.37 ^|12.71 ^|11.47
+
+^|_NLR_ ^|0.50 ^|0.49 ^|0.36 ^|0.38
+
+^|_Colpo Rate_ ^|5.73 ^|6.10 ^|5.73 ^|6.10
+|===
++ The benefit/risk analyses of the primary screening strategy
+in the sub-study (blinded vs. unblinded) normalized to 10,000
+subjects (Table 63) or 100 colposcopies (Table 64) is shown below:
++ .Table 63: Benefit/Risk Normalized to 10,000 Women
+[cols="^24,^34,^21,^21",width=80%,options=noheader]
+|===
+2+h| h|_Unblinded_ h|_Blinded_
+
+.10+h|_Normalized to 10,000 subjects_ |_Cytology tests_ |947.8 |948.7
+|_HR HPV tests_ |10000.0 |10000.0
+|_HPV genotyping tests_ |1269.1 |1269.9
+|_Colposcopies_ |573.0 |610.6
+|_CIN2+ detected_ |98.7 |100.6
+|_CIN3+ detected_ |56.4 |54.8
+|_CIN2+ missed_ |88.3 |86.7
+|_CIN3+ missed_ |28.8 |30.5
+|_++<++CIN2 to colposcopy_ |474.4 |509.9
+|_Number of FP to 1 TP≥CIN3_ |1:8.4 |1:9.3
+|===
++ .Table 64: Benefit/Risk Normalized to 100 Colposcopies
+[cols="^24,^34,^21,^21",width=80%,options=noheader]
+|===
+2+h| h|_Unblinded_ h|_Blinded_
+
+.9+h|_Normalized to 100 Colposcopies_ |_Cytology tests_ |165.4 |155.4
+|_HR HPV tests_ |1745.1 |1637.8
+|_HPV genotyping tests_ |221.5 |208.0
+|_Colposcopies_ |100.0 |100.0
+|_CIN2+ detected_ |17.2 |16.5
+|_CIN3+ detected_ |9.8 |9.0
+|_CIN2+ missed_ |15.4 |14.2
+|_CIN3+ missed_ |5.0 |5.0
+|_++<++CIN2 to colposcopy_ |82.8 |83.5
+|===
++ These results indicate that the performance of the BD
+Onclarity HPV Assay used in a primary screening algorithm is
+similar when the cytotechnologists/pathologists are unblinded
+to HPV results. + [.underline]##*Brush vs. Broom Collection
+Devices:*## + Tables 65 and 66 below present clinical
+performance for the BD Onclarity HPV Assay for the ASC-US (≥21
+years) and Adjunct (NILM ≥30 years) intended use populations by
+collection device:
++
+[[table-65]]
+.Table 65: ASC-US (≥21 years) Performance by Collection Device
+[caption="",cols="^28,^18,^18,^18,^18",width=80%,options=noheader]
+|===
+.3+h| 4+h|_Collection Device_
+
+2+h|_Broom_ 2+h|_Brush/Spatula_
+
+h|_≥ CIN2_ h|_≥ CIN3_ h|_≥ CIN2_ h|_≥ CIN3_
+
+|_Sensitivity % (95% CI)_ |86.0 43/50 (73.8, 93.0) |94.1 16/17 (73.0, 99.0) |85.5 47/55 (73.8, 92.4) |88.9 16/18 (67.2, 96.9)
+
+|_Specificity % (95% CI)_ |64.0 492/769 (60.5, 67.3) |62.1 498/802 (58.7, 65.4) |64.3 471/733 (60.7, 67.6) |61.9 477/770 (58.5, 65.3)
+
+|_PPV % (95% CI)_ |13.4 43/320 (11.5, 15.0) |5.0 16/320 (3.9, 5.6) |15.2 47/309 (13.1, 17.0) |5.2 16/309 (3.9, 5.9)
+
+|_NP % (95% CI)_ |98.6 492/499 (97.4, 99.3) |99.8 498/499 (99.1, 100.0) |98.3 471/479 (97.0, 99.1) |99.6 477/479 (98.8, 99.9)
+
+|_Disease Prevalence (%)_ |6.1 50/819 |2.1 17/819 |7.0 55/788 |2.3 18/788
+|===
++
+[[table-66]]
+.Table 66: Adjunct (NILM ≥30 years) Performance by Collection Device
+[caption="",cols="^29,^18,^18,^18,^17",width=76%,options=noheader]
+|===
+<| 4+|*_Collection Device: Broom_*
+
+<| 2+|_Crude Estimates_ 2+|_Adjusted Estimates_
+
+<| |*_≥ CIN2_* |*_≥ CIN3_* |*_≥ CIN2_* |*_≥ CIN3_*
+
+|_Sensitivity_ % (95% CI) |82.1 32/39 (67.3, 91.0) |87.5 21/24 (69.0, 95.7) |36.1 (18.4, 88.1) |51.9 (23.0, 100.0)
+
+|_Specificity_ % (95% CI) |48.3 607/1256 (45.6, 51.1) |48.1 611/1271 (45.3, 50.8) |92.3 (91.8, 92.7) |92.2 (91.7, 92.7)
+
+|_PPV_ % (95% CI) |4.7 32/681 (3.9, 5.3) |3.1 21/681 (2.4, 3.4) |4.4 (3.0, 6.1) |2.9 (1.8, 4.2)
+
+|_NPV_ % (95% CI) |98.9 607/614 (97.9, 99.4) |99.5 611/614 (98.8, 99.8) |99.3 (98.5, 100.0) |99.8 (99.3, 100.0)
+
+|_Disease Prevalence (%)_ |3.0 39/1295 |1.9 24/1295 |1.0 (0.4, 1.7) |0.5 (0.2, 0.9)
+
+<| 4+|[.underline]##*_Collection Device: Brush/Spatula_*##
+
+<| |_≥ CIN2_ |_≥ CIN3_ |_≥ CIN2_ |_≥ CIN3_
+
+|_Sensitivity_ % (95% CI) |92.7 38/41 (80.6, 97.5) |100.0 22/22 (85.1, 100.0) |54.1 (29.5, 100.0) |100.0 (100.0, 100.0)
+
+|_Specificity_ % (95% CI) |48.8 613/1255 (46.1, 51.6) |48.4 616/1274 (45.6, 51.1) |92.6 (92.1, 93.1) |92.5 (92.0, 92.9)
+
+|_PPV_ % (95% CI) |5.6 38/680 (4.9, 6.0) |3.2 22/680 (3.2, 3.4) |5.7 (3.9, 7.8) |3.1 (1.9, 4.4)
+
+|_NPV_ % (95% CI) |99.5 613/616 (98.7, 99.8) |100.0 616/616 (99.5, 100.0) |99.6 (99.0, 100.0) |100.0 (100.0, 100.0)
+
+|_Disease Prevalence (%)_ |3.2 41/1296 |1.7 22/1296 |0.8 (0.4, 1.4) |0.2 (0.1, 0.3)
+|===
++ [.underline]##*Cancer Panel*## + A separate study was
+conducted to provide additional supportive clinical evidence of
+the BD Onclarity HPV Assay’s ability to detect HPV DNA in BD
+SurePath specimens from women that have been diagnosed with
+cervical cancer.
+Specimens were collected from patients using standard of care
+cytopathology and histopathology in the National Cancer
+Institute’s (NCI) Improvement of Risk-Informed Cervical
+Screening (IRIS) study.
+A total of 486 BD SurePath specimens were tested from this
+blinded cohort,
+of which 27 had pathologically confirmed cancer. + Table 67
+shows the performance of the BD Onclarity HPV Assay vs.
+Cytology on the IRIS study cancer samples.
+The BD Onclarity HPV Assay was positive for 13/14 (92.85%) of
+squamous cell cancers and 12/13 (92.30%) of adenocarcinomas.
+The comparator FDA-approved assay was positive for 14/14 (100%)
+of squamous cell cancers and 12/13 (92.30%) of adenocarcinomas.
+Of the two cases of cancer where the BD Onclarity HPV Assay was negative,
+one was also negative by the FDA-approved test (adenocarcinoma)
+and the other case was positive by the FDA-approved test
+(squamous cell cancer).
+The cancer case that was negative by both tests had AGC cytology.
++
+[[table-67]]
+.Table 67: BD Onclarity HPV Results for Cancer Cases
+[caption="",cols="^20,^20,^20,^20,^20",width=100%,options=noheader]
+|===
+.2+h|_BD Onclarity HPV Assay Result_ 3+h|_Cytology_ .2+h|_Total_
+
+h|_++>++ ASC-US_ h|_ASC-US_ h|_NILM_
+
+|_HPV 16/18 Positive_ |13 |1 |4 |18
+
+|_HPV 12 Other Positive_ |6 |0 |1 |7
+
+|_HR HPV Negative_ |2 |0 |0 |2
+
+|_Invalid_ |0 |0 |0 |0
+
+|_Total_ |21 |1 |5 |27
+|===
++ Sensitivity for Primary Screening =88.9% (24/27). +
+Sensitivity for Cytology = 81.5% (22/27)
+
+. [.underline]##Pediatric Extrapolation##
+
+In this premarket application,
+existing clinical data was not leveraged to support approval of
+a pediatric patient population.
+
+=== D. Financial Disclosure
+
+The Financial Disclosure by Clinical Investigators regulation
+(21 CFR 54) requires applicants who submit a marketing
+application to include certain information concerning the
+compensation to,
+and financial interests and arrangement of,
+any clinical investigator conducting clinical studies covered
+by the regulation.
+The pivotal clinical study included 42 investigators.
+None of the clinical investigators had disclosable financial
+interests/arrangements as defined in sections 54.2(a),
+(b), (c),
+and (f). The information provided does not raise any questions about the
+reliability of the data.
+
+== XI. SUMMARY OF SUPPLEMENTAL CLINICAL INFORMATION
+
+indexterm:[supplemental clinical information, H&E staining alone]
+
+This section contains the clinical performance estimates for
+the BD Onclarity HPV Assay measured against a histologic
+endpoint using [.underline]##H&E staining alone## for each of
+the three indications.
+
+[.underline]##*Performance Characteristics in the ASC-US
+Population (≥21 years)*##
+
+.Table 68: BD Onclarity HPV Assay Results and CPR Panel diagnoses in the ASC-US Population
+[caption="",cols="^20,^11,^11,^10,^11,^11,^13,^12",width=87%,options=noheader]
+|===
+.2+h|_BD Onclarity HPV Assay Results_ 5+h|__Central Path__[.underline]##_ology Review_## _Panel Diagnosis_ .2+h|_Unknown Histology_ .2+h|_Total_
+
+|_NEG_ |_CIN1_ |_CIN2_ |_≥CIN3_ |_Total_
+
+|_Positive_ |424 |118 |58 |29 |629 |134 |763
+
+|_Negative_ |886 |72 |17 |3 |978 |212 |1190
+
+|_Non-evaluable*_ |6 |0 |0 |0 |6 |1 |7
+
+|_Total_ |1316 |190 |75 |32 |1613 |347** |1960
+|===
+
+{asterisk} Invalid/Missing results include mislabeled specimens,
+instrument errors and non-reportable results
+
+{asterisk}{asterisk} 341 women did not return or were no longer
+eligible for a colposcopy procedure.
+Three women had unsatisfactory histology results and three
+women had biopsy specimen collection errors.
+
+.Table 69: Comparison of the Performance of the BD Onclarity HPV Assay and an FDA Approved HPV Test in the ASC-US Population (≥21 years)
+[caption="",cols="^18,^20,^20,^20,^21",width=95%,options=noheader]
+|===
+.3+|*_Performance_* 4+|*_Central Pathology Review Panel Diagnosis_*
+
+2+|_BD Onclarity HPV Assay_ 2+|_FDA Approved HPV Test_
+
+|_≥CIN2_ |_≥CIN3_ |_≥CIN2_ |_≥CIN3_
+
+|_Sensitivity_ % (95% CI) |81.3 87/107 (72.9, 87.6) |90.6 29/32 (75.8, 96.8) |79.4 (85/107) (70.8, 86.0) |87.5 28/32 (71.9, 95.0)
+
+|_Specificity_ % (95% CI) |63.9 954/1494 (61.4, 66.3) |61.9 971/1569 (59.5, 64.3) |61.2 915/1494 (58.7, 63.7) |59.5 933/1569 (57.0, 61.9)
+
+|_PPV_ % (95% CI) |13.9 87/627 (12.4, 15.2) |4.6 29/627 (3.9, 5.1) |12.8 85/664 (11.4, 14.0) |4.2 28/664 (3.5, 4.7)
+
+|_NPV_ % (95% CI) |97.9 954/974 (97.0, 98.6) |99.7 971/974 (99.2, 99.9) |97.7 915/937 (96.7, 98.4) |99.6 933/937 (99.0, 99.8)
+
+|_PLR_ (95% CI) |2.25 (1.98, 2.50) |2.38 (1.97, 2.62) |2.05 (1.80, 2.28) |2.16 (1.76, 2.41)
+
+|_NLR_ (95% CI) |0.29 (0.19, 0.43) |0.15 (0.05, 0.39) |0.34 (0.23, 0.48) |0.21 (0.08, 0.47)
+
+|_Prevalence_ |6.7 (107/1601) |2.0 (32/1601) |6.7 (107/1601) |2.0 (32/1601)
+|===
+
+.Table 70: Performance of the BD Onclarity HPV Assay by Age Group in the ASC-US (≥21years) Population (≥CIN2):
+[caption="",cols="^23,^26,^26,^25",width=57%,options=header]
+|===
+|_Performance Metrics_ |_21 - 29 Years_ |_30 – 39 Years_ |_≥40 Years_
+
+|_Sensitivity (%) 95% CI_ |91.7 44/48 (80.4, 96.7) |82.9 34/41 (68.7, 91.5) |50.0 9/18 (29.0, 71.0)
+
+|_Specificity (%) 95% CI_ |49.5 261/527 (45.3, 53.8) |63.0 254/403 (58.2, 67.6) |77.7 443/570 (74.1, 80.9)
+
+.3+|_PPV (%) 95% CI_ |14.2 |18.6 |6.6
+
+|44/310 |34/183 |9/136
+
+|(12.5, 15.6) |(15.5, 21.3) |(3.9, 9.5)
+
+.3+|_NPV (%) 95% CI_ |98.5 |97.3 |98.0
+
+|261/265 |254/261 |443/452
+
+|(96.5, 99.4) |(95.2, 98.6) |(97.2, 98.8)
+
+.2+|_PLR_ |1.82 |2.24 |2.24
+
+|(1.57, 2.03) |(1.80, 2.66) |(1.28, 3.32)
+
+|_NLR_ |0.17 (0.07, 0.40) |0.27 (0.13, 0.50) |0.64 (0.37, 0.92)
+
+|_Disease_ [.underline]##_Prevalence (%)_## |8.3 48/575 |9.2 41/444 |3.1 18/588
+|===
+
+.Table 71: Performance of the BD Onclarity HPV Assay by Age Group in the ASC-US (≥21years) Population (≥CIN3):
+[caption="",cols="^23,^26,^26,^25",width=57%,options=header]
+|===
+|_Performance Metrics_ |_21 - 29 Years_ |_30 – 39 Years_ |_≥40 Years_
+
+|_Sensitivity (%) 95% CI_ |91.7 11/12 (64.6, 98.5) |86.7 13/15 (62.1, 96.3) |100.0 5/5 (56.6, 100.0)
+
+|_Specificity (%) 95% CI_ |46.9 264/563 (42.8, 51.0) |60.4 259/429 (55.7, 64.9) |77.5 452/583 (74.0, 80.7)
+
+.3+|_PPV (%) 95% CI_ |3.5 |7.1 |3.7
+
+|11/310 |13/183 |5/136
+
+|(2.5, 4.0) |(5.1, 8.3) |(3.6, 4.3)
+
+.3+|_NPV (%) 95% CI_ |99.6 |99.2 |100.0
+
+|264/265 |259/261 |452/452
+
+|(98.4, 99.9) |(97.8, 99.8) |(99.5, 100.0)
+
+.2+|_PLR_ |1.73 |2.19 |4.45
+
+|(1.21, 1.94) |(1.55, 2.60) |(4.32, 5.19)
+
+|_NLR_ |0.18 (0.03, 0.76) |0.22 (0.06, 0.63) |0.0 (0.0, 0.56)
+
+|_Disease_ [.underline]##_Prevalence (%)_## |2.1 12/575 |3.4 15/444 |0.9 5/588
+|===
+
+.Table 72: Likelihood Ratios in the ASC-US (≥21years) Population for ≥CIN2 and ≥CIN3
+[caption="",cols="^40,^30,^30",width=100%,options=noheader]
+|===
+.2+h|_BD Onclarity HPV Assay Test Results_ 2+h|_Likelihood Ratio (95% CI)_
+
+h|_≥ CIN2 vs. ++<++ CIN2_ h|_≥ CIN3 vs. ++<++ CIN3_
+
+|_HPV HR Positive_ |2.25 (1.98, 2.50) |2.38 (1.97, 2.62)
+
+|_HPV 16 Positive_ |5.86 (4.07, 8.26) |8.81 (5.79, 12.36)
+
+|_HPV 18 Positive_ |2.80 (1.21, 6.33) |1.41 (0.24, 7.32)
+
+|_HPV 45 Positive_ |1.14 (0.37, 3.35) |0 (0, 4.26)
+
+|_HPV 16 and/or HPV 18 and/or HPV 45 Positive_ |4.03 (3.01, 5.28) |5.21 (3.56, 6.97)
+
+|_11 Other HPV HR Positive_ |1.59 (1.24, 1.99) |1.26 (0.74, 1.91)
+
+|_HPV HR Negative_ |0.29 (0.19, 0.43) |0.15 (0.05, 0.39)
+|===
+
+.Table 73: Absolute Risk of Disease in the ASC-US (≥21years) Population
+[caption="",cols="^39,^31,^30",width=96%,options=noheader]
+|===
+.2+h|_BD Onclarity HPV Assay Test Results_ 2+h|_Absolute Risk of Disease (%) (95% CI)_
+
+h|_≥CIN2_ h|_≥CIN3_
+
+|_HPV HR Positive_ |13.8 87/629 (12.4, 15.1) |4.6 29/629 (3.9, 5.1)
+
+|_HPV 16 Positive_ |29.5 33/112 (22.5, 37.1) |15.2 17/112 (10.5, 20.1)
+
+|_HPV 18 Positive_ |16.7 6/36 (7.9, 31.1) |2.8 1/36 (0.5, 12.9)
+
+|_HPV 45 Positive_ |7.5 3/40 (2.6, 19.3) |0.0 0/40 (0.0, 8.0)
+
+|_HPV 16 and/or HPV 18 and/or HPV 45 Positive_ |22.3 42/188 (17.7, 27.4) |9.6 18/188 (6.7, 12.4)
+
+|_11 Other HPV HR Positive_ |10.2 45/441 (8.1, 12.4) |2.5 11/441 (1.5, 3.7)
+
+|_HPV HR Negative_ |2.0 20/978 (1.4, 2.9) |0.3 3/978 (0.1, 0.8)
+|===
+
+[.underline]##*Performance Characteristics in the NILM (≥30
+years) Population*##
+
+.Table 74: BD Onclarity HPV Assay Result and CPR Panel diagnosis in the NILM Population (≥30 years)
+[caption="",cols="^25,^10,^10,^10,^12,^16,^17",width=100%,options=noheader]
+|===
+.2+h|_BD Onclarity HPV Assay Test Results_ 4+h|_Central Pathology Review Panel Diagnosis_ .2+h|_Unknown Disease Status_ .2+h|_Total_
+
+|_NEG_ |_CIN1_ |_CIN2_ |_≥ CIN3_
+
+|_HPV 16_ |154 |8 |6 |16 |146 |330
+
+|_HPV 18_ |71 |5 |0 |2 |15 |93
+
+|_HPV 45_ |89 |2 |1 |1 |22 |115
+
+|_HPV 11 Other_ |884 |79 |24 |19 |217 |1223
+
+|_Negative_ |1183 |36 |8 |3 |19293 |20523
+
+|_Invalid/Missing_ |5 |1 |0 |0 |93 |99
+
+|_Total_ |2386 |131 |39 |41 |19786 |22383
+|===
+
+.Table 75: Performance of the BD Onclarity HPV Assay the NILM (≥30 years) population
+[caption="",cols="^22,^20,^19,^21,^18",width=99%,options=noheader]
+|===
+.3+h|_Performance_ 4+h|_Central Pathology Review Panel Diagnosis_
+
+2+h|_≥ CIN2_ 2+h|_≥ CIN3_
+
+h|_Unadjusted Estimate_ h|_Adjusted Estimate_ h|_Unadjusted Estimate_ h|_Adjusted Estimate_
+
+.3+|_Sensitivity (%) (95% CI)_ |86.3 |43.8 |92.7 |66.7
+
+|69/80 <| |38/41 <|
+
+|(77.0%, 92.1%) |(27.5%, 74.6%) |(80.6%, 97.5%) |(39.0%, 100.0%)
+
+.3+|_Specificity (%) (95% CI)_ |48.5 |92.4 |48.1 |92.3
+
+|1219/2511 <| |1227/2550 <|
+
+|(46.6%, 50.5%) |(92.1%, 92.8%) |(46.2%, 50.1%) |(91.9%, 92.6%)
+
+.3+|_PPV (%) (95% CI)_ |5.1 |5.0 |2.8 |2.7
+
+|69/1361 <| |38/1361 <|
+
+|(4.5%, 5.5%) |(3.8%, 6.2%) |(2.4%, 3.0%) |(1.8%, 3.5%)
+
+.3+|_NPV (%) (95% CI)_ |99.1 |99.5 |99.8 |99.9
+
+|1219/1230 <| |1227/1230 <|
+
+|(98.5%, 99.5%) |(99.0%, 99.9%) |(99.4%, 99.9%) |(99.7%, 100.0%)
+
+.2+|_PLR (95% CI)_ |1.68 |5.78 |1.79 |8.64
+
+|(1.49, 1.81) |(3.58, 9.87) |(1.55, 1.91) |(5.04, 13.15)
+
+.2+|_NLR (95% CI)_ |0.28 |0.61 |0.15 |0.36
+
+|(0.16, 0.47) |(0.28, 0.78) |(0.05, 0.40) |(0, 0.66)
+
+.2+|_Disease Prevalence (%)_ |3.1 |0.9 |1.6 |0.3
+
+|80/2591 |(0.5%, 1.4%) |41/2591 |(0.2%, 0.5%)
+|===
+
+.Table 76: Likelihood Ratios and Risk Estimates in the NILM (≥30 years) population
+[caption="",cols="^29,^18,^18,^18,^18",width=81%,options=noheader]
+|===
+.3+<h|_BD Onclarity HPV Assay Test Results (%)_ 4+h|_Central Pathology Review Panel Diagnosis_
+
+2+|*_≥CIN2 vs. ++<++CIN2_* 2+|*_≥CIN3 vs. ++<++CIN3_*
+
+|_Crude_ |_Adjusted_ |_Crude_ |_Adjusted_
+
+|_HPV HR Positive_ |1.68 (1.49, 1.81) |5.78 (3.58, 9.87) |1.79 (1.55, 1.91) |8.64 (5.04, 13.15)
+
+|_HPV 16 Positive_ |4.26 (2.85, 6.12) |11.27 (5.91, 21.20) |5.92 (3.81, 8.54) |20.55 (9.93, 38.34)
+
+|_HPV 18 Positive_ |0.83 (0.22, 2.91) |2.90 (0, 8.60) |1.64 (0.45, 5.53) |8.31 (0, 25.52)
+
+|_HPV 45 Positive_ |0.69 (0.19, 2.43) |2.42 (0, 7.17) |0.68 (0.12, 3.53) |3.43 (0, 13.71)
+
+|_HPV 16/18/45 Positive_ |2.48 (1.75, 3.37) |7.78 (4.22, 14.03) |3.52 (2.40, 4.75) |14.61 (7.53, 26.24)
+
+|_11 Other HPV HR Positive_ |1.40 (1.11, 1.69) |4.92 (2.96, 8.48) |1.20 (0.83, 1.59) |6.08 (3.12, 10.89)
+
+|_HPV HR Negative_ |0.28 (0.16, 0.47) |0.61 (0.28, 0.78) |0.15 (0.05, 0.40) |0.36 (0, 0.66)
+|===
+
+.Table 77: Absolute Risk of Disease by the BD Onclarity HPV Assay in the NILM (≥30 years) population
+[caption="",cols="^20,^21,^19,^21,^19",width=97%,options=noheader]
+|===
+.3+h|_BD Onclarity HPV Assay Test Results_ 4+h|_Absolute Risk of Disease_
+
+2+h|_≥ CIN2_ 2+h|_≥ CIN3_
+
+h|_Unadjusted Estimate_ h|_Adjusted Estimate_ h|_Unadjusted Estimate_ h|_Adjusted Estimate_
+
+|_HPV HR Positive (%) (95% CI)_ |5.1 69/1361 (4.5, 5.5) |5.0 (3.8, 6.2) |2.8 38/1361 (2.4, 3.0) |2.7 (1.8, 3.5)
+
+|_HPV 16 Positive (%) (95% CI)_ |12.0 22/184 (8.3, 16.3) |9.3 (5.5, 13.7) |8.7 16/184 (5.8, 12.1) |6.1 (3.3, 9.0)
+
+|_HPV 18 Positive (%) (95% CI)_ |2.6 2/78 (0.7, 8.5) |2.6 (0.0, 6.4) |2.6 2/78 (0.7, 8.2) |2.6 (0.0, 6.4)
+
+|_HPV 45 Positive (%) (95% CI)_ |2.2 2/93 (0.6, 7.2) |2.2 (0.0, 5.4) |1.1 1/93 (0.2, 5.4) |1.1 (0.0, 3.4)
+
+|_HPV 16/18/45 Positive (%) (95% CI)_ |7.3 26/355 (5.3, 9.7) |6.6 (4.2, 9.5) |5.4 19/355 (3.7, 7.1) |4.4 (2.6, 6.4)
+
+|_11 Other HPV HR Positive (%) (95% CI)_ |4.3 43/1006 (3.4, 5.1) |4.3 (3.0, 5.5) |1.9 19/1006 (1.3, 2.5) |1.9 (1.1, 2.8)
+
+|_HPV HR Negative (%) (95% CI)_ |0.9 11/1230 (0.5, 1.5) |0.6 (0.1, 1.1) |0.2 3/1230 (0.1, 0.6) |0.1 (0.0, 0.3)
+|===
+
+[.underline]##*Performance Characteristics in the Primary
+Screening (≥25 years) Population*##
+
+.Table 78: Number of Subjects in the Primary Screening (≥25 years) Population with Adjudicated Histology Results
+[caption="",cols="^21,^29,^12,^12,^13,^14",width=100%,options=noheader]
+|===
+.2+h|_BD Onclarity™ HPV Result_ .2+h|_Subjects_ 3+h|_Cytology_ .2+h|_Total_
+
+h|_++>++ASC-US_ h|_ASC-US_ h|_NILM_
+
+.2+|*_HPV 16/18 Pos_* |_Total_ |199 |140 |609 |948
+
+|_Total With Adjudicated Histology_ |164 |116 |382 |662
+
+.2+|*_12 Other HPV HR Pos_* |_Total_ |434 |420 |1946 |2800
+
+|_Total With Adjudicated Histology_ |360 |358 |1596 |2314
+
+.2+|*_HPV HR Neg_* |_Total_ |223 |1060 |24482 |25765
+
+|_Total With Adjudicated Histology_ |180 |881 |1497 |2558
+
+.2+|*_Total_* |_Total_ |856 |1620 |27037 |29513
+
+|_Total With Adjudicated Histology_ |704 |1355 |3475 |5534
+|===
+
+.Table 79: Performance Comparison of the Primary Screening and Current Practice Algorithms
+[caption="",cols="^13,^14,^14,^14,^14,^14,^14",width=99%,options=noheader]
+|===
+|*_Performance_* |*_≥CIN2 Primary Screening_* |*_≥CIN2 Current Practice_* |*_≥CIN2 Difference_* |*_≥CIN3 Primary Screening_* |*_≥CIN3 Current Practice_* |*_≥CIN3 Difference_*
+
+|_Sensitivity (%) (95% CI)_ |50.88 (41.39, 62.81) |47.62 (38.71, 59.19) |3.25^a^ (1.03, 5.93) |65.12 (51.10, 81.68) |60.90 (47.42, 77.15) |4.22^a^ (0.78, 8.37)
+
+|_Specificity (%) (95% CI)_ |94.78 (94.51, 95.05) |94.59 (94.32, 94.86) |0.19^a^ (0.05, 0.32) |94.38 (94.11, 94.65) |94.22 (93.93, 94.50) |0.16^a^ (0.02, 0.28)
+
+|_PPV (%) (95% CI)_ |16.22 (14.28, 18.22) |14.87 (13.20, 16.81) |1.34^a^ (0.61, 2.13) |8.70 (7.38, 10.21) |7.97 (6.66, 9.51) |0.73^a^ (0.26, 1.22)
+
+|_NPV (%) (95% CI)_ |98.98 (98.54, 99.37) |98.91 (98.47, 99.29) |0.07^a^ (0.02, 0.12) |99.70 (99.46, 99.87) |99.66 (99.43, 99.84) |0.04^a^ (0.01, 0.07)
+
+|_PLR (95% CI)_ |9.75 (7.88, 12.20) |8.80 (7.11, 10.99) |0.95^a^ (0.41, 1.59) |11.59 (9.04, 14.59) |10.53 (8.08, 13.38) |1.05^a^ (0.39, 1.88)
+
+|_NLR (95% CI)_ |0.52 (0.39, 0.62) |0.55 (0.43, 0.65) |-0.04^a^ (-0.06, -0.01) |0.37 (0.19, 0.52) |0.42 (0.24, 0.56) |-0.05^a^ (-0.09, -0.01)
+
+|_Colpo Rate_ |6.11 (5.83, 6.38) |6.23 (5.94, 6.53) |-0.13 (-0.24, 0.02) |6.11 (5.83, 6.38) |6.23 (5.94, 6.53) |-0.13 (-0.24, 0.02)
+
+|_Prevalence (%) (95% CI)_ |1.95 (1.56, 2.37) |1.95 (1.56, 2.37) <| |0.82 (0.62, 1.05) |0.82 (0.62, 1.05) <|
+|===
+
+a: denotes statistical significance at the 0.05 level
+
+.Table 80: Performance Comparison of the Primary Screening and Cytology Alone Algorithms
+[caption="",cols="^13,^15,^14,^15,^14,^15,^14",width=95%,options=noheader]
+|===
+|*_Performance_* |*_≥CIN2 Primary Screening_* |*_≥CIN2 Cytology Alone_* |*_≥CIN2 Difference_* |*_≥CIN3 Primary Screening_* |*_≥CIN3 Cytology Alone_* |*_≥CIN3 Difference_*
+
+|_Sensitivity (%) (95% CI)_ |50.88 (41.39, 62.81) |46.07 (37.00, 56.86) |4.81^a^ (1.00, 8.67) |65.12 (51.10, 81.68) |53.03 (41.17, 67.91) |12.09^a^ (6.44, 18.85)
+
+|_Specificity (%) (95% CI)_ |94.78 (94.51, 95.05) |92.36 (92.03, 92.67) |2.42^a^ (2.14, 2.71) |94.38 (94.11, 94.65) |91.98 (91.66, 92.29) |2.40^a^ (2.11, 2.69)
+
+|_PPV (%) (95% CI)_ |16.22 (14.28, 18.22) <|10.69 (9.39, 12.13) |5.53^a^ (4.30, 6.76) |8.70 (7.38, 10.21) |5.15 (4.25, 6.19) |3.54^a^ (2.77, 4.35)
+
+|_NPV (%) (95% CI)_ |98.98 (98.54, 99.37) |98.85 (98.40, 99.25) |0.13^a^ (0.05, 0.21) |99.70 (99.46, 99.87) |99.58 (99.34, 99.77) |0.12^a^ (0.07, 0.16)
+
+|_PLR (95% CI)_ <|9.75 (7.88, 12.20) |6.03 (4.81, 7.50) |3.72^a^ (2.78, 5.02) |11.59 (9.04, 14.59) |6.61 (5.08, 8.47) |4.98^a^ (3.62, 6.65)
+
+|_NLR (95% CI)_ |0.52 (0.39, 0.62) |0.58 (0.47, 0.68) |-0.07^a^ (-0.11, -0.02) |0.37 (0.19, 0.52) |0.51 (0.35, 0.64) |-0.14^a^ (-0.21, -0.08)
+
+|_Colpo Rate_ |6.11 (5.83, 6.38) |8.39 (8.08, 8.72) |-2.28^a^ (-2.58, -2.00) |6.11 (5.83, 6.38) |8.39 (8.08, 8.72) |-2.28^a^ (-2.58, -2.00)
+
+|_Prevalence (%) (95% CI)_ |1.95 (1.56, 2.37) |1.95 (1.56, 2.37) <| |0.82 (0.62, 1.05) |0.82 (0.62, 1.05) <|
+|===
+
+a: denotes statistical significance at the 0.05 level
+
+.Table 81: Baseline Risk of Disease for Categories in the Primary Screening Algorithm (≥ 25 years)
+[caption="",cols="^32,^18,^25,^25",width=91%,options=noheader]
+|===
+|*_Subgroup_* |*_Percentage with result_* |*_≥CIN2 Risk (95% CI)_* |*_≥CIN3 Risk (95% CI)_*
+
+|_hrHPV POS_ |12.70 |10.24 (9.22, 11.37) |5.03 (4.30, 5.88)
+
+|_HPV 16{plus}_ |2.52 |21.37 (17.95, 25.07) |13.02 (10.29, 16.03)
+
+|_HPV 18{plus}_ |0.69 |10.84 (6.63, 15.72) |5.72 (2.52, 9.40)
+
+|_HPV 16/18{plus}_ |3.21 |19.09 (16.10, 22.22) |11.44 (9.12, 13.79)
+
+|_HPV 12 Other and ≥ASCUS_ |2.89 |13.02 (10.77, 15.61) |5.65 (4.01, 7.47)
+
+|_HPV 12 Other and NILM_ |6.59 |4.70 (3.71, 5.74) |1.63 (1.05, 2.29)
+
+|_hrHPV NEG_ |87.30 |0.74 (0.33, 1.19) |0.20 (0.03, 0.45)
+|===
+
+[[table-82]]
+.Table 82: Benefit and Risk of the Screening Algorithms per 10,000 Women
+[caption="",cols="^44,^19,^18,^19",width=95%,options=header]
+|===
+|_Metric_ |_Primary Screening_ |_Cytology Alone_ |_ASC-US_ [.underline]##_Triage/Co-testing_##
+
+|_Number of cytology tests_ |948.7 |10000.0 |10000.0
+
+|_Number of HR HPV tests_ |10000.0 |0.0 |8099.5
+
+|_Number of HPV genotyping tests_ |1269.9 |0.0 |596.7
+
+|_Number of colposcopies_ |610.6 |839.0 |623.1
+
+|_Number of CIN2 detected_ |45.9 |46.4 |43.0
+
+|_Number of CIN3+ detected_ |53.1 |43.2 |49.7
+
+|_Number of CIN2 missed_ |67.2 |66.7 |70.1
+
+|_Number of CIN3+ missed_ |28.4 |38.3 |31.9
+
+|_Number of ++<++CIN2 sent to colposcopy_ |511.6 |749.3 |530.4
+|===
+
+[[table-83]]
+.Table 83: Benefit and Risk of the Screening Algorithms per 100 Colposcopies
+[caption="",cols="^44,^19,^18,^19",width=95%,options=header]
+|===
+|_Metric_ |_Primary Screening_ |_Cytology Alone_ |_ASC-US_ [.underline]##_Triage/Co-testing_##
+
+|_Number of cytology tests_ |155.4 |1192.0 |1604.8
+
+|_Number of HR HPV tests_ |1637.8 |0.0 |1299.8
+
+|_Number of HPV genotyping tests_ |208.0 |0.0 |95.8
+
+|_Number of colposcopies_ |100.0 |100.0 |100.0
+
+|_Number of CIN2 detected_ |7.5 |5.5 |6.9
+
+|_Number of CIN3+ detected_ |8.7 |5.2 |8.0
+
+|_Number of CIN2 missed_ |11.0 |7.9 |11.2
+
+|_Number of CIN3+ missed_ |4.7 |4.6 |5.1
+
+|_Number of ++<++CIN2 sent to colposcopy_ |83.8 |89.3 |85.1
+|===
+
+== XII. PANEL MEETING RECOMMENDATION AND FDA’S POST-PANEL ACTION
+
+Device did not go to panel.
+
+=== A. Panel Meeting Recommendation
+
+Not applicable
+
+=== B. FDA’s Post-Panel Action
+
+Not applicable
+
+== XIII. CONCLUSIONS DRAWN FROM PRECLINICAL AND CLINICAL STUDIES
+
+indexterm:[benefit-risk determination, cervical cancer screening]
+
+=== A. Effectiveness Conclusions
+
+The effectiveness of the BD Onclarity HPV Assay with cervical
+specimens collected by a physician using a cervical broom or
+brush/spatula and place in SurePath Preservative Fluid has been
+demonstrated for use in conjunction with cervical cytology in
+the following patient populations:
+women with ASC-US cytology aged 21 and older,
+women with NILM cytology aged 30 and older,
+and all women aged 25 and older.
+The results of this test,
+together with the physician’s assessment of cytology history,
+other risk factors,
+and professional guidelines,
+may be used to guide patient management.
+
+=== B. Safety Conclusions
+
+The risks of the device are based on nonclinical laboratory as
+well as data collected in a clinical study conducted to support
+PMA approval as described above.
+Based on the results of these studies,
+the BD Onclarity HPV Assay,
+when used according to the provided directions and together
+with the physician’s interpretation of cytology results,
+other risk factors,
+and professional guidelines,
+should be safe and pose minimal risk to the patient due to
+false test results.
+
+=== C. Benefit-Risk Determination
+
+The probable benefits of the device are also based on data
+collected in a clinical study conducted to support PMA approval
+as described above.
+The BD Onclarity HPV device has been shown to effectively
+assess a woman’s risk for ≥CIN2 and ≥CIN3 by detecting high
+risk HPV nucleic acid.
+
+. Patient Perspectives
++
+This submission did not include specific information on patient
+perspectives for this device.
+
+In conclusion,
+given the available information above,
+the data support the claimed indications for use,
+and the probable benefits outweigh the probable risks.
+
+=== D. Overall Conclusions
+
+The data in this application support the reasonable assurance
+of safety and effectiveness of the BD Onclarity HPV Assay when
+used in accordance with the indications for use.
+The data from the nonclinical studies demonstrated acceptable
+analytical sensitivity,
+precision,
+reproducibility,
+and analytical specificity of the BD Onclarity HPV Assay when
+used according to instructions for use,
+warnings and precautions,
+and limitations sections of the labeling.
+The clinical studies and performance analysis of the clinical
+data in this application have shown that the assay is safe and
+effective for use in routine cervical cancer screening for its
+approved indications when used according to the directions for
+use in the labeling.
+
+== XIV. CDRH DECISION
+
+indexterm:[CDRH decision, PMA approval P160037]
+
+CDRH issued an approval order on February 12,
+2018. The final conditions of approval cited in the approval
+order are described below.
+
+The post-approval study will provide additional longitudinal
+data regarding the use of cervical specimens collected in
+SurePath with the BD Onclarity HPV Assay to support the primary
+screening indication.
+This longitudinal study involves the follow-up of women aged 25
+or older from the baseline study who underwent the colposcopy
+procedure but did not receive treatment.
+In addition,
+a random selection of NILM/HPV negative women who did not
+undergo colposcopy/biopsy will also be followed up in the
+longitudinal study.
+The study population encompasses women with abnormal cytology (i.e.,
+ASC-US or greater),
+HPV positive women with normal cytology,
+a subset of women who were HPV negative with normal cytology,
+and those with unsatisfactory cytology results.
+Women will undergo annual cytology screening for three years,
+and those subjects with abnormal cytology will be invited to
+proceed to colposcopy.
+This study will provide additional data regarding the clinical
+performance of the BD Onclarity HPV
+
+Assay, including absolute risks,
+predictive values,
+and likelihood ratios for women aged 25 years and older
+undergoing primary screening with the BD Onclarity HPV Assay.
+
+The applicant’s manufacturing facilities have been inspected
+and found to be in compliance with the device Quality System
+(QS) regulation (21 CFR 820).
+
+== XV. APPROVAL SPECIFICATIONS
+
+Directions for use:
+See device labeling.
+
+Hazards to Health from Use of the Device:
+See Indications,
+Contraindications,
+Warnings, Precautions,
+and Adverse Events in the device labeling.
+
+Post-approval Requirements and Restrictions:
+See approval order.
+
+== XVI. REFERENCES
+
+Darragh, T et. al.
+The Lower Anogenital Squamous Terminology Standardization
+Project for HPV-Associated Lesions:
+Background and Consensus Recommendations From the College of
+American Pathologists and the American Society for Colposcopy
+and Cervical Pathology. 2012
