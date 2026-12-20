@@ -1,0 +1,228 @@
+// gudid-04053252279362
+// Topic: GUDIDRecord_04053252279362
+// Type: reference
+// Status: review
+:topic-id: gudid-04053252279362
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 62583, Light Diagnostics hMPV DFA Reagent, EMD Millipore Corporation, human metapneumovirus, hMPV reagent, 5091, OMG, K093815, IVD
+:topic-summary: Describes the AccessGUDID device record for DI 04053252279362: Light Diagnostics hMPV DFA Reagent, version or model and catalog number 5091, from EMD Millipore Corporation, a fluorescent immunoassay reagent for human metapneumovirus (GMDN term 62583, product code OMG, premarket submission K093815), stored at 2 to 8 degrees Celsius and no longer in commercial distribution since April 30, 2023.
+:topic-notes: GUDID record, whole document, converted from the PDF and corrected as described here, exempt from size bounds as for the other GUDID records. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a 'Terms of Use' for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record prints the labeler D-U-N-S number, kept as converted by decision. The retrieval date, December 18, 2026, is the date chosen by the user (the date the file was added); the PDF's own metadata gives a creation date of December 15, 2026 and the PDF prints no date. The PDF is a browser print that includes the site banner 'NIH Websites Are Changing' (with its Executive Order 14434 text and links), kept as converted by decision; this is a deviation from a record-only reproduction. Converted with the tagged engine (the converter's own title line was replaced by the topic title). Data integrity: 0 items to review, 0 corrected automatically. Corrected from the page images: the GMDN Term Name cell was truncated by the converter ('Human metapneumovirus (hMPV) antigen IVD, kit,') and now reads 'Human metapneumovirus (hMPV) antigen IVD, kit, fluorescent immunoassay' as printed on page 2; the ligature characters in 'Definition', 'Identification', 'defined' and 'fluorescent' are written as plain letters. The converter's in-order text check failed (page 1 is one table in which the DEVICE title runs into the Notice line and the wrapped brand name interleaves with the DI fields); the page was restructured by decision to the layout of the PAXgene record (gudid-04053727611659): the banner is a one-column, two-row table, the device and Notice line and the DI information are separate tables split into the PDF's two columns, fields are separated by hard line breaks, the GMDN line follows the characteristics table and index terms use the 'device identification, ...' scheme. Pictures: the AccessGUDID logo is kept as image-01; the small info icon and the banner's flag and close icons are dropped. Name and link flags: The premarket documents describe the hMPV Reagent (Catalog No. 5091) as the one-vial reagent component of the Light Diagnostics Human Metapneumovirus DFA kit; the GUDID name 'Light Diagnostics hMPV DFA Reagent' and catalog number 5091 match that component, and K093815 is printed in this record. The GUDID flag 'Prescription Use (Rx): No' differs from the decision summary ('For prescription use only'); it is kept as printed. GMDN term 62583 (human metapneumovirus antigen IVD kit, fluorescent immunoassay) is the same on all three Light Diagnostics hMPV records; the FDA 510(k) database page for K093815 returned HTTP 400 when it was checked, so the 510(k) number was confirmed from the premarket documents only. Ten index terms.
+:topic-related: dex-k093815, ext-fda-k093815-510k-summary, gudid-04053252282133, gudid-04053252518584
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 04053252279362: Light Diagnostics hMPV DFA Reagent, EMD Millipore Corporation. Public Version Number 2, Public Version Date August 25, 2023, DI Record Publish Date April 17, 2020. Accessed December 18, 2026. https://accessgudid.nlm.nih.gov/devices/04053252279362
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-04053252279362]]
+= GUDIDRecord_04053252279362
+
+indexterm:[device identification, primary DI]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+|===
+
+image::gudid/04053252279362/04053252279362-gudid-record-image-01.png["Picture on page 1",width=200]
+
+[cols="<60,<40",width=100%,options=noheader]
+|===
+|DEVICE: Light Diagnostics hMPV DFA Reagent (04053252279362) |*Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov].
+|===
+
+== DEVICE IDENTIFIER (DI) INFORMATION
+
+[cols="<58,<42",width=100%,options=noheader]
+|===
+|[.underline]##Brand Name:## Light Diagnostics hMPV DFA Reagent +
+[.underline]##Version or Model:## 5091 +
+[.underline]##Commercial Distribution Status:## Not in Commercial Distribution +
+Catalog Number: 5091 +
+Company Name: EMD Millipore Corporation +
+Device Description: Light Diagnostics hMPV DFA Reagent
+|[.underline]##Primary DI Number:## 04053252279362 +
+[.underline]##Issuing Agency:## GS1 +
+Commercial Distribution End Date: April 30, 2023 +
+[.underline]##Device Count:## 1 +
+[.underline]##Labeler D-U-N-S® Number++*++:## 829517072 ++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]
+|===
+
+== DEVICE CHARACTERISTICS
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |No
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+=== GMDN
+
+GMDN *GMDN©* Term Code,
+Names and Definitions
+(++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]):
+*GMDN®* is a registered trademark of The GMDN Agency.
+All rights reserved.
+Used under licence from The GMDN Agency Ltd.
+
+indexterm:[device identification, GMDN]
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Definition |GMDN Term Status |Implantable ?
+
+|62583 |Human metapneumovirus (hMPV) antigen IVD, kit, fluorescent immunoassay |A collection of reagents and other associated materials intended to be used for the qualitative and/or quantitative detection of antigens from human metapneumovirus (hMPV) in a clinical specimen, using a fluorescent immunoassay method. |Active |false
+|===
+
+=== FDA PRODUCT CODE
+
+indexterm:[device identification, FDA product code]
+
+[cols="<23,<77",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|OMG |Antisera, Fluorescent, Human Metapneumovirus
+|===
+
+=== FDA PREMARKET SUBMISSION
+
+indexterm:[device identification, premarket submission]
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K093815 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+=== STERILIZATION
+
+indexterm:[device identification, sterilization]
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+=== STORAGE AND HANDLING
+
+indexterm:[device identification, storage and handling]
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 8 Degrees Celsius
+|===
+
+=== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+indexterm:[device identification, record status and public version]
+
+[.underline]##Public Device Record Key:##
+6d2dd41d-69e6-4c9f-a583-a07abca9761c
+
+[.underline]##Public Version Date:## August 25,
+2023
+
+[.underline]##Public Version Number:## 2
+
+[.underline]##DI Record Publish Date:## April 17,
+2020
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+=== PACKAGE DI
+
+indexterm:[device identification, package DI]
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+=== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+=== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+=== DIRECT MARKING (DM)
+
+indexterm:[device identification, direct marking]
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+=== PRODUCTION IDENTIFIER(S) IN UDI
+
+indexterm:[device identification, production identifiers]
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identification Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently defined
