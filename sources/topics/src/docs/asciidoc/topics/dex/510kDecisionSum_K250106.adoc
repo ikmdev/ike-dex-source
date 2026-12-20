@@ -1,0 +1,315 @@
+// dex-k250106
+// Topic: 510kDecisionSum_K250106
+// Type: reference
+// Status: review
+:topic-id: dex-k250106
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K250106, Assay and Instrument, SAF, Signos Glucose Monitoring System, Signos Inc., integrated continuous glucose monitor, mobile application, predicate K234070, Stelo Glucose Biosensor System, substantial equivalence
+:topic-summary: Whole-document DeX record of K250106: the FDA 510(k) Decision Summary (Assay and Instrument) for the Signos Glucose Monitoring System (product code SAF, 21 CFR 862.1355, Class II), an over-the-counter mobile application that displays data from an integrated continuous glucose monitor, with the K234070 Stelo Glucose Biosensor System predicate comparison, supportive human factors, software and cybersecurity data and conclusion.
+:topic-notes: Whole-document DeX record, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the three detection signals ('510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION', 'DECISION SUMMARY' with the template name ASSAY AND INSTRUMENT, and 'A 510(k) Number' with K250106). File name 510kDecisionSum_K250106 follows the repository convention, not the DeXRecord_ name in IKE-DEX-INGEST. Roman-numeral sections I to IX are level-2 headings and their lettered subsections level 3. The PDF asserts no copyright, trademark-ownership or license terms. The retrieval date, December 18, 2026, is the date chosen by the user. The source URL was confirmed: the file fetched on December 18, 2026 from https://www.accessdata.fda.gov/cdrh_docs/reviews/K250106.pdf is byte-identical to the supplied PDF (the SHA-256 values are equal). The PDF's metadata gives a title 'K250106', author 'Klonoff, Alexander' (FDA staff), subject 'Signos Glucose Monitoring System', created March 26, 2025 with Acrobat PDFMaker 24 for Word. Name flag, accepted by the user: this document and the applicant's 510(k) summary (ext-fda-k250106-510k-summary) name the device 'Signos Glucose Monitoring System', while the GUDID record (gudid-00860013992606) names it 'Signos Glucose Management System'; the link rests on the premarket submission number K250106 in the GUDID record. Converted with the tagged engine (the converter's own title line, taken from the PDF metadata, was replaced by the topic title). Converter exit status 0, no data-check items. The fidelity check failed the text gate (content recall 99.3% against 99.5%) only because the numerals of the numbered lists in sections IV.B and VII.A are converted to list syntax; no words are missing. Corrections and formatting: the bold run-in heading 'Software Verification and Validation' was set on its own line like 'Human Factors' and 'Cybersecurity'; the FDA footer address of page 1 ('Food and Drug Administration, 10903 New Hampshire Avenue, Silver Spring, MD 20993-0002, www.fda.gov') is page furniture and is not reproduced, like the page numbers 'K250106 - Page n of 5'; the FDA letterhead picture is kept as image-01 with a text alt. The comparison table in section V.C was checked against the page images (it spans pages 3 and 4 and is one table, with the 'General Device Characteristic Similarities' and 'Differences' banner rows), no change. Checked, no change: the underlined list titles are printed underlined; the table cell 'Sensor' places 'Not included in clearance' under K250106 and 'Included in clearance' under K234070 as printed. Printed oddities are left as printed: the quotation in the Cybersecurity paragraph closes after 'Premarket Submissions' without an opening quotation mark, and 'set-up' and 'Not Applicable.' capitalization. Eleven index terms.
+:topic-related: gudid-00860013992606, ext-fda-k250106-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary, Assay and Instrument: K250106, Signos Glucose Monitoring System. Applicant: Signos, Inc. Document K250106, 5 pages, PDF created March 26, 2025. Accessed December 18, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K250106.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k250106]]
+= 510kDecisionSum_K250106
+
+image::dex/k250106/k250106-510k-decision-summary-image-01.jpg["U.S. Food and Drug Administration logo",width=255]
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY* +
+ASSAY AND INSTRUMENT
+
+== I Background Information:
+
+=== A 510(k) Number
+
+indexterm:[510(k) number, K250106]
+
+K250106
+
+=== B Applicant
+
+indexterm:[applicant, Signos Inc.]
+
+Signos, Inc.
+
+=== C Proprietary and Established Names
+
+indexterm:[proprietary name, Signos Glucose Monitoring System]
+
+Signos Glucose Monitoring System
+
+=== D Regulatory Information
+
+indexterm:[product code, SAF]
+
+[cols="^25,^25,^25,^25",width=100%,options=noheader]
+|===
+|*Product Code(s)* |*Classification* |*Regulation Section* |*Panel*
+
+|SAF |Class II |21 CFR 862.1355 - Integrated Continuous Glucose Monitoring System |CH - Clinical Chemistry
+|===
+
+== II Submission/Device Overview:
+
+=== A Purpose for Submission:
+
+New device
+
+=== B Type of Test:
+
+indexterm:[type of test, amperometric glucose oxidase]
+
+Quantitative,
+amperometric assay (Glucose Oxidase)
+
+== III Intended Use/Indications for Use:
+
+=== A Intended Use(s):
+
+See Indications for Use below.
+
+=== B Indication(s) for Use:
+
+indexterm:[indications for use, over-the-counter glucose display]
+
+The Signos Glucose Monitoring System is an over-the-counter
+(OTC) mobile device application that receives data from an
+integrated Continuous Glucose Monitor (iCGM) sensor and is
+intended to continuously measure,
+record, analyze,
+and display glucose values in people 18 years and older not on insulin.
+The Signos System helps to identify normal (euglycemic) and low
+or high (dysglycemic) glucose levels.
+The Signos System may also help the user better understand how
+lifestyle and behavior modification,
+including diet and exercise,
+impact glucose excursions.
+This information may be useful in helping users to maintain a
+healthy weight.
+
+The user is not intended to take medical action based on the
+device output without consultation with a qualified healthcare professional.
+
+=== C Special Conditions for Use Statement(s):
+
+OTC - Over The Counter
+
+== IV Device/System Characteristics:
+
+=== A Device Description:
+
+indexterm:[device description, mobile application and iCGM]
+
+Signos Glucose Monitoring System is a mobile device application
+that receives data from the Dexcom Stelo Biosensor iCGM and
+used to help people better understand their impact on their
+glucose results and how those glucose results impact other
+areas of their health.
+
+The Signos Glucose Monitoring System consists of the smartphone
+application (on iOS or Android) and is paired with the Dexcom
+Stelo Glucose Biosensor System (distributed by Signos,
+Inc. upon payment and activation of the Signos Glucose
+Monitoring System).
+The application is obtained by downloading it from an App-Store (e.g.
+Google Play or Apple Store) and then activated by account setup with Signos,
+Inc.
+
+Once activated,
+the Signos Glucose Monitoring System application functions as a
+primary display for a paired,
+off-the-shelf,
+Dexcom Stelo iCGM (K234070) by showing the user’s glucose
+reading along with a historic trend.
+The Signos Glucose Monitoring System is not intended to be used
+by people on insulin.
+
+The Signos Glucose Monitoring System includes several
+algorithms that analyze glucose values.
+These algorithms are variously intended to help identify
+euglycemic and dysglycemic glucose levels,
+and to help users better understand how lifestyle and behavior modification,
+including diet and exercise,
+impact glucose excursions.
+These algorithms are not intended to aid in the management of any disease.
+
+=== B Instrument Description Information:
+
+. [.underline]##Instrument Name:##
++
+Signos Glucose Monitoring System
+
+. [.underline]##Specimen Identification:##
++
+Not applicable
+
+. [.underline]##Specimen Sampling and Handling:##
++
+Not applicable
+
+. [.underline]##Calibration:##
++
+Not applicable to subject device.
+The Stelo Glucose Biosensor System (K234070) is factory calibrated.
+
+. [.underline]##Quality Control:##
++
+Not applicable
+
+This medical device product has functions subject to FDA
+premarket review as well as functions that are not subject to
+FDA premarket review.
+For this application,
+if the product has functions that are not subject to FDA
+premarket review,
+FDA assessed those functions only to the extent that they
+either could adversely impact the safety and effectiveness of
+the functions subject to FDA premarket review or they are
+included as a labeled positive impact that was considered in
+the assessment of the functions subject to FDA premarket review.
+
+== V Substantial Equivalence Information:
+
+=== A Predicate Device Name(s):
+
+indexterm:[predicate device, Stelo Glucose Biosensor System]
+
+Stelo Glucose Biosensor System
+
+=== B Predicate 510(k) Number(s):
+
+indexterm:[predicate 510(k), K234070]
+
+K234070
+
+=== C Comparison with Predicate(s):
+
+[cols="<37,<32,<32",width=88%,options=noheader]
+|===
+|*Device & Predicate Device(s):* ^|[.underline]##K250106## ^|[.underline]##K234070##
+
+|Device Trade Name |Signos Glucose Monitoring System |Stelo Glucose Biosensor System
+
+|*General Device Characteristic Similarities* | |
+
+|Use Setting |Home use |Same
+
+|Intended Use Population |Persons who are not on insulin therapy age 18 years and older |Same
+
+|Type of Use |Over-the-counter use |Same
+
+|Displayed Range |70-250 mg/dL |Same
+
+|Display Device Update Interval |Every 15 minutes |Same
+
+|Glucose Alerts and Alarms |None |Same
+
+|*General Device Characteristic Differences* | |
+
+|Sensor |Not included in clearance. Uses same sensor as cleared in predicate |Included in clearance.
+
+|Principle of Operation
+|Mobile device application displaying data
+
+Uses same sensor as cleared in predicate.
+|Mobile device application displaying data and biosensor: Amperometric measurement of current proportional to glucose concentration in interstitial fluid via glucose oxidase chemical reaction
+|===
+
+== VI Standards/Guidance Documents Referenced:
+
+None
+
+== VII Performance Characteristics (if/when applicable):
+
+=== A Analytical Performance:
+
+. [.underline]##Precision/Reproducibility:##
++
+Previously established in K234070.
+
+. [.underline]##Linearity:##
++
+Previously established in K234070.
+
+. [.underline]##Analytical Specificity/Interference:##
++
+Previously established in K234070.
+
+. [.underline]##Accuracy (Instrument):##
++
+Not applicable.
+
+. [.underline]##Carry-Over:##
++
+Not Applicable.
+
+=== B Other Supportive Instrument Performance Characteristics Data:
+
+indexterm:[human factors, software verification and cybersecurity]
+
+The following supportive performance characteristics were
+verified or validated through studies conducted on the subject device.
+
+*Human Factors*
+
+Eighteen participants enrolled in the study.
+Before entering the study session,
+participants completed a Health Assessment Questionnaire (HAQ).
+Fifteen of eighteen participants correctly self-selected as
+intended users.
+Participants representing intended users of the Product
+completed in-App onboarding,
+set-up the biosensor and paired it,
+logged meal and exercise information,
+and reviewed various App screens and answered questions about them.
+
+*Software Verification and Validation*
+
+Software verification and validation testing was conducted in
+accordance with established specifications and IEC 62304 and
+documentation was provided as recommended by FDA Guidance
+“Guidance for the Content of Premarket Submissions for Device
+Software Functions,” June 14,
+2023. The test results for the Signos Glucose Monitoring System
+met acceptance criteria and are acceptable for their intended use.
+
+*Cybersecurity*
+
+Signos has provided cybersecurity risk management documentation
+for the Signos Glucose Monitoring System that includes analysis
+of confidentiality,
+integrity,
+and availability for data,
+information and software related to the Signos Glucose
+Monitoring System in accordance with the FDA Guidance
+Cybersecurity in Medical Devices:
+Quality System Considerations and Content of Premarket
+Submissions” (September 27,
+2023). For each identified threat and vulnerability risk event scenario,
+risk assessment of impact to confidentiality,
+integrity,
+and availability was performed and documented within the
+cybersecurity risk management documentation.
+Appropriate risk mitigation controls have been implemented and tested.
+In addition,
+Signos has controls and processes in place to ensure continued
+support for keeping the device secure and to ensure that the
+device firmware,
+software and components are malware free.
+
+== VIII Proposed Labeling:
+
+The labeling supports the finding of substantial equivalence
+for this device.
+
+== IX Conclusion:
+
+indexterm:[substantial equivalence, conclusion]
+
+The submitted information in this premarket notification is
+complete and supports a substantial equivalence decision.

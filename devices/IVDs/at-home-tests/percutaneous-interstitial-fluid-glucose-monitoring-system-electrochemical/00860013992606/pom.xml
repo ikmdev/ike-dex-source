@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00860013992606</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00860013992606: Signos Glucose Management System</name>
+    <description>Source documents for SIGNOS, INC. Signos Glucose Management System (Signos Glucose Monitoring System) (GUDID, 510(k) decision summary K250106 and 510(k) summary with the FDA clearance letter), rebuilt from the topic library. The labeling (IFU) and the DeX record are not yet ingested.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00860013992606</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
