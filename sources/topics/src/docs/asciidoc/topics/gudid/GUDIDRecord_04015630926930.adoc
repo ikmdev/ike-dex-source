@@ -1,0 +1,235 @@
+// gudid-04015630926930
+// Topic: GUDIDRecord_04015630926930
+// Type: reference
+// Status: review
+:topic-id: gudid-04015630926930
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 59090, Tinaquant Hemoglobin A1c Gen2, Roche Diagnostics GmbH, glycated haemoglobin IVD kit nephelometry turbidimetry, LCP, K072714, IVD
+:topic-summary: Describes the AccessGUDID device record for DI 04015630926930: Tinaquant Hemoglobin A1c Gen2 Whole blood and Hemolysate Application, version or model and catalog number 5401640190, device count 1, from Roche Diagnostics GmbH, a single-use, prescription-use glycated haemoglobin (HbA1c) IVD kit (nephelometry/turbidimetry) under GMDN term 59090, product code LCP and premarket submission K072714, in commercial distribution.
+:topic-notes: GUDID record, whole document, converted from the 3-page PDF (tagged engine; the converter's own title line was replaced by the topic title) and restructured to follow the model record gudid-04053727611659: banner, logo, device/notice line and DI information are separate tables, the DI information is split into its two PDF columns, 'DEVICE IDENTIFIER (DI) INFORMATION', 'DEVICE CHARACTERISTICS', 'DEVICE RECORD STATUS', 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS' and 'CUSTOMER CONTACT' are level-2 headings, 'GMDN' and the product, sterilization, storage, size and identifier headings are level 3, the device and DI fields are separated by hard line breaks, and the index terms use the 'device identification, ...' scheme. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a 'Terms of Use' for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record prints the labeler D-U-N-S number, kept as converted. The retrieval date, December 18, 2026, is the date chosen by the user; the PDF's own metadata gives a creation date of December 1, 2026 (browser print, Skia/PDF) and the PDF prints no date. The AccessGUDID page https://accessgudid.nlm.nih.gov/devices/04015630926930 was reachable (HTTP 200) when checked. The PDF is a browser print that includes the site banner 'NIH Websites Are Changing' (with its Executive Order 14434 text and links), kept as converted by decision. Corrections from the page images: the GMDN term name, which the converter split as 'nephelometry/turb idimetry' at a line wrap, is restored to 'Glycated haemoglobin (HbA1c) IVD, kit, nephelometry/turbidimetry' (the definition is complete in the PDF). Fidelity check, left as converted by decision: the in-order text gate failed (89.5% against 99%; content recall 100%) because page 1 is one table in which the title, the Notice and the DI fields are interleaved by the converter; 'DEVICE' is plain text; 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' is doubled (the PDF runs the two words together); the ligature characters in 'Definition', 'Identification' and 'defined' are kept; the AccessGUDID logo is kept as image-01, and the banner's flag and close icons and the small info icon are not reproduced. Name and scope flags accepted by decision: (1) the GUDID brand name 'Tinaquant Hemoglobin A1c Gen2 Whole blood and Hemolysate Application' has no hyphen or period and adds the application wording, while the 510(k) documents name the device 'Tina-Quant Hemoglobin A1c Gen.2 Test System'; (2) the GUDID labeler is Roche Diagnostics GmbH, while the 510(k) applicant is Roche Diagnostics Corp.; (3) the catalog number and model are both 5401640190 and no 510(k) document prints a catalog number, so the link rests on K072714 alone; (4) the GMDN term name says 'kit' while the record says Kit: No, an inconsistency kept as printed; (5) the record covers the whole blood and hemolysate application, while K072714 covers an extended measuring range on the Integra 800 analyzers and names further Integra and cobas c platforms. Ten index terms.
+:topic-related: ext-fda-k072714-review-memo, ext-fda-k072714-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 04015630926930: Tinaquant Hemoglobin A1c Gen2 Whole blood and Hemolysate Application, Roche Diagnostics GmbH. Public Version Number 3, Public Version Date July 6, 2018, DI Record Publish Date September 20, 2016. Accessed December 18, 2026. https://accessgudid.nlm.nih.gov/devices/04015630926930
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-04015630926930]]
+= GUDIDRecord_04015630926930
+
+indexterm:[device identification, primary DI]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|===
+
+image:gudid/04015630926930/04015630926930-gudid-record-image-01.png["Picture
+on page 1",width=200]
+
+|===
+
+|DEVICE: Tinaquant Hemoglobin A1c Gen2 Whole blood and Hemolysate Application (04015630926930) | *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov].
+
+|===
+
+
+== DEVICE IDENTIFIER (DI) INFORMATION
+|===
+
+|
+
+[.underline]##Brand Name:## Tinaquant Hemoglobin A1c Gen2 Whole blood and Hemolysate Application +
+ [.underline]##Version or Model:## 5401640190 +
+  [.underline]##Commercial Distribution Status:## In Commercial Distribution Catalog Number: 5401640190 +
+   Company Name: Roche Diagnostics GmbH +
+    Device Description: No description.
+
+    | [.underline]##Primary DI Number:## 04015630926930 +
+[.underline]##Issuing Agency:## GS1 +
+Commercial Distribution End Date: +
+[.underline]##Device Count:## 1 +
+[.underline]##Labeler D-U-N-S® Number++*++:## 315028860 ++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]
+
+|===
+
+
+== DEVICE CHARACTERISTICS
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |Yes
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+=== GMDN
+
+GMDN *GMDN©* Term Code,
+Names and Deﬁnitions
+(++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]):
+*GMDN®* is a registered trademark of The GMDN Agency.
+All rights reserved.
+Used under licence from The GMDN Agency Ltd.
+
+indexterm:[device identification, GMDN]
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|59090 |Glycated haemoglobin (HbA1c) IVD, kit, nephelometry/turbidimetry |A collection of reagents and other associated materials intended to be used for the qualitative and/or quantitative detection of glycated haemoglobin (HbA1c) in a clinical specimen, using a nephelometry/turbidimetry method. |Active |false
+|===
+
+=== FDA PRODUCT CODE
+
+indexterm:[device identification, FDA product code]
+
+[cols="<26,<74",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|LCP |ASSAY, GLYCOSYLATED HEMOGLOBIN
+|===
+
+=== FDA PREMARKET SUBMISSION
+
+indexterm:[device identification, premarket submission]
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K072714 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+=== STERILIZATION
+
+indexterm:[device identification, sterilization]
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+=== STORAGE AND HANDLING
+
+indexterm:[device identification, storage and handling]
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 8 Degrees Celsius
+|===
+
+=== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+indexterm:[device identification, record status and public version]
+
+[.underline]##Public Device Record Key:##
+ec1769bf-6320-4e13-bde1-02e8f6161219
+
+[.underline]##Public Version Date:## July 06,
+2018
+
+[.underline]##Public Version Number:## 3
+
+[.underline]##DI Record Publish Date:## September 20,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+=== PACKAGE DI
+
+indexterm:[device identification, package DI]
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+=== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+=== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+=== DIRECT MARKING (DM)
+
+indexterm:[device identification, direct marking]
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+=== PRODUCTION IDENTIFIER(S) IN UDI
+
+indexterm:[device identification, production identifiers]
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently deﬁned

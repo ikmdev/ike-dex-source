@@ -1,0 +1,80 @@
+// ext-fda-k072714-review-memo
+// Topic: Tina-Quant Hemoglobin A1c Gen.2 510(k) Review Memorandum K072714
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k072714-review-memo
+:topic-type: reference
+:topic-status: review
+:topic-keywords: Special 510(k), review memorandum, K072714, Roche Diagnostics, Tina-Quant Hemoglobin A1c Gen.2, device modification, measuring range, potassium fluoride/Na2-EDTA, substantial equivalence, design controls
+:topic-summary: Reproduces the FDA ODE Review Memorandum for Special 510(k) K072714, a device modification of the Tina-Quant Hemoglobin A1c Gen.2 Test System (Roche Diagnostics Corp.): checklist of required items, the extension of the measuring range from 0.3 - 2.6 g/dL to 0.3 - 3.4 g/dL HbA1c and the notice of a new potassium fluoride/Na2-EDTA anticoagulant, and the reviewer's recommendation of substantial equivalence to K052464.
+:topic-notes: Whole-document topic, 1-page PDF (text layer) reproduced with the corrections named below, no decomposition needed. This is a Special 510(k) review memorandum and it fails the README decision-summary gate: page 1 is headed 'SPECIAL 510(k): Device Modification' and 'ODE Review Memorandum' with 'RE: DOCUMENT NUMBER k072714', with no '510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION' heading, no 'DECISION SUMMARY' heading and no 'A. 510(k) Number:' field. It is therefore not a DeX record and is ingested as an ext/regulatory topic by decision, as for the same document type K033009 (ext-fda-k033009-review-memo) and K033185; the file was supplied as K072714_510k_decision_summary.pdf. The memo prints the device as 'Tina-Quant Hemoglobin A1c Gen.2 Test System' and the applicant as 'Roche Diagnostics Corp.', names the previously cleared device K052464 (printed in lowercase, 'k052464'), and prints no reviewer name, signature or date. The GUDID brand name 'Tinaquant Hemoglobin A1c Gen2 Whole blood and Hemolysate Application' differs from the printed name (gap accepted by decision; see gudid-04015630926930). The PDF metadata gives the title 'Helps you design a customized memo', author 'jvc', creator Acrobat PDFMaker 7.0.7 for Word, and a creation date of April 25, 2008; the converter's title line (taken from that metadata) was replaced by the topic title. The retrieval date, December 18, 2026, is the date chosen by the user. The PDF prints no URL; the address in :topic-citation: is the FDA review-document path for this K-number, fetched on December 18, 2026 (HTTP 200, 16263 bytes), and the SHA-256 of the fetched bytes (9cb2489a3ec3a1154cfd48e962e1c16a2df2746efface6bbfe22f9d3739853e8) equals that of the supplied PDF, so the address is confirmed to serve this document. The FDA 510(k) database page https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K072714 was also reachable (HTTP 200). Converted with the tagged engine: zero data-integrity findings, zero '// Check' and zero '// REVIEW' comments; the fidelity gates all passed (content recall 99.6%, in-order recall 99.2%). Rewritten from the converted text by the user's conventions, with the words unchanged: the checklist is one nested list (items 1 to 6, sub-items a) to c) and i) and ii) under item 5, the bold modification statement continuing item 3), the mid-sentence line breaks and the broken 'Indications for Use Enclosure' line of item 6 were rejoined, and the 'To: THE FILE RE: DOCUMENT NUMBER k072714' line was kept on one line. The text matches the page image; the printed spacing 'MODIFICATION (S)' is kept as printed. No copyright notice is stated. Seven index terms.
+:topic-related: gudid-04015630926930, ext-fda-k072714-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Special 510(k): Device Modification, ODE Review Memorandum: K072714, Tina-Quant Hemoglobin A1c Gen.2 Test System (GUDID name Tinaquant Hemoglobin A1c Gen2 Whole blood and Hemolysate Application). Applicant: Roche Diagnostics Corp. Document K072714, 1 page, PDF created April 25, 2008. Accessed December 18, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K072714.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k072714-review-memo]]
+= Tina-Quant Hemoglobin A1c Gen.2 510(k) Review Memorandum K072714
+
+indexterm:[regulatory decision, special 510(k)]
+
+*SPECIAL 510(k):
+Device Modification* +
+*ODE Review Memorandum*
+
+*To:* THE FILE *RE:* DOCUMENT NUMBER [.underline]##k072714##
+indexterm:[510(k) number, K072714]
+
+This 510(k) submission contains information/data on
+modifications made to the SUBMITTER’S own Class II,
+Class III or Reserved Class I devices requiring 510(k).
+The following items are present and acceptable (delete/add
+items as necessary) for the Tina-Quant Hemoglobin A1c Gen.2 Test System:
+indexterm:[special 510(k), device modification]
+
+. The name and 510(k) number of Roche Diagnostics Corp.'s Previously Cleared Device, Tina-Quant Hemoglobin A1c Gen.2 Test System, cleared under k052464.
+(For a preamendments device, a statement to this effect has been provided.)
+
+. Submitter’s statement that the *INDICATION/INTENDED USE* of the modified device as described in its labeling *HAS NOT CHANGED* along with the proposed labeling which includes instructions for use, package labeling, and, if available, advertisements or promotional materials.
+
+. A description of the device *MODIFICATION (S),* including clearly labeled diagrams, engineering drawings, photographs, user’s and/or service manuals in sufficient detail to demonstrate that the *FUNDAMENTAL SCIENTIFIC TECHNOLOGY* of the modified device *has not changed*_._
++
+*This change was to extend the measuring range from 0.3 - 2.6
+g/dL to 0.3 - 3.4 g/dL HbA1c.
+Additional information was provided on previous labeling
+changes for a new anticoagulant potassium fluoride/Na2-EDTA.*
+indexterm:[device modification, extended measuring range]
+
+. *Comparison Information* (similarities and differences) to applicant’s legally marketed predicate device including, labeling, intended use, and physical characteristics.
+
+. A *Design Control Activities Summary* which includes:
+indexterm:[design control activities summary]
+
+.. Identification of Risk Analysis method(s) used to assess the impact of the modification on the device and its components, and the results of the analysis
+
+.. Based on the Risk Analysis, an identification of the verification and/or validation activities required, including methods or tests used and acceptance criteria to be applied
+
+.. A declaration of conformity with design controls.
+The declaration of conformity should include:
+indexterm:[declaration of conformity, design controls]
+
+... A statement signed by the individual responsible, that, as required by the risk analysis, all verification and validation activities were performed by the designated individual(s) and the results demonstrated that the predetermined acceptance criteria were met, and
+
+... A statement signed by the individual responsible, that the manufacturing facility is in conformance with design control procedure requirements as specified in 21 CFR 820.30 and the records are available for review.
+
+. A *Truthful and Accurate Statement*, a *510(k) Summary or Statement* and the *Indications for Use Enclosure (and Class III Summary for Class III devices).*
+
+The labeling for this modified subject device has been reviewed
+to verify that the indication/intended use for the device is
+unaffected by the modification.
+In addition,
+the submitter’s description of the particular modification(s)
+and the comparative information between the modified and
+unmodified devices demonstrate that the fundamental scientific
+technology has not changed.
+The submitter has provided the design control information as
+specified in The New 510(k) Paradigm and on this basis,
+I recommend the
+indexterm:[substantial equivalence, recommendation]
+device be determined substantially equivalent to the previously
+cleared (or their preamendment) device.
