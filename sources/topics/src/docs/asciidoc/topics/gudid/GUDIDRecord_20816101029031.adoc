@@ -1,0 +1,239 @@
+// gudid-20816101029031
+// Topic: GUDIDRecord_20816101029031
+// Type: reference
+// Status: review
+:topic-id: gudid-20816101029031
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 47922, LIAISON NES FLU A/B, RSV & COVID-19, DiaSorin Molecular LLC, multiple-genus respiratory virus NAT kit, QOF, K251978, IVD
+:topic-summary: Describes the AccessGUDID device record for DI 20816101029031: LIAISON NES® FLU A/B, RSV & COVID-19, version or model and catalog number NES4450, from DIASORIN MOLECULAR LLC, a prescription-use IVD kit under GMDN term 47922 (multiple-genus respiratory virus nucleic acid kit, NAT), product codes QOF and OOI and premarket submission K251978, in commercial distribution, stored at 15 to 25 degrees Celsius.
+:topic-notes: GUDID record, whole document, exempt from size bounds as for the other GUDID records. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a 'Terms of Use' for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record prints the labeler D-U-N-S number, kept. The retrieval date, December 18, 2026, is the date chosen by the user (the date the file was added); the PDF's own metadata gives a creation date of December 1, 2026 and the PDF prints no date. The PDF is a browser print that includes the site banner 'NIH Websites Are Changing' (with its Executive Order 14434 text and links), kept by decision. Converted with the tagged engine; the converter's own title line (which carried '&amp;' from the PDF title) was replaced by the topic title. Not a scan. Corrections from the page images and the PDF text layer: ligature characters (fi, fl, ff) were replaced by the plain letters, including the last two characters of the Public Device Record Key (fced7dd2-1c2a-4b82-98f1-27b97db0d7ff); the GMDN term definition, which the converter cut off after 'influenza', was restored in full. Structured like the PAXgene record (gudid-04053727611659): banner as one column and two rows, headings at levels 2 and 3 with GMDN as a level-3 heading, hard line breaks in the device identifier block, and ten index terms. Layout items left as in that model: 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' is doubled (the PDF runs the words together); the AccessGUDID logo is kept as image-01 and the small info icon is not used. Data integrity: 0 items to review; the fidelity text gate failed only on in-order recall (91.8% for 031 and 90.4% for 048 against 99%; content recall 100%) because page 1 interleaves the two columns of the device block and the Notice, which was restructured here. Name check: the FDA 510(k) database page for K251978 returned HTTP 400 and was not checked; the AccessGUDID page matches this record. The GUDID brand name 'LIAISON NES® FLU A/B, RSV & COVID-19' matches the proprietary and established name in K251978 ('LIAISON NES FLU A/B, RSV & COVID-19') apart from the ® mark; the PDF's DEVICE heading wraps over two lines but is not truncated (the PDF metadata title and the AccessGUDID page give the full name). The record gives no device description, and lists product code OOI, which the K251978 documents do not mention. This is the assay of K251978, which shares the premarket number with the control swab kit (gudid-20816101029048). Accepted by the user: name flags noted here, record kept.
+:topic-related: dex-k251978, ext-fda-k251978-510k-summary, gudid-20816101029048
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 20816101029031: LIAISON NES® FLU A/B, RSV & COVID-19, DIASORIN MOLECULAR LLC. Public Version Number 1, Public Version Date January 30, 2026, DI Record Publish Date January 22, 2026. Accessed December 18, 2026. https://accessgudid.nlm.nih.gov/devices/20816101029031
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-20816101029031]]
+= GUDIDRecord_20816101029031
+
+indexterm:[device identification, primary DI]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|===
+
+image::gudid/20816101029031/20816101029031-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|===
+
+|DEVICE: LIAISON NES® FLU A/B, RSV & COVID-19 (20816101029031) | *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov].
+
+|===
+
+
+== DEVICE IDENTIFIER (DI) INFORMATION
+|===
+
+|
+
+[.underline]##Brand Name:## LIAISON NES® FLU A/B, RSV & COVID-19 +
+ [.underline]##Version or Model:## NES4450 +
+  [.underline]##Commercial Distribution Status:## In Commercial Distribution +
+   Catalog Number: NES4450 +
+    Company Name: DIASORIN MOLECULAR LLC +
+     Device Description: No description.
+
+    | [.underline]##Primary DI Number:## 20816101029031 +
+[.underline]##Issuing Agency:## GS1 +
+Commercial Distribution End Date: +
+[.underline]##Device Count:## 1 +
+[.underline]##Labeler D-U-N-S® Number++*++:## 080271715 ++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]
+
+|===
+
+
+== DEVICE CHARACTERISTICS
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+=== GMDN
+
+GMDN *GMDN©* Term Code,
+Names and Definitions
+(++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]):
+*GMDN®* is a registered trademark of The GMDN Agency.
+All rights reserved.
+Used under licence from The GMDN Agency Ltd.
+
+indexterm:[device identification, GMDN]
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Definition |GMDN Term Status |Implantable ?
+
+|47922 |Multiple-genus respiratory virus nucleic acid IVD, kit, nucleic acid technique (NAT) |A collection of reagents and other associated materials intended to be used for the qualitative and/or quantitative detection of nucleic acid from multiple virus genera associated with respiratory diseases in a clinical specimen, using a nucleic acid technique (NAT). Viruses intended to be detected may include respiratory syncytial virus (RSV), influenza viruses, parainfluenza viruses, human metapneumovirus, coronaviruses, enteroviruses, rhinoviruses and/or adenoviruses. This test is commonly used in the laboratory or in point-of-care analyses. It is not intended to be used for self-testing. |Active |false
+|===
+
+=== FDA PRODUCT CODE
+
+indexterm:[device identification, FDA product code]
+
+[cols="<12,<88",width=100%,options=header]
+|===
+|Product Code |Product Code Name
+
+|QOF |Multi-Target Respiratory Specimen Nucleic Acid Test Including Sars-Cov-2 And Other Microbial Agents
+
+|OOI |Real Time Nucleic Acid Amplification System
+|===
+
+=== FDA PREMARKET SUBMISSION
+
+indexterm:[device identification, premarket submission]
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K251978 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+=== STERILIZATION
+
+indexterm:[device identification, sterilization]
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+=== STORAGE AND HANDLING
+
+indexterm:[device identification, storage and handling]
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 15 and 25 Degrees Celsius
+|===
+
+=== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+indexterm:[device identification, record status and public version]
+
+[.underline]##Public Device Record Key:##
+fced7dd2-1c2a-4b82-98f1-27b97db0d7ff
+
+[.underline]##Public Version Date:## January 30,
+2026
+
+[.underline]##Public Version Number:## 1
+
+[.underline]##DI Record Publish Date:## January 22,
+2026
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+=== PACKAGE DI
+
+indexterm:[device identification, package DI]
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+=== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+=== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+=== DIRECT MARKING (DM)
+
+indexterm:[device identification, direct marking]
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+=== PRODUCTION IDENTIFIER(S) IN UDI
+
+indexterm:[device identification, production identifiers]
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identification Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: 1-562-240-6500
+
+Email: TS.Molecular@DiaSorin.com
