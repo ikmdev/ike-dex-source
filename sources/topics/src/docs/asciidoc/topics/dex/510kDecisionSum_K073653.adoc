@@ -1,0 +1,365 @@
+// dex-k073653
+// Topic: 510kDecisionSum_K073653
+// Type: reference
+// Status: review
+:topic-id: dex-k073653
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K073653, Assay Only Template, JWY, LRG, Sensititre 18-24 hour MIC or BP Susceptibility plates, Dtest, TREK Diagnostic Systems, inducible clindamycin resistance, Staphylococcus, predicate K033119, substantial equivalence
+:topic-summary: Whole-document DeX record of K073653: the FDA 510(k) Decision Summary (Assay Only Template) for the TREK Diagnostic Systems Sensititre 18 - 24 hour MIC or BP Susceptibility plates, a 510(k) to add the Dtest (erythromycin and clindamycin wells) for Staphylococcus spp. (product codes JWY and LRG, 21 CFR 866.1640, Class II), with the K033119 predicate comparison, the QC and method comparison data and the conclusion.
+:topic-notes: DeX record, whole document, as converted except the corrections named below, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the three detection signals ('510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION', 'DECISION SUMMARY' with the template name ASSAY ONLY TEMPLATE, and 'A. 510(k) Number:'), but the number is printed in lowercase as 'k073653'. File name 510kDecisionSum_K073653 follows the repository convention, not the DeXRecord_ name in IKE-DEX-INGEST. Lettered sections A to O are level-2 headings. The PDF asserts no copyright or license terms; the marks Sensititre®, AutoReader®, ARIS® and SensiTouch® are printed without ownership statements. The retrieval date, December 18, 2026, is the date chosen by the user. The PDF's metadata gives the title 'Microsoft Word - k073653 fmp.doc', author 'ssa' and a creation date of April 17, 2008 (Acrobat Distiller 7.0.5), and the PDF prints no URL and no date; the URL in :topic-citation: was fetched on December 20, 2026 and the bytes it returned have the same SHA-256 as the supplied PDF (cd9dda28...b5b2), which is why it is recorded. Name flags accepted by decision: the GUDID record (gudid-05032384497492) names one specific model, Sensititre CMC3VGPF (no catalog number), while this document describes the Sensititre 18 - 24 hour MIC or BP Susceptibility plates and the Dtest in general; the applicant here is 'TREK Diagnostic Systems, Inc.' while the GUDID labeler is 'TREK DIAGNOSTIC SYSTEMS LIMITED'; section H.1 limits the intended use to non-fastidious Gram positive isolates (Staphylococci, Enterococci and beta hemolytic Streptococci other than S. pneumoniae), while section J.3 says 'gram negative and gram positive organisms' and the companion clearance letter's Indications for Use form says 'gram positive and gram negative organisms'; section G.3 lists product codes JWY and LRG, the GUDID record only JWY. Converted with the layout engine (the converter's own title line was replaced by the topic title, and the three title lines were joined with hard breaks); converter exit status 0; the fidelity gates failed (content recall 98.3% against 99.5%, in-order recall 98.1% against 99%; five tables, two of them with a different column count) and the points below were corrected from the page images. Corrections: (1) page 3 comparison tables (Similarities and Differences): the converter produced 9 columns with spacer columns; they were rebuilt as 3-column tables (Item, Device, Predicate) with a banner row each, text unchanged; (2) page 4 Quality Control Table for DTEST: rebuilt from the page image with the organism cell spanning its rows ('S. aureus BAA-976 Expected Range : Neg' over three rows, 'S. aureus BAA-977 Expected Range : Pos' over four rows), the printed lone 'Pos' row of the first block kept, the empty ruled rows of the page not reproduced, and the values unchanged (64, 60, 63; 1, 1, 0; 57, 58, 60); (3) the two Summary Tables on page 5 were rebuilt as header-row tables with the genus spacing from the page ('Coagulase-negative Staphylococcus', 'S. aureus'; the converter had split 'S. a ureus' and 'Stap hylococcus'); (4) sections G, H and J keep the numbered items with underlined labels as in dex-k123965, the two product code lines are separate lines, and the list items split by the page break (J.2 'Predicate K number(s):' and 'K033119') are joined; (5) the numbering of section M items 1 to 5 and their lettered sub-items is kept across the tables with start values (2, 3, 4, 5; b; a to c); (6) the Test Principle paragraph that the page break had split after '18-24' is joined; (7) the converter's '++>++' wrappers were removed ('>16 hour incubation' is printed with a plain greater-than sign). Data integrity: 0 items to review. Checked, no change: the micro sign in 'μg/mL' (measurand and section H.2) matches the page image. Printed oddities kept as printed: 'form a non-fluorescent (fluorogenic) substrate' in L (for 'from'), '34 -36°C' with its spacing, 'This 510k', 'Sensititre Dtest' without the registered mark in M.2, the manual read table's CA% value '200' for the coagulase-negative row (the totals are 200 and 200), the lone 'Pos' row, and 'Autoread' and 'Auto read' as printed. Twelve index terms.
+:topic-related: gudid-05032384497492, ext-fda-k073653-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary, Assay Only Template: K073653, Sensititre 18 – 24 hour MIC or BP Susceptibility plates (Dtest). Applicant: TREK Diagnostic Systems, Inc. Document K073653, 6 pages, PDF created April 17, 2008. Accessed December 18, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K073653.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k073653]]
+= 510kDecisionSum_K073653
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY* +
+*ASSAY ONLY TEMPLATE*
+
+indexterm:[decision summary, assay only template]
+
+== A. 510(k) Number:
+
+indexterm:[510(k) number, K073653]
+
+k073653
+
+== B. Purpose for Submission:
+
+To add the Dtest to the Sensititre® 18 – 24 hour MIC or
+Breakpoint (BP) panel for testing _Staphylococcus_ spp.
+
+== C. Measurand:
+
+indexterm:[measurand, clindamycin and erythromycin]
+
+Clindamycin 0.5,
+1.5 μg/mL
+
+Erythromycin 4,
+8 μg/mL
+
+== D. Type of Test:
+
+Quantitative Antimicrobial Susceptibility Test (AST) growth
+based fluorescence
+
+== E. Applicant:
+
+indexterm:[applicant, TREK Diagnostic Systems]
+
+TREK Diagnostic Systems,
+Inc.
+
+== F. Proprietary and Established Names:
+
+indexterm:[proprietary name, Sensititre 18-24 hour MIC or BP Susceptibility plates]
+
+Sensititre® 18 – 24 hour MIC or BP Susceptibility plates
+
+== G. Regulatory Information:
+
+indexterm:[product code, JWY]
+
+indexterm:[regulation, 21 CFR 866.1640]
+
+. [.underline]##Regulation section:##
++
+866.1640 Antimicrobial Susceptibility Test Powder
+
+. [.underline]##Classification:##
++
+Class II
+
+. [.underline]##Product code:##
++
+JWY-manual readings of AST testing of >16 hour incubation +
+LRG Automated readings of AST of >16 hour incubation
+
+. [.underline]##Panel:##
++
+83 - Microbiology
+
+== H. Intended Use:
+
+indexterm:[intended use, clinical susceptibility testing of Gram positive isolates]
+
+. [.underline]##Intended use(s):##
++
+The Sensititre® 18 – 24 hour MIC or Breakpoint Susceptibility
+System is an _in vitro_ diagnostic product for clinical
+susceptibility testing of non-fastidious Gram positive isolates
+comprising of _Staphylococci,
+Enterococci,_ and beta hemolytic _Streptococci_ other than _S. pneumoniae_.
+
+. [.underline]##Indication(s) for use:##
++
+This 510k is indicated for the addition of Dtest (Dtest well 1
+contains 4 μg/mL erythromycin and 0.5 μg/mL clindamycin;
+Dtest well 2 contains 8 μg/mL erythromycin and 1.5 μg/mL
+clindamycin) for testing _Staphylococcus_ spp. on the
+Sensititre® 18 – 24 hour MIC or BP panel.
+
+. [.underline]##Special conditions for use statement(s):##
++
+Prescription use
+
+. [.underline]##Special instrument requirements:##
++
+Not applicable
+
+== I. Device Description:
+
+The Sensititre® MIC or BP Susceptibility system is a
+microversion of the classic broth dilution methods and can
+provide both qualitative and quantitative susceptibility results.
+Each microdilution plate is dosed with antimicrobial agents at
+appropriate dilutions then dried.
+After inoculation,
+plates are sealed with an adhesive seal,
+incubated at 34 -36°C for 18 – 24 hours and examined for
+bacterial growth.
+
+AST results may be read automatically using the Sensititre®
+AutoReader® or Sensititre® ARIS® or manually using the
+Sensititre manual viewer or SensiTouch®.
+
+== J. Substantial Equivalence Information:
+
+indexterm:[predicate device, K033119]
+
+. [.underline]##Predicate device name(s):##
++
+Pasco MIC and MIC/ID Panels
+
+. [.underline]##Predicate K number(s):##
++
+K033119
+
+. [.underline]##Comparison with predicate:##
++
+[cols="<28,<36,<36",width=86%,options=noheader]
+|===
+3+^h|Similarities
+
+h|Item h|Device h|Predicate
+
+|Intended use |an _in vitro_ diagnostic product for clinical susceptibility testing of gram negative and gram positive organisms. |same
+
+|Inoculum |Prepared from colonies using the direct inoculation method |Prepared from colonies using the direct inoculation method
+
+|Inoculation method |Direct equated to a 0.5 McFarland |Direct equated to a 0.5 McFarland
+|===
++
+[cols="<28,<36,<36",width=86%,options=noheader]
+|===
+3+^h|Differences
+
+h|Item h|Device h|Predicate
+
+|Type panel |Dried antibiotics |100 μl/well frozen
+
+|Incubation |18-24 hours |16-24 hours
+
+|Technology |Fluorescence detection of growth |Turbidity detection of growth
+
+|Reading method |Visual growth and Auto read by instrumentation |Turbidity detection of growth
+|===
+
+== K. Standard/Guidance Document Referenced (if applicable):
+
+“Class II Special Controls Guidance Document:
+Antimicrobial Susceptibility Test Systems;
+Guidance for Industry and FDA”;
+CLSI M7 (M100-S18) “Methods for Dilution Antimicrobial
+Susceptibility Tests for Bacteria That Grow Aerobically;
+Approved Standard.”
+
+== L. Test Principle:
+
+indexterm:[test principle, fluorescence detection of bacterial growth]
+
+The Sensititre® Autoread System utilizes fluorescence
+technology to read 18-24 hour plates.
+The technology involves the detection of bacterial growth by
+monitoring the activity of specific surface enzymes produced by
+the test organism.
+Growth is determined by generating a fluorescent product form a
+non-fluorescent (fluorogenic) substrate.
+The non-fluorescent substrate is prepared by conjugating a
+fluorescent compound to the specific enzyme substrates with a
+bond which prevents fluorescence.
+The fluorophore is then said to be quenched.
+The substrate can be added to the inoculum broth and dispensed
+into the test plates at the same time as the test organism or
+the plates can be prepared with substrate already added to the plate.
+Enzymatic action of the bacterial surface enzymes on the
+specific substrates cleave this bond releasing the fluorophore
+which is now capable of fluorescing.
+The amount of fluorescence detected is directly related to the
+activity of bacterial growth.
+The MIC is determined by observing the lowest dilution of
+antimicrobial agent that inhibits growth of the organism.
+
+== M. Performance Characteristics (if/when applicable):
+
+indexterm:[performance characteristics, quality control and method comparison]
+
+. [.underline]##Analytical performance:##
+
+[loweralpha]
+.. _Precision/Reproducibility:_
++
+Reproducibility testing was performed on ten _Staphylococcus
+aureus,_ and five Coagulase Negative _Staphylococcus_ isolates
+using either the automated read method or the manual read method.
+Acceptable reproducibility was demonstrated with only category
+agreement (Negative,
+Positive) since that is all that is detected.
+
+.. _Linearity/assay reportable range:_
++
+Not applicable
+
+.. _Traceability, Stability, Expected values (controls, calibrators, or methods):_
++
+The CLSI recommended Quality Control (QC) isolates,
+_S. aureus_ ATCC BAA-976 and _S. aureus_ ATCC BAA-977 were
+tested daily with acceptable results with the reference method.
+Quality control was also performed at all sites using both the
+manual read method and the Autoread method.
+The Sensititre® results demonstrated that the system can
+produce QC results in the recommended range for both the manual
+method of reading and the automated read method.
++
+Quality Control Table for DTEST
++
+[cols="<28,^18,^18,^18,^18",width=75%,options=header]
+|===
+^h|_ORGANISM_ |Conc ug/mL (Ery/Cli) |Sensititre® Autoread |Sensititre® manual |Reference
+
+.3+^|_S. aureus_ BAA-976 Expected Range : Neg |4/0.5 Neg |64 |60 |63
+
+|8/1.5 Neg |64 |60 |63
+
+|Pos | | |
+
+.4+^|_S. aureus_ BAA-977 Expected Range : Pos |4/0.5 Neg |1 |1 |0
+
+|8/1.5 Neg |1 |1 |0
+
+|4/0.5 Pos |57 |58 |60
+
+|8/1.5 Pos |57 |58 |60
+|===
++
+A nephelometer was used at each site to standardize the
+inoculum and it was calibrated each time it was used.
+Colony counts were also performed at each site to demonstrate
+that colony counts were in the expected range in most occasions.
+
+.. _Detection limit:_
++
+Not applicable
+
+.. _Analytical specificity:_
++
+Not applicable
+
+.. _Assay cut-off:_
++
+Not applicable
+
+[start=2]
+. [.underline]##Comparison studies:##
+
+[loweralpha]
+.. _Method comparison with predicate device:_
++
+The CLSI recommended broth dilution reference panel was
+prepared according to the CLSI recommendation.
+Clinical testing was performed on 207 _S. aureus_ and 200
+coagulase negative _Staphylococcus_ spp. isolates at three
+external sites which included fresh and stock clinical isolates,
+a set of challenge organisms,
+and CDC study isolates.
++
+Sensititre Dtest uses two wells to detect inducible clindamycin resistance.
+Growth in either or both wells indicates the presence of
+inducible clindamycin resistance.
+These isolates would be reported as clindamycin resistant.
+No growth in both wells will be reported as negative for
+inducible resistance.
++
+The comparison resulted in the following performance
+evaluations as reflected below.
++
+Summary Table for (*Manual Read Method*)
++
+[cols="<26,^11,^11,^11,^11,^11,^11,^11",width=78%,options=header]
+|===
+| |Total |CA |CA% |++#++ Neg |++#++ Pos |maj |vmj
+
+|_S. aureus_ |207 |207 |100 |92 |115 |0 |0
+
+|Coagulase-negative _Staphylococcus_ |200 |200 |200 |95 |105 |0 |0
+|===
++
+Summary Table for (*Auto Read Method*)
++
+[cols="<26,^11,^11,^11,^11,^11,^11,^11",width=78%,options=header]
+|===
+| |Total |CA |CA% |++#++ Neg |++#++ Pos |maj |vmj
+
+|_S. aureus_ |207 |207 |100 |92 |115 |0 |0
+
+|Coagulase-negative _Staphylococcus_ |197 |195 |98.9 |91 |106 |0 |2
+|===
+
+[loweralpha,start=2]
+.. _Matrix comparison:_
++
+Not applicable
+
+[start=3]
+. [.underline]##Clinical studies:##
+
+[loweralpha]
+.. _Clinical Sensitivity:_
++
+Not applicable
+
+.. _Clinical specificity:_
++
+Not applicable
+
+.. Other clinical supportive data (when a. and b. are not applicable):
++
+Not applicable
+
+[start=4]
+. [.underline]##Clinical cut-off:##
++
+Not applicable
+
+. [.underline]##Expected values/Reference range:##
++
+_Staphylococcus_ species – Growth (inducible clindamycin resistance) +
+No growth (no inducible clindamycin resistance)
+
+== N. Proposed Labeling:
+
+indexterm:[proposed labeling, 21 CFR Part 809.10]
+
+The labeling is sufficient and satisfies the requirements of 21
+CFR Part 809.10.
+
+== O. Conclusion:
+
+The information submitted in this premarket notification is
+complete and supports a substantial equivalence decision.
