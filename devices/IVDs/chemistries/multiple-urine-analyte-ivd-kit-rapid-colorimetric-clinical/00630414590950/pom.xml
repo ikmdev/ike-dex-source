@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00630414590950</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00630414590950: Clinitek Novus Cal 1-4 kit</name>
+    <description>Source documents for Clinitek Novus Cal 1-4 kit, the Siemens Healthcare Diagnostics calibration kit for the CLINITEK Novus automated urine chemistry system (GUDID, 510(k) K140717 decision memorandum and 510(k) summary with clearance letter), rebuilt from the topic library. The IFU and the DeX record are not yet ingested.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00630414590950</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
