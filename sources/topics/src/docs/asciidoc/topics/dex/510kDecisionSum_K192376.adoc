@@ -1,0 +1,920 @@
+// dex-k192376
+// Topic: 510kDecisionSum_K192376
+// Type: reference
+// Status: review
+:topic-id: dex-k192376
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K192376, Assay and Instrument Template, PGI, PMN, Simplexa VZV Swab Direct, Simplexa VZV Positive Control Pack, DiaSorin Molecular, varicella-zoster virus, real-time PCR, LIAISON MDX, predicate K162451, substantial equivalence
+:topic-summary: Whole-document DeX record of K192376: the FDA 510(k) Decision Summary (Assay and Instrument template) for the DiaSorin Molecular Simplexa VZV Swab Direct real-time PCR assay and the Simplexa VZV Positive Control Pack (product codes PGI and PMN, Class II), used on the LIAISON MDX instrument for the qualitative detection of varicella-zoster virus DNA in cutaneous and mucocutaneous lesion swabs, with the Solana HSV 1+2/VZV Assay (K162451) predicate comparison, analytical and clinical performance data and conclusion.
+:topic-notes: DeX record, whole document, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the detection signals ('510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION', 'DECISION SUMMARY', template name ASSAY AND INSTRUMENT, and '510(k) Number' K192376). File name 510kDecisionSum_K192376 follows the repository convention, not the DeXRecord_ name in IKE-DEX-INGEST. The roman-numbered sections are level-2 headings and their lettered subsections level 3. The PDF asserts no copyright, trademark-ownership or license terms; the Simplexa™ and LIAISON® marks are printed inline, and the Solana® mark appears only in the 510(k) summary (ext-fda-k192376-510k-summary). The retrieval date, December 18, 2026, is the date chosen by the user. The PDF's metadata gives a creation date of December 2, 2019 (Acrobat PDFMaker 17 for Word, title K192376, author Rao, Prasad) and 16 pages; the citation URL is the FDA review PDF for K192376, fetched on December 18, 2026, and the fetched file was byte-identical to the supplied PDF (SHA-256 1f5d35f208b7e110b7b8edb5abfeee3df2df8d0be749e52ef8bf23d1252fcc29). Name flags, accepted by the user: the catalog number in the GUDID record (MOL3655, gudid-20816101025712) does not appear in this decision summary or in the 510(k) summary, whose kit REF is MOL3656 (Simplexa VZV Direct kit) and MOL3661 (Positive Control Pack); product code PMN covers the Positive Control Pack, which is not part of the GUDID record's device; this summary names the device 'Simplexa VZV Swab Direct' while parts of the 510(k) summary say 'Simplexa VZV Direct' and 'Simplex', as printed. Page images were compared for the whole document and corrected by the user's decision: the converter had scrambled the section IV.C 'Modes of Operation' and 'Software' yes/no table (it mixed in predicate intended-use text) and rebuilt it as a three-column table with the ticked boxes shown as X (device transmits data: No; wireless: No; FDA reviewed the Hazard Analysis and software processes: Yes); the section V.C predicate comparison table was rebuilt with the full intended-use text of both devices (the converter had split it across a stray paragraph and a table); Table 1 was rebuilt with the nine columns of the page (sample plus four groups of two); the Table 4 interference table, which came out with 51 columns, was rebuilt with the five columns of the page (each substance and active ingredient row-spanned over the two strain rows, concentrations per strain where they differ) and the page-11 repeated header row and the split 'Human genomic DNA' row (9939 on page 10, Ellen on page 11) were joined; the prospective-study paragraph, which the converter had set as an eight-column table, was restored as one paragraph; the repeated header row at the page break in Tables 2 and 3 was removed; table captions are block titles and the stray empty 'Table 6.' heading and underline markup in the Table 7 and 8 captions were removed. Checked, no change: 'Escherichia coli O15:H7' in Tables 2 and 3 is printed that way on pages 7 and 9 (the converter flagged O15); the sample names, comparator and range tokens match the page images. Printed oddities kept as printed: the Table 1 site columns are 'Site 1, Site 2, Site 4' (no Site 3); Table 5 labels the strains '993' and 'Elle' (the text calls them 9939 and Ellen); the item 6 text says 'Simplex VZV Swab Direct'; 'Valgancyclovir', 'Moraxella cartarrhalis' and 'Haemophilus influenza' spellings; Table 3 prints 'Human papilloma virus 18' where Table 2 prints 'Human Papilloma Virus 18'; Hepatitis A virus is listed at 1 x 10^6 TCID50/mL while the other viruses are 1 x 10^5; '99.4 %' and '-100.0%' spacing in Tables 6 and 8. No printed-typo corrections were made. The PDF has no pictures. Ten index terms.
+:topic-related: gudid-20816101025712, ext-fda-k192376-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary, Assay and Instrument template: K192376, Simplexa VZV Swab Direct and Simplexa VZV Positive Control Pack. Applicant: DiaSorin Molecular LLC. Document K192376, 16 pages, PDF created December 2, 2019. Accessed December 18, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K192376.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k192376]]
+= 510kDecisionSum_K192376
+
+Food and Drug Administration +
+10903 New Hampshire Avenue +
+Silver Spring,
+MD 20993-0002 +
+www.fda.gov
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY* +
+ASSAY AND INSTRUMENT
+
+indexterm:[decision summary, assay and instrument template]
+
+== I Background Information:
+
+=== A 510(k) Number
+
+indexterm:[510(k) number, K192376]
+
+K192376
+
+=== B Applicant
+
+indexterm:[applicant, DiaSorin Molecular LLC]
+
+DiaSorin Molecular LLC
+
+=== C Proprietary and Established Names
+
+indexterm:[proprietary name, Simplexa VZV Swab Direct]
+
+Simplexa VZV Swab Direct,
+Simplexa VZV Positive Control Pack
+
+=== D Regulatory Information
+
+[cols="^25,^25,^25,^25",width=100%,options=noheader]
+|===
+|*Product Code(s)* |*Classification* |*Regulation Section* |*Panel*
+
+|PGI |Class II |21 CFR 866.3309 - Herpes Virus Nucleic Acid-Based Cutaneous And Mucocutaneous Lesion Panel |MI - Microbiology
+
+|PMN |Class II |21 CFR 866.3920 - Assayed quality control material for clinical microbiology assays |MI - Microbiology
+|===
+
+== II Submission/Device Overview:
+
+=== A Purpose for Submission:
+
+To obtain a substantial equivalence determination and FDA
+clearance for a new device.
+
+=== B Measurand:
+
+indexterm:[measurand, varicella-zoster virus DNA]
+
+Varicella-zoster virus DNA
+
+=== C Type of Test:
+
+indexterm:[type of test, real-time PCR]
+
+Realtime Polymerase Chain Reaction
+
+== III Intended Use/Indications for Use:
+
+=== A Intended Use(s):
+
+See Indications for Use below.
+
+=== B Indication(s) for Use:
+
+Simplexa™ VZV Swab Direct
+
+The DiaSorin Molecular Simplexa™ VZV Swab Direct assay is
+intended for use on the LIAISON® MDX instrument for the
+qualitative detection of varicella-zoster virus (VZV) DNA
+present in cutaneous and mucocutaneous lesion swabs from
+patients with signs and symptoms of VZV infection.
+This test is intended as an aid in the diagnosis of VZV infection.
+Negative results do not preclude VZV infection and should not
+be used as the sole basis for treatment or other patient
+management decisions.
+
+Simplexa™ VZV Positive Control Pack
+
+The Simplexa™ VZV Positive Control Pack is intended to be used
+as a control with the Simplexa™ VZV Direct kit and the
+Simplexa™ VZV Swab Direct kit on the LIAISON® MDX instrument.
+It is not intended for use with other assays or systems.
+
+=== C Special Conditions for Use Statement(s):
+
+Rx - For Prescription Use Only
+
+=== D Special Instrument Requirements:
+
+indexterm:[instrument, LIAISON MDX]
+
+LIAISON MDX instrument
+
+== IV Device/System Characteristics:
+
+=== A Device Description:
+
+The Simplexa VZV Swab Direct assay is a real-time PCR system
+that enables the direct amplification and detection of VZV DNA
+from unprocessed cutaneous and mucocutaneous lesion swab
+specimens without nucleic acid extraction.
+The system consists of the Simplexa VZV Swab Direct assay,
+the LIAISON MDX (with LIAISON MDX Studio Software),
+the Direct Amplification Disc (DAD) and associated accessories.
+
+In the Simplexa VZV Swab Direct assay,
+fluorescent probes are used together with corresponding forward
+and reverse primers to amplify VZV and internal control targets.
+A well-conserved region of the VZV DNA polymerase gene is
+targeted to identify VZV DNA in the specimen.
+An internal control is used to detect PCR failure and/or inhibition.
+
+=== B Principle of Operation:
+
+Nucleic acid amplification testing (NAAT)
+
+=== C Instrument Description Information:
+
+[cols="<72,<14,<14",width=100%,options=header]
+|===
+|Modes of Operation |Yes |No
+
+|Does the applicant’s device contain the ability to transmit data to a computer, webserver, or mobile device? | |X
+
+|Does the applicant’s device transmit data to a computer, webserver, or mobile device using wireless transmission? | |X
+
+3+h|Software
+
+|FDA has reviewed applicant’s Hazard Analysis and software development processes for this line of product types. |X |
+|===
+
+. [.underline]##Instrument Name:## LIAISON MDX
+. [.underline]##Specimen Identification:## N/A
+. [.underline]##Specimen Sampling and Handling:## N/A
+. [.underline]##Calibration:## N/A
+. [.underline]##Quality Control:## N/A
+
+== V Substantial Equivalence Information:
+
+=== A Predicate Device Name(s):
+
+Solana HSV 1+2/VZV Assay
+
+=== B Predicate 510(k) Number(s):
+
+indexterm:[predicate device, K162451]
+
+K162451
+
+=== C Comparison with Predicate(s):
+
+[cols="<26,<37,<37",width=93%,options=noheader]
+|===
+|*Device & Predicate Device(s):* ^|[.underline]##K192376## ^|[.underline]##K162451##
+
+|Device Trade Name |Simplexa VZV Swab Direct |Solana HSV 1+2/VZV Assay
+
+3+|*General Device Characteristic Similarities*
+
+|Intended Use/ Indications for Use |The DiaSorin Molecular Simplexa VZV Swab Direct assay is intended for use on the LIAISON MDX instrument for the qualitative detection of varicella-zoster virus (VZV) DNA present in cutaneous and mucocutaneous lesion swabs from patients with signs and symptoms of VZV infection. This test is intended as an aid in the diagnosis of VZV infection. Negative results do not preclude VZV infection and should not be used as the sole basis for treatment or other patient management decisions. |The Solana HSV 1+2/VZV Assay is an _in vitro_ diagnostic test, using isothermal amplification technology (helicase-dependent amplification, HDA), for the qualitative detection and differentiation of herpes simplex virus type 1, herpes simplex virus type 2, and varicella-zoster virus DNA isolated and purified from cutaneous or mucocutaneous lesion samples obtained from symptomatic patients suspected of active herpes simplex virus 1, herpes simplex virus 2 and/or Varicella-zoster infection. The Solana HSV 1+2/VZV Assay is intended to aid in the diagnosis of herpes simplex virus 1, herpes simplex virus 2 and varicella-zoster virus active cutaneous or mucocutaneous infections. Negative results do not preclude herpes simplex virus 1, herpes simplex virus 2 and varicella-zoster virus infections and should not be used as the sole basis for diagnosis, treatment or other management decisions. The Solana HSV 1+2/VZV Assay is intended for use only with the Solana instrument.
+
+|Automated System |Yes |Yes
+
+|Technology |Nucleic acid amplification |Same
+
+3+|*General Device Characteristic Differences*
+
+|*Instrument* |LIAISON MDX |Solana instrument
+|===
+
+== VI Standards/Guidance Documents Referenced:
+
+N/A
+
+== VII Performance Characteristics (if/when applicable):
+
+=== A Analytical Performance:
+
+indexterm:[performance, analytical]
+
+. [.underline]##Precision/Reproducibility:##
++
+Reproducibility for the Simplexa VZV Swab Direct assay was
+evaluated at three (3) investigative sites to assess the
+device's inter-site,
+inter/intra-day and inter/intra-assay reproducibility.
+Each of the laboratories tested a sample panel consisting of
+Simplexa VZV Swab Direct Positive Control,
+No Template Control,
+and four (4) contrived samples in negative matrix.
+Two (2) strains of VZV were used in the study,
+9939 and Ellen.
+The four (4) contrived samples consisted of a low positive (LP)
+at 2x LoD and a medium positive (MP) at 4x LoD for each VZV strain.
+Each sample panel member was tested in triplicate per run,
+for two (2) runs per day by two (2) different operators at each site.
+Therefore,
+a total of ninety (90) replicates ++[++three (3) replicates x
+two (2) runs x five (5) days x three (3) sites++]++ were tested
+for each sample panel member.
+A total of six (6) LIAISON MDX instruments ++[++two (2) per
+site++]++ were used.
+The combined results for all sites are presented in Table 1.
+
+[[table-1]]
+.Table 1. Simplexa VZV Swab Direct Reproducibility
+[cols="12,11,11,11,11,11,11,11,11",width=100%,options=header]
+|===
+9+^h|Summary of VZV Qualitative Results and VZV Ct Values ± SD (%CV)
+
+.2+^h|Sample 2+^h|Site 1 2+^h|Site 2 2+^h|Site 4 2+^h|All Sites
+
+^h|% Agreement With Expected Results ^h|Detected Mean Ct ± SD (%CV) ^h|% Agreement With Expected Results ^h|Detected Mean Ct ± SD (%CV) ^h|% Agreement With Expected Results ^h|Detected Mean Ct ± SD (%CV) ^h|% Agreement With Expected Results ^h|Detected Mean Ct ± SD (%CV)
+
+^h|9939 LP ^|100.0% (30/30) ^|36.6 ± 1.12 (3.1%) ^|100.0% (30/30) ^|36.8 ± 0.68 (1.9%) ^|100.0% (30/30) ^|36.4 ± 0.83 (2.3%) ^|100.0% (90/90) ^|36.6 ± 0.9 (2.5%)
+
+^h|9939 MP ^|100.0% (30/30) ^|35.8 ± 0.86 (2.4%) ^|100.0% (30/30) ^|35.7 ± 0.54 (1.5%) ^|100.0% (30/30) ^|35.3 ± 0.78 (2.2%) ^|100.0% (90/90) ^|35.6 ± 0.76 (2.1%)
+
+^h|Ellen LP ^|100.0% (30/30) ^|35.4 ± 1.22 (3.4%) ^|100.0% (30/30) ^|34.5 ± 1.77 (5.1%) ^|100.0% (30/30) ^|35.0 ± 0.56 (1.6%) ^|100.0% (90/90) ^|35.0 ± 1.32 (3.8%)
+
+^h|Ellen MP ^|100.0% (30/30) ^|34.5 ± 0.65 (1.9%) ^|100.0% (30/30) ^|34.5 ± 0.47 (1.4%) ^|100.0% (30/30) ^|33.5 ± 1.3 (3.9%) ^|100.0% (90/90) ^|34.1 ± 0.99 (2.9%)
+
+^h|UTM (NTC) ^|0.0% (0/30) ^|0.0 ± 0.00 (N/A) ^|0.0% (0/30) ^|0.0 ± 0.00 (N/A) ^|0.0% (0/30) ^|0.0 ± 0.00 (N/A) ^|0.0% (0/90) ^|0.0 ± 0.00 (N/A)
+
+^h|PC ^|100.0% (30/30) ^|30.2 ± 0.74 (2.5%) ^|100.0% (30/30) ^|30.4 ± 0.59 (1.9%) ^|100.0% (30/30) ^|29.7 ± 0.86 (2.9%) ^|100.0% (90/90) ^|30.1 ± 0.79 (2.6%)
+|===
+
+[start=2]
+. [.underline]##Linearity:## N/A
+. [.underline]##Analytical Specificity/Interference:##
+
+*Cross-Reactivity (Analytical Specificity):* The Simplexa VZV
+Swab Direct assay’s analytical specificity was evaluated by
+testing the ability of the assay to exclusively identify VZV
+with no cross-reactivity to organisms that are closely related,
+cause similar clinical symptoms or that could be found in
+cutaneous and mucocutaneous lesion swab specimens.
+Analytical specificity/cross-reactivity was tested with
+ninety-nine (99) different bacteria,
+viruses, parasites and fungi and assayed in triplicate.
+No cross-reactivity was observed with the ninety-nine (99) organisms.
+The organisms and the concentration at which these were tested
+are presented in Table 2.
+
+[[table-2]]
+.Table 2. Simplexa VZV Swab Direct Cross-Reactivity
+[cols="^25,^25,^25,^25",width=99%,options=noheader]
+|===
+h|Organism h|Tested Concentration h|Organism h|Tested Concentration
+
+h|_Acholeplasma laidlawi_ (genomic DNA) |1 x 10^6^ copies/mL |Human genomic DNA |1 x 10^6^ copies/mL
+
+h|_Acinetobacter calcoaceticus_ |1 x 10^6^ CFU/mL |Human metapneumovirus A1 |1 x 10^5^ TCID~50~/mL
+
+h|_Acinetobacter lwoffi_ |1 x 10^6^ CFU/mL |Human Papilloma Virus 18 |1 x 10^5^ copies/mL
+
+h|Adenovirus 7A |1 x 10^5^ TCID~50~/mL |Influenza A/California/7/2009 |1 x 10^5^ TCID~50~/mL
+
+h|_Bacteroides fragilis_ |1 x 10^6^ CFU/mL |Influenza B/Florida/02/2006 |1 x 10^5^ TCID~50~/mL
+
+h|_Bordetella bronchiseptica_ |1 x 10^6^ CFU/mL |_Klebsiella pneumoniae_ |1 x 10^6^ CFU/mL
+
+h|_Bordetella pertussis_ |1 x 10^6^ CFU/mL |_Lactobacillus acidophilus_ |1 x 10^6^ CFU/mL
+
+h|_Borrelia burgdorferi_ (genomic DNA) |1 x 10^6^ copies/mL |_Legionella pneumophila_ |1 x 10^6^ CFU/mL
+
+h|_Candida albicans_ |1 x 10^6^ CFU/mL |Measles virus |1 x 10^5^ TCID~50~/mL
+
+h|_Candida glabrata_ |1 x 10^6^ CFU/mL |_Mobiluncus curtisii_ |1 x 10^6^ CFU/mL
+
+h|_Candida guilliermondii_ |1 x 10^6^ CFU/mL |_Mobiluncus mulieris_ |1 x 10^6^ CFU/mL
+
+h|_Candida krusei_ |1 x 10^6^ CFU/mL |_Moraxella cartarrhalis_ |1 x 10^6^ CFU/mL
+
+h|_Candida lusitaniae_ |1 x 10^6^ CFU/mL |Mumps virus |1 x 10^5^ TCID~50~/mL
+
+h|_Candida parapsilosis_ |1 x 10^6^ CFU/mL |_Mycoplasma genitalium_ |1 x 10^6^ CCU/mL
+
+h|_Candida tropicalis_ |1 x 10^6^ CFU/mL |_Mycoplasma hominis_ |1 x 10^6^ CCU/mL
+
+h|_Chlamydia trachomatis_ |1 x 10^6^ IFU/mL |_Mycoplasma hyorhinis_ |1 x 10^6^ CCU/mL
+
+h|_Chlamydophila pneumoniae_ |1 x 10^6^ IFU/mL |_Mycoplasma orale_ |1 x 10^6^ CCU/mL
+
+h|_Clostridium difficile_ |1 x 10^6^ CFU/mL |_Mycoplasma pneumoniae_ |1 x 10^6^ CCU/mL
+
+h|_Clostridium perfringens_ |1 x 10^6^ CFU/mL |_Mycoplasma salivarium_ |1 x 10^6^ CCU/mL
+
+h|_Clostridium sordellii_ |1 x 10^6^ CFU/mL |_Neisseria gonorrhoeae_ |1 x 10^6^ CFU/mL
+
+h|Coronavirus OC43 |1 x 10^5^ TCID~50~/mL |_Neisseria meningitidis_ |1 x 10^6^ CFU/mL
+
+h|_Corynebacterium diphtheriae_ |1 x 10^6^ CFU/mL |Parainfluenza Type 1 |1 x 10^5^ TCID~50~/mL
+
+h|_Corynebacterium genitalium_ |1 x 10^6^ CFU/mL |Parainfluenza Type 2 |1 x 10^5^ TCID~50~/mL
+
+h|Coxsackievirus B1 |1 x 10^5^ TCID~50~/mL |Parainfluenza Type 3 |1 x 10^5^ TCID~50~/mL
+
+h|Coxsackievirus B4 |1 x 10^5^ TCID~50~/mL |Parainfluenza Type 4 |1 x 10^5^ TCID~50~/mL
+
+h|Cytomegalovirus (AD169 strain) |1 x 10^5^ TCID~50~/mL |_Prevotella melaninogenica_ |1 x 10^6^ CFU/mL
+
+h|Cytomegalovirus (Towne strain) |1 x 10^5^ TCID~50~/mL |_Proteus mirabilis_ |1 x 10^6^ CFU/mL
+
+h|Echovirus 11 |1 x 10^5^ TCID~50~/mL |_Proteus vulgaris_ |1 x 10^6^ CFU/mL
+
+h|_Enterobacter cloacae_ |1 x 10^6^ CFU/mL |_Pseudomonas aeruginosa_ |1 x 10^6^ CFU/mL
+
+h|_Enterococcus faecalis_ vanB |1 x 10^6^ CFU/mL |RSV A Long |1 x 10^5^ TCID~50~/mL
+
+h|_Enterococcus faecium_ |1 x 10^6^ CFU/mL |RSV B Washington |1 x 10^5^ TCID~50~/mL
+
+h|Enterovirus 70 |1 x 10^5^ TCID~50~/mL |Rubella Virus |1 x 10^5^ TCID~50~/mL
+
+h|Enterovirus 71 |1 x 10^5^ TCID~50~/mL |_Salmonella enteritidis_ (genomic DNA) |1 x 10^6^ copies/mL
+
+h|Epstein Barr Virus (B95-8 strain) |1 x 10^5^ copies/mL |_Salmonella typhimurium_ |1 x 10^6^ CFU/mL
+
+h|_Escherichia coli_ O15:H7 |1 x 10^6^ CFU/mL |_Serratia marcescens_ |1 x 10^6^ CFU/mL
+
+h|_Fusobacterium nucleatum_ |1 x 10^6^ CFU/mL |Simian Virus type 40 |1 x 10^5^ TCID~50~/mL
+
+h|_Gardnerella vaginalis_ |1 x 10^6^ CFU/mL |_Staphylococcus aureus_ (MRSA), ATCC 700699 |1 x 10^6^ CFU/mL
+
+h|_Haemophilus ducreyi_ |1 x 10^6^ CFU/mL |_Staphylococcus aureus_ (MRSA), COL |1 x 10^6^ CFU/mL
+
+h|_Haemophilus influenza_ type A |1 x 10^6^ CFU/mL |_Staphylococcus epidermidis_ (MRSE), ATCC 29887 |1 x 10^6^ CFU/mL
+
+h|Hepatitis A virus |1 x 10^6^ TCID~50~/mL |_Staphylococcus saprophyticus_ |1 x 10^6^ CFU/mL
+
+h|Hepatitis B virus |1 x 10^5^ IU/mL |_Streptococcus agalactiae_ |1 x 10^6^ CFU/mL
+
+h|Hepatitis C virus |1 x 10^5^ IU/mL |_Streptococcus mitis_ |1 x 10^6^ CFU/mL
+
+h|HHV-6 (Z29 strain) |1 x 10^5^ copies/mL |_Streptococcus mutans_ |1 x 10^6^ CFU/mL
+
+h|HHV-6A |1 x 10^5^ copies/mL |_Streptococcus pneumoniae_ |1 x 10^6^ CFU/mL
+
+h|HHV-7 SB |1 x 10^5^ TCID~50~/mL |_Streptococcus pyogenes_, M1 |1 x 10^6^ CFU/mL
+
+h|HHV-8 |1 x 10^5^ copies/mL |_Streptococcus salivarius_ |1 x 10^6^ CFU/mL
+
+h|HIV-1 IIIB |1 x 10^5^ TCID~50~/mL |_Toxoplasma gondii_ |1 x 10^6^ tachyzoites/mL
+
+h|HIV-2 NIHZ |1 x 10^5^ TCID~50~/mL |_Trichomonas vaginalis_ |1 x 10^6^ trophozoites/mL
+
+h|HSV-1 (McIntyre strain) |1 x 10^5^ TCID~50~/mL |_Ureaplasma urealyticum_ |1 x 10^6^ CCU/mL
+
+h|HSV-2 (G strain) |1 x 10^5^ TCID~50~/mL <| <|
+|===
+
+NOTE: _Bacteroides ureolyticus_, Hepatitis D virus, _Treponema pallidum_ and _Tropheryma whipplei_ were tested using _in silico_ NCBI BLAST analysis due to unavailability of the organism. No cross-reactivity was found.
+
+*Inhibition by other Microorganisms:* The Simplexa VZV Swab
+Direct assay was evaluated by testing the ability to identify
+VZV virus (Ellen and 9939 strains) when other potentially
+inhibitory organisms are present.
+A panel of ninety-nine (99) potential inhibitory organisms was
+individually spiked into pooled cutaneous and mucocutaneous
+swab matrix containing a low concentration of VZV at
+approximately 2X LoD and tested in triplicate.
+Table below references the microorganisms and their respective
+tested concentration.
+No inhibition was observed for the detection of either VZV
+Ellen or 9939 strain.
+
+[[table-3]]
+.Table 3. Simplexa VZV Swab Direct Microbial Inhibition
+[cols="^25,^24,^25,^25",width=100%,options=noheader]
+|===
+h|Organism h|Tested Concentration h|Organism h|Tested Concentration
+
+h|_Acholeplasma laidlawi_ (genomic DNA) |1 x 10^6^ copies/mL |Human genomic DNA |1 x 10^6^ copies/mL
+
+h|_Acinetobacter calcoaceticus_ |1 x 10^6^ CFU/mL |Human metapneumovirus A1 |1 x 10^5^ TCID~50~/mL
+
+h|_Acinetobacter lwoffi_ |1 x 10^6^ CFU/mL |Human papilloma virus 18 |1 x 10^5^ copies/mL
+
+h|Adenovirus 7A |1 x 10^5^ TCID~50~/mL |Influenza A/California/7/2009 |1 x 10^5^ TCID~50~/mL
+
+h|_Bacteroides fragilis_ |1 x 10^6^ CFU/mL |Influenza B/Florida/02/2006 |1 x 10^5^ TCID~50~/mL
+
+h|_Bordetella bronchiseptica_ |1 x 10^6^ CFU/mL |_Klebsiella pneumoniae_ |1 x 10^6^ CFU/mL
+
+h|_Bordetella pertussis_ |1 x 10^6^ CFU/mL |_Lactobacillus acidophilus_ |1 x 10^6^ CFU/mL
+
+h|_Borrelia burgdorferi_ (genomic DNA) |1 x 10^6^ copies/mL |_Legionella pneumophila_ |1 x 10^6^ CFU/mL
+
+h|_Candida albicans_ |1 x 10^6^ CFU/mL |Measles virus |1 x 10^5^ TCID~50~/mL
+
+h|_Candida glabrata_ |1 x 10^6^ CFU/mL |_Mobiluncus curtisii_ |1 x 10^6^ CFU/mL
+
+h|_Candida guilliermondii_ |1 x 10^6^ CFU/mL |_Mobiluncus mulieris_ |1 x 10^6^ CFU/mL
+
+h|_Candida krusei_ |1 x 10^6^ CFU/mL |_Moraxella cartarrhalis_ |1 x 10^6^ CFU/mL
+
+h|_Candida lusitaniae_ |1 x 10^6^ CFU/mL |Mumps virus |1 x 10^5^ TCID~50~/mL
+
+h|_Candida parapsilosis_ |1 x 10^6^ CFU/mL |_Mycoplasma genitalium_ |1 x 10^6^ CCU/mL
+
+h|_Candida tropicalis_ |1 x 10^6^ CFU/mL |_Mycoplasma hominis_ |1 x 10^6^ CCU/mL
+
+h|_Chlamydia trachomatis_ |1 x 10^6^ IFU/mL |_Mycoplasma hyorhinis_ |1 x 10^6^ CCU/mL
+
+h|_Chlamydophila pneumoniae_ |1 x 10^6^ IFU/mL |_Mycoplasma orale_ |1 x 10^6^ CCU/mL
+
+h|_Clostridium difficile_ |1 x 10^6^ CFU/mL |_Mycoplasma pneumoniae_ |1 x 10^6^ CCU/mL
+
+h|_Clostridium perfringens_ |1 x 10^6^ CFU/mL |_Mycoplasma salivarium_ |1 x 10^6^ CCU/mL
+
+h|_Clostridium sordellii_ |1 x 10^6^ CFU/mL |_Neisseria gonorrhoeae_ |1 x 10^6^ CFU/mL
+
+h|Coronavirus OC43 |1 x 10^5^ TCID~50~/mL |_Neisseria meningitidis_ |1 x 10^6^ CFU/mL
+
+h|_Corynebacterium diphtheriae_ |1 x 10^6^ CFU/mL |Parainfluenza Type 1 |1 x 10^5^ TCID~50~/mL
+
+h|_Corynebacterium genitalium_ |1 x 10^6^ CFU/mL |Parainfluenza Type 2 |1 x 10^5^ TCID~50~/mL
+
+h|Coxsackievirus B1 |1 x 10^5^ TCID~50~/mL |Parainfluenza Type 3 |1 x 10^5^ TCID~50~/mL
+
+h|Coxsackievirus B4 |1 x 10^5^ TCID~50~/mL |Parainfluenza Type 4 |1 x 10^5^ TCID~50~/mL
+
+h|Cytomegalovirus (AD169 strain) |1 x 10^5^ TCID~50~/mL |_Prevotella melaninogenica_ |1 x 10^6^ CFU/mL
+
+h|Cytomegalovirus (Towne strain) |1 x 10^5^ TCID~50~/mL |_Proteus mirabilis_ |1 x 10^6^ CFU/mL
+
+h|Echovirus 11 |1 x 10^5^ TCID~50~/mL |_Proteus vulgaris_ |1 x 10^6^ CFU/mL
+
+h|_Enterobacter cloacae_ |1 x 10^6^ CFU/mL |_Pseudomonas aeruginosa_ |1 x 10^6^ CFU/mL
+
+h|_Enterococcus faecalis_ vanB |1 x 10^6^ CFU/mL |RSV A Long |1 x 10^5^ TCID~50~/mL
+
+h|_Enterococcus faecium_ |1 x 10^6^ CFU/mL |RSV B Washington |1 x 10^5^ TCID~50~/mL
+
+h|Enterovirus 70 |1 x 10^5^ TCID~50~/mL |Rubella Virus |1 x 10^5^ TCID~50~/mL
+
+h|Enterovirus 71 |1 x 10^5^ TCID~50~/mL |_Salmonella enteritidis_ (genomic DNA) |1 x 10^6^ copies/mL
+
+h|Epstein Barr Virus (B95-8 strain) |1 x 10^5^ copies/mL |_Salmonella typhimurium_ |1 x 10^6^ CFU/mL
+
+h|_Escherichia coli_ O15:H7 |1 x 10^6^ CFU/mL |_Serratia marcescens_ |1 x 10^6^ CFU/mL
+
+h|_Fusobacterium nucleatum_ |1 x 10^6^ CFU/mL |Simian Virus type 40 |1 x 10^5^ TCID~50~/mL
+
+h|_Gardnerella vaginalis_ |1 x 10^6^ CFU/mL |_Staphylococcus aureus_ (MRSA), ATCC 700699 |1 x 10^6^ CFU/mL
+
+h|_Haemophilus ducreyi_ |1 x 10^6^ CFU/mL |_Staphylococcus aureus_ (MRSA), COL |1 x 10^6^ CFU/mL
+
+h|_Haemophilus influenza_ type A |1 x 10^6^ CFU/mL |_Staphylococcus epidermidis_ (MRSE), ATCC 29887 |1 x 10^6^ CFU/mL
+
+h|Hepatitis A virus |1 x 10^6^ TCID~50~/mL |_Staphylococcus saprophyticus_ |1 x 10^6^ CFU/mL
+
+h|Hepatitis B virus |1 x 10^5^ IU/mL |_Streptococcus agalactiae_ |1 x 10^6^ CFU/mL
+
+h|Hepatitis C virus |1 x 10^5^ IU/mL |_Streptococcus mitis_ |1 x 10^6^ CFU/mL
+
+h|HHV-6 (Z29 strain) |1 x 10^5^ copies/mL |_Streptococcus mutans_ |1 x 10^6^ CFU/mL
+
+h|HHV-6A |1 x 10^5^ copies/mL |_Streptococcus pneumoniae_ |1 x 10^6^ CFU/mL
+
+h|HHV-7 SB |1 x 10^5^ TCID~50~/mL |_Streptococcus pyogenes_, M1 |1 x 10^6^ CFU/mL
+
+h|HHV-8 |1 x 10^5^ copies/mL |_Streptococcus salivarius_ |1 x 10^6^ CFU/mL
+
+h|HIV-1 IIIB |1 x 10^5^ TCID~50~/mL |_Toxoplasma gondii_ |1 x 10^6^ tachyzoites/mL
+
+h|HIV-2 NIHZ |1 x 10^5^ TCID~50~/mL |_Trichomonas vaginalis_ |1 x 10^6^ trophozoites/mL
+
+h|HSV-1 (McIntyre strain) |1 x 10^5^ TCID~50~/mL |_Ureaplasma urealyticum_ |1 x 10^6^ CCU/mL
+
+h|HSV-2 (G strain) |1 x 10^5^ TCID~50~/mL <| <|
+|===
+
+NOTE: _Bacteroides ureolyticus_, Hepatitis D virus, _Treponema pallidum_ and _Tropheryma whipplei_ were tested using _in silico_ NCBI BLAST analysis due to unavailability of the organism. No interference was found.
+
+*Interference:* The performance of the Simplexa VZV Swab Direct
+assay was evaluated with potentially interfering substances.
+The tested concentrations of the potential interfering
+endogenous and exogenous substances are indicated in the table below.
+A total of forty-five (45) potential interfering substances
+were individually spiked into a pooled cutaneous and
+mucocutaneous swab matrix containing a low concentration of VZV
+at approximately 2X LoD and tested in triplicate.
+No interference was observed as shown below.
+
+[[table-4]]
+.Table 4. Simplexa VZV Swab Direct Interference
+[cols="^24,^12,^28,^18,^18",width=100%,options=header]
+|===
+|Potentially Interfering Substance. |VZV Strain |Active Ingredient |Tested Concentration |++#++ Detected/ ++#++ Tested
+
+.2+|Abreva |9939 .2+|Docosanol 10% .2+|7% (w/v) |3/3
+|Ellen |3/3
+
+.2+|Acetaminophen |9939 .2+|N/A .2+|7% (w/v) |3/3
+|Ellen |3/3
+
+.2+|Acyclovir |9939 .2+|N/A .2+|10 mg/mL |3/3
+|Ellen |3/3
+
+.2+|Albumin |9939 .2+|N/A .2+|10 mg/mL |3/3
+|Ellen |3/3
+
+.2+|Balneol lotion |9939 .2+|Buffers, emulsifiers, PEG, water, mineral oil, lanolin oil, preservatives .2+|7% (v/v) |3/3
+|Ellen |3/3
+
+.2+|Carmex |9939 .2+|Camphor, 1.7%; Menthol, 0.7% .2+|10% (w/v) |3/3
+|Ellen |3/3
+
+.2+|Casein |9939 .2+|N/A .2+|10 mg/mL |3/3
+|Ellen |3/3
+
+.2+|Chlor-Trimeton |9939 .2+|Chlorpheniramine maleate .2+|5 mg/mL |3/3
+|Ellen |3/3
+
+.2+|Cidofovir |9939 .2+|N/A .2+|2.5 mg/mL |3/3
+|Ellen |3/3
+
+.2+|Clotrimazole Vaginal Cream |9939 .2+|Clotrimazole |7% (w/v) |3/3
+|Ellen |3.5% (w/v) |3/3
+
+.2+|Cold-Eeze |Ellen .2+|Zincum Gluconicum 2X |5% (w/v) |3/3
+|9939 |2.5% (w/v) |3/3
+
+.2+|Cornstarch |9939 .2+|N/A .2+|1.25 mg/mL |3/3
+|Ellen |3/3
+
+.2+|Denavir |9939 .2+|N/A .2+|2.5 mg/mL |3/3
+|Ellen |3/3
+
+.3+|Desitin .2+|9939 .3+|Zinc Oxide, 40% |7% (w/v) |2/2
+|3.5% (w/v) |3/3
+|Ellen |3.5% (w/v) |3/3
+
+.2+|Dextromethorphan hydrobromide (Robitussin-DM) |9939 .2+|Dextromethorphan hydrobromide .2+|10 mg/mL |3/3
+|Ellen |3/3
+
+.2+|Douche |9939 .2+|N/A .2+|7% (v/v) |3/3
+|Ellen |3/3
+
+.2+|Famciclovir |9939 .2+|N/A .2+|2.5 mg/mL |3/3
+|Ellen |3/3
+
+.2+|Feces |9939 .2+|N/A .2+|2.5 mg/mL |3/3
+|Ellen |3/3
+
+.2+|Foscarnet |9939 .2+|N/A .2+|1.25 mg/mL |3/3
+|Ellen |3/3
+
+.2+|Glucose |9939 .2+|N/A .2+|11 mg/mL |3/3
+|Ellen |3/3
+
+.2+|Gynol II contraceptive jelly |9939 .2+|Nonoxynol-9 (3%) .2+|7% (w/v) |3/3
+|Ellen |3/3
+
+.2+|Human genomic DNA |9939 .2+|N/A .2+|20 µg/mL |3/3
+|Ellen |3/3
+
+.2+|Immunoglobulin |9939 .2+|N/A .2+|10 mg/mL |3/3
+|Ellen |3/3
+
+.2+|KY Jelly |9939 .2+|N/A |10 mg/mL |3/3
+|Ellen |5% (w/v) |3/3
+
+.2+|Lactate |9939 .2+|N/A .2+|2.2 mg/mL |3/3
+|Ellen |3/3
+
+.2+|Lanacane |9939 .2+|Benzethonium chloride, 0.2%; Benzocaine, 20% .2+|7% (v/v) |3/3
+|Ellen |3/3
+
+.2+|Lip-Clear Lysine |9939 .2+|Zinc Oxide, 1.2% |7% (w/v) |3/3
+|Ellen |3.5% (w/v) |3/3
+
+.2+|Miconazole 1 |9939 .2+|Miconazole nitrate, 26% .2+|10% (w/v) |3/3
+|Ellen |3/3
+
+.2+|Miconazole 3 |9939 .2+|Miconazole nitrate, 2% .2+|10% (w/v) |3/3
+|Ellen |3/3
+
+.2+|Monistat 1 insert |9939 .2+|Miconazole nitrate, 1200 mg .2+|7% (w/v) |3/3
+|Ellen |3/3
+
+.2+|Monistat 3 cream |9939 .2+|Miconazole nitrate 2% .2+|7% (w/v) |3/3
+|Ellen |3/3
+
+.2+|Mouthwash (Listerine) |9939 .2+|Eucalyptol, 0.092%; Menthol, 0.042%; Methyl salicylate, 0.060%; Thymol, 0.064% .2+|7% (v/v) |3/3
+|Ellen |3/3
+
+.2+|Mucin |9939 .2+|N/A .2+|5% (w/v) |3/3
+|Ellen |3/3
+
+.2+|Preparation H |9939 .2+|N/A .2+|10% (w/v) |3/3
+|Ellen |3/3
+
+.2+|Releev |9939 .2+|N/A .2+|10% (w/v) |3/3
+|Ellen |3/3
+
+.2+|Seminal Fluid |9939 .2+|N/A .2+|10% (v/v) |3/3
+|Ellen |3/3
+
+.2+|Tioconazole 1 |9939 .2+|N/A .2+|10% (w/v) |3/3
+|Ellen |3/3
+
+.2+|Toothpaste (Colgate) |9939 .2+|Sodium fluoride, 0.243% .2+|7% (w/v) |3/3
+|Ellen |3/3
+
+.2+|Urine |9939 .2+|N/A .2+|10% (v/v) |3/3
+|Ellen |3/3
+
+.2+|Vagisil creme |9939 .2+|Benzocaine (5%), Resorcinol (2%) .2+|7% (w/v) |3/3
+|Ellen |3/3
+
+.2+|Valacyclovir |9939 .2+|N/A .2+|2.5 mg/mL |3/3
+|Ellen |3/3
+
+.2+|Valgancyclovir |9939 .2+|N/A .2+|2.5 mg/mL |3/3
+|Ellen |3/3
+
+.2+|White blood cells |9939 .2+|N/A .2+|5.5x10^7^ cells/mL |3/3
+|Ellen |3/3
+
+.2+|Whole Blood in EDTA |9939 .2+|N/A .2+|10% (v/v) |3/3
+|Ellen |3/3
+
+.2+|YeastGard suppositories |9939 .2+|_Candida albicans_ 27X HPU (_Candida albicans_), _Candida parapsilosis_ 27X HPUS (_Candida parapsilosis_), Pulsatilla 27X HPUS (Meadow Anemone) .2+|7% (w/v) |3/3
+|Ellen |3/3
+|===
+
+[start=4]
+. [.underline]##Assay Reportable Range:## N/A
+. [.underline]##Traceability, Stability, Expected Values (Controls, Calibrators, or Methods):## N/A
+. [.underline]##Detection Limit:##
++
+The limit of detection (LoD) was determined for the Simplex VZV
+Swab Direct assay using quantified stocks of two (2) VZV
+strains (Ellen and 9939) in a pool of cutaneous and
+mucocutaneous lesion swab sample types UTM matrix.
+The LoD was determined to be the lowest concentration that
+could be detected positive ≥95% of the time.
+The LoD for each strain is presented in Table 5.
++
+.Table 5. Simplexa VZV Swab Direct Assay Limit of Detection
+[cols="^33,^34,^33",width=89%,options=header]
+|===
+|VZV Strain |LoD (TCID~50~/mL) |LoD (Copies /mL)
+
+|993 |0.77 |800
+
+|Elle |0.054 |3500
+|===
+
+. [.underline]##Assay Cut-Off:## N/A
+. [.underline]##Accuracy (Instrument):## N/A
+. [.underline]##Carry-Over:##
++
+The amplification carry-over for the Simplexa assays including
+the Simplexa VZV Swab Direct was assessed from the Simplexa Flu
+A/B & RSV Direct viral assay study.
+The study can be applied to the Simplexa VZV Swab Direct assay
+as the study is not analyte specific.
+In the Simplexa Flu A/B & RSV Direct,
+the amplification carry-over study was performed to determine
+the potential for contamination when negative samples are
+tested adjacent to strong positive samples.
+The study was designed by alternately placing high positive and
+negative samples on each disc.
+No evidence of carry-over contamination was observed.
+
+=== B Comparison Studies:
+
+. [.underline]##Method Comparison with Predicate Device:##
+
+*Clinical Studies*
+
+The performance of the Simplexa VZV Swab Direct assay was
+established in a clinical study that included three cohorts
+based on sample status.
+Specifically,
+prospective and retrospective cutaneous and mucocutaneous swab
+samples from human patients with signs and symptoms of VZV infection,
+as well as contrived samples,
+were tested in the clinical agreement study.
+
+*Prospective Study:* A total of four hundred fifty-two (452)
+cutaneous and mucocutaneous prospective specimens were
+collected from ten collection sites across the USA during the
+clinical study (November 2018 – May 2019).
+The specimens were taken from anorectal,
+genital, nasal,
+ocular, oral,
+skin and urethral locations of the body.
+The age of the patients ranged from one month to greater than
+60 years of age.
+Of these specimens,
+62.4% of the specimens were from female patients and 37.6% of
+the specimens were from male patients.
+Ten testing sites performed the Simplexa VZV Swab Direct assay
+on enrolled specimens and shipped the specimens to two
+comparator testing sites to test against a three part composite
+reference method (CRM).
+The three part CRM consisted of VZV direct stain fluorescent
+antibody (DSFA) and/or culture isolation with direct
+fluorescent antibody (DFA) and two validated VZV polymerase
+chain reaction (PCR) assays followed by bi-directional sequencing.
+The comparator testing was performed by two sites.
+One testing site performed the VZV DSFA and/or culture
+isolation with DFA and another testing site conducted the two
+validated VZV PCR assays testing followed by bi-directional sequencing.
+The results of the study are presented in Table 6.
+
+[[table-6]]
+.Table 6. Simplexa VZV Swab Direct Prospective Agreement Results
+
+[cols="^19,^7,^7,^7,^7,^8,^21,^23",width=93%,options=noheader]
+|===
+.4+h|Prospective Study 4+h|Composite Reference Method (CRM) .4+h|Total .4+h|Sensitivity 95% CI^c^ .4+h|Specificity 95% CI
+
+2+h|{plus} 2+h|-
+
+2+h|Simplexa VZV Swab Direct 2+h|Simplexa VZV Swab Direct
+
+h|{plus} h|- h|{plus} h|-
+
+h|Mucocutaneous |7 |1^a^ |0 |171 |179 |87.5% (7/8) 52.9% - 97.8% |100.0% (171/171) 97.8% - 100.0%
+
+h|Cutaneous |79 |1^b^ |3 |162 |245 |98.8% (79/80) 93.3% - 99.8% |98.2% (162/165) 94.8% - 99.4%
+
+h|Unknown |1 |0 |0 |27 |28 |100.0% (1/1) 20.7% - 100.0% |100.0% (27/27) 87.5% - 100.0%
+
+h|All |87 |2 |3 |360 |452 |97.8% (87/89) 92.2% -99.4 % |99.2% (360/363) 97.6% - 99.7%
+|===
+
+^a^ The discordant negative mucocutaneous result is from an
+oral lesion sample.
+The sample was negative by the Simplexa VZV Swab Direct,
+DSFA/DFA and by the sites routine culture testing.
+The sample was positive by the two (2) PCR/Bi-directional
+sequencing assays.
+
+^b^ The discordant negative cutaneous result is from a skin lesion sample.
+The sample was negative by the Simplexa VZV Swab Direct,
+DSFA/DFA testing.
+The sample was positive by the 2 PCR/Bi-directional sequencing assays.
+
+^c^ CI = Confidence Interval.
+The 95% confidence intervals (CI) were calculated following
+Wilson Score method.
+
+*Retrospective Study:* A total of sixty (60) cutaneous and
+mucocutaneous retrospective positive swab specimens in UTM were
+blinded and randomized with one hundred twenty (120) negative
+masked specimens prior to being tested by Simplexa VZV Swab Direct assay.
+The Composite Reference Method 2 (CRM 2) utilized a two out of
+three outcomes from one FDA Cleared NAAT PCR assay for VZV and
+two validated VZV PCR assays followed by bi-directional sequencing.
+The FDA Cleared NAAT was performed by one external site.
+DiaSorin Molecular performed the Simplexa VZV Swab Direct
+testing and different DiaSorin Molecular operators performed
+the two validated VZV PCR assays followed by bi-directional sequencing.
+The positive and negative percent agreement (PPA and NPA)
+results of the study are presented in Table 7.
+
+[[table-7]]
+.Table 7. Simplexa VZV Swab Direct Retrospective Agreement Results
+
+[cols="^20,^8,^8,^8,^8,^9,^20,^21",width=88%,options=noheader]
+|===
+.4+h|Retrospective Study 4+h|Composite Reference Method 2 (CRM 2) .4+h|Total .4+h|PPA 95% CI^b^ .4+h|NPA 95% CI
+
+2+h|{plus} 2+h|-
+
+2+h|Simplexa VZV Swab Direct 2+h|Simplexa VZV Swab Direct
+
+h|{plus} h|- h|{plus} h|-
+
+h|Mucocutaneous |9 |1^a^ |0 |63 |73 |90.0% (9/10) 59.6% - 98.2% |100.0% (63/63) 94.3% - 100.0%
+
+h|Cutaneous |52 |0 |1 |54 |107 |100.0% (52/52) 93.1% - 100.0% |98.2% (54/55) 90.4% - 99.7%
+
+h|All |61 |1 |1 |117 |180 |98.4% (61/62) 91.4% - 99.7% |99.2% (117/118) 95.4% - 99.9%
+|===
+
+^a^ The discordant negative mucocutaneous result is from an
+oral lesion sample.
+The sample was negative by the Simplexa VZV Swab Direct and NAAT testing.
+The sample was positive by the two (2) PCR/Bi-directional
+sequencing assays.
+
+^b^ CI = Confidence Interval.
+The 95% confidence intervals (CI) were calculated following
+Wilson Score method.
+
+*Contrived Sample Study:* A total of sixty (60) contrived
+positive specimens in individual negative UTM mucocutaneous
+swab matrix were blinded and randomized with sixty (60) masked
+negative UTM mucocutaneous specimens prior to being tested by
+Simplexa VZV Swab Direct assay.
+The results were compared with a two out of three outcomes from
+one FDA Cleared NAAT assay and two validated VZV PCR assays
+followed by bi-directional sequencing (Composite Reference
+Method 2 or CRM 2).
+Of the sixty (60) contrived specimens,
+thirty (30) were spiked with VZV Ellen strain and thirty (30)
+were spiked with VZV 9939 strain at different known
+concentrations across the detection range.
+The results are presented in Table 8.
+
+[[table-8]]
+.Table 8. Simplexa VZV Swab Direct Contrived Agreement Results
+
+[cols="^20,^8,^8,^8,^8,^9,<20,^21",width=87%,options=noheader]
+|===
+.4+h|Contrived Mucocutaneous Samples 4+h|Composite Reference Method 2 (CRM 2) .4+h|Total .4+^h|PPA 95% CI^a^ .4+h|NPA 95% CI
+
+2+h|{plus} 2+h|-
+
+2+h|Simplexa™ VZV Swab Direct 2+h|Simplexa™ VZV Swab Direct
+
+h|{plus} h|- h|{plus} h|-
+
+h|Ellen |30 |0 |0 |0 |30 |100.0% (30/30) 88.6% - 100.0% |N/A
+
+h|9939 |30 |0 |0 |0 |30 |100.0% (30/30) 88.6% - 100.0% |N/A
+
+h|Negative |0 |0 |0 |60 |60 ^|N/A |60/60 (100%) 94.0% -100.0%
+
+h|All |60 |0 |0 |60 |120 |100.0% (60/60) 94.0% - 100.0% |100.0% (60/60) 94.0% - 100.0%
+|===
+
+^a^ CI = Confidence Interval.
+The 95% confidence intervals (CI) were calculated following
+Wilson Score method.
+
+[start=2]
+. [.underline]##Matrix Comparison:## N/A
+
+=== C Clinical Studies:
+
+. [.underline]##Clinical Sensitivity:## N/A
+. [.underline]##Clinical Specificity:## N/A
+. [.underline]##Other Clinical Supportive Data (When 1. and 2. Are Not Applicable):##
++
+N/A
+
+=== D Clinical Cut-Off: N/A
+
+=== E Expected Values/Reference Range:
+
+indexterm:[performance, expected values]
+
+In the prospective clinical study 452 cutaneous and
+mucocutaneous samples were tested by Simplexa VZV Swab Direct.
+The values for VZV detection per site varied between 0% and 75%.
+The overall expected value for all sites is 19.9%.
+The expected values per site are presented in Table 9 below.
+
+[[table-9]]
+.Table 9. VZV Incidence as Determined by Simplexa VZV Swab Direct
+[cols="^25,^25,^25,^25",width=83%,options=header]
+|===
+|Site ID |Total |++#++ Detected |VZV Incidence % Detected
+
+h|3 |4 |3 |75.0%
+
+h|5 |61 |24 |39.9%
+
+h|6 |48 |15 |31.3%
+
+h|7 |38 |13 |34.2%
+
+h|8 |12 |3 |25.0%
+
+h|9 |108 |1 |0.9%
+
+h|10 |139 |16 |11.5%
+
+h|11 |28 |15 |53.6%
+
+h|13 |14 |0 |0.0%
+
+h|Total |452 |90 |19.9%
+|===
+
+=== F Other Supportive Instrument Performance Characteristics Data: N/A
+
+== VIII Proposed Labeling:
+
+The labeling supports the finding of substantial equivalence
+for this device.
+
+== IX Conclusion:
+
+The submitted information in this premarket notification is
+complete and supports a substantial equivalence decision.

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>20816101025712</artifactId>
+    <packaging>pom</packaging>
+
+    <name>20816101025712: Simplexa VZV Swab Direct</name>
+    <description>Source documents for DiaSorin Molecular Simplexa VZV Swab Direct (GUDID, 510(k) decision summary K192376 and 510(k) Summary K192376, which also covers the Simplexa VZV Positive Control Pack), rebuilt from the topic library. The GUDID catalog number MOL3655 is not printed in the 510(k) documents (kit REFs MOL3656 and MOL3661), a mismatch accepted and noted in the topics. The package insert (IFU) and the DeX record are not yet ingested.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_20816101025712</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
