@@ -1,0 +1,233 @@
+// gudid-00365702700499
+// Topic: GUDIDRecord_00365702700499
+// Type: reference
+// Status: review
+:topic-id: gudid-00365702700499
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 56887, GJS, CoaguChek Vantus System, Roche Diagnostics GmbH, 07729952160, K170960, prothrombin time, INR, kit, prescription use, in commercial distribution
+:topic-summary: Describes the AccessGUDID device record for DI 00365702700499: the CoaguChek Vantus System (version or model and catalog number 07729952160, device description CoaguChek Vantus (USA)) from Roche Diagnostics GmbH, a single-use, prescription-use kit with FDA product code GJS (Test, Time, Prothrombin) and premarket submission K170960 (supplement 000), in commercial distribution; the record prints the GMDN term 56887 (Cancer antigen 15-3 (CA15-3) IVD, antibody), which does not fit the device.
+:topic-notes: GUDID record, whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. Source PDF 00365702700499_GUDID_record.pdf, 3 pages, SHA-256 563d6db8edcce9e67d07f816209e428e3f2c2b7feb0cc3c27e0a4332b702c6df (browser print created December 15, 2026 per the PDF metadata; the PDF prints no date; real text layer, not a scan). The retrieval date, December 18, 2026, is the date chosen by the user (the date the file was added). SOURCE ERROR KEPT AS PRINTED: the record lists GMDN term 56887, 'Cancer antigen 15-3 (CA15-3) IVD, antibody', defined as immunoglobulins for the detection of cancer antigen 15-3, a marker commonly associated with breast cancer. That term cannot describe a prothrombin time (INR) system; the same record's product code is GJS (Test, Time, Prothrombin) and its premarket submission K170960 is the CoaguChek Vantus System. The live AccessGUDID page shows the same term (checked December 18, 2026). By decision the term is quoted unchanged and the device folder sits with its sibling DI 00365702702356 (GMDN 62542, coagulation analyser IVD, point-of-care, battery-powered), not under a CA15-3 folder. Name checks, accepted by the user: the record's brand name 'CoaguChek Vantus System' matches the FDA 510(k) database page for K170960 (Device Name 'CoaguChek Vantus System') and the clearance letter (Trade/Device Name); the decision memorandum names the product 'CoaguChek Vantus System and CoaguChek XS PT Test Strips'; the GUDID labeler is Roche Diagnostics GmbH while the 510(k) applicant is Roche Diagnostics, Inc. (as printed); the record's device description reads 'CoaguChek Vantus (USA)' and it prints 'Kit: Yes' and 'For Single-Use: Yes' (kept as printed). K170960 is shared with device 00365702702356 (CoaguChek Vantus); the K170960 topics ext-fda-k170960-decision-memo and ext-fda-k170960-510k-summary already exist from another contributor and are linked here, not copied or edited. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a 'Terms of Use' for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The PDF is a browser print that includes the site banner 'NIH Websites Are Changing' (with its Executive Order 14434 text and links), kept as converted by decision; this is a deviation from a record-only reproduction. Converted with the tagged engine (the converter's own title line was replaced by the topic title). Data integrity: 0 items to review. One correction from the PDF text layer and page image 2: the converter cut the GMDN Term Definition after 'intended to be'; the rest, 'used for the qualitative and/or quantitative detection of cancer antigen 15-3 (CA15-3), a marker commonly associated with breast cancer, in a clinical specimen.', was restored (a missing sentence end, no value changed). The fidelity check failed the in-order text gate (90.9% against 99%; content recall 100%) because page 1 is a two-column layout; the headings and page 1 are structured as in the model GUDID record gudid-04053727611659. Left as converted by decision: ligature characters in 'Definition', 'Identification', 'defined' and 'specific' are kept; 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' is doubled as printed; the AccessGUDID logo is kept as image-01, while the banner's flag and close icons, the small info icon (image-02) and the US flag are not placed. Ten index terms.
+:topic-related: ext-fda-k170960-decision-memo, ext-fda-k170960-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00365702700499: CoaguChek Vantus System, Roche Diagnostics GmbH. Public Version Number 3, Public Version Date November 10, 2021, DI Record Publish Date September 12, 2018. Accessed December 18, 2026. https://accessgudid.nlm.nih.gov/devices/00365702700499
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-00365702700499]]
+= GUDIDRecord_00365702700499
+
+indexterm:[device identification, primary DI]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|===
+
+image:gudid/00365702700499/00365702700499-gudid-record-image-01.png["Picture
+on page 1",width=200]
+
+|===
+
+|DEVICE: CoaguChek Vantus System (00365702700499) | *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov].
+
+|===
+
+== DEVICE IDENTIFIER (DI) INFORMATION
+
+|===
+
+|[.underline]##Brand Name:## CoaguChek Vantus System +
+[.underline]##Version or Model:## 07729952160 +
+[.underline]##Commercial Distribution Status:## In Commercial Distribution +
+Catalog Number: 07729952160 +
+Company Name: Roche Diagnostics GmbH +
+Device Description: CoaguChek Vantus (USA)
+
+|[.underline]##Primary DI Number:## 00365702700499 +
+[.underline]##Issuing Agency:## GS1 +
+Commercial Distribution End Date: +
+[.underline]##Device Count:## 1 +
+[.underline]##Labeler D-U-N-S® Number++*++:## 315028860 ++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]
+
+|===
+
+== DEVICE CHARACTERISTICS
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |Yes
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+=== GMDN
+
+GMDN *GMDN©* Term Code,
+Names and Definitions
+(++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]):
+*GMDN®* is a registered trademark of The GMDN Agency.
+All rights reserved.
+Used under licence from The GMDN Agency Ltd.
+
+indexterm:[device identification, GMDN]
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Definition |GMDN Term Status |Implantable ?
+
+|56887 |Cancer antigen 15-3 (CA15-3) IVD, antibody |One or multiple immunoglobulins capable of binding to specific antigenic determinants and intended to be used for the qualitative and/or quantitative detection of cancer antigen 15-3 (CA15-3), a marker commonly associated with breast cancer, in a clinical specimen. |Active |false
+|===
+
+=== FDA PRODUCT CODE
+
+indexterm:[device identification, FDA product code]
+
+[cols="<36,<64",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|GJS |Test, Time, Prothrombin
+|===
+
+=== FDA PREMARKET SUBMISSION
+
+indexterm:[device identification, premarket submission]
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K170960 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+=== STERILIZATION
+
+indexterm:[device identification, sterilization]
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+=== STORAGE AND HANDLING
+
+indexterm:[device identification, storage and handling]
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between -25 and 70 Degrees Celsius
+|===
+
+=== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+indexterm:[device identification, record status and public version]
+
+[.underline]##Public Device Record Key:##
+bb54ed57-7e61-4d5f-b47f-25fa5b73fa96
+
+[.underline]##Public Version Date:## November 10,
+2021
+
+[.underline]##Public Version Number:## 3
+
+[.underline]##DI Record Publish Date:## September 12,
+2018
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+=== PACKAGE DI
+
+indexterm:[device identification, package DI]
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+=== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+=== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+=== DIRECT MARKING (DM)
+
+indexterm:[device identification, direct marking]
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+=== PRODUCTION IDENTIFIER(S) IN UDI
+
+indexterm:[device identification, production identifiers]
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identification Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently defined
