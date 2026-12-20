@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00380740135584</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00380740135584: Alinity c Hemoglobin A1c Calibrators</name>
+    <description>Source documents for Abbott Alinity c Hemoglobin A1c Calibrators (GUDID, 510(k) decision summary K130255 and 510(k) Summary K130255, for the ARCHITECT c 8000 System; the K130255 topics were ingested earlier with DI 00380740135591). The 510(k) names the ARCHITECT c 8000 System while the GUDID record names the Alinity c product and prints no premarket number, a mismatch flagged for confirmation. The package insert (IFU) and the DeX record are not yet ingested.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00380740135584</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
