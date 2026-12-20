@@ -1,0 +1,230 @@
+// gudid-10758750001552
+// Topic: GUDIDRecord_10758750001552
+// Type: reference
+// Status: review
+:topic-id: gudid-10758750001552
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 47868, multiple-type clinical chemistry analyte profile IVD calibrator, FS Calibrator 1, calibrator, product code JIT, VITROS, ORTHO-CLINICAL DIAGNOSTICS, Rx, kit, in commercial distribution, K041863
+:topic-summary: Describes the AccessGUDID device record for DI 10758750001552: VITROS (VITROS Chemistry Products FS Calibrator 1) from ORTHO-CLINICAL DIAGNOSTICS, INC., catalog 6801873, a prescription kit under GMDN term 47868 (multiple-type clinical chemistry analyte profile IVD, calibrator), FDA product code JIT (CALIBRATOR, SECONDARY), stored between 2 and 30 degrees Celsius, with one case package DI (20758750001559, 25 per case). The record lists no premarket submission number.
+:topic-notes: GUDID record, whole document, converted from the PDF (3 pages, text layer present, tagged engine, OCR unavailable so the page-1 pictures stay pictures); exempt from size bounds as for the other GUDID records. Source file: GUDID PDF created December 15, 2026 (file metadata; Skia/PDF browser print), SHA-256 75c9a383049d67f4afc2edf5f9095907a19eeebbbd3677e28300329bc1431658. The PDF carries no URL; the AccessGUDID page https://accessgudid.nlm.nih.gov/devices/10758750001552 was opened on December 20, 2026 and shows this DI, the brand VITROS, the device description 'VITROS Chemistry Products FS Calibrator 1', catalog number 6801873 and Public Version Number 5 of June 21, 2023, so the URL is confirmed although it is not printed in the PDF. HAND-CORRECTED by decision from the page images, NOT reproducible by re-running the converter: (1) the converter cut the GMDN Term Name of term 47868 after 'Multiple-type clinical chemistry analyte profile IVD,'; the missing last word 'calibrator' (printed on the fourth line of that cell on page 2 and present in the PDF text layer) was restored, so the name reads 'Multiple-type clinical chemistry analyte profile IVD, calibrator' as printed; a re-conversion reintroduces the truncation; (2) the converter's ligature characters (the single glyph for 'fi') in 'Definitions', 'Definition', 'profile', 'Identification' and 'defined' were replaced by plain letters; (3) the layout was restored to the repository's GUDID convention (headings at two levels, hard line breaks in the Device Identifier block, a one-column two-row banner table, a separate GMDN heading), and the converter's title line was replaced by the topic title. Every cell of the GMDN, product code, premarket submission, sterilization, storage, size, record status, package DI and secondary DI tables and every field of the characteristics table was compared with the PDF text layer and the page images and matches. Converter data check: one automatic correction (WRAP-JOIN, page 3) joined the Package DI number that the PDF wraps across two lines ('2075875000155' and '9') into 20758750001559; the page image confirms it, and the converter's comment was removed after that check. Left as printed: the NIH banner text ('NIH Websites Are Changing') and the Notice box are kept as in the PDF; the close icon in the banner and the page-1 AccessGUDID logo are not text (the logo stays a picture; the small close icon was dropped); the heading 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' repeats the word as printed. NAME AND NUMBER CHECK (accepted by decision): (a) the record's FDA Premarket Submission section reads 'Premarket Submission Number Not Available/Not Released' (Device Exempt from Premarket Submission: No), so it does not list K041863; the link to K041863 rests on the device description 'VITROS Chemistry Products FS Calibrator 1', which is named in the K041863 decision summary (section F) and 510(k) summary, on product code JIT (CALIBRATOR, SECONDARY), which the K041863 decision summary and FDA letter list with DHR and JJX, on the same manufacturer, and on the K number assigned to this DI in the collection tracker; (b) K041863 covers five products (RF Reagent, Calibrator Kit 16, FS Calibrator 1 and RF Performance Verifiers I and II) and this DI is only FS Calibrator 1; (c) GMDN term 47868 is a generic multiple-analyte clinical chemistry calibrator term, not specific to rheumatoid factor (the Calibrator Kit 16 record, DI 10758750006649, uses the rheumatoid factor calibrator term 42230); (d) 'Kit: Yes' is printed for what the description names a single calibrator; (e) the catalog number 6801873 is a separate identifier from the DI and is not mentioned in either K041863 document; (f) the brand is only 'VITROS' and the product name appears only in the device description. The K041863 topics dex-k041863 and ext-fda-k041863-510k-summary are already on the main branch, were ingested by another contributor for DIs 10758750006809 and 10758750006649, and are linked here but not changed; the supplied K041863 PDFs are byte-identical to the copies those topics were built from. The record states no copyright for itself; the GMDN trademark notice is quoted in :topic-license:. The record links Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the PDF. Ten index terms.
+:topic-related: dex-k041863, ext-fda-k041863-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 10758750001552: VITROS, ORTHO-CLINICAL DIAGNOSTICS, INC. Public Version Number 5, Public Version Date June 21, 2023, DI Record Publish Date August 26, 2016, Version or Model and Catalog Number 6801873. Accessed December 18, 2026. https://accessgudid.nlm.nih.gov/devices/10758750001552
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-10758750001552]]
+= GUDIDRecord_10758750001552
+
+indexterm:[device identification, primary DI]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|===
+
+image:gudid/10758750001552/10758750001552-gudid-record-image-01.png["Picture
+on page 1",width=200]
+
+|===
+
+|DEVICE: VITROS (10758750001552) | *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov].
+
+|===
+
+
+== DEVICE IDENTIFIER (DI) INFORMATION
+|===
+
+|
+
+[.underline]##Brand Name:## VITROS +
+[.underline]##Version or Model:## 6801873 +
+[.underline]##Commercial Distribution Status:## In Commercial Distribution +
+Catalog Number: 6801873 +
+Company Name: ORTHO-CLINICAL DIAGNOSTICS, INC. +
+Device Description: VITROS Chemistry Products FS Calibrator 1
+
+| [.underline]##Primary DI Number:## 10758750001552 +
+[.underline]##Issuing Agency:## GS1 +
+Commercial Distribution End Date: +
+[.underline]##Device Count:## 1 +
+[.underline]##Labeler D-U-N-S® Number++*++:## 623873044 ++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]
+
+|===
+
+
+== DEVICE CHARACTERISTICS
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+=== GMDN
+
+GMDN *GMDN©* Term Code,
+Names and Definitions
+(++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]):
+*GMDN®* is a registered trademark of The GMDN Agency.
+All rights reserved.
+Used under licence from The GMDN Agency Ltd.
+
+indexterm:[device identification, GMDN]
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Definition |GMDN Term Status |Implantable ?
+
+|47868 |Multiple-type clinical chemistry analyte profile IVD, calibrator |A material which is used to establish known points of reference for an assay intended to be used for the qualitative and/or quantitative detection of multiple types of clinical chemistry analytes (e.g., combination of electrolytes, hormones, and proteins) in a clinical specimen, which contribute to or create a full general biochemistry profile. |Active |false
+|===
+
+=== FDA PRODUCT CODE
+
+indexterm:[device identification, FDA product code]
+
+[cols="<33,<67",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|JIT |CALIBRATOR, SECONDARY
+|===
+
+=== FDA PREMARKET SUBMISSION
+
+indexterm:[device identification, premarket submission]
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+2+|Premarket Submission Number Not Available/Not Released
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+=== STERILIZATION
+
+indexterm:[device identification, sterilization]
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+=== STORAGE AND HANDLING
+
+indexterm:[device identification, storage and handling]
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 30 Degrees Celsius
+|===
+
+=== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+indexterm:[device identification, record status and public version]
+
+[.underline]##Public Device Record Key:##
+bc0c362a-68ac-4c67-aa87-420a9a167d59
+
+[.underline]##Public Version Date:## June 21,
+2023
+
+[.underline]##Public Version Number:## 5
+
+[.underline]##DI Record Publish Date:## August 26,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+=== PACKAGE DI
+
+indexterm:[device identification, package DI]
+
+[cols="<16,<17,<16,<19,<21,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+|20758750001559 |25 |10758750001552 | |In Commercial Distribution |Case
+|===
+
+=== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+=== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+=== DIRECT MARKING (DM)
+
+indexterm:[device identification, direct marking]
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No +
+DM DI Different from Primary DI:
+No +
+DM DI Number:
+None
+
+=== PRODUCTION IDENTIFIER(S) IN UDI
+
+indexterm:[device identification, production identifiers]
+
+Lot or Batch Number:
+Yes +
+Serial Number:
+No +
+Expiration Date:
+Yes +
+Manufacturing Date:
+No +
+[.underline]##Donation Identification Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently defined
