@@ -1,0 +1,229 @@
+// gudid-03573026147501
+// Topic: GUDIDRecord_03573026147501
+// Type: reference
+// Status: review
+:topic-id: gudid-03573026147501
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 56747, VITEK 2 Compact, bioMerieux Inc., microorganism identification, antimicrobial susceptibility analyser, LON, K050002, IVD
+:topic-summary: Describes the AccessGUDID device record for DI 03573026147501: VITEK®2 Compact, version or model 27560R, from bioMerieux, Inc., an automated system for bacterial identification and antimicrobial susceptibility testing (VITEK 2 COMPACT 60, up to 60 ID and/or AST cards per run), a prescription-use IVD instrument under GMDN term 56747, product code LON and premarket submission K050002, in commercial distribution.
+:topic-notes: GUDID record, whole document, exempt from size bounds as for the other GUDID records. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a 'Terms of Use' for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record prints the labeler D-U-N-S number, kept as printed. The retrieval date, December 18, 2026, is the date chosen by the user; the PDF's own metadata gives a creation date of December 1, 2026 (browser print, 3 pages) and the PDF prints no date. The PDF is a browser print that includes the site banner 'NIH Websites Are Changing' (with its Executive Order 14434 text and links), kept by decision; this is a deviation from a record-only reproduction. Converted with the tagged engine (the converter's own title line was replaced by the topic title) and structured like gudid-04053727611659 by the user's conventions: level-2 headings for 'DEVICE IDENTIFIER (DI) INFORMATION', 'DEVICE CHARACTERISTICS', 'DEVICE RECORD STATUS', 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS' and 'CUSTOMER CONTACT', level-3 headings for 'GMDN' and the product, sterilization, storage, size and identifier groups, hard line breaks between the device and DI fields, and index terms of the form 'device identification, ...'. Corrections from the page images: the GMDN term name and definition, which the converter had cut short (the converted table ended the name at 'Microorganism identification/anti' and the definition at 'isolated'), were restored in full from page 2 (the PDF wraps the name as 'identification/anti' and 'microbial-susceptibility analyser IVD'; it is read as 'Microorganism identification/antimicrobial-susceptibility analyser IVD', the GMDN term name); the ligature glyphs in 'Definitions', 'identification', 'Identification' and 'defined' were replaced with plain letters; the heading 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' is kept as the PDF prints it (the two headings run together). The AccessGUDID logo is kept as image-01; the small info icon (image-02) is not reproduced. The fidelity check failed the in-order text gate (91.4% against 99%; content recall 100%) because page 1 is laid out as tables whose cells the converter ordered differently from the page; no words are missing. Name and scope flags, accepted by the user: this record covers the whole 'VITEK 2 COMPACT 60' system (automated bacterial ID and AST), while the K050002 decision summary describes the system software and the AST function and the 510(k) summary and clearance letter name the device 'VITEK® 2 Compact'; the version or model '27560R' printed here appears in neither premarket document, and the catalog number is blank; the GUDID brand name prints 'VITEK®2' without a space where the premarket documents print 'VITEK® 2'; the labeler is printed 'BIOMERIEUX , INC.' (with a space before the comma) while the 510(k) documents print 'bioMerieux, Inc.' and 'bioMérieux, Inc.'. The GMDN term describes an instrument for the identification of bacteria and yeast and their antimicrobial susceptibility, consistent with the device. The record is linked to the premarket documents through K050002 (supplement 000). The IFU or package insert for this device is deferred and not ingested. Ten index terms.
+:topic-related: dex-k050002, ext-fda-k050002-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 03573026147501: VITEK®2 Compact, BIOMERIEUX , INC. Public Version Number 5, Public Version Date August 2, 2023, DI Record Publish Date September 14, 2016. Accessed December 18, 2026. https://accessgudid.nlm.nih.gov/devices/03573026147501
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-03573026147501]]
+= GUDIDRecord_03573026147501
+
+indexterm:[device identification, primary DI]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+|===
+
+image:gudid/03573026147501/03573026147501-gudid-record-image-01.png["Picture
+on page 1",width=200]
+
+[cols="<50,<50",width=100%,options=noheader]
+|===
+|DEVICE: VITEK®2 Compact (03573026147501) |*Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov].
+|===
+
+== DEVICE IDENTIFIER (DI) INFORMATION
+
+[cols="<50,<50",width=100%,options=noheader]
+|===
+a|[.underline]##Brand Name:## VITEK®2 Compact +
+[.underline]##Version or Model:## 27560R +
+[.underline]##Commercial Distribution Status:## In Commercial Distribution +
+Catalog Number: +
+Company Name: BIOMERIEUX , INC. +
+Device Description: VITEK® 2 COMPACT 60 is an automated system that performs bacterial ID & AST. A total of 60 ID and/or AST cards can be processed simultaneously per run.
+a|[.underline]##Primary DI Number:## 03573026147501 +
+[.underline]##Issuing Agency:## GS1 +
+Commercial Distribution End Date: +
+[.underline]##Device Count:## 1 +
+[.underline]##Labeler D-U-N-S® Number++*++:## 086785110 ++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]
+|===
+
+== DEVICE CHARACTERISTICS
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+=== GMDN
+
+GMDN *GMDN©* Term Code,
+Names and Definitions
+(++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]):
+*GMDN®* is a registered trademark of The GMDN Agency.
+All rights reserved.
+Used under licence from The GMDN Agency Ltd.
+
+indexterm:[device identification, GMDN]
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Definition |GMDN Term Status |Implantable ?
+
+|56747 |Microorganism identification/antimicrobial-susceptibility analyser IVD |An electrically-powered automated or semi-automated laboratory instrument intended to be used for the identification of bacteria and/or yeast isolated from clinical specimens and for the determination of their antimicrobial susceptibility profile using morphology, substrate utilization and/or biochemical reactivity and by monitoring growth rates and/or determining endpoint growth, against a range of antimicrobials. Growth detection technology used may include immunoassay, colorimetry, fluorimetry, chromatography and/or carbon dioxide production. |Active |false
+|===
+
+=== FDA PRODUCT CODE
+
+indexterm:[device identification, FDA product code]
+
+[cols="<17,<83",width=76%,options=header]
+|===
+|Product Code |Product Code Name
+
+|LON |System, Test, Automated, Antimicrobial Susceptibility, Short Incubation
+|===
+
+=== FDA PREMARKET SUBMISSION
+
+indexterm:[device identification, premarket submission]
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K050002 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+=== STERILIZATION
+
+indexterm:[device identification, sterilization]
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+=== STORAGE AND HANDLING
+
+indexterm:[device identification, storage and handling]
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between -20 and 55 Degrees Celsius
+|===
+
+=== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+indexterm:[device identification, record status and public version]
+
+[.underline]##Public Device Record Key:##
+3df65da8-b5a1-438d-b8d5-5784fe64b068
+
+[.underline]##Public Version Date:## August 02,
+2023
+
+[.underline]##Public Version Number:## 5
+
+[.underline]##DI Record Publish Date:## September 14,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+=== PACKAGE DI
+
+indexterm:[device identification, package DI]
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+=== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+=== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+=== DIRECT MARKING (DM)
+
+indexterm:[device identification, direct marking]
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+=== PRODUCTION IDENTIFIER(S) IN UDI
+
+indexterm:[device identification, production identifiers]
+
+Lot or Batch Number:
+No
+
+Serial Number:
+Yes
+
+Expiration Date:
+No
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identification Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently defined

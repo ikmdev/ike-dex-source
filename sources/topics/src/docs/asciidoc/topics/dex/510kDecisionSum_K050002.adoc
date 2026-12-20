@@ -1,0 +1,305 @@
+// dex-k050002
+// Topic: 510kDecisionSum_K050002
+// Type: reference
+// Status: review
+:topic-id: dex-k050002
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K050002, Instrument Only Template, LON, VITEK 2 Compact, bioMerieux, antimicrobial susceptibility testing, AST, automated system, 21 CFR 866.1645, predicate VITEK 2 System N50510/S82, substantial equivalence
+:topic-summary: Whole-document DeX record of K050002: the FDA 510(k) Decision Summary (Instrument Only Template) for the bioMerieux, Inc. VITEK® 2 Compact, a smaller version of the VITEK® 2 with new software for the automated quantitative or qualitative susceptibility testing of isolated colonies (product code LON, 21 CFR 866.1645, Class II), with the VITEK® 2 System predicate comparison, performance data and conclusion.
+:topic-notes: DeX record, whole document, as converted except the corrections named below, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the three detection signals ('510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION', 'DECISION SUMMARY' with the template name INSTRUMENT ONLY TEMPLATE, and 'A. 510(k) Number:'). File name 510kDecisionSum_K050002 follows the repository convention, not the DeXRecord_ name in IKE-DEX-INGEST. Lettered sections A to L are level-2 headings. The PDF asserts no copyright or license terms and uses the mark VITEK® without an ownership statement. The retrieval date, December 18, 2026, is the date chosen by the user. The PDF is a 6-page text-layer document (metadata title 'Microsoft Word - k050002.doc', author 'ipb', Acrobat Distiller 7.0, created December 1, 2005) and prints no URL. The URL in :topic-citation: is the FDA review-document address https://www.accessdata.fda.gov/cdrh_docs/reviews/K050002.pdf; the bytes fetched from it have the same SHA-256 as the ingested PDF (eef21bf32818998a4c74e1c9a782b7d858ac37cd3dde8822ad3e8d65534dc97c). FDA's 510(k) database page for K050002 (https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K050002) returned HTTP 400 when it was checked, so the page itself was not confirmed. Name and scope flags, accepted by the user: the GUDID record (gudid-03573026147501) names the device 'VITEK®2 Compact', version or model 27560R, and describes the whole VITEK 2 COMPACT 60 system, while this document describes the VITEK® 2 Compact system software and its AST function ('To introduce a smaller version of the VITEK® 2 with new software'); the model number 27560R is not printed here; the document prints the manufacturer as 'bioMerieux, Inc.' and the instrument as 'VITEK®2 Compact' (no space) in sections C, E and F but 'VITEK® 2 Compact' elsewhere; the predicate is printed 'VITEK® 2 System N50510/S82' here and 'VITEK® 2 System (N50510/S082)' in the 510(k) summary (page 1 image). Converted with the layout engine; the converter's own title line was replaced by the topic title and its three title lines were joined with hard breaks. Data integrity: 0 items to review. Corrections by the user's decision ('Correct from page images'), the only hand edits to the converted text: (1) the two comparison tables of section H.2 (Similarities, Differences), which the converter wrote as 9-column tables with spacer columns, a repeated 'Item | Device | Predicate' header row at each page break and rows split across the page break, were rebuilt as 3-column tables from the page 3 to 5 images, each with its 'Similarities' or 'Differences' banner row and its Item, Device and Predicate header row, with the 'Intended Use' row and the 'QC Results' row each re-joined into one row (the cell text is unchanged, apart from the degree signs below); (2) item 3 of section F ('Product code: LON'), which the converter wrote as a plain paragraph '3 Product code:', is a list item in the F list (the PDF prints '3' without a full stop, as a list number, and 'Panel' follows as 4); (3) the superscript letters 'o' printed after '35.5' and after '+/- 1' (sections E.3 and H.2) are written as degree signs; (4) the J.1 lettered list a to e was checked against page 5 and rebuilt with each answer as a continuation paragraph; item J.2 continues the numbering. Left as printed: 'Devise Description:' (E.1; the PDF prints 'Devise', not 'Device'), '(n = 8,002 results) gram positive organisms (n=6480 results)', '(n =1, 215 results)', the missing full stop after '3' in section F, and the predicate identifier 'N50510/S82' in section H.1. Left as converted by decision: the fidelity gates failed (content recall 99.0% against 99.5%, with the weakest page being page 3 at 97%, and the 9-column check, both caused by the table structure rebuilt above; the excess words are the repeated header rows of the converted tables); the list labels keep their underline marks. Eleven index terms.
+:topic-related: gudid-03573026147501, ext-fda-k050002-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. 510(k) Substantial Equivalence Determination Decision Summary, Instrument Only Template: K050002, VITEK® 2 Compact. Applicant: bioMerieux, Inc. Document K050002, 6 pages, PDF created December 1, 2005. Accessed December 18, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K050002.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k050002]]
+= 510kDecisionSum_K050002
+
+[.text-center]
+*510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY* +
+*INSTRUMENT ONLY TEMPLATE*
+
+indexterm:[decision summary, instrument only template]
+
+== A. 510(k) Number:
+
+indexterm:[510(k) number, K050002]
+
+K050002
+
+== B. Purpose for Submission:
+
+indexterm:[purpose for submission, smaller version of the VITEK 2 with new software]
+
+To introduce a smaller version of the VITEK® 2 with new software
+
+== C. Manufacturer and Instrument Name:
+
+indexterm:[manufacturer, bioMerieux, Inc.]
+
+bioMerieux,
+Inc. – VITEK®2 Compact
+
+== D. Type of Test or Tests Performed:
+
+_In vitro_ diagnostic test software used for identification and
+antimicrobial susceptibility testing of organisms
+
+== E. System Descriptions:
+
+indexterm:[system description, VITEK 2 Compact]
+
+. [.underline]##Devise Description:##
++
+The VITEK® 2 Compact System is dedicated to the identification
+of bacteria and yeasts and susceptibility testing of clinically
+significant bacteria using the VITEK® 2 Product line of cards.
+The system includes the VITEK® 2 Compact instrument,
+a computer (workstation) and printer.
+The system software is a component used to support the VITEK®2
+Compact instrument and runs in a PC environment.
+The system includes an Advanced Expert System (AES) for clinical use,
+provides therapeutic guidance for advanced analysis of results
+and the detection of phenotypes.
+The user documentation available with the workstation software
+is in Adobe PDF format (Software User Manual and the Online
+Product information open in PDF format).
+The system allows the user to manage and enter patient and
+specimen information;
+interpret organism identification from biochemical test results
+using a set of claimed organisms/reactions;
+manage Quality Control (QC);
+view and modify configuration parameters;
+and create new AST card definitions,
+search audit history and archive reports.
+A bidirectional computer interface transfers results
+automatically to the user’s laboratory information system (LIS)
+and to various product and patient reports.
+
+. [.underline]##Principles of Operation:##
++
+The system software is a component used to support the VITEK®2
+Compact instrument and runs in a PC environment.
+Transmittance Optics uses visible light to directly measure
+organism growth.
+The optics use light emitting diodes (LEDs) which produce light
+at the appropriate wavelengths and silicon photodetectors to
+capture the transmitted light.
+
+. [.underline]##Modes of Operation:##
++
+Automated reading of growth based AST cards in cassettes.
+Each card is transferred from the cassette to a card loader to
+place into a slot on a carousel where it remains throughout its incubation.
+Each carousel has a capacity of 30 to 60 cards and is kept at a
+temperature of 35.5° C. As the carousel rotates each test card
+moves into the reading position every 15 minutes.
+At the completion of the reading the card is ejected into the
+waste collection station.
+
+. [.underline]##Specimen Identification:##
++
+Patient information may be entered manually or downloaded from
+a data management system.
+The instrument reads the bar code information from the cards
+and cassettes and automatically sends the information to the
+system software.
+
+. [.underline]##Specimen Sampling and Handling:##
++
+Isolated colonies are inoculated into saline and then the
+density adjusted to a McFarland standard using a VITEK®2 DENSICHECK.
+Specimens are inoculated into test cards which are placed in a cassette.
+
+. [.underline]##Calibration:##
++
+Self calibrating.
+
+. [.underline]##Quality Control:##
++
+QC isolates are tested according to the type of panel used.
+Expected ranges are listed for each antibiotic and organism.
+
+. [.underline]##Software:##
++
+FDA has reviewed applicant’s Hazard Analysis and Software
+Development processes for this line of product types:
++
+++Yes_____X___++ or ++No________++
+
+== F. Regulatory Information:
+
+indexterm:[regulation, 21 CFR 866.1645]
+
+. [.underline]##Regulation section:##
++
+866.1645
+
+. [.underline]##Classification:##
++
+Class II
+
+. [.underline]##Product code:##
++
+LON
+
+. [.underline]##Panel:##
++
+83 Microbiology
+
+indexterm:[product code, LON]
+
+== G. Intended Use:
+
+indexterm:[intended use, automated susceptibility testing of isolated colonies]
+
+. [.underline]##Indication(s) for Use:##
++
+The VITEK® 2 Compact System is intended to be used for the
+automated quantitative or qualitative susceptibility testing of
+isolated colonies for most clinically significant aerobic
+gram-negative bacilli,
+_Staphylococcus spp.,
+Enterococcus spp.,
+Streptococcus agalactiae_ and _S. pneumoniae_.
+
+. [.underline]##Special Conditions for Use Statement(s):##
++
+For prescription use.
++
+For testing the VITEK® 2 Systems Products
+
+== H. Substantial Equivalence Information:
+
+indexterm:[predicate device, VITEK 2 System N50510/S82]
+
+. [.underline]##Predicate Device Name(s) and 510(k) numbers:##
++
+VITEK® 2 System N50510/S82
+
+. [.underline]##Comparison with Predicate Device:##
++
+[cols="<28,<36,<36",width=87%,options=noheader]
+|===
+3+^h|Similarities
+
+^h|Item ^h|Device ^h|Predicate
+
+|Intended Use |The VITEK® 2 Compact is intended to be used for the automated quantitative or qualitative susceptibility testing of isolated colonies for most clinically significant aerobic gram-negative bacilli, _Staphylococcus spp., Enterococcus spp., Streptococcus agalactiae_ and _S. pneumoniae_. |The VITEK® 2 is intended to be used for the automated quantitative or qualitative susceptibility testing of isolated colonies for most clinically significant aerobic gram-negative bacilli, _Staphylococcus spp., Enterococcus spp., Streptococcus agalactiae_ and _S. pneumoniae_.
+
+|Test Cards |64 well card with antibiotics in varying concentrations dried with a microbiological medium |same
+
+|AST CARD inoculum |Isolated colonies prepared with a DENSICHECK densitometer |same
+
+|Filling and Sealer process |Vacuum filled and automated heat seal |same
+
+|Incubation and reading |Automated, 35.5°C +/- 1° with automated readings every 15 minutes with 660 nm optics |same
+
+|AST analysis |Analysis of changes in growth based turbidity |same
+
+|Advanced Expert System |Yes |Yes
+
+|Waste |Automated removal of ejected test cards to waste container at end of cycle |Automated removal of ejected test cards to waste container at end of cycle
+|===
++
+[cols="<28,<36,<36",width=86%,options=noheader]
+|===
+3+^h|Differences
+
+^h|Item ^h|Device ^h|Predicate
+
+|Instrument Capacity |30-60 cards |60-120 cards
+
+|Computer |HP/Compaq Windows XP Pro PC with Pentium 4 processor |IBM AIX Workstation with RISC6000 processor
+
+|Test set up |Visual Smart Carrier Test setup at Workstation downloaded to instrument |Smart Carrier Test setup programmed onto embedded programmable chip in card cassette then downloaded to instrument
+
+|Cassette |10 cards/cassette |15 cards/cassette
+
+|AST dilution preparation step and filling process |Manual dilution only with two step filling process |Automated or manual dilution with automated filling process with automated timing control
+
+|QC Results |Provides a side-by-side comparison of expected versus actual QC results |No comparison of expected results versus actual QC results.
+|===
+
+== I. Special Control/Guidance Document Referenced (if applicable):
+
+indexterm:[special controls guidance, antimicrobial susceptibility test systems]
+
+“Class II Special Controls Guidance Document:
+Antimicrobial Susceptibility Test (AST) Systems;
+Guidance for Industry and FDA”;
+CLSI M7 (M100-S15) “Methods for Dilution Antimicrobial
+Susceptibility Tests for Bacteria That Grow Aerobically;
+Approved Standard”;
+“Guidance for the Content of Premarket Submissions for Software
+Contained in Medical Devices”.
+
+== J. Performance Characteristics:
+
+indexterm:[performance characteristics, accuracy and precision]
+
+. [.underline]##Analytical Performance:##
+
+[loweralpha]
+.. _Accuracy_:
++
+A challenge phase of testing was performed to confirm the
+agreement in results over a broad range of organisms using the
+AST test cards.
+Each organism was inoculated into 2 cards to be tested on each
+system at each of three sites.
+Overall agreement performance was >95% for gram negative
+organisms (n = 8,002 results) gram positive organisms (n=6480
+results) and _Streptococcus pneumoniae_ (n =1,
+215 results).
+Quality control isolates were also tested a sufficient number
+of times on each instrument with results in the expected range
+in the criterion set up for the study that there would be no
+decrease of more than 2.5% in the rate of results falling
+within range from the VITEK® 2 to the VITEK® 2 Compact.
+Studies were performed to demonstrate that AST results are
+essentially equivalent when using either the VITEK® 2 or the
+VITEK® 2 Compact.
+The primary difference between the two systems is the test
+disposable filling and sealing process and this was
+demonstrated to have no significant impact on product performance.
+
+.. _Precision/Reproducibility_:
++
+A study was performed to provide the best comparison for the
+two systems for accuracy and precision.
+For accuracy the medians should agree within +/- 1 doubling
+dilution at a rate greater than 95% and for precision the rate
+of results falling within plus or minus one 2-fold serial
+dilution of the median of the VITEK® 2 Compact to be within
+2.5% of the rate of results falling within plus or minus one
+2-fold serial dilution of the VITEK® 2. These were met with no
+obvious suggestion of trending of an instrument bias in one direction.
+
+.. _Linearity_:
++
+Not applicable
+
+.. _Carryover_:
++
+Not Applicable
+
+.. _Interfering Substances_:
++
+Not Applicable
+
+[start=2]
+. [.underline]##Other Supportive Instrument Performance Data Not Covered Above:##
++
+Not Applicable
+
+== K. Proposed Labeling:
+
+The labeling is sufficient and it satisfies the requirements of
+21 CFR Part 809.10.
+
+== L. Conclusion:
+
+. The submitted information in this premarket notification is complete and supports a substantial equivalence decision.
