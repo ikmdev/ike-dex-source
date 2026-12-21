@@ -1,0 +1,1591 @@
+// ext-fda-k223597-510k-summary
+// Topic: 23andMe PGS BRCA1/BRCA2 510(k) Summary K223597
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k223597-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K223597, clearance letter, administrative correction, 23andMe, Inc., 23andMe Personal Genome Service, PGS, BRCA1/BRCA2 (Selected Variants), Traditional 510(k), predetermined change control plan, DEN170046, allele frequencies, substantial equivalence
+:topic-summary: Reproduces FDA's administrative-correction letter of September 22, 2023, the substantial equivalence letter of August 31, 2023, the Indications for Use form (FDA 3881) and 23andMe's Traditional 510(k) Summary of August 29, 2023 for K223597, the 23andMe Personal Genome Service (PGS) Genetic Health Risk Report for BRCA1/BRCA2 (Selected Variants): 41 added variants (44 in total), the predetermined change control plan, comparison with the DEN170046 predicate (Table 2), performance testing and the allele frequencies of all 44 variants (Table 3).
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 34-page PDF (FDA's administrative-correction letter of September 22, 2023, FDA's substantial equivalence letter of August 31, 2023, FDA Form 3881 Indications for Use, and 23andMe's 29-page Traditional 510(k) Summary) is reproduced after correction from the page images. Whole-document handling is a project decision confirmed by the user; the standard default for external sources is decomposition. Not a DeX record: page 1 is a clearance letter, not a Decision Summary (the Decision Summary is dex-k223597). Re-ingest: converted fresh, not taken from an earlier branch. The retrieval date, December 18, 2026, is the date chosen by the user. The summary part was written by 23andMe, Inc., so reuse beyond FDA's public release may need 23andMe's permission. No copyright notice is stated; the text uses the marks 23andMe®, Personal Genome Service®, PGS® and Oragene·Dx® without ownership statements. The PDF prints no URL; its metadata gives creator and producer Adobe Acrobat Pro (32-bit) 24.3.20054 and creation date October 3, 2024; the URL in :topic-citation: was fetched on December 20, 2026 and the downloaded file is byte-identical to the supplied PDF (2,812,674 bytes, SHA-256 d4356f307922bdfd54a5bb8d591819f3e2b6d10aa68416ab29e11a57095e4868). The FDA letter pages carry the footer 'Doc ID# 04017.06.03' and the substantial equivalence letter's pages 2 and 3 carry 'K223597 - Marianna Frendo Page N'; the summary pages carry '510(k) Summary Page N of 29'; this page furniture is deleted. Name and pairing flags, accepted by the user: (1) FDA's letter of September 22, 2023 corrects the trade name from '23andMe® Personal Genome Service® (PGS®) Cancer Predisposition Genetic Health Risk Report for BRCA1/BRCA2 (Selected Variants)' to '23andMe® Personal Genome Service® (PGS®) Genetic Health Risk Report for BRCA1/BRCA2 (Selected Variants)' without re-review; the substantial equivalence letter of August 31, 2023 and the decision summary (dex-k223597) keep the superseded name, and the summary text itself uses the short name in the regulatory table (5.1) and the older '23andMe PGS® Cancer Predisposition Genetic Health Risk Report' wording in sections 5.0 and 5.9; all are kept as printed. (2) The GUDID record for DI 00859462006095 (gudid-00859462006095) names the whole 23andMe Personal Genome Service (PGS), model YouDot, labeled by 23ANDME GENOMICS LLC, and lists DEN140044, DEN160026 and DEN170046 but not K223597; this summary names only the BRCA1/BRCA2 (Selected Variants) report with applicant 23andMe, Inc., so the pairing rests on the verified source folder and the shared predicate DEN170046 (ext-fda-den170046-denovo-classification-order and ext-fda-den170046-decision-summary), not on a number in the GUDID record; the GUDID GMDN term 61777 describes interpretive software that is not an IVD, while this summary describes a genotyping assay (21 CFR 866.6090). Converted with the layout engine (the PDF has no usable tags); converter exit status 0, no data-integrity items; the fidelity check failed the text order, table and link gates because of the page-break artifacts corrected below. Corrected from the page images by decision: (a) the date 'September 22, 2023' at the top right of the first letter, which is not in the PDF's text layer, was added; (b) the pictures of the digital signature, its watermark and a clipped signature fragment (three pictures), and the garbled text that the converter read from them, were removed and the signature is typed as the line 'Shyam Kalavar -S' that the page shows; the FDA logos (image-01 and image-05) and the seal (image-02) remain as pictures; (c) Form FDA 3881 is typed from the image with its check boxes as the image shows them: '* [ ] Prescription Use' unchecked and '* [x] Over-The-Counter Use' checked; (d) the submitter and alternative contact blocks were rebuilt as address blocks, because the converter had made '(650) 938-6300' into a list item numbered 650 and put the address in tables; (e) the two page-split pieces of the DICE web address were rejoined, the 'mailto:%20' link for DICE@fda.hhs.gov was repaired, and the parenthesis after 'see' in the combination-products link is outside the link; (f) paragraphs split by the letter and summary page breaks were joined (the PCCP paragraph in 5.0, the paragraph in the second letter that continues from its page 1 to page 2, and the paragraphs in 5.7.1 and 5.7.3); (g) the converter had turned justified paragraph text in 5.4, 5.6, 5.8 and 5.9 into 11 small one-cell or spacer tables and had made an em dash in 5.4 ('controls agreed upon during DEN170046 — in particular') into a bullet; those passages are paragraphs again, the em dash is restored, the variant lists in 5.6 are paragraphs and the label lines of 5.6 are one block with hard breaks; (h) Table 2 'Substantial Equivalence', which the page breaks had split into three tables with repeated headers and cut rows ('uses qualitative genotyping...' and 'reference human genome.' as separate rows), is one table; (i) Table 3 'Allele frequencies', which the converter had split into two tables with the repeated page header spliced into the body, is one table with the header once: 44 variants of 7 populations, each variant's number, gene, variant name and rsID spanning its 7 rows and 'not observed in gnomAD' spanning the 7 gnomAD cells where the page shows it; the percentages (606 values and 'not available' cells) were compared with the PDF text and match; the 43 grey separator rows, which hold no text, and the page-top header repeats are not reproduced; '++c.2957_2958ins++ G' is 'c.2957_2958insG'; the two table footnotes ('*' and '**') follow the table and the two numbered footnotes (1, 2), which sit under the first page of the table in the PDF and are cited in 5.8, follow them. Printed as in the PDF and kept: 'Characterisitic' in the Table 2 heading row; 'Pre-Determined' and 'Predetermined' Change Control Plan; 'direct-to consumer'; 'Asian Descent' with a capital D; the superseded trade name in the second letter and in 5.0 and 5.9; the Table 1 title (a caption above the 5.1 table that the page numbers as Table 1) and the table numbering 1 to 3. Subscripts and superscripts: the PDF's text layer keeps the registered marks and footnote numbers, so they are kept as superscripts (^®^, ^1^, ^2^). Fourteen index terms.
+:topic-related: gudid-00859462006095, dex-k223597, ext-fda-den170046-denovo-classification-order, ext-fda-den170046-decision-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and 23andMe, Inc. 510(k) clearance letters, Indications for Use and 510(k) Summary: K223597, 23andMe Personal Genome Service (PGS) Genetic Health Risk Report for BRCA1/BRCA2 (Selected Variants). Applicant: 23andMe, Inc. FDA letters dated September 22, 2023 and August 31, 2023 (Doc ID 04017.06.03); FDA Form 3881 (6/20); 23andMe Traditional 510(k) Summary, Date Prepared 29 August 2023; 34 pages, PDF created October 3, 2024. Accessed December 18, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223597.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-k223597-510k-summary]]
+= 23andMe PGS BRCA1/BRCA2 510(k) Summary K223597
+
+image::ext/23andme-pgs-brca-510k-summary-k223597/k223597-510k-summary-image-01.jpg["FDA logo, picture on page 1",width=256]
+
+image::ext/23andme-pgs-brca-510k-summary-k223597/k223597-510k-summary-image-02.png["Department of Health and Human Services seal, picture on page 1",width=87]
+
+indexterm:[regulatory decision, FDA clearance letter]
+
+September 22,
+2023
+
+23andMe, Inc. +
+Marianna Frendo +
+Manager Regulatory Affairs +
+349 Oyster Point Blvd +
+South San Francisco,
+California 94080
+
+Re: K223597 +
+Trade/Device Name:
+23andMe® Personal Genome Service® (PGS®) Genetic Health Risk
+Report for BRCA1/BRCA2 (Selected Variants) +
+Regulation Number:
+21 CFR 866.6090 +
+Regulation Name:
+Cancer Predisposition Risk Assessment System +
+Regulatory Class:
+Class II +
+Product Code:
+QAZ
+
+Dear Marianna Frendo:
+
+The Food and Drug Administration (FDA) is sending this letter
+to notify you of an administrative change related to your
+previous substantial equivalence (SE) determination letter
+dated August 31,
+2023.
+
+Specifically,
+FDA is updating this SE Letter to correct an error in the
+device trade name from 23andMe^®^ Personal Genome Service^®^
+(PGS^®^) Cancer Predisposition Genetic Health Risk Report for
+BRCA1/BRCA2 (Selected Variants) to 23andMe^®^ Personal Genome
+Service^®^ (PGS^®^) Genetic Health Risk Report for BRCA1/BRCA2
+(Selected Variants) as an administrative correction.
+
+Please note that the 510(k) submission was not re-reviewed.
+For questions regarding this letter please contact Shyam Kalavar,
+OHT7: Office of In Vitro Diagnostics,
+at 301-796-6807 or at Shyam.Kalavar@fda.hhs.gov.
+
+Sincerely,
+
+Shyam Kalavar -S
+
+Shyam Kalavar +
+Deputy Branch Chief +
+Molecular Pathology and Cytology Branch +
+Division of Molecular Genetics and Pathology +
+OHT7: Office of In Vitro Diagnostics +
+Office of Product Evaluation and Quality +
+Center for Devices and Radiological Health
+
+indexterm:[regulatory decision, substantial equivalence determination letter]
+
+image::ext/23andme-pgs-brca-510k-summary-k223597/k223597-510k-summary-image-05.jpg["FDA logo, picture on page 2",width=256]
+
+August 31,
+2023
+
+23andMe, Inc. +
+Marianna Frendo +
+Manager Regulatory Affairs +
+349 Oyster Point Blvd +
+South San Francisco,
+California 94080
+
+Re: K223597 +
+Trade/Device Name:
+23andMe® Personal Genome Service® (PGS®) Cancer Predisposition
+Genetic Health Risk Report for BRCA1/BRCA2 (Selected Variants) +
+Regulation Number:
+21 CFR 866.6090 +
+Regulation Name:
+Cancer Predisposition Risk Assessment System +
+Regulatory Class:
+Class II +
+Product Code:
+QAZ +
+Dated: November 29,
+2022 +
+Received: December 2,
+2022
+
+Dear Marianna Frendo:
+
+We have reviewed your Section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments,
+or to devices that have been reclassified in accordance with
+the provisions of the Federal Food,
+Drug, and Cosmetic Act (Act) that do not require approval of a
+premarket approval application (PMA).
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+Although this letter refers to your product as a device,
+please be aware that some cleared products may instead be
+combination products.
+The 510(k) Premarket Notification Database located at
+link:https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm[{empty}https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm]
+identifies combination product submissions.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+Please note:
+CDRH does not evaluate information related to contract
+liability warranties.
+We remind you,
+however, that device labeling must be truthful and not misleading.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to additional controls.
+Existing major regulations affecting your device can be found
+in the Code of Federal Regulations,
+Title 21, Parts 800 to 898. In addition,
+FDA may publish further announcements concerning your device in
+the [.underline]##Federal Register.##
+
+FDA's substantial equivalence determination also included the
+review and clearance of your Predetermined Change Control Plan (PCCP).
+Under section 515C(b)(1) of the Act,
+a new premarket notification is not required for a change to a
+device cleared under section 510(k) of the Act,
+if such change is consistent with an established PCCP granted
+pursuant to section 515C(b)(2) of the Act.
+Under 21 CFR 807.81(a)(3),
+a new premarket notification is required if there is a major
+change or modification in the intended use of a device,
+or if there is a change or modification in a device that could
+significantly affect the safety or effectiveness of the device,
+e.g., a significant change or modification in design,
+material, chemical composition,
+energy source,
+or manufacturing process.
+Accordingly,
+if deviations from the established PCCP result in a major
+change or modification in the intended use of the device,
+or result in a change or modification in the device that could
+significantly affect the safety or effectiveness of the device,
+then a new premarket notification would be required consistent
+with section 515C(b)(1) of the Act and 21 CFR 807.81(a)(3).
+Failure to submit such a premarket submission would constitute
+adulteration and misbranding under sections 501(f)(1)(B) and
+502(o) of the Act,
+respectively.
+Additional information about changes that may require a new
+premarket notification are provided in the FDA guidance
+documents entitled "Deciding When to Submit a 510(k) for a
+Change to an Existing Device"
+link:https://www.fda.gov/media/99812/download[{empty}(https://www.fda.gov/media/99812/download)]
+and "Deciding When to Submit a 510(k) for a Software Change to
+an Existing Device"
+link:https://www.fda.gov/media/99785/download[{empty}(https://www.fda.gov/media/99785/download)].
+
+Your device is also subject to,
+among other requirements,
+the Quality System (QS) regulation (21 CFR Part 820),
+which includes,
+but is not limited to,
+21 CFR 820.30,
+Design controls;
+21 CFR 820.90,
+Nonconforming product;
+and 21 CFR 820.100,
+Corrective and preventive action.
+Please note that regardless of whether a change requires
+premarket review,
+the QS regulation requires device manufacturers to review and
+approve changes to device design and production (21 CFR 820.30
+and 21 CFR 820.70) and document changes and approvals in the
+device master record (21 CFR 820.181).
+
+Please be advised that FDA's issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies.
+You must comply with all the Act's requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Part 801 and Part 809);
+medical device reporting (reporting of medical device-related
+adverse events) (21 CFR 803) for devices or postmarketing
+safety reporting (21 CFR 4,
+Subpart B) for combination products (see
+link:https://www.fda.gov/combination-products/guidance-regulatory-information/postmarketing-safety-reporting-combination-products[{empty}https://www.fda.gov/combination-products/guidance-regulatory-information/postmarketing-safety-reporting-combination-products)];
+good manufacturing practice requirements as set forth in the QS
+regulation (21 CFR Part 820) for devices or current good
+manufacturing practices (21 CFR 4,
+Subpart A) for combination products;
+and, if applicable,
+the electronic product radiation control provisions (Sections
+531-542 of the Act);
+21 CFR 1000-1050.
+
+Also, please note the regulation entitled,
+"Misbranding by reference to premarket notification" (21 CFR Part 807.97).
+For questions regarding the reporting of adverse events under
+the MDR regulation (21 CFR Part 803),
+please go to
+link:https://www.fda.gov/medical-devices/medical-device-safety/medical-device-reporting-mdr-how-report-medical-device-problems[{empty}https://www.fda.gov/medical-devices/medical-device-safety/medical-device-reporting-mdr-how-report-medical-device-problems.]
+
+For comprehensive regulatory information about medical devices
+and radiation-emitting products,
+including information about labeling regulations,
+please see Device Advice
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance)]
+and CDRH Learn
+link:https://www.fda.gov/training-and-continuing-education/cdrh-learn[{empty}(https://www.fda.gov/training-and-continuing-education/cdrh-learn)].
+Additionally,
+you may contact the Division of Industry and Consumer Education
+(DICE) to ask a question about a specific regulatory topic.
+See the DICE website
+link:https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice[{empty}(https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-division-industry-and-consumer-education-dice)]
+for more information or contact DICE by email
+mailto:DICE@fda.hhs.gov[{empty}(DICE@fda.hhs.gov)] or phone
+(1-800-638-2041 or 301-796-7100).
+
+Sincerely,
+
+Shyam Kalavar -S
+
+Shyam Kalavar +
+Deputy Branch Chief +
+Molecular Pathology and Cytology Branch +
+Division of Molecular Genetics and Pathology +
+OHT7: Office of In Vitro Diagnostics +
+Office of Product Evaluation and Quality +
+Center for Devices and Radiological Health
+
+Enclosure
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES +
+Food and Drug Administration +
+Indications for Use
+
+Form Approved:
+OMB No. 0910-0120 +
+Expiration Date:
+06/30/2023
+
+indexterm:[indications for use, FDA Form 3881]
+
+_See PRA Statement below._
+
+510(k) Number _(if known)_ +
+K223597
+
+Device Name +
+23andMe Personal Genome Service (PGS) Genetic Health Risk
+Report for BRCA1/BRCA2 (Selected Variants)
+
+Indications for Use _(Describe)_ +
+The 23andMe Personal Genome Service (PGS) uses qualitative
+genotyping to detect select clinically relevant variants in
+genomic DNA isolated from human saliva collected from
+individuals ≥18 years with the Oragene Dx model OGD500.001 for
+the purpose of reporting and interpreting genetic health risks,
+including the 23andMe PGS Genetic Health Risk Report for
+BRCA1/BRCA2 (Selected Variants).
+
+The 23andMe Personal Genome Service (PGS) Risk Report for
+BRCA1/BRCA2 (Selected Variants) is indicated for the reporting
+of the following 44 variants in the BRCA1 and BRCA2 genes.
+
+BRCA1: ++c.68_69del,++ c.213-11T++>++G,
+c.427G++>++T,
+++c.815_824dup,++ c.1556del,
+c.1687C++>++T,
+c.1960A++>++T,
+c.1961del,
+++c.2681_2682del,++ c.2864C++>++A,
+++c.3481_3491del,++ c.3598C++>++T,
+c.3627dup,
+++c.3756_3759del,++ ++c.3770_3771del,++ c.4035del,
+++c.4065_4068del,++ c.4327C++>++T,
+c.4357{plus}1G++>++A,
+++c.4964_4982del,++ c.4986{plus}6T++>++G,
+c.5123C++>++A,
+++c.5177_5180del,++ c.5266dup
+
+BRCA2: ++c.658_659del,++ ++c.771_775del,++ c.1929del,
+++c.2808_2811del,++ ++c.2957_2958insG,++ ++c.3170_3174del,++ c.3264dup,
+++c.3545_3546del,++ ++c.3847_3848del,++ ++c.4471_4474del,++ c.5542del,
+++c.5576_5579del,++ c.5682C++>++G,
+c.5946del,
+c.6037A++>++T,
+++c.6275_6276del,++ c.7024C++>++T,
+c.7480C++>++T,
+c.7934del,
+c.8904del
+
+The report describes if a person’s genetic result is associated
+with an increased risk of developing breast cancer and ovarian
+cancer and may be associated with an increased risk for
+prostate cancer,
+pancreatic cancer,
+and potentially other cancers.
+The variants included in this report do not represent the
+majority of the BRCA1/BRCA2 variants in people of most ethnicities.
+The test report does not describe a person’s overall risk of
+developing any type of cancer,
+and the absence of a variant tested does not rule out the
+presence of other variants that may be cancer-related.
+This report is for over-the-counter use by adults over the age of 18,
+and provides genetic information to inform discussions with a
+healthcare professional.
+This test is not a substitute for visits to a healthcare
+provider for recommended screenings or appropriate follow-up
+and should not be used to determine any treatments.
+
+Type of Use _(Select one or both,
+as applicable)_
+
+* [ ] Prescription Use (Part 21 CFR 801 Subpart D)
+* [x] Over-The-Counter Use (21 CFR 801 Subpart C)
+
+[.text-center]
+*CONTINUE ON A SEPARATE PAGE IF NEEDED.* +
+This section applies only to requirements of the Paperwork
+Reduction Act of 1995. +
+*++*++DO NOT SEND YOUR COMPLETED FORM TO THE PRA STAFF EMAIL
+ADDRESS BELOW.++*++*
+
+The burden time for this collection of information is estimated
+to average 79 hours per response,
+including the time to review instructions,
+search existing data sources,
+gather and maintain the data needed and complete and review the
+collection of information.
+Send comments regarding this burden estimate or any other
+aspect of this information collection,
+including suggestions for reducing this burden,
+to:
+
+Department of Health and Human Services +
+Food and Drug Administration +
+Office of Chief Information Officer +
+Paperwork Reduction Act (PRA) Staff +
+_PRAStaff@fda.hhs.gov_
+
+[.text-center]
+_“An agency may not conduct or sponsor,
+and a person is not required to respond to,
+a collection of information unless it displays a currently
+valid OMB number.”_
+
+*FORM FDA 3881 (6/20)*
+
+PSC Publishing Services (301) 443-6740 EF
+
+== Traditional 510(k) Summary
+
+indexterm:[510(k) summary, K223597]
+
+*This summary of Traditional 510(k) safety and effectiveness
+information is being submitted in accordance with the
+requirements of Safe Medical Devices Act of 1990 and 21 CFR 807.92*
+
+The assigned Traditional 510(k) number is:
+K223597
+
+*Submitter/Primary Contact* +
+Marianna Frendo,
+Manager, Regulatory Affairs +
+23andMe, Inc. +
+349 Oyster Point Blvd. +
+SSF, CA 94080 +
+(650) 938-6300 +
+mfrendo@23andme.com +
+Establishment Registration Number:
+3007699459 +
+Owner Operator Number:
+10029404
+
+*Alternative Contact* +
+Kathy Hibbs,
+Chief Administrative Officer +
+23andMe, Inc. +
+349 Oyster Point Blvd. +
+SSF, CA 94080 +
+(650) 938-6300 +
+mailto:khibbs@23andme.com[khibbs@23andme.com]
+
+*Date Prepared* +
+29 August 2023
+
+== 5.0 PURPOSE OF SUBMISSION
+
+In this Traditional 510(k) submission 23andMe seeks the following:
+
+. Clearance for an additional 41 BRCA1 and BRCA2 variants to be added to the [.underline]##existing## authorized BRCA1/BRCA2 (Selected Variants) report, (DEN170046);
+. Establish a Pre-Determined Change Control Plan (PCCP) for reporting additional BRCA1 and BRCA2 variants and associated cancer risk information to the report.
+
+This 510(k) summary describes the submission content supporting
+pre-market review for the proposed 41 additional variants to be
+added to the existing BRCA1/BRCA2 (Selected Variants) report,
+(DEN170046).
+This submission included a predetermined change control plan
+(PCCP) that was reviewed and authorized by FDA for adding
+additional validated BRCA1 and BRCA2 variants and associated
+cancer risk information to the 23andMe PGS® Cancer
+Predisposition Genetic Health Risk Report for BRCA1/BRCA2
+(Selected Variants) without additional pre-market review.
+The PCCP outlined the specific protocols and acceptance
+criteria that 23andMe intends to use to clinically and
+analytically validate eligible BRCA1/BRCA2 variants.
+
+== 5.1. REGULATORY INFORMATION
+
+[[table-1]]
+.Table 1. Proposed New Device
+[caption="",cols="<32,<68",width=100%,options=noheader]
+|===
+h|Type of Submission: |Traditional 510(k)
+
+h|Common/Usual Name: |BRCA1/BRCA2 (Selected Variants)
+
+h|Trade/proprietary Name: |23andMe Personal Genome Service (PGS) Genetic Health Risk Report for BRCA1/BRCA2 (Selected Variants)
+
+h|Regulation Description: |A Cancer Predisposition Risk Assessment System is a qualitative in vitro molecular diagnostic system used for determining predisposition for cancer where the result of the test may lead to prophylactic screening, confirmatory procedures, or treatments that may incur morbidity or mortality to the patient. The test could help to inform conversations with a healthcare professional. This assessment system is for over-the-counter use. This device does not determine the person’s overall risk of developing any types of cancer. This test is not a substitute for visits to a healthcare provider for recommended screenings or appropriate follow-up and should not be used to determine any treatments.
+
+h|Regulation Number: |21 CFR §866.6090
+
+h|Product Code: |QAZ
+
+h|Class |Class II
+
+h|Predicate Device: |23andMe PGS Risk Report for BRCA1/BRCA2 (Selected Variants), DEN170046, authorized on March 6, 2018
+|===
+
+== 5.2. INTENDED USE
+
+The 23andMe Personal Genome Service (PGS) uses qualitative
+genotyping to detect select clinically relevant variants in
+genomic DNA isolated from human saliva collected from
+individuals ≥18 years with the Oragene Dx model OGD500.001 for
+the purpose of reporting and interpreting genetic health risks,
+including the 23andMe PGS Genetic Health Risk Report for
+BRCA1/BRCA2 (Selected Variants).
+
+== 5.3. INDICATIONS FOR USE
+indexterm:[indications for use, 44 BRCA1 and BRCA2 variants]
+
+The 23andMe Personal Genome Service (PGS) Risk Report for
+BRCA1/BRCA2 (Selected Variants) is indicated for the reporting
+of the following 44 variants in the BRCA1 and BRCA2 genes.
+
+[cols="<14,<86",width=100%,options=header]
+|===
+|Gene ^|Variant(s)
+
+h|BRCA1 |++c.68_69del,++ c.213-11T++>++G, c.427G++>++T, ++c.815_824dup,++ c.1556del, c.1687C++>++T, c.1960A++>++T, c.1961del, ++c.2681_2682del,++ c.2864C++>++A, ++c.3481_3491del,++ c.3598C++>++T, c.3627dup, ++c.3756_3759del,++ ++c.3770_3771del,++ c.4035del, ++c.4065_4068del,++ c.4327C++>++T, c.4357{plus}1G++>++A, ++c.4964_4982del,++ c.4986{plus}6T++>++G, c.5123C++>++A, ++c.5177_5180del,++ c.5266dup
+
+h|BRCA2 |++c.658_659del,++ ++c.771_775del,++ c.1929del, ++c.2808_2811del,++ ++c.2957_2958insG,++ ++c.3170_3174del,++ c.3264dup, ++c.3545_3546del,++ ++c.3847_3848del,++ ++c.4471_4474del,++ c.5542del, ++c.5576_5579del,++ c.5682C++>++G, c.5946del, c.6037A++>++T, ++c.6275_6276del,++ c.7024C++>++T, c.7480C++>++T, c.7934del, c.8904del
+|===
+
+The report describes if a person’s genetic result is associated
+with an increased risk of developing breast cancer and ovarian
+cancer and may be associated with an increased risk for
+prostate cancer,
+pancreatic cancer,
+and potentially other cancers.
+The variants included in this report do not represent the
+majority of the BRCA1/BRCA2 variants in people of most ethnicities.
+The test report does not describe a person’s overall risk of
+developing any type of cancer,
+and the absence of a variant tested does not rule out the
+presence of other variants that may be cancer-related.
+This report is for over-the-counter use by adults over the age of 18,
+and provides genetic information to inform discussions with a
+healthcare professional.
+This test is not a substitute for visits to a healthcare
+provider for recommended screenings or appropriate follow-up
+and should not be used to determine any treatments.
+
+== 5.4. SUBSTANTIALLY EQUIVALENT PREDICATE DEVICE
+
+indexterm:[predicate device, DEN170046]
+
+The components of the PGS are unchanged from the _De Novo_
+authorization for the predicate device,
+the PGS Genetic Health Risk Report for BRCA1/BRCA2 (Selected
+Variants) (DEN170046).
+These components include the saliva collection kit,
+reagents, beadchip,
+instrumentation,
+software, test processes and procedures.
+
+The purpose of this Traditional 510(k) submission is to modify
+the 23andMe Personal Genome Service (PGS) Genetic Health Risk
+Report for BRCA1/BRCA2 (Selected Variants) to include 41
+additional BRCA1 and BRCA2 variants to the existing authorized
+BRCA1/BRCA2 (Selected Variants) report (DEN170046) and to
+establish a Pre-Determined Change Control Plan (PCCP) for
+adding additional BRCA1 and BRCA2 variants and associated
+cancer risk information to the report.
+
+The 23andMe Personal Genome Service (PGS) Risk Report for
+BRCA1/BRCA2 (Selected Variants) is similar to the predicate,
+having similar indications for use,
+the same intended use,
+and the same technological characteristics as its predicate device,
+with the exception of the implementation of a Predetermined
+Change Control Plan (PCCP) that specifies the protocols and
+acceptance criteria for making modifications to the reportable
+BRCA1/BRCA2 variants in a controlled manner such that the
+device is as safe and effective as the predicate.
+
+Specific test methods for clinical and analytical validation
+are specified in the PCCP to establish substantial equivalence
+relative to DEN170046,
+and include sample size determination,
+analysis methods,
+and acceptance criteria.
+The Sponsor will perform testing of the additional BRCA1/2
+variants according to the specified protocols,
+and if the validation data meet the specified acceptance criteria,
+they may add those variants to the BRCA1/2 report without
+additional premarket review.
+
+The PCCP is limited to the addition of single nucleotide
+variants and small insertions and deletions (≤20 bp) in the
+BRCA1 and BRCA2 genes.
+The plan describes the specific clinical validation criteria
+that must be met to demonstrate that the new BRCA1/2 variants are high-risk,
+highly penetrant BRCA1/2 variants (i.e.,
+those that are demonstrated to be linked to hereditary breast
+and ovarian cancer (HBOC) syndrome).
+Specific analytical validation protocols and acceptance
+criteria are also detailed in the plan to ensure that the
+device maintains the following performance characteristics for
+each new BRCA1/2 variant:
+
+* Accuracy point estimates of ≥99% positive percent agreement (PPA) and negative percent agreement (NPA), established by comparing the results of the 23andMe to bidirectional Sanger sequencing
+* ≥99% correct genotype calls assigned at each of two laboratory sites
+* ≥95% of samples yielding the correct genotype call at the minimum DNA input tested
+
+Additionally,
+software verification and validation activities are detailed in
+the PCCP and all must be completed successfully to modify the
+report to add the new BRCA1/2 variants.
+The plan specifies change control for genotype calling
+definitions and labeling updates to ensure the device remains
+as safe and effective as the predicate device.
+
+Customers who previously opted-in to receive their BRCA1/2
+report will receive an email notification informing them that
+the report has been updated.
+Customers will have access to their updated report unless they
+exercise their option to opt-out.
+
+The PGS Genetic Health Risk Report for BRCA1/BRCA2 (Selected
+Variants) report is intended for over-the-counter,
+direct-to consumer use without prescription or physician order.
+As with the predicate device,
+the proposed modifications to the labeling of the BRCA1/BRCA2
+(Selected Variants) report conform to submission requirements,
+and special controls of the original authorization (DEN170046).
+Before viewing the proposed modified labeling,
+customers must view an updated version of the BRCA1/BRCA2
+(Selected Variants) education module that reflects the
+additional 41 variants,
+and customers with positive results are strongly advised to
+share their results with their healthcare provider.
+As instructed in the predicate device authorization DEN170046,
+the same healthcare provider limitations are included in the
+package insert:
+
+* This test is not intended to diagnose a disease, determine medical treatment or other medical intervention, or tell the user anything about their current state of health.
+* This test is intended to provide users with their genetic information, which may inform health-related lifestyle decisions and conversations with their doctor or other healthcare professional.
+* Any diagnostic or treatment decisions must be based on confirmatory prescription testing and/or other information that you determine to be appropriate for your patient, such as additional clinical testing and other risk factors that may affect individual risk and health care.
+
+The Package Insert has been revised to incorporate information
+pursuant to the special controls agreed upon during DEN170046 —
+in particular,
+the addition of clinical and analytical validation information
+in support of the proposed additional 41 BRCA1/BRCA2 variants
+introduced in the modified BRCA1/BRCA2 (Selected Variants) report.
+Additionally,
+the Package Insert has been revised to provide a link to
+consumers to find a genetic counselor in the area in which they live.
+These revisions are consistent with the product classification
+under 21 CFR §866.6090. The proposed modifications are based on
+the additional test system performance data,
+developed according to the well-established study protocols and
+acceptance criteria for 23andMe PGS cancer predisposition risk
+reports and submitted in this Traditional 510(k).
+
+This submission proposes the same intended use for the Genetic
+Health Risk Report for BRCA1/BRCA2 (Selected Variants),
+does not introduce new risks to safety and effectiveness,
+and is supported by performance data collected for this purpose.
+As such, the proposed modifications to the labeling of the 23andMe
+Personal Genome Service Genetic Health Risk Report for
+BRCA1/BRCA2 (Selected Variants) are substantially equivalent to
+the predicate device authorized under DEN170046.
+
+== 5.5. DEVICE DESCRIPTION
+indexterm:[device description, saliva collection and genotyping]
+
+Customer saliva specimens are self-collected using the
+Oragene·Dx^®^ Device manufactured by DNA Genotek,
+Inc. cleared by FDA for use with the PGS device under K141410,
+which consists of a sealable collection tube containing a
+stabilizing buffer solution.
+Once the sample is collected,
+it is shipped to one of two Clinical Laboratory Improvement
+Amendments (CLIA) certified laboratories for testing.
+
+DNA is isolated from the saliva and tested in a multiplex assay
+using a customized genotyping beadchip,
+reagents and instrumentation manufactured by Illumina.
+
+The raw data is generated using Illumina GenomeStudio software,
+and then sent to 23andMe for analysis and interpretation.
+The raw data received is analyzed using 23andMe’s proprietary
+Coregen software,
+where a genotype is determined for each tested SNP.
+The results for certain of these SNPs are used to generate
+personalized reports for the customer that provide information
+about the detected genotype.
+
+Personalized reports are generated for each user that provide
+results of the testing performed.
+These reports tell the user which genetic health risk
+variant(s) have been detected in their sample and provide
+information about the disease associated with the variant(s).
+If no variant was detected,
+that information is also provided.
+The personalized reports are designed to present scientific
+concepts to users in an easy-to-understand format.
+The reports provide scientifically and clinically valid
+information about the risks associated with the presence of a
+particular variant.
+The reports are designed to help users understand the meaning
+of their results and any appropriate actions that may be taken
+based on their results.
+
+Engineering drawings,
+schematics,
+etc. of the 23andMe Personal Genome Service (PGS) BRCA1/BRCA2
+(Selected Variants) report are not applicable to this device.
+
+== 5.6. TECHNOLOGICAL CHARACTERISTICS
+indexterm:[technological characteristics, BeadChip genotyping]
+
+*Test Type:* Qualitative genetic test for single nucleotide
+polymorphism detection. +
+*Sample Type:* Genomic DNA obtained from a human saliva sample. +
+*Target of detection:* Single-nucleotide polymorphism. +
+*DNA extraction:* Automated and manual methods. +
+*Gene(s):* BRCA1,
+BRCA2 +
+*Variants:* +
+*BRCA1 gene variants:* ++c.68_69del,++ c.213-11T++>++G,
+c.427G++>++T,
+++c.815_824dup,++ c.1556del,
+c.1687C++>++T,
+c.1960A++>++T,
+c.1961del,
+++c.2681_2682del,++ c.2864C++>++A,
+++c.3481_3491del,++ c.3598C++>++T,
+c.3627dup,
+++c.3756_3759del,++ ++c.3770_3771del,++ c.4035del,
+++c.4065_4068del,++ c.4327C++>++T,
+c.4357{plus}1G++>++A,
+++c.4964_4982del,++ c.4986{plus}6T++>++G,
+c.5123C++>++A,
+++c.5177_5180del,++ c.5266dup
+
+*BRCA2 gene variants:* ++c.658_659del,++ ++c.771_775del,++ c.1929del,
+++c.2808_2811del,++ ++c.2957_2958insG,++ ++c.3170_3174del,++ c.3264dup,
+++c.3545_3546del,++ ++c.3847_3848del,++ ++c.4471_4474del,++ c.5542del,
+++c.5576_5579del,++ c.5682C++>++G,
+c.5946del,
+c.6037A++>++T,
+++c.6275_6276del,++ c.7024C++>++T,
+c.7480C++>++T,
+c.7934del,
+c.8904del
+
+*Genotyping principle:* The DNA is fragmented and captured on a
+bead array by hybridization to immobilized SNP-specific primers,
+followed by extension with hapten-labeled nucleotides.
+The primers hybridize adjacent to the SNPs and are extended
+with a single nucleotide corresponding to the SNP allele.
+The incorporated hapten-modified nucleotides are detected by
+adding fluorescently labeled antibodies in several steps to
+amplify the signals.
+Data analysis is performed using scatter plots.
+
+*Instrument:* Illumina iScan and GenomeStudio system.
+
+*Assay results:* The genotype content is separated,
+analyzed, and then integrated into pre-defined report templates specific
+for each condition associated with each genotype.
+
+[[table-2]]
+.Table 2. Substantial Equivalence
+[caption="",cols="<21,<39,<40",width=81%,options=noheader]
+|===
+|  h|Predicate BRCA1/BRCA2 (Selected Variants) Report DEN170046 h|Proposed modified BRCA1/BRCA2 (Selected Variants) Report K223597
+
+3+h|General Device Characterisitic Similarities
+
+h|Intended Use |The 23andMe Personal Genome Service (PGS) uses qualitative genotyping to detect select clinically relevant variants in genomic DNA isolated from human saliva collected from individuals ≥18 years with the Oragene Dx model OGD500.001 for the purpose of reporting and interpreting genetic health risks, including the 23andMe PGS Genetic Health Risk Report for BRCA1/BRCA2 (Selected Variants). |Same
+
+h|Collection Kit |Oragene·Dx^®^ saliva collection device (OGD-500.001) +
+K141410 |Same
+
+h|BeadChip |Illumina Global Screening Array customized for the PGS. The chip is designed to detect specific single nucleotide polymorphisms (SNPs) as well as other genetic variants; all markers refer to specific positions in the National Center for Biotechnology Information (NCBI) reference human genome. |Same
+
+h|Beadpool |Customized for 23andMe |Same
+
+h|Instruments |Tecan Evo +
+Illumina iScan |Same
+
+h|Software |Genome Studio +
+Coregen |Same
+
+h|Specimen Type |Saliva |Same
+
+3+h|Differences
+
+h|Measurand |3 variants |44 variants
+
+h|Reagents |Illumina Infinium HTS Assay Reagents |Illumina Infinium HTS Extra Assay Reagents
+|===
+
+== 5.7. PERFORMANCE TESTING SUMMARY
+
+=== 5.7.1 Method Comparison (Accuracy)
+indexterm:[method comparison, Sanger sequencing]
+
+23andMe performed a method comparison study to assess the
+accuracy of the 23andMe Personal Genome Service (PGS) test for
+the additional 41 variants to be added to the existing
+BRCA1/BRCA2 (Selected Variants) report.
+All 41 variants were included in this study.
+
+The purpose of the study was to show equivalent genotype
+assignment between the 23andMe PGS assay and bidirectional
+Sanger sequencing.
+Samples were randomly selected from the 23andMe customer
+database based on their putative genotype.
+Genotyping of these samples was performed at a CLIA certified
+contract laboratory.
+All chosen samples were then tested using bidirectional Sanger sequencing.
+Genotyping results were compared between the 23andMe PGS assay
+and sequencing to calculate positive percent agreement (PPA)
+and negative percent agreement (NPA),
+with the sequencing results considered to be “truth”.
+The passing criteria were greater than 99% PPA and greater than
+99% NPA for each SNP.
+
+This method comparison study yielded greater than 99% agreement.
+Therefore,
+the study passed the acceptance criteria of greater than 99%
+PPA and greater than 99% NPA.
+The method comparison study showed that the 23andMe assay is
+comparable to bidirectional Sanger sequencing.
+
+=== 5.7.2 Precision (Reproducibility)
+indexterm:[precision, reproducibility]
+
+23andMe performed a precision study to assess the repeatability
+and reproducibility of the 23andMe Personal Genome Service
+(PGS) test for the additional 41 variants to be added to the
+existing BRCA1/BRCA2 (Selected Variants) report.
+All 41 variants were included in this study.
+
+This study evaluated intra-assay,
+inter-lot,
+inter-instrument,
+inter-operator,
+inter-day,
+and inter-lab precision.
+Samples were identified from the 23andMe customer database
+based on their putative genotype and genotyped by the assay in
+a blinded fashion,
+with 3 lots of reagents,
+by multiple operator teams per day,
+using 3 different serial numbers of each of 2 instruments,
+over 3 days,
+at each of 2 laboratory sites.
+Genotype results were confirmed using bidirectional Sanger sequencing.
+The passing criteria were a minimum of 99% correct genotype
+calls at each of two laboratory sites.
+
+This precision study yielded 100% correct genotype calls for
+all samples across multiple days,
+operator teams,
+instruments,
+and reagent lots at 2 independent laboratory sites.
+Therefore,
+the study passed the acceptance criteria of at least 99% correct calls.
+In addition,
+the study had greater than 99% reproducibility and greater than
+99% repeatability.
+
+=== 5.7.3 Minimum DNA Input (MDI)
+indexterm:[minimum DNA input, detection limit]
+
+23andMe performed a minimum DNA input study to assess the
+sensitivity of the 23andMe Personal Genome Service (PGS) test
+for the additional 41 variants to be added to the existing
+BRCA1/BRCA2 (Selected Variants) report.
+All 41 variants were included in this study.
+
+Samples were identified from the 23andMe customer database
+based on their putative genotype.
+Each sample was diluted to 3 different concentrations and
+genotyped by the assay in a blinded fashion using 3 lots of reagents.
+Genotype results were confirmed using bidirectional Sanger sequencing.
+The minimum DNA requirement was defined as the lowest
+concentration at which at least 95% of samples yield the correct call.
+This minimum DNA input study yielded 100% correct genotype
+calls for all samples and reagent lots tested at sample DNA
+concentrations of 5,
+15, and 50 ng/μL.
+Therefore,
+the study passed the acceptance criteria at a sample DNA
+concentration of 5 ng/μL.
+The performance requirement,
+specified by contract laboratory SOPs,
+is conservatively set at a minimum of 15 ng/μL and a maximum of 50 ng/μL.
+This minimum DNA input study demonstrated that the 23andMe
+assay is valid for samples with a DNA concentration range of 5
+ng/μL to 50 ng/μL.
+
+=== 5.7.4 Shelf life
+
+The PGS requires the use of the same FDA-cleared collection
+device and reagents that have been previously reviewed and
+authorized in K141410 and DEN140044.
+
+== 5.8. CLINICAL PERFORMANCE
+indexterm:[clinical performance, allele frequencies]
+
+The variants included in the modified BRCA1/BRCA2 (Selected
+Variants) report account for more than 90% of cancer-related
+BRCA1 and BRCA2 variants among people of Ashkenazi Jewish descent;
+about 30-40% among African Americans,
+people of European descent,
+and people of Hispanic or Latino descent;
+about 5-25% among people of East Asian Descent;
+and up to 35% among people of South Asian descent^1^.
+The pathogenicity of each variant is supported by multiple
+peer-reviewed studies and,
+in many cases,
+by the classification determination of an expert panel (ENIGMA^2^).
+In addition,
+most pathogenic BRCA1/2 variants are truncating;
+for those that are not,
+we rely on strong functional evidence demonstrating an impact
+on protein function.
+
+[[table-3]]
+.Table 3. Allele frequencies from 23andMe database and Genome Aggregation Database (gnomAD)
+[caption="",cols="^9,^10,^15,^15,<17,^17,^16",width=100%,options=header]
+|===
+|Variant # |Gene |Variant name |rsID |Population |Allele frequencies from 23andMe (%)* |Allele frequencies from gnomAD (%)**
+
+.7+|1 .7+|BRCA1 .7+|++c.68_69del++ .7+|rs386833395 |European |0.012% |0.009%
+
+<|African American |0.004% |0.000%
+
+<|Ashkenazi Jewish |0.445% |0.405%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.017% |0.003%
+
+<|South Asian |0.025% |0.013%
+
+<|Middle Eastern |0.007% |not available
+
+.7+|2 .7+|BRCA1 .7+|c.213-11T++>++G .7+|rs80358061 |European |0.003% |0.003%
+
+<|African American |<0.002% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.001% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |<0.007% |not available
+
+.7+|3 .7+|BRCA1 .7+|c.427G++>++T .7+|rs80356991 |European |0.001% .7+|not observed in gnomAD
+
+<|African American |<0.002%
+
+<|Ashkenazi Jewish |0.000%
+
+<|East Asian |0.000%
+
+<|Hispanic or Latino |<0.001%
+
+<|South Asian |0.000%
+
+<|Middle Eastern |0.000%
+
+.7+|4 .7+|BRCA1 .7+|++c.815_824dup++ .7+|rs387906563 |European |0.000% |0.000%
+
+<|African American |0.011% |0.004%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.003% |0.003%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|5 .7+|BRCA1 .7+|c.1556del .7+|rs80357662 |European |0.001% .7+|not observed in gnomAD
+
+<|African American |0.000%
+
+<|Ashkenazi Jewish |0.000%
+
+<|East Asian |0.000%
+
+<|Hispanic or Latino |<0.001%
+
+<|South Asian |0.000%
+
+<|Middle Eastern |0.000%
+
+.7+|6 .7+|BRCA1 .7+|c.1687C++>++T .7+|rs80356898 |European |0.002% |0.006%
+
+<|African American |0.000% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.001% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|7 .7+|BRCA1 .7+|c.1960A++>++T .7+|rs80357355 |European |<0.001% |0.006%
+
+<|African American |0.000% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.001% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|8 .7+|BRCA1 .7+|c.1961del .7+|rs80357522 |European |0.001% |0.002%
+
+<|African American |0.000% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |<0.001% |0.000%
+
+<|South Asian |<0.006% |0.000%
+
+<|Middle Eastern |<0.007% |not available
+
+.7+|9 .7+|BRCA1 .7+|++c.2681_2682del++ .7+|rs80357971 |European |0.002% .7+|not observed in gnomAD
+
+<|African American |0.000%
+
+<|Ashkenazi Jewish |0.000%
+
+<|East Asian |0.000%
+
+<|Hispanic or Latino |0.001%
+
+<|South Asian |0.000%
+
+<|Middle Eastern |0.000%
+
+.7+|10 .7+|BRCA1 .7+|c.2864C++>++A .7+|rs80357295 |European |<0.001% .7+|not observed in gnomAD
+
+<|African American |0.000%
+
+<|Ashkenazi Jewish |0.000%
+
+<|East Asian |0.000%
+
+<|Hispanic or Latino |0.001%
+
+<|South Asian |0.000%
+
+<|Middle Eastern |0.000%
+
+.7+|11 .7+|BRCA1 .7+|++c.3481_3491del++ .7+|rs80357877 |European |0.001% .7+|not observed in gnomAD
+
+<|African American |<0.002%
+
+<|Ashkenazi Jewish |0.000%
+
+<|East Asian |0.000%
+
+<|Hispanic or Latino |<0.001%
+
+<|South Asian |0.000%
+
+<|Middle Eastern |0.000%
+
+.7+|12 .7+|BRCA1 .7+|c.3598C++>++T .7+|rs62625307 |European |<0.001% |0.000%
+
+<|African American |0.000% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.001% |0.000%
+
+<|South Asian |<0.006% |0.003%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|13 .7+|BRCA1 .7+|c.3627dup .7+|rs80357729 |European |0.000% |0.000%
+
+<|African American |<0.002% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.002% |0.011%
+
+<|Hispanic or Latino |0.000% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|14 .7+|BRCA1 .7+|++c.3756_3759del++ .7+|rs80357868 |European |0.003% |0.004%
+
+<|African American |<0.002% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.001% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |<0.007% |not available
+
+.7+|15 .7+|BRCA1 .7+|++c.3770_3771del++ .7+|rs80357579 |European |<0.001% |0.001%
+
+<|African American |<0.002% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |<0.002% |0.000%
+
+<|Hispanic or Latino |0.000% |0.000%
+
+<|South Asian |<0.006% |0.003%
+
+<|Middle Eastern |<0.007% |not available
+
+.7+|16 .7+|BRCA1 .7+|c.4035del .7+|rs80357711 |European |0.002% |0.009%
+
+<|African American |0.000% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |<0.001% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|17 .7+|BRCA1 .7+|++c.4065_4068del++ .7+|rs80357508 |European |0.002% |0.002%
+
+<|African American |<0.002% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |<0.002% |0.000%
+
+<|Hispanic or Latino |0.002% |0.000%
+
+<|South Asian |0.007% |0.003%
+
+<|Middle Eastern |<0.007% |not available
+
+.7+|18 .7+|BRCA1 .7+|c.4327C++>++T .7+|rs41293455 |European |0.002% |0.004%
+
+<|African American |<0.002% |0.004%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |<0.002% |0.000%
+
+<|Hispanic or Latino |0.002% |0.008%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |<0.007% |not available
+
+.7+|19 .7+|BRCA1 .7+|c.4357+1G++>++A .7+|rs80358027 |European |<0.001% |0.000%
+
+<|African American |0.002% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.000% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |<0.007% |not available
+
+.7+|20 .7+|BRCA1 .7+|++c.4964_4982del++ .7+|rs80359876 |European |0.001% |0.000%
+
+<|African American |0.000% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.001% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|21 .7+|BRCA1 .7+|c.4986+6T++>++G .7+|rs80358086 |European |<0.001% |0.001%
+
+<|African American |0.000% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.000% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|22 .7+|BRCA1 .7+|c.5123C++>++A .7+|rs28897696 |European |0.000% |0.003%
+
+<|African American |<0.002% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |<0.002% |0.000%
+
+<|Hispanic or Latino |0.004% |0.006%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |<0.007% |not available
+
+.7+|23 .7+|BRCA1 .7+|++c.5177_5180del++ .7+|rs80357867 |European |<0.001% |0.000%
+
+<|African American |0.005% |0.012%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |<0.001% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|24 .7+|BRCA1 .7+|c.5266dup .7+|rs80357906 |European |0.013% |0.019%
+
+<|African American |<0.002% |0.000%
+
+<|Ashkenazi Jewish |0.139% |0.231%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.005% |0.003%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|25 .7+|BRCA2 .7+|++c.658_659del++ .7+|rs80359604 |European |0.004% |0.006%
+
+<|African American |0.007% |0.013%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.003% |0.000%
+
+<|Hispanic or Latino |0.010% |0.006%
+
+<|South Asian |0.000% |0.003%
+
+<|Middle Eastern |<0.007% |not available
+
+.7+|26 .7+|BRCA2 .7+|++c.771_775del++ .7+|rs80359671 |European |<0.001% |0.000%
+
+<|African American |<0.002% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.002% |0.000%
+
+<|Hispanic or Latino |0.001% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|27 .7+|BRCA2 .7+|c.1929del .7+|rs80359316 |European |0.002% .7+|not observed in gnomAD
+
+<|African American |0.000%
+
+<|Ashkenazi Jewish |0.000%
+
+<|East Asian |0.000%
+
+<|Hispanic or Latino |0.001%
+
+<|South Asian |0.000%
+
+<|Middle Eastern |0.000%
+
+.7+|28 .7+|BRCA2 .7+|++c.2808_2811del++ .7+|rs80359351 |European |0.004% |0.002%
+
+<|African American |0.003% |0.000%
+
+<|Ashkenazi Jewish |<0.003% |0.000%
+
+<|East Asian |0.003% |0.000%
+
+<|Hispanic or Latino |0.004% |0.000%
+
+<|South Asian |<0.006% |0.000%
+
+<|Middle Eastern |<0.007% |not available
+
+.7+|29 .7+|BRCA2 .7+|++c.2957_2958insG++ .7+|rs1555282969 |European |<0.001% |0.000%
+
+<|African American |0.002% |0.006%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |<0.001% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|30 .7+|BRCA2 .7+|++c.3170_3174del++ .7+|rs80359373 |European |0.001% |0.003%
+
+<|African American |<0.002% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.001% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|31 .7+|BRCA2 .7+|c.3264dup .7+|rs80359380 |European |<0.001% |0.000%
+
+<|African American |0.000% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.010% |0.020%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|32 .7+|BRCA2 .7+|++c.3545_3546del++ .7+|rs80359388 |European |0.004% |0.004%
+
+<|African American |<0.002% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.001% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|33 .7+|BRCA2 .7+|++c.3847_3848del++ .7+|rs80359405 |European |0.006% |0.010%
+
+<|African American |0.003% |0.004%
+
+<|Ashkenazi Jewish |0.006% |0.000%
+
+<|East Asian |<0.002% |0.000%
+
+<|Hispanic or Latino |0.003% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |<0.007% |not available
+
+.7+|34 .7+|BRCA2 .7+|++c.4471_4474del++ .7+|rs80359451 |European |<0.001% |0.000%
+
+<|African American |0.000% |0.006%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |<0.002% |0.000%
+
+<|Hispanic or Latino |<0.001% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|35 .7+|BRCA2 .7+|c.5542del .7+|rs80359519 |European |0.000% |0.000%
+
+<|African American |0.000% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.002% |0.003%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|36 .7+|BRCA2 .7+|++c.5576_5579del++ .7+|rs80359520 |European |0.003% |0.002%
+
+<|African American |<0.002% |0.006%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.005% |0.006%
+
+<|Hispanic or Latino |0.001% |0.000%
+
+<|South Asian |<0.006% |0.000%
+
+<|Middle Eastern |<0.007% |not available
+
+.7+|37 .7+|BRCA2 .7+|c.5682C++>++G .7+|rs41293497 |European |0.002% |0.001%
+
+<|African American |0.002% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |<0.002% |0.000%
+
+<|Hispanic or Latino |0.001% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|38 .7+|BRCA2 .7+|c.5946del .7+|rs80359550 |European |0.012% |0.011%
+
+<|African American |0.003% |0.000%
+
+<|Ashkenazi Jewish |0.521% |0.589%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.006% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |<0.007% |not available
+
+.7+|39 .7+|BRCA2 .7+|c.6037A++>++T .7+|rs80358840 |European |0.001% .7+|not observed in gnomAD
+
+<|African American |0.000%
+
+<|Ashkenazi Jewish |0.000%
+
+<|East Asian |0.000%
+
+<|Hispanic or Latino |<0.001%
+
+<|South Asian |0.000%
+
+<|Middle Eastern |0.000%
+
+.7+|40 .7+|BRCA2 .7+|++c.6275_6276del++ .7+|rs11571658 |European |0.004% |0.005%
+
+<|African American |<0.002% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.003% |0.006%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|41 .7+|BRCA2 .7+|c.7024C++>++T .7+|rs80358928 |European |0.000% |0.000%
+
+<|African American |<0.002% |0.006%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.000% |0.000%
+
+<|Hispanic or Latino |0.000% |0.000%
+
+<|South Asian |0.000% |0.000%
+
+<|Middle Eastern |0.000% |not available
+
+.7+|42 .7+|BRCA2 .7+|c.7480C++>++T .7+|rs80358972 |European |<0.001% |0.000%
+
+<|African American |0.000% |0.000%
+
+<|Ashkenazi Jewish |0.000% |0.000%
+
+<|East Asian |0.004% |0.016%
+
+<|Hispanic or Latino |0.001% |0.000%
+
+<|South Asian |0.000% |0.003%
+
+<|Middle Eastern |<0.007% |not available
+
+.7+|43 .7+|BRCA2 .7+|c.7934del .7+|rs80359688 |European |<0.001% .7+|not observed in gnomAD
+
+<|African American |0.000%
+
+<|Ashkenazi Jewish |0.000%
+
+<|East Asian |0.000%
+
+<|Hispanic or Latino |0.001%
+
+<|South Asian |<0.006%
+
+<|Middle Eastern |0.000%
+
+.7+|44 .7+|BRCA2 .7+|c.8904del .7+|rs80359730 |European |0.001% .7+|not observed in gnomAD
+
+<|African American |0.000%
+
+<|Ashkenazi Jewish |0.000%
+
+<|East Asian |0.000%
+
+<|Hispanic or Latino |<0.001%
+
+<|South Asian |0.000%
+
+<|Middle Eastern |0.000%
+|===
+
+{asterisk} Based on approximately 2,944,000 individuals with
+European ancestry,
+138,000 individuals with African American ancestry,
+83,000 individuals with Ashkenazi Jewish ancestry,
+157,000 individuals with East Asian ancestry,
+535,000 individuals with Hispanic/Latino ancestry,
+42,000 individuals with South Asian ancestry,
+and 37,000 individuals with Middle Eastern ancestry.
+Small changes to observed allele frequencies are expected to
+occur as the database grows.
+Because of the privacy considerations surrounding the use of
+customer data (namely,
+the risk of exposing the identity of individuals in the database),
+the frequencies provided are rounded to a thousandth of a
+percent and truncated at a minimum frequency if the number of
+individuals with a variant is fewer than 5.
+
+{asterisk}{asterisk} Allele frequencies from gnomAD database
+were obtained from
+link:https://gnomad.broadinstitute.org/[{empty}https://gnomad.broadinstitute.org/] on 08Feb2022.
+
+^1^ Rebbeck TR et al. (2018). "Mutational spectrum in a
+worldwide study of 29,700 families with BRCA1 or BRCA2 mutations."
+Hum Mutat. 39(5):593-620;
+Bhaskaran SP et al. (2021). "Ethnic-specific BRCA1/2 variation
+within Asia population:
+evidence from over 78 000 cancer and 40 000 non-cancer cases of Indian,
+Chinese, Korean and Japanese populations."
+J Med Genet. 58(11):752-759.
+
+^2^ Evidence-based Network for the Interpretation of Germline
+Mutant Alleles (ENIGMA) classification criteria:
+https://enigmaconsortium.org/library/general-documents/enigma-classification-criteria/
+
+== 5.9. DISCUSSION
+indexterm:[discussion, user comprehension]
+
+This Traditional 510(k) submission for the addition of 41
+variants to the existing BRCA1/BRCA2 (Selected Variants) report
+provides analytical and clinical data demonstrating that the
+PGS Test generates an accurate result,
+and uses the same report concepts that have been previously
+validated by comprehensive user comprehension testing.
+
+This submission included a predetermined change control plan
+(PCCP) that was reviewed and authorized by FDA for adding
+additional validated BRCA1 and BRCA2 variants and associated
+cancer risk information to the 23andMe PGS® Cancer
+Predisposition Genetic Health Risk Report for BRCA1/BRCA2
+(Selected Variants) without additional pre-market review.
+The PCCP outlined the specific protocols and acceptance
+criteria that 23andMe intends to use to clinically and
+analytically validate eligible BRCA1/2 variants.
+
+The 23andMe Personal Genome Service (PGS) Genetic Health Risk
+report for BRCA1/BRCA2 (Selected Variants) is not
+technologically different,
+with the exception of the implementation of a PCCP,
+nor does it introduce any new concerns of safety or
+effectiveness when compared to the previously authorized
+predicate device (DEN170046).
+
+== 5.10. CONCLUSION
+indexterm:[conclusion, substantial equivalence]
+
+The 23andMe Personal Genome Service (PGS) Genetic Health Risk
+Report for BRCA1/BRCA2 (Selected Variants),
+has similar indications for use,
+the same intended use,
+and the same principles of operation as its predicate device,
+DEN170046. The technological characteristics are identical with
+the exception of the implementation of a PCCP,
+and this difference does not raise new questions of safety and effectiveness.
+Thus, the subject device is substantially equivalent.

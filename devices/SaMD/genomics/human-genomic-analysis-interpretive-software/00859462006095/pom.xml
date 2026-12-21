@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>00859462006095</artifactId>
+    <packaging>pom</packaging>
+
+    <name>00859462006095: 23andMe Personal Genome Service (PGS)</name>
+    <description>Source documents for 23andMe, Inc. Personal Genome Service (PGS), model YouDot (GUDID record, 510(k) K223597 decision summary and 510(k) summary, and De Novo DEN170046 classification order and decision summary), rebuilt from the topic library. The package insert and saliva collection kit instructions (IFU) and the DeX record are not yet ingested.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_00859462006095</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
