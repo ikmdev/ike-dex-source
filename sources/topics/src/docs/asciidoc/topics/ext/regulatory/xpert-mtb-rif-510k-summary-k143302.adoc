@@ -1,0 +1,807 @@
+// ext-fda-k143302-510k-summary
+// Topic: Xpert MTB/RIF 510(k) Summary K143302
+// Type: reference
+// Status: review
+:topic-id: ext-fda-k143302-510k-summary
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k) summary, K143302, clearance letter, Cepheid, Xpert MTB/RIF Assay, GeneXpert, predicate K131706, rifampin resistance, airborne infection isolation, substantial equivalence
+:topic-summary: Reproduces the FDA clearance letter of February 19, 2015, the Indications for Use form (FDA 3881) and Cepheid's 510(k) Summary for K143302, the Xpert MTB/RIF Assay on the GeneXpert instrument systems: device description, intended use, comparison with the K131706 predicate (Table 5.1), the clinical performance tables and the substantial equivalence conclusion.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 15-page PDF (FDA clearance letter, FDA Form 3881 Indications for Use, and Cepheid's 510(k) Summary) is reproduced with the corrections named below. Whole-document handling is a project decision confirmed by the user; the standard default for external sources is decomposition. Not a DeX record: page 1 is a clearance letter, not a Decision Summary (the FDA 510(k) page lists the Decision Summary as a separate PDF, dex-k143302). The letter, dated February 19. 2015, 'corrects our substantially equivalent letter of February 12, 2015'. The retrieval date, December 18, 2026, is the date chosen by the user. The summary part was written by Cepheid, so reuse beyond FDA's public release may need Cepheid's permission. No copyright notice is stated; the text uses the marks Cepheid®, Xpert® and GeneXpert® without ownership statements. The PDF's metadata gives a creation date of February 12, 2015 and a modification date of July 9, 2015 (Acrobat PDFMaker 10.1, author 'Barr, Irma'). The source URL below is the one the FDA database page gives for the 510(k) summary. The FDA 510(k) database page for K143302 (https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?id=K143302) was read on December 18, 2026 (the same address written with 'ID=' returned HTTP 400); it names the device 'Xpert MTB/RIF Assay, GeneXpert Dx, GeneXpert Infinity-48, GeneXpert Infinity-48s, GeneXpert Infinity-80', applicant Cepheid, decision date 02/12/2015, 'Substantially Equivalent (SESE)'. Name gap accepted by the user: the GUDID record (gudid-07332940000912) has no device name field; its brand name 'Xpert MTB/RIF' and its description 'Xpert MTB/RIF kit; 10 test kit' (DI 07332940000912, model GXMTB/RIF-US-10, CEPHEID) are taken to be the same device as the 'Xpert MTB/RIF' and 'Xpert MTB/RIF Assay' of the premarket documents. Converted with the layout engine; converter exit status 3 with 2 CID-GLYPH check items, both on page 2 (the undecoded glyph (cid:115), twice, in the sentence 'the regulation entitled, "Misbranding by reference to premarket notification" (21CFR Part 807.97)'); by the user's decision they were corrected from the page image: the glyph is a quotation mark, written as straight double quotes as in the PAXgene clearance letter (ext-fda-k231469-510k-summary). Other corrections from the page images: the letterhead 'D' lost to the logo picture ('*EPARTMENT') is restored and the address, addressee and signature blocks were given hard line breaks; the HHS seal (image-01) and the FDA watermark behind the signature (image-02) are kept as pictures with new alt text, and the two blank picture files of the Form FDA 3881 header (image-03, image-04) were removed; Form FDA 3881 was transcribed from the page images (title block with hard breaks, Prescription Use checked and Over-The-Counter Use unchecked as drawn on page 4, the footer lines 'Page 1 of 2' and 'Page 2 of 2' and the running 'Page 2 – Ms. Johnson' header removed); a missing space in the form text ('susceptibility testing') was restored; the Cepheid summary's Submitted by, Contact, Device and Regulation blocks are hard-broken lines; Table 5.1 (one table of similarities over page 8, one table of differences over pages 9 to 11 with repeated banner and header rows, now one continuous table with the printed paragraphs), Tables 5.3 and 5.4 (spacer columns removed), Table 5.5 and Table 5.6 (rebuilt like Tables 2 and 3 of dex-k143302) were rebuilt from the page images with the values unchanged; bold captions became block titles. Printed oddities are left as printed: the letter date 'February 19. 2015', the postcode 'Sunnyvale, CA 90489' in Cepheid's block (the letter addressee has 94089-1189), and the heading '5.0 510(k) Summary'. The fidelity gates passed for text (content recall 100%) and failed for tables, pictures and column counts as converted; the tables concerned are the ones rebuilt above. 6 index terms.
+:topic-related: gudid-07332940000912, dex-k143302, dex-k131706
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health, and Cepheid. 510(k) clearance letter, Indications for Use and 510(k) Summary: K143302, Xpert MTB/RIF Assay. Applicant: Cepheid. FDA letter dated February 19, 2015 (corrects the letter of February 12, 2015); FDA Form 3881 (8/14); Cepheid 510(k) Summary, date of preparation November 13, 2014; 15 pages, PDF created February 12, 2015. Accessed December 18, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf14/K143302.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated. The summary part was written by Cepheid; reuse beyond FDA's public release may need Cepheid's permission.
+
+[[ext-fda-k143302-510k-summary]]
+= Xpert MTB/RIF 510(k) Summary K143302
+
+image::ext/xpert-mtb-rif-510k-summary-k143302/k143302-510k-summary-image-01.jpg["Department of Health and Human Services seal",width=107]
+
+indexterm:[regulatory decision, FDA clearance letter]
+
+*DEPARTMENT OF HEALTH & HUMAN SERVICES* +
+Public Health Service
+
+Food and Drug Administration +
+10903 New Hampshire Avenue +
+Document Control Center – WO66-G609 +
+Silver Spring,
+MD  20993-0002
+
+CEPHEID +
+PAMELA JOHNSON +
+EXECUTIVE DIRECTOR,
+CLINICAL AFFAIRS +
+904 CARIBBEAN DRIVE +
+SUNNYVALE CA  94089-1189
+
+February 19. 2015
+
+Re: K143302 +
+Trade/Device Name:
+Xpert^®^ MTB/RIF +
+Regulation Number:
+21 CFR 866.3373 +
+Regulation Name:
+Nucleic acid-based _in vitro_ diagnostic devices for the
+detection of _Mycobacterium tuberculosis_ complex and the
+genetic mutations associated with _Mycobacterium tuberculosis_
+complex antibiotic resistance in respiratory specimens +
+Regulatory Class:
+Class II +
+Product Code:
+PEU +
+Dated: November 13,
+2014 +
+Received: November 19,
+2014
+
+Dear Ms. Johnson:
+
+This letter corrects our substantially equivalent letter of February 12,
+2015.
+
+We have reviewed your Section 510(k) premarket notification of
+intent to market the device referenced above and have
+determined the device is substantially equivalent (for the
+indications for use stated in the enclosure) to legally
+marketed predicate devices marketed in interstate commerce
+prior to May 28,
+1976, the enactment date of the Medical Device Amendments or to
+devices that have been reclassified in accordance with the
+provisions of the Federal Food,
+Drug, and Cosmetic Act (Act) that do not require approval of a
+premarket approval application (PMA).
+You may, therefore,
+market the device,
+subject to the general controls provisions of the Act.
+The general controls provisions of the Act include requirements
+for annual registration,
+listing of devices,
+good manufacturing practice,
+labeling, and prohibitions against misbranding and adulteration.
+Please note:
+CDRH does not evaluate information related to contract
+liability warranties.
+We remind you,
+however, that device labeling must be truthful and not misleading.
+
+If your device is classified (see above) into either class II
+(Special Controls) or class III (PMA),
+it may be subject to additional controls.
+Existing major regulations affecting your device can be found
+in the Code of Federal Regulations,
+Title 21, Parts 800 to 898. In addition,
+FDA may publish further announcements concerning your device in
+the [.underline]##Federal Register.##
+
+Please be advised that FDA’s issuance of a substantial
+equivalence determination does not mean that FDA has made a
+determination that your device complies with other requirements
+of the Act or any Federal statutes and regulations administered
+by other Federal agencies.
+You must comply with all the Act’s requirements,
+including,
+but not limited to:
+registration and listing (21 CFR Part 807);
+labeling (21 CFR Parts 801 and 809);
+medical device reporting (reporting of medical device-related
+adverse events) (21 CFR 803);
+good manufacturing practice requirements as set forth in the
+quality systems (QS) regulation (21 CFR Part 820);
+and if applicable,
+the electronic product radiation control provisions (Sections
+531-542 of the Act);
+21 CFR 1000-1050.
+
+If you desire specific advice for your device on our labeling
+regulation (21 CFR Parts 801 and 809),
+please contact the Division of Industry and Consumer Education
+at its toll-free number (800) 638-2041 or (301) 796-7100 or at
+its Internet address
+http://www.fda.gov/MedicalDevices/ResourcesforYou/Industry/default.htm.
+Also, please note the regulation entitled,
+"Misbranding by reference to premarket notification" (21CFR Part 807.97).
+For questions regarding the reporting of adverse events under
+the MDR regulation (21 CFR Part 803),
+please go to
+[.underline]##http://www.fda.gov/MedicalDevices/Safety/ReportaProblem/default.htm##
+for the CDRH’s Office of Surveillance and Biometrics/Division
+of Postmarket Surveillance.
+
+You may obtain other general information on your
+responsibilities under the Act from the Division of Industry
+and Consumer Education at its toll-free number (800) 638-2041
+or (301) 796-7100 or at its Internet address
+http://www.fda.gov/MedicalDevices/ResourcesforYou/Industry/default.htm.
+
+Sincerely yours,
+
+image::ext/xpert-mtb-rif-510k-summary-k143302/k143302-510k-summary-image-02.png["FDA logo behind the electronic signature",width=85]
+
+Uwe Scherf -S for
+
+Sally A. Hojvat,
+M. Sc., Ph.D. +
+Director +
+Division of Microbiology Devices +
+Office of In Vitro Diagnostics +
+and Radiological Health +
+Center for Devices and Radiological Health
+
+Enclosure
+
+DEPARTMENT OF HEALTH AND HUMAN SERVICES +
+Food and Drug Administration +
+Indications for Use
+
+Form Approved:
+OMB No. 0910-0120 +
+Expiration Date:
+January 31,
+2017 +
+_See PRA Statement below._
+indexterm:[indications for use, FDA Form 3881]
+
+510(k) Number _(if known)_ +
+K143302
+
+Device Name +
+Xpert^®^ MTB/RIF
+
+Indications for Use _(Describe)_ +
+The Xpert^®^ MTB/RIF Assay,
+performed on the GeneXpert^®^ Instrument Systems,
+is a qualitative,
+nested real-time polymerase chain reaction (PCR) _in vitro_
+diagnostic test for the detection of _Mycobacterium
+tuberculosis_ complex DNA in raw sputum or concentrated sputum
+sediment prepared from induced or expectorated sputum.
+In specimens where _Mycobacterium tuberculosis_ complex
+(MTB-complex) is detected,
+the Xpert MTB/RIF Assay also detects the rifampin-resistance
+associated mutations of the _rpoB_ gene.
+
+The Xpert MTB/RIF Assay is intended for use with specimens from
+patients for whom there is clinical suspicion of tuberculosis
+(TB) and who have received no antituberculosis therapy,
+or less than three days of therapy.
+This test is intended as an aid in the diagnosis of pulmonary
+tuberculosis when used in conjunction with clinical and other
+laboratory findings.
+
+An Xpert MTB/RIF Assay result of “MTB NOT DETECTED” from either
+one or two sputum specimens is highly predictive of the absence
+of _M. tuberculosis_ complex bacilli on serial fluorescent
+acid-fast sputum smears from patients with suspected active
+pulmonary tuberculosis and can be used as an aid in the
+decision of whether continued airborne infection isolation
+(AII) is warranted in patients with suspected pulmonary tuberculosis.
+The determination of whether testing of either one or two
+sputum specimens is appropriate for decisions regarding removal
+from AII should be based on specific clinical circumstances and
+institutional guidelines.
+Clinical decisions regarding the need for continued AII should
+always occur in conjunction with other clinical and laboratory
+evaluations and Xpert MTB/RIF Assay results should not be the
+sole basis for infection control practices.
+
+The Xpert MTB/RIF Assay must always be used in conjunction with
+mycobacterial culture to address the risk of false negative
+results and to recover organisms when MTB-complex is present
+for further characterization and drug susceptibility testing.
+However, decisions regarding the removal of patients from AII need not
+wait for culture results.
+Sputum specimens for TB culture,
+AFB smear microscopy,
+and Xpert MTB/RIF Assay testing should follow CDC
+recommendations with regard to collection methods and time
+frame between specimen collection.
+
+The Xpert MTB/RIF Assay does not provide confirmation of
+rifampin susceptibility since mechanisms of rifampin resistance
+other than those detected by this device may exist that may be
+associated with a lack of clinical response to treatment.
+
+Specimens that have both MTB-complex DNA and
+rifampin-resistance associated mutations of the _rpoB_ gene
+detected by the Xpert MTB/RIF Assay must have results confirmed
+by a reference laboratory.
+If the presence of rifampin-resistance associated mutations of
+the _rpoB_ gene is confirmed,
+specimens should also be tested for the presence of genetic
+mutations associated with resistance to other drugs.
+
+The Xpert MTB/RIF Assay should only be performed in
+laboratories that follow safety practices in accordance with
+the CDC/NIH Biosafety in Microbiological and Biomedical
+Laboratories publication and applicable state or local regulations.
+
+Type of Use _(Select one or both,
+as applicable)_
+
+* [x] Prescription Use (Part 21 CFR 801 Subpart D)
+* [ ] Over-The-Counter Use (21 CFR 801 Subpart C)
+
+[.text-center]
+*CONTINUE ON A SEPARATE PAGE IF NEEDED.* +
+This section applies only to requirements of the Paperwork
+Reduction Act of 1995. +
+*++*++DO NOT SEND YOUR COMPLETED FORM TO THE PRA STAFF EMAIL
+ADDRESS BELOW.++*++*
+
+The burden time for this collection of information is estimated
+to average 79 hours per response,
+including the time to review instructions,
+search existing data sources,
+gather and maintain the data needed and complete and review the
+collection of information.
+Send comments regarding this burden estimate or any other
+aspect of this information collection,
+including suggestions for reducing this burden,
+to:
+
+Department of Health and Human Services +
+Food and Drug Administration +
+Office of Chief Information Officer +
+Paperwork Reduction Act (PRA) Staff +
+_PRAStaff@fda.hhs.gov_
+
+[.text-center]
+_“An agency may not conduct or sponsor,
+and a person is not required to respond to,
+a collection of information unless it displays a currently
+valid OMB number.”_
+
+*FORM FDA 3881 (8/14)*
+
+PSC Publishing Services (301) 443-6740 EF
+
+== 5.0 510(k) Summary
+
+indexterm:[510(k) summary, K143302]
+
+As required by 21 CFR Section 807.92(c).
+
+Submitted by: +
+Cepheid^®^ +
+904 Caribbean Drive +
+Sunnyvale,
+CA 90489 +
+Phone number:
+(408) 400-8460 +
+Fax number:
+(847) 510-0539 +
+E-mail: mailto:kerry.flom@cepheid.com[{empty}kerry.flom@cepheid.com]
+
+Contact: Kerry J. Flom,
+Ph.D.
+
+Date of Preparation:
+November 13,
+2014
+
+Device: +
+Trade name:
+Xpert^®^ MTB/RIF +
+Common name:
+Xpert MTB/RIF Assay +
+Type of Test:
+Qualitative,
+nested real-time polymerase chain reaction (PCR) +
+Regulation number/Classification name/Product code:
+866.3373/ +
+System, nucleic acid-based,
+mycobacterium tuberculosis complex,
+resistance marker,
+direct specimen/ +
+PEU +
+Classification Advisory Panel:
+Microbiology (83)
+
+Predicate Devices Name(s):
+Xpert MTB/RIF
+
+[.underline]##Device Description:##
+
+The Xpert MTB/RIF Assay is a qualitative,
+automated,
+_in vitro_ diagnostic test for qualitative detection of
+_Mycobacterium tuberculosis_ (MTB) complex DNA in raw sputum
+samples or in concentrated sputum sediments prepared from
+induced or expectorated sputa that are either acid-fast bacilli
+(AFB) smear positive or negative.
+The assay is performed on the Cepheid GeneXpert Instrument Systems.
+The Xpert MTB/RIF Assay on the GeneXpert Instrument System
+automates and integrates sample preparation,
+nucleic acid amplification,
+and detection of the target sequences in simple or complex
+samples using real-time PCR.
+The system consists of an instrument,
+personal computer,
+and preloaded software for running the tests and viewing the results.
+The system requires the use of single-use disposable cartridges
+that hold the PCR reagents and host the PCR process.
+Because the cartridges are self-contained,
+cross-contamination between samples is minimized.
+
+The Xpert MTB/RIF Assay includes reagents for the detection of
+MTB and Rifampin (RIF) resistance from raw sputum samples and
+in prepared sputum sediments.
+A Sample Processing Control (SPC) and a Probe Check Control
+(PCC) are also included in the cartridge.
+The SPC is present to control for adequate processing of the
+target bacteria and to monitor for the presence of inhibitors
+in the PCR reaction.
+The Probe Check Control (PCC) verifies reagent rehydration,
+PCR tube filling in the cartridge,
+probe integrity,
+and dye stability.
+
+The GeneXpert Instrument Systems,
+comprised of the GeneXpert Dx Systems,
+the GeneXpert Infinity-48 System,
+the GeneXpert Infinity-48s,
+and the GeneXpert Infinity-80 System,
+have 1 to 80 randomly accessible modules,
+depending upon the instrument,
+that are each capable of performing separate sample preparation
+and real-time PCR tests.
+Each module contains a syringe drive for dispensing fluids (i.e.,
+the syringe drive activates the plunger that works in concert
+with the rotary valve in the cartridge to move fluids between chambers),
+an ultrasonic horn for lysing cells or spores,
+and a proprietary I-CORE^®^ thermocycler for performing
+real-time PCR and detection.
+
+[.underline]##Device Intended Use:##
+
+The Xpert^®^ MTB/RIF Assay,
+performed on the GeneXpert^®^ Instrument Systems,
+is a qualitative,
+nested real-time polymerase chain reaction (PCR) _in vitro_
+diagnostic test for the detection of _Mycobacterium
+tuberculosis_ complex DNA in raw sputum or concentrated sputum
+sediment prepared from induced or expectorated sputum.
+In specimens where _Mycobacterium tuberculosis_ complex
+(MTB-complex) is detected,
+the Xpert MTB/RIF Assay also detects the rifampin-resistance
+associated mutations of the _rpoB_ gene.
+
+The Xpert MTB/RIF Assay is intended for use with specimens from
+patients for whom there is clinical suspicion of tuberculosis
+(TB) and who have received no antituberculosis therapy,
+or less than three days of therapy.
+This test is intended as an aid in the diagnosis of pulmonary
+tuberculosis when used in conjunction with clinical and other
+laboratory findings.
+
+An Xpert MTB/RIF Assay result of “MTB NOT DETECTED” from either
+one or two sputum specimens is highly predictive of the absence
+of _M. tuberculosis_ complex bacilli on serial fluorescent
+acid-fast sputum smears from patients with suspected active
+pulmonary tuberculosis and can be used as an aid in the
+decision of whether continued airborne infection isolation
+(AII) is warranted in patients with suspected pulmonary tuberculosis.
+The determination of whether testing of either one or two
+sputum specimens is appropriate for decisions regarding removal
+from AII should be based on specific clinical circumstances and
+institutional guidelines.
+Clinical decisions regarding the need for continued AII should
+always occur in conjunction with other clinical and laboratory
+evaluations and Xpert MTB/RIF Assay results should not be the
+sole basis for infection control practices.
+
+The Xpert MTB/RIF Assay must always be used in conjunction with
+mycobacterial culture to address the risk of false negative
+results and to recover organisms when MTB-complex is present
+for further characterization and drug susceptibility testing.
+However, decisions regarding the removal of patients from AII need not
+wait for culture results.
+Sputum specimens for TB culture,
+AFB smear microscopy,
+and Xpert MTB/RIF Assay testing should follow CDC
+recommendations with regard to collection methods and time
+frame between specimen collection.
+
+The Xpert MTB/RIF Assay does not provide confirmation of
+rifampin susceptibility since mechanisms of rifampin resistance
+other than those detected by this device may exist that may be
+associated with a lack of clinical response to treatment.
+
+Specimens that have both MTB-complex DNA and
+rifampin-resistance associated mutations of the _rpoB_ gene
+detected by the Xpert MTB/RIF Assay must have results confirmed
+by a reference laboratory.
+If the presence of rifampin-resistance associated mutations of
+the _rpoB_ gene is confirmed,
+specimens should also be tested for the presence of genetic
+mutations associated with resistance to other drugs.
+
+The Xpert MTB/RIF Assay should only be performed in
+laboratories that follow safety practices in accordance with
+the CDC/NIH Biosafety in Microbiological and Biomedical
+Laboratories publication and applicable state or local regulations.
+
+indexterm:[predicate device, K131706]
+
+[.underline]##*Substantial Equivalence:*##
+
+[.underline]##Predicate device name(s):## Cepheid Xpert^®^ MTB/RIF Assay
+
+[.underline]##Predicate 510(k) number(s):## K131706
+
+[.underline]##Comparison with predicate:##
+
+The Xpert MTB/RIF Assay is substantially equivalent to the
+current Xpert MTB/RIF Assay ++[++510(k) ++#++K131706++]++.
+
+Similarities and differences between the Cepheid Xpert MTB/RIF
+Assay and the predicate device are shown in Table 5.1.
+
+A prospective multi-center study (Study 2) was conducted at
+multiple sites in the United States,
+as well as South Africa and Brazil.
+Performance of the MTB/RIF Assay was assessed as an alternative
+to fluorescent stained AFB-smear microscopy as an aid in
+determining the need for continued airborne infection isolation
+in patients with suspected active pulmonary tuberculosis.
+The clinical data demonstrated that a single negative Xpert
+MTB/RIF result predicted the absence of AFB smear-positive
+pulmonary tuberculosis with an overall negative predictive
+value (NPV) of 99.7% (99.6% in the U.S. and 100% in non-U.S.).
+Two serial negative Xpert MTB/RIF Assay results predicted the
+absence of AFB smear-positive pulmonary tuberculosis with an
+overall NPV of 100%.
+
+.Table 5.1. Comparison of Similarities and Differences of the proposed Xpert MTB/RIF Assay with the Predicate Device
+[caption="",cols="<24,^38,^38",width=100%]
+|===
+|
+^h|Device ^h|Predicate
+
+^h|Item ^h|Cepheid Xpert MTB/RIF ^h|Current Cepheid Xpert MTB/RIF
+
+|510(k) Number |To be assigned |++#++K131706
+
+|Regulation |Same |866.3373
+
+|Product Code |Same |PEU
+
+|Device Class |Same |II
+
+|Technology/ Detection |Same |Multiplex real time RT/PCR
+
+|Indication for Use |Same <|Patients for whom there is clinical suspicion of tuberculosis (TB) and who have received no antituberculosis therapy, or less than 3 days of therapy
+
+|Assay Targets |Same <|MTB-complex DNA and Rif resistance associated mutations
+
+|Specimen Types |Same <|Raw sputum samples or concentrated sputum sediments
+
+|Technological Principles |Same |Real-time PCR
+
+|Nucleic Acid Extraction |Same |Yes
+
+|Extraction Methods |Same <|Sample preparation integrated in GeneXpert Cartridge and GeneXpert Instrumentation System
+
+|Assay Results |Same |Qualitative
+
+|Instrument System |Same <|Cepheid GeneXpert Instrument Systems
+
+|Assay Controls |Same <|Sample Processing Control (SPC) and Probe Check Control (PCC). +
+Failures result in single sample repeat.
+
+|Rapid test results |Same <|Total 120 minutes for sample preparation and real-time PCR
+
+|Laboratory Users |Same <|CLIA Moderate or High Complexity
+|===
+
+[cols="<12,<44,<44",width=100%]
+|===
+3+^h|Differences
+
+|
+^h|Device ^h|Predicate
+
+^h|Item ^h|Cepheid Xpert MTB/RIF ^h|Current Cepheid Xpert MTB/RIF
+
+|Intended Use
+|The Xpert^®^ MTB/RIF Assay, performed on the GeneXpert^®^ Instrument Systems, is a qualitative, nested real-time polymerase chain reaction (PCR) _in vitro_ diagnostic test for the detection of _Mycobacterium tuberculosis_ complex DNA in raw sputum or concentrated sputum sediment prepared from induced or expectorated sputum. In specimens where _Mycobacterium tuberculosis_ complex (MTB-complex) is detected, the Xpert MTB/RIF Assay also detects the rifampin-resistance associated mutations of the _rpoB_ gene.
+
+The Xpert MTB/RIF Assay is intended for use with specimens from patients for whom there is clinical suspicion of tuberculosis (TB) and who have received no antituberculosis therapy, or less than three days of therapy. This test is intended as an aid in the diagnosis of pulmonary tuberculosis when used in conjunction with clinical and other laboratory findings.
+
+An Xpert MTB/RIF Assay result of “MTB NOT DETECTED” from either one or two sputum specimens is highly predictive of the absence of _M. tuberculosis_ complex bacilli on serial fluorescent acid-fast sputum smears from patients with suspected active pulmonary tuberculosis and can be used as an aid in the decision of whether continued airborne infection isolation (AII) is warranted in patients with suspected pulmonary tuberculosis. The determination of whether testing of either one or two sputum specimens is appropriate for decisions regarding removal from AII should be based on specific clinical circumstances and institutional guidelines. Clinical decisions regarding the need for continued AII should always occur in conjunction with other clinical and laboratory evaluations and Xpert MTB/RIF Assay results should not be the sole basis for infection control practices.
+
+The Xpert MTB/RIF Assay must always be used in conjunction with mycobacterial culture to address the risk of false negative results and to recover organisms when MTB-complex is present for further characterization and drug susceptibility testing. However, decisions regarding the removal of patients from AII need not wait for culture results. Sputum specimens for TB culture, AFB smear microscopy, and Xpert MTB/RIF Assay testing should follow CDC recommendations with regard to collection methods and time frame between specimen collection.
+
+The Xpert MTB/RIF Assay does not provide confirmation of rifampin susceptibility since mechanisms of rifampin resistance other than those detected by this device may exist that may be associated with a lack of clinical response to treatment.
+
+Specimens that have both MTB-complex DNA and rifampin-resistance associated mutations of the _rpoB_ gene detected by the Xpert MTB/RIF Assay must have results confirmed by a reference laboratory. If the presence of rifampin-resistance associated mutations of the _rpoB_ gene is confirmed, specimens should also be tested for the presence of genetic mutations associated with resistance to other drugs.
+
+The Xpert MTB/RIF Assay should only be performed in laboratories that follow safety practices in accordance with the CDC/NIH Biosafety in Microbiological and Biomedical Laboratories publication and applicable state or local regulations.
+|The Xpert^®^ MTB/RIF Assay, performed on the GeneXpert^®^ Instrument Systems, is a qualitative, nested real-time polymerase chain reaction (PCR) _in vitro_ diagnostic test for the detection of _Mycobacterium tuberculosis_ complex DNA in raw sputum or concentrated sediments prepared from induced or expectorated sputum. In specimens where _Mycobacterium tuberculosis_ complex (MTB-complex) is detected, the Xpert MTB/RIF Assay also detects the rifampin-resistance associated mutations of the _rpoB_ gene.
+
+The Xpert MTB/RIF Assay is intended for use with specimens from patients for whom there is clinical suspicion of tuberculosis (TB) and who have received no antituberculosis therapy, or less than 3 days of therapy. This test is intended as an aid in the diagnosis of pulmonary tuberculosis when used in conjunction with clinical and other laboratory findings.
+
+The Xpert MTB/RIF Assay does not provide confirmation of rifampin susceptibility since mechanisms of rifampin resistance other than those detected by this device may exist that may be associated with a lack of clinical response to treatment.
+
+Specimens that have both MTB-complex DNA and rifampin-resistance associated mutations of the _rpoB_ gene detected by the Xpert MTB/RIF Assay must have results confirmed by a reference laboratory. If the presence of rifampin-resistance associated mutations of the _rpoB_ gene is confirmed, specimens should also be tested for the presence of genetic mutations associated with resistance to other drugs.
+
+The Xpert MTB/RIF Assay must be used in conjunction with mycobacterial culture to address the risk of false negative results and to recover the organisms for further characterization and drug susceptibility testing.
+
+The Xpert MTB/RIF Assay should only be performed in laboratories that follow safety practices in accordance with the CDC/NIH Biosafety in Microbiological and Biomedical Laboratories publication and applicable state or local regulations.
+|===
+
+indexterm:[non-clinical studies, in silico analysis]
+
+[.underline]##*Non-Clinical Studies:*##
+
+*Analytical Sensitivity*
+
+Please refer to the previously FDA-cleared 510(k) ++#++K131706.
+
+*Analytical Reactivity (Inclusivity)*
+
+Please refer to the previously FDA-cleared 510(k) ++#++K131706.
+
+*Analytical Specificity (Exclusivity)*
+
+Potential cross-reactivity of eight microorganisms was
+evaluated by _in silico_ analysis.
+All eight microorganisms tested revealed no potential for
+cross-reactivity.
+See Table 5.2 below.
+
+.Table 5.2. Microorganisms Predicted to be Non-Cross Reactive by _In Silico_ Analysis
+[caption="",cols="<50,<50",width=83%,options=noheader]
+|===
+|_Mycobacterium chimaera_ |_Mycobacterium immunogenum_
+
+|_Mycobacterium avium subsp. paratuberculosis_ |_Mycobacterium massiliense_
+
+|_Mycobacterium avium subsp. silvaticum_ |_Mycobacterium bolletii_
+
+|_Mycobacterium avium subsp. hominissuis_ |
+
+|_Mycobacterium franklinii_ |
+|===
+
+Please refer to the previously FDA-cleared 510(k) ++#++K131706
+for a description of additional analytical specificity testing performed.
+
+*Interfering Substances*
+
+Please refer to the previously FDA-cleared 510(k) ++#++K131706.
+
+*Carry-Over Contamination Study*
+
+Please refer to the previously FDA-cleared 510(k) ++#++K131706.
+
+*RIF Resistance Study*
+
+Please refer to the previously FDA-cleared 510(k) ++#++K131706.
+
+*Linearity*
+
+Not applicable,
+the Xpert MTB/RIF Assay is a qualitative assay.
+
+[.underline]##*Clinical Performance Characteristics:*##
+
+*Reproducibility*
+
+Please refer to the previously FDA-cleared 510(k) ++#++K131706.
+
+*Instrument System Precision*
+
+Please refer to the previously FDA-cleared 510(k) ++#++K131706.
+
+indexterm:[clinical performance, HIV population and AFB smear comparison]
+
+[.underline]##*Clinical Performance Study*##
+
+*Xpert MTB/RIF Assay Performance in an HIV Population*
+
+To compare performance of the Xpert MTB/RIF Assay in
+HIV-infected and HIV-uninfected subjects,
+data from Study 2 were analyzed by smear status of specimens
+and HIV status of the population.
+Tables 5.3 and 5.4 compare the sensitivities and specificities
+of one Xpert MTB/RIF Assay result in specimens obtained from
+HIV-infected and HIV-uninfected subjects stratified by AFB
+smear-positive and AFB smear-negative results,
+respectively.
+For both HIV-infected and HIV-uninfected subjects,
+the sensitivity of the Xpert MTB/RIF Assay for detection of
+MTB-complex was higher in AFB smear-positive specimens (100.0% and 97.8%,
+respectively) than in AFB smear-negative specimens (52.1% and 58.3%,
+respectively).
+These data are summarized in Table 5.4.
+
+.Table 5.3. Comparison of Sensitivity and Specificity of One Xpert MTB/RIF Assay Result in HIV-Infected and HIV-Uninfected Subjects – AFB Smear Positive Only
+[caption="",cols="<16,^20,^20,^20,^24",width=100%,options=header]
+|===
+|Xpert MTB/RIF |Overall |HIV-infected |HIV-uninfected |Difference (95% CI)
+
+|Sensitivity |98.5% (129/131) |100% (39/39) |97.8% (90/92) |2.2% (-0.8%, 5.2%)
+
+|Specificity |94.4% (17/18) |100% (7/7) |90.9% (10/11) |9.1% (-7.9%, 26.1%
+|===
+
+.Table 5.4. Comparison of Sensitivity and Specificity of One Xpert MTB/RIF Assay Result in HIV-Infected and HIV-Uninfected Subjects – AFB Smear Negative Only
+[caption="",cols="<16,^20,^20,^20,^24",width=100%,options=header]
+|===
+|Xpert MTB/RIF |Overall |HIV-infected |HIV-uninfected |Difference (95% CI)
+
+|Sensitivity |54.8% (46/84) |52.1% (25/48) |58.3% (21/36) |-6.3% (-27.7%, 15.2%)
+
+|Specificity |98.8% (718/721) |98.2% (332/338) |99.2% (386/389) |-1.0% (-2.7%, 0.7%)
+|===
+
+*Xpert MTB/RIF Assay Performance as Basis for Removal of
+Patients from Respiratory Isolation*
+
+Tables 5.5 and 5.6 present the overall performance of one Xpert
+MTB/RIF Assay result compared to the results of MTB culture,
+stratified by AFB smear result (Table 5.5).
+Table 5.6 is a side-by-side comparison of the performance of
+one Xpert MTB/RIF Assay result versus the composite result of
+two AFB smears in U.S. and non-U.S. subjects (N=960).
+Overall sensitivity of one Xpert MTB/RIF Assay in AFB
+smear-positive and AFB smear-negative subjects (based on two
+AFB smears) was 98.5% (95% CI:
+94.6%,99.6%) and 54.8% (95% CI:
+44.1%, 65.0%) respectively,
+and overall specificity was 98.7% (95% CI:
+97.5%, 99.3%).
+One Xpert MTB/RIF Assay result of *MTB Not Detected* was
+associated with a probability of MTB culture-positive/AFB
+smear-positive results of 0.4% for U.S. subjects and 0.0% for
+non-U.S. subjects.
+
+.Table 5.5. Performance of One Xpert MTB/RIF Assay Result Stratified by Two AFB Smears Relative to MTB Culture in U.S. and non-U.S. Subjects
+[caption="",cols="<12,<10,^8,^8,^10,^8,^8,^10,^10",width=100%,options=noheader]
+|===
+2.3+| 7+^h|Culture
+
+3+^h|Positive 3+^h|Negative .2+^h|Total
+
+^h|AFB Smear {plus} ^h|AFB Smear - ^h|Overall Culture {plus} ^h|AFB Smear {plus} ^h|AFB Smear - ^h|Overall Culture -
+
+.3+^|Xpert MTB/RIF Assay |Positive |129 |46 |175 |1 |9 |10^a^ |185
+
+|Negative ^|2 |38 |40 |17 |718 |735 |775
+
+|Total ^|131 |84 |215 |18^b^ |727 |745 |960
+
+9+<|*Performance of Xpert MTB/RIF Assay for Smear Positive:* +
+Sensitivity: 98.5% (129/131), 95% CI: 94.6%,99.6% +
+Specificity: 94.4% (17/18), 95% CI: 74.2%, 99.0%
+
+*Performance of Xpert MTB/RIF Assay for Smear Negative:* +
+Sensitivity: 54.8% (46/84), 95% CI: 44.1%, 65.0% +
+Specificity: 98.8% (718/727), 95% CI: 97.7%, 99.4%
+
+Prevalence of MTB Culture Positive: 22.4% (215/960) +
+Prevalence of MTB Culture Positive in U.S. subjects: 14.2% (88/618) +
+Prevalence of MTB Culture positive in non-U.S. subjects: 37.1% (127/342)
+
+Percent of AFB smear positive subjects among subjects with MTB Culture Positive Result: 60.9% (131/215)
+
+Overall Probability of MTB Culture Positive among subjects with an Xpert MTB/RIF Negative Result: 5.2% (40/775), 95% CI: 3.8%, 7.0% +
+Probability of MTB Culture Positive among subjects with an Xpert MTB/RIF Negative Result (U.S. subjects): 2.4% (13/539), 95% CI: 1.4%, 4.1%
+
+Probability of MTB Culture Positive among subjects with an Xpert MTB/RIF Negative Result (non-U.S. subjects): 11.4% (27/236), 95% CI: 8.0%, 16.1%
+
+Overall Probability of MTB Culture Positive and AFB smear positive among subjects with an Xpert MTB/RIF Negative Result: 0.3% (2/775), 95% CI: ++<++0.1%, 0.9%
+
+Probability of MTB Culture Positive and AFB smear positive among subjects with an Xpert MTB/RIF Negative Result (U.S. subjects): 0.4% (2/539), 95% CI: 0.1%, 1.3%
+
+Probability of MTB Culture Positive and AFB smear positive among subjects with an Xpert MTB/RIF Negative Result (non-U.S.) subjects: 0.0% (0/236), 95% CI: 0.0%, 1.6%
+|===
+
+^a^Of the 10 MTB culture-negative specimens that were positive
+by Xpert MTB/RIF Assay,
+5 grew non-tuberculosis mycobacteria (NTM).
+MTB-complex was isolated and identified using standard of care
+methods not associated with the study protocol in 4 of the 5 specimens.
+
+^b^Of the 18 MTB culture-negative/AFB smear-positive specimens,
+14 grew NTM.
+
+One Xpert MTB/RIF Assay was associated with a sensitivity of 81.4% (95% CI:
+75.7%, 86.0%) for identifying MTB culture-positive subjects compared
+to a sensitivity of 60.9% (95% CI:
+54.3%, 67.2%) for two AFB smears.
+
+.Table 5.6. Comparison Of Performance of One Xpert MTB/RIF Assay Result vs Two AFB Smears Each Versus MTB Culture in U.S. and non-U.S. Subjects
+[caption="",cols="<5,<13,^9,^9,^9,<5,<13,^9,^9,^9",width=100%,options=noheader]
+|===
+2.2+^h|One Xpert MTB/RIF Assay Results 3+^h|Culture 2.2+^h|Two AFB Smears 3+^h|Culture
+
+^h|Positive ^h|Negative ^h|Total ^h|Positive ^h|Negative ^h|Total
+
+.3+^h|Xpert ^|Positive |175 |10 |185 .3+^h|AFB Smear ^|Positive |131 |18 |149
+
+^|Negative ^|40 |735 |775 ^|Negative ^|84 ^|727 |811
+
+^|Total ^|215 |745 |960 ^|Total ^|215 ^|745 |960
+
+2+>|Sensitivity: +
+Specificity:
+
+U.S. prevalence +
+PPV: +
+NPV:
+
+Non-U.S. prevalence +
+PPV +
+NPV
+3+<|81.4% (95% CI: 75.7, 86.0) +
+98.7% (95% CI: 97.5, 99.3)
+
+14.2% (95% CI: 11.7, 17.2) +
+94.9% (95% CI: 87.7, 98.0) +
+97.6% (95% CI: 95.9, 98.6)
+
+37.1% (95% CI: 32.2, 42.4) +
+94.3% (95% CI: 88.2, 97.4) +
+88.6 (95% CI: 83.9, 92.0) 2+>|Sensitivity: +
+Specificity:
+
+U.S. prevalence +
+PPV: +
+NPV:
+
+Non-U.S. Prevalence: +
+PPV +
+NPV
+3+<|60.9% (95% CI: 54.1, 67.5) +
+97.6% (95% CI: 96.2, 98.6)
+
+14.2% (95% CI: 11.7, 17.2) +
+77.2% (95% CI: 66.8, 85.1) +
+95.0% (95% CI: 92.8, 96.5)
+
+37.1% (95% CI: 32.2, 42.4) +
+100% (95% CI: 94.8, 100) +
+79.0% (95% CI: 73.8, 83.5)
+|===
+
+In U.S. subjects,
+the NPV for one Xpert MTB/RIF Assay result was 97.6% (95% CI:
+95.9%, 98.6%) while the NPV for two AFB smears results was 95.0% (95% CI:
+92.8%, 96.5%) with a prevalence of TB in U.S. subjects of 14.2%.
+The difference in NPVs was 2.6% with 95% CI:
+1.2%, 4.2%.
+
+*Proposed Labeling*
+
+The labeling is sufficient and it satisfies the requirements of
+21 CFR Part 809.10.
+
+*Conclusions*
+
+The submitted information in this premarket notification is
+complete and supports a substantial equivalence decision.

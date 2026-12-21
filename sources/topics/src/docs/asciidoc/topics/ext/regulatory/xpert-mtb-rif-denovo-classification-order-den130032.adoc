@@ -1,0 +1,373 @@
+// ext-fda-den130032-denovo-classification-order
+// Topic: Xpert MTB/RIF De Novo Classification Order DEN130032
+// Type: reference
+// Status: review
+:topic-id: ext-fda-den130032-denovo-classification-order
+:topic-type: reference
+:topic-status: review
+:topic-keywords: de novo classification order, DEN130032, K131706, Cepheid, Xpert MTB/RIF Assay, PEU, 21 CFR 866.3373, class II special controls, Mycobacterium tuberculosis complex, rifampin resistance
+:topic-summary: Reproduces the FDA order of July 25, 2013 granting the De Novo request for the Cepheid Xpert MTB/RIF Assay (DEN130032, filed as K131706): the intended use, classification into class II under 21 CFR 866.3373 with product code PEU, the table of potential risks and mitigations, the special controls, and the 510(m) premarket notification statement.
+:topic-notes: Whole-document topic, size bounds exempt as for the dex- and gudid- records: the 11-page scanned PDF (FDA letter of July 25, 2013 to Cepheid granting the De Novo request, with the table of potential risks and mitigations and the special controls) is reproduced after a full second pass against the page images. Whole-document handling is a project decision confirmed by the user; the standard default for external sources is decomposition. Not a DeX record: page 1 is a classification order letter, not a Decision Summary (the decision summary is dex-k131706). The order is headed 'Re: K131706 - Order for Granting the Request for De Novo Classification'; it never prints DEN130032. Identifier note: the GUDID record lists two premarket submissions, DEN130032 (De Novo) and K143302 (510(k)); the De Novo PDFs print K131706 and never print DEN130032. The FDA De Novo database page for DEN130032 (https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN130032, read on December 18, 2026) lists 'Related 510(k) Number: K131706', so the link between DEN130032 and K131706 rests on that page. The FDA De Novo page lists this PDF as the classification order (https://www.accessdata.fda.gov/cdrh_docs/pdf13/K131706.pdf), requester cepheid, decision date 07/25/2013. The retrieval date, December 18, 2026, is the date chosen by the user. The PDF is a scan with no text layer (creator 'PFU ScanSnap Manager 4.1.12', producer 'Adobe PDF Scan Library 2.2', created July 26, 2013, modified August 15, 2013); it was converted by the Docling engine with its own OCR (about 33 minutes), converter exit status 3 with one DOCLING-TEXT-UNVERIFIED finding (every number, unit and identifier unverified), and the fidelity text gate failed because the PDF has no text layer to compare. By the user's decision the converted text was replaced by a second pass against the page images of all 11 pages: the OCR text was scrambled (the letterhead lines, the quoted intended use and the table cells ran into each other and out of order), misread (for example 'K13[706', '2/ CFR', 'MTBIRIF', 'Mycobaclerium', '(uberculosis', '0f', 't0', 'clo Dr:' for c/o) and flattened (the 11-page risk table was split into unrelated tables); about 170 OCR word errors were corrected, the letter, the quoted intended use and the two nested special-control lists were retyped from the images, and the risk table was rebuilt as one two-column table. The two picture links to temporary files in the OCR output were replaced by one picture, the HHS seal, cut from the page 1 image (image-01); the signature is the typed text 'Sally A. Hojvat -S' as printed. The running page headers ('Page 2 - Dr. Kerry Flom' and so on) were removed. Printed oddities are left as printed: the stray 'e' in 'other e mechanisms of resistance' (page 2), the sentence that continues after the quoted intended use ('can be classified in class II ...', page 4), 'a nucleic acid-based in vitro diagnostic devices ... is subject' (page 9) and the italic list labels '1)', 'i)' and 'A)' of the page, which are written as AsciiDoc list numbering (1., i., A.). The special-control lists and the risk table repeat, with the same wording, those of sections Q and S of dex-k131706; the sentence 'An acceptable internal control may include human nucleic acid co-extracted ...' has no hyphen here, as in section Q. 4 index terms.
+:topic-related: gudid-07332940000912, dex-k131706
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Order for Granting the Request for De Novo Classification: K131706 (De Novo DEN130032), Xpert MTB/RIF Assay. Requester: Cepheid. FDA letter dated July 25, 2013; 11 pages, scanned PDF created July 26, 2013. Accessed December 18, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf13/K131706.pdf
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[ext-fda-den130032-denovo-classification-order]]
+= Xpert MTB/RIF De Novo Classification Order DEN130032
+
+image::ext/xpert-mtb-rif-denovo-classification-order-den130032/den130032-denovo-classification-order-image-01.png["Department of Health and Human Services seal",width=90]
+
+indexterm:[de novo classification order, DEN130032]
+
+indexterm:[classification order, class II special controls]
+
+*DEPARTMENT OF HEALTH & HUMAN SERVICES* +
+Public Health Service
+
+Food and Drug Administration +
+10903 New Hampshire Avenue +
+Document Control Center W066-G609 +
+Silver Spring,
+MD 20993-0002
+
+Cepheid +
+c/o Dr. Kerry Flom +
+904 Caribbean Drive +
+Sunnyvale,
+CA 94089-1189
+
+July 25, 2013
+
+Re: K131706 - Order for Granting the Request for _De Novo_ Classification +
+Xpert^®^ MTB/RIF Assay +
+Evaluation of Automatic Class III Designation- _De Novo_ Request +
+Regulation Number:
+21 CFR 866.3373 +
+Regulation Name:
+Nucleic acid-based _in vitro_ diagnostic devices for the
+detection of _Mycobacterium tuberculosis_ complex and the
+genetic mutations associated with _Mycobacterium tuberculosis_
+complex antibiotic resistance in respiratory specimens +
+Regulatory Classification:
+Class II (special controls) +
+Product Code:
+PEU +
+Dated: June 12,
+2013 +
+Received: June 13,
+2013
+
+Dear Dr. Flom:
+
+The Center for Devices and Radiological Health (CDRH) of the
+Food and Drug Administration (FDA) has completed its review of
+your _de novo_ request for classification of the Xpert^®^ MTB/RIF Assay.
+The intended use is stated as:
+
+____
+The Xpert^®^ MTB/RIF Assay,
+performed on the GeneXpert^®^ Instrument Systems,
+is a qualitative,
+nested real-time polymerase chain reaction (PCR) _in vitro_
+diagnostic test for the detection of _Mycobacterium
+tuberculosis_ complex DNA in raw sputum or concentrated
+sediments prepared from induced or expectorated sputum.
+In specimens where _Mycobacterium tuberculosis_ complex
+(MTB-complex) is detected,
+the Xpert MTB/RIF Assay also detects the rifampin-resistance
+associated mutations of the _rpoB_ gene.
+
+The Xpert MTB/RIF Assay is intended for use with specimens from
+patients for whom there is clinical suspicion of tuberculosis
+(TB) and who have received no antituberculosis therapy,
+or less than 3 days of therapy.
+This test is intended as an aid in the diagnosis of pulmonary
+tuberculosis when used in conjunction with clinical and other
+laboratory findings.
+
+The Xpert MTB/RIF Assay does not provide confirmation of
+rifampin susceptibility since mechanisms of rifampin resistance
+other than those detected by this device may exist that may be
+associated with a lack of clinical response to treatment.
+
+Specimens that have both MTB-complex DNA and
+rifampin-resistance associated mutations of the _rpoB_ gene
+detected by the Xpert MTB/RIF Assay must have results confirmed
+by a reference laboratory.
+If the presence of rifampin-resistance associated mutations of
+the _rpoB_ gene is confirmed,
+specimens should also be tested for the presence of genetic
+mutations associated with resistance to other drugs.
+
+The Xpert MTB/RIF Assay must be used in conjunction with
+mycobacterial culture to address the risk of false negative
+results and to recover the organisms for further
+characterization and drug susceptibility testing.
+
+The Xpert MTB/RIF Assay should only be performed in
+laboratories that follow safety practices in accordance with
+the CDC/NIH Biosafety in Microbiological and Biomedical
+Laboratories publication and applicable state or local regulations.
+____
+
+The Xpert^®^ MTB/RIF Assay is a prescription device under 21
+CFR Part 801.109. FDA concludes that this device,
+and substantially equivalent devices of this generic type,
+should be classified into class II.
+
+FDA identifies this generic type of device as follows:
+Nucleic acid-based _in vitro_ diagnostic devices for the
+detection of _Mycobacterium tuberculosis_ complex and the
+genetic mutations associated with _Mycobacterium tuberculosis_
+complex antibiotic resistance in respiratory specimens.
+
+Nucleic acid-based _in vitro_ diagnostic devices for the
+detection of _Mycobacterium tuberculosis_ complex and the
+genetic mutations associated with _Mycobacterium tuberculosis_
+complex antibiotic resistance in respiratory specimens are
+qualitative nucleic acid-based devices that detect the presence
+of _Mycobacterium tuberculosis_ complex-associated nucleic acid
+sequences in respiratory samples.
+These devices are intended to aid in the diagnosis of pulmonary
+tuberculosis and the selection of an initial treatment regimen
+when used in conjunction with clinical findings and other
+laboratory results.
+These devices do not provide confirmation of antibiotic
+susceptibility since other e mechanisms of resistance may exist
+that may be associated with a lack of clinical response to
+treatment other than those detected by the device.
+
+Section 513(f)(2) of the Federal Food,
+Drug, and Cosmetic Act (the FD&C Act) was amended by section 607 of
+the Food and Drug Administration Safety and Innovation Act
+(FDASIA) on July 9,
+2012. This new law provides two options for _de novo_
+classification.
+First, any person who receives a "not substantially equivalent" (NSE)
+determination in response to a 510(k) for a device that has not
+been previously classified under the Act may,
+within 30 days of receiving notice of the NSE determination,
+request FDA to make a risk-based classification of the device
+under section 513(a)(1) of the Act.
+Alternatively,
+any person who determines that there is no legally marketed
+device upon which to base a determination of substantial
+equivalence may request FDA to make a risk-based classification
+of the device under section 513(a)(1) of the Act without first
+submitting a 510(k).
+FDA shall,
+within 120 days of receiving such a request,
+classify the device.
+This classification shall be the initial classification of the device.
+Within 30 days after the issuance of an order classifying the device,
+FDA must publish a notice in the *Federal Register* classifying
+the device type.
+
+On June 13,
+2013, FDA filed your _de novo_ request for classification of the
+Xpert^®^ MTB/RIF Assay into class II.
+The petition was submitted under section 513(f)(2) of the FD&C Act.
+In order to classify the Xpert^®^ MTB/RIF Assay into class I or II,
+it is necessary that the proposed class have sufficient
+regulatory controls to provide reasonable assurance of the
+safety and effectiveness of the device for its intended use.
+
+After review of the information submitted in the _de novo_ request,
+FDA has determined that the Xpert^®^ MTB/RIF Assay intended for
+use as follows:
+
+____
+The Xpert^®^ MTB/RIF Assay,
+performed on the GeneXpert^®^ Instrument Systems,
+is a qualitative,
+nested real-time polymerase chain reaction (PCR) _in vitro_
+diagnostic test for the detection of _Mycobacterium
+tuberculosis_ complex DNA in raw sputum or concentrated
+sediments prepared from induced or expectorated sputum.
+In specimens where _Mycobacterium tuberculosis_ complex
+(MTB-complex) is detected,
+the Xpert MTB/RIF Assay also detects the rifampin-resistance
+associated mutations of the _rpoB_ gene.
+
+The Xpert MTB/RIF Assay is intended for use with specimens from
+patients for whom there is clinical suspicion of tuberculosis
+(TB) and who have received no antituberculosis therapy,
+or less than 3 days of therapy.
+This test is intended as an aid in the diagnosis of pulmonary
+tuberculosis when used in conjunction with clinical and other
+laboratory findings.
+
+The Xpert MTB/RIF Assay does not provide confirmation of
+rifampin susceptibility since mechanisms of rifampin resistance
+other than those detected by this device may exist that may be
+associated with a lack of clinical response to treatment.
+
+Specimens that have both MTB-complex DNA and
+rifampin-resistance associated mutations of the _rpoB_ gene
+detected by the Xpert MTB/RIF Assay must have results confirmed
+by a reference laboratory.
+If the presence of rifampin-resistance associated mutations of
+the _rpoB_ gene is confirmed,
+specimens should also be tested for the presence of genetic
+mutations associated with resistance to other drugs.
+
+The Xpert MTB/RIF Assay must be used in conjunction with
+mycobacterial culture to address the risk of false negative
+results and to recover the organisms for further
+characterization and drug susceptibility testing.
+
+The Xpert MTB/RIF Assay should only be performed in
+laboratories that follow safety practices in accordance with
+the CDC/NIH Biosafety in Microbiological and Biomedical
+Laboratories publication and applicable state or local regulations.
+____
+
+can be classified in class II with the establishment of special
+controls for this type of device.
+FDA believes that the class II special controls identified
+later in this order,
+along with the applicable general controls,
+provide reasonable assurance of the safety and effectiveness of
+the device type.
+
+indexterm:[risks to health, special controls mitigations]
+
+.Table: Potential Risks and Mitigations
+[cols="<45,<55",width=100%,options=header]
+|===
+^|Identified Risks ^|Mitigation Measures
+
+|False positive test results for the presence of _Mycobacterium tuberculosis_ complex may lead to incorrect treatment of the individual with possible adverse effects. The patient may be subjected to unnecessary isolation. Unnecessary contact investigations may also occur.
+|The FDA document entitled “Class II Special Controls Guideline: Nucleic Acid-Based In Vitro Diagnostic Devices for the Detection of _Mycobacterium tuberculosis_ Complex and Genetic Mutations Associated with Antibiotic Resistance in Respiratory Specimens,” which addresses this risk through device description, performance studies, and labeling.
+
+|False negative test results for the presence of _Mycobacterium tuberculosis_ complex could contribute to disease progression and increase the risk of transmitting disease to others.
+|The FDA document entitled “Class II Special Controls Guideline: Nucleic Acid-Based In Vitro Diagnostic Devices for the Detection of _Mycobacterium tuberculosis_ Complex and Genetic Mutations Associated with Antibiotic Resistance in Respiratory Specimens,” which addresses this risk through device description, performance studies, and labeling.
+
+|False positive test results for the presence of the genetic mutations associated with _Mycobacterium tuberculosis_ complex antibiotic resistance may lead to incorrect treatment of the individual with possible adverse effects. The patient may be subjected to unnecessary isolation. Unnecessary contact investigations may also occur.
+a|The following items:
+
+[lowerroman]
+. The device must include an external positive assay control as appropriate. Acceptable positive assay controls include _Mycobacterium tuberculosis_ complex isolates containing one or more antibiotic-resistance associated target sequences detected by the device.
+. The device must include internal controls as appropriate. An acceptable internal control may include human nucleic acid co-extracted with _Mycobacterium tuberculosis_ complex containing nucleic acid sequences associated with antibiotic resistance and primers amplifying human housekeeping genes (e.g., RNaseP, β-actin).
+. The device’s intended use must include a description of the scope of antibiotic resistance targeted by the assay, i.e., the specific drugs and/or drug classes.
+. The specific performance characteristics section of the device’s labeling must include information regarding the specificity of the assay oligonucleotides for detecting mutations associated with antibiotic resistance of _Mycobacterium tuberculosis_ complex, and any information indicating the potential for non-specific binding (e.g., BLAST search).
+. In demonstrating device performance you must perform:
+[upperalpha]
+.. Pre-analytical studies that evaluate:
+[arabic]
+... If there is use of any frozen samples in the device performance studies, or if there is a device claim for the use of frozen samples for testing, the effect of freezing samples prior to testing and the effect of multiple freeze/thaw cycles on both antibiotic susceptible and antibiotic resistant strains of _Mycobacterium tuberculosis_ complex.
+... Nucleic acid extraction methods. Extraction methods must parallel those used in devices for the detection of _Mycobacterium tuberculosis_ complex nucleic acid, and confirm that the detection of the genetic mutations associated with antibiotic resistance is not affected.
+.. Analytical studies that analyze:
+[arabic]
+... Limit of Detection. Limit of Detection must be determined in the most challenging matrix (e.g., sputum) claimed for use with the device. The Limit of Detection must be determined using both antibiotic susceptible and antibiotic resistant strains of _Mycobacterium tuberculosis_ complex. The antibiotic resistant strains must be those with well characterized genetic mutations associated with antibiotic resistance.
+... Analytical Reactivity (Inclusivity). Testing must be conducted to evaluate the ability of the device to detect genetic mutations associated with antibiotic resistance in a diversity of _Mycobacterium tuberculosis_ complex strains. Isolates used in testing must be well characterized. Isolate strain characterization must be determined using standardized reference methods recognized by a reputable scientific body and appropriate to the strain lineage.
+... Within-Laboratory (Repeatability) Precision Testing. Within-laboratory precision studies, if appropriate, must include at least one antibiotic resistant and one antibiotic susceptible strain of _Mycobacterium tuberculosis_ complex.
+... Between Laboratory Reproducibility Testing. The protocol for the reproducibility study may vary slightly depending on the assay format; however, the panel must include at least one antibiotic resistant and one antibiotic susceptible strain of _Mycobacterium tuberculosis_ complex.
+.. Clinical Studies. Clinical performance of the device must be established by conducting prospective clinical studies that include subjects with culture confirmed active tuberculosis. Studies must attempt to enroll subjects at risk for antibiotic-resistant _Mycobacterium tuberculosis_ complex; however, it may be necessary to include supplemental antibiotic resistant retrospective and contrived samples. Clinical studies must compare device results to both phenotypic drug susceptibility testing and genotypic reference methods. The genotypic reference method must be a polymerase chain reaction based method that uses primers different from those in the experimental device and confirmed by bi-directional sequencing.
+
+|False negative test results for the presence of the genetic mutations associated with _Mycobacterium tuberculosis_ complex antibiotic resistance could contribute to disease progression and increase the risk of transmitting disease to others.
+a|The following items:
+
+[lowerroman]
+. The device must include an external positive assay control as appropriate. Acceptable positive assay controls include _Mycobacterium tuberculosis_ complex isolates containing one or more antibiotic-resistance associated target sequences detected by the device.
+. The device must include internal controls as appropriate. An acceptable internal control may include human nucleic acid co-extracted with _Mycobacterium tuberculosis_ complex containing nucleic acid sequences associated with antibiotic resistance and primers amplifying human housekeeping genes (e.g., RNaseP, β-actin).
+. The device’s intended use must include a description of the scope of antibiotic resistance targeted by the assay, i.e., the specific drugs and/or drug classes.
+. The specific performance characteristics section of the device’s labeling must include information regarding the specificity of the assay oligonucleotides for detecting mutations associated with antibiotic resistance of _Mycobacterium tuberculosis_ complex, and any information indicating the potential for non-specific binding (e.g., BLAST search).
+. In demonstrating device performance you must perform:
+[upperalpha]
+.. Pre-analytical studies that evaluate:
+[arabic]
+... If there is use of any frozen samples in the device performance studies, or if there is a device claim for the use of frozen samples for testing, the effect of freezing samples prior to testing and the effect of multiple freeze/thaw cycles on both antibiotic susceptible and antibiotic resistant strains of _Mycobacterium tuberculosis_ complex.
+... Nucleic acid extraction methods. Extraction methods must parallel those used in devices for the detection of _Mycobacterium tuberculosis_ complex nucleic acid, and confirm that the detection of the genetic mutations associated with antibiotic resistance is not affected.
+.. Analytical studies that analyze:
+[arabic]
+... Limit of Detection. Limit of Detection must be determined in the most challenging matrix (e.g., sputum) claimed for use with the device. The Limit of Detection must be determined using both antibiotic susceptible and antibiotic resistant strains of _Mycobacterium tuberculosis_ complex. The antibiotic resistant strains must be those with well characterized genetic mutations associated with antibiotic resistance.
+... Analytical Reactivity (Inclusivity). Testing must be conducted to evaluate the ability of the device to detect genetic mutations associated with antibiotic resistance in a diversity of _Mycobacterium tuberculosis_ complex strains. Isolates used in testing must be well characterized. Isolate strain characterization must be determined using standardized reference methods recognized by a reputable scientific body and appropriate to the strain lineage.
+... Within-Laboratory (Repeatability) Precision Testing. Within-laboratory precision studies, if appropriate, must include at least one antibiotic resistant and one antibiotic susceptible strain of _Mycobacterium tuberculosis_ complex.
+... Between Laboratory Reproducibility Testing. The protocol for the reproducibility study may vary slightly depending on the assay format; however, the panel must include at least one antibiotic resistant and one antibiotic susceptible strain of _Mycobacterium tuberculosis_ complex.
+.. Clinical Studies. Clinical performance of the device must be established by conducting prospective clinical studies that include subjects with culture confirmed active tuberculosis. Studies must attempt to enroll subjects at risk for antibiotic-resistant _Mycobacterium tuberculosis_ complex; however, it may be necessary to include supplemental antibiotic resistant retrospective and contrived samples. Clinical studies must compare device results to both phenotypic drug susceptibility testing and genotypic reference methods. The genotypic reference method must be a polymerase chain reaction based method that uses primers different from those in the experimental device and confirmed by bi-directional sequencing.
+
+|Biosafety risks to healthcare workers handling specimens and control materials with the possibility of transmission of tuberculosis infection to healthcare workers
+|The FDA document entitled “Class II Special Controls Guideline: Nucleic Acid-Based In Vitro Diagnostic Devices for the Detection of _Mycobacterium tuberculosis_ Complex and Genetic Mutations Associated with Antibiotic Resistance in Respiratory Specimens,” which addresses this risk through labeling.
+|===
+
+indexterm:[special controls, nucleic acid-based devices for MTB complex and antibiotic resistance]
+
+In addition to the general controls of the FD&C Act,
+a nucleic acid-based _in vitro_ diagnostic devices for the
+detection of _Mycobacterium tuberculosis_ complex and the
+genetic mutations associated with _Mycobacterium tuberculosis_
+complex antibiotic resistance in respiratory specimens is
+subject to the following special controls:
+
+[arabic]
+. The FDA document entitled “Class II Special Controls Guideline: Nucleic Acid-Based In Vitro Diagnostic Devices for the Detection of _Mycobacterium tuberculosis_ Complex and Genetic Mutations Associated with Antibiotic Resistance in Respiratory Specimens,” which addresses the mitigation of risks specific to the detection of _M. tuberculosis_ complex.
+. The following items, which address the mitigation of risks specific to the detection of the genetic mutations associated with antibiotic resistance of _Mycobacterium tuberculosis_ complex:
++
+[lowerroman]
+.. The device must include an external positive assay control as appropriate. Acceptable positive assay controls include _Mycobacterium tuberculosis_ complex isolates containing one or more antibiotic-resistance associated target sequences detected by the device.
+.. The device must include internal controls as appropriate. An acceptable internal control may include human nucleic acid co-extracted with _Mycobacterium tuberculosis_ complex containing nucleic acid sequences associated with antibiotic resistance and primers amplifying human housekeeping genes (e.g., RNaseP, β-actin).
+.. The device’s intended use must include a description of the scope of antibiotic resistance targeted by the assay, i.e., the specific drugs and/or drug classes.
+.. The specific performance characteristics section of the device’s labeling must include information regarding the specificity of the assay oligonucleotides for detecting mutations associated with antibiotic resistance of _Mycobacterium tuberculosis_ complex, and any information indicating the potential for non-specific binding (e.g., BLAST search).
+.. In demonstrating device performance you must perform:
+[upperalpha]
+... Pre-analytical studies that evaluate:
+[arabic]
+.... If there is use of any frozen samples in the device performance studies, or if there is a device claim for the use of frozen samples for testing, the effect of freezing samples prior to testing and the effect of multiple freeze/thaw cycles on both antibiotic susceptible and antibiotic resistant strains of _Mycobacterium tuberculosis_ complex.
+.... Nucleic acid extraction methods. Extraction methods must parallel those used in devices for the detection of _Mycobacterium tuberculosis_ complex nucleic acid, and confirm that the detection of the genetic mutations associated with antibiotic resistance is not affected.
+... Analytical studies that analyze:
+[arabic]
+.... Limit of Detection. Limit of Detection must be determined in the most challenging matrix (e.g., sputum) claimed for use with the device. The Limit of Detection must be determined using both antibiotic susceptible and antibiotic resistant strains of _Mycobacterium tuberculosis_ complex. The antibiotic resistant strains must be those with well characterized genetic mutations associated with antibiotic resistance.
+.... Analytical Reactivity (Inclusivity). Testing must be conducted to evaluate the ability of the device to detect genetic mutations associated with antibiotic resistance in a diversity of _Mycobacterium tuberculosis_ complex strains. Isolates used in testing must be well characterized. Isolate strain characterization must be determined using standardized reference methods recognized by a reputable scientific body and appropriate to the strain lineage.
+.... Within-Laboratory (Repeatability) Precision Testing. Within-laboratory precision studies, if appropriate, must include at least one antibiotic resistant and one antibiotic susceptible strain of _Mycobacterium tuberculosis_ complex.
+.... Between Laboratory Reproducibility Testing. The protocol for the reproducibility study may vary slightly depending on the assay format; however, the panel must include at least one antibiotic resistant and one antibiotic susceptible strain of _Mycobacterium tuberculosis_ complex.
+... Clinical Studies. Clinical performance of the device must be established by conducting prospective clinical studies that include subjects with culture confirmed active tuberculosis. Studies must attempt to enroll subjects at risk for antibiotic-resistant _Mycobacterium tuberculosis_ complex; however, it may be necessary to include supplemental antibiotic resistant retrospective and contrived samples. Clinical studies must compare device results to both phenotypic drug susceptibility testing and genotypic reference methods. The genotypic reference method must be a polymerase chain reaction based method that uses primers different from those in the experimental device and confirmed by bi-directional sequencing.
+
+Section 510(m) of the FD&C Act provides that FDA may exempt a
+class II device from the premarket notification requirements
+under section 510(k) of the FD&C Act if FDA determines that
+premarket notification is not necessary to provide reasonable
+assurance of the safety and effectiveness of the device.
+FDA has determined that premarket notification is necessary to
+provide reasonable assurance of the safety and effectiveness of
+the device type and,
+therefore,
+the device is not exempt from the premarket notification
+requirements of the FD&C Act.
+Thus, persons who intend to market this device type must submit a
+premarket notification containing information on the nucleic
+acid-based _in vitro_ diagnostic devices for the detection of
+_Mycobacterium tuberculosis_ complex and the genetic mutations
+associated with _Mycobacterium tuberculosis_ complex antibiotic
+resistance in respiratory specimens they intend to market and
+receive clearance to market from FDA prior to marketing the device.
+
+A notice announcing this classification order will be published
+in the *Federal Register*.
+A copy of this order and supporting documentation are on file
+in the Dockets Management Branch (HFA-305),
+Food and Drug Administration,
+5630 Fishers Lane,
+Room 1061,
+Rockville,
+MD 20852 and are available for inspection between 9 a.m. and 4 p.m.,
+Monday through Friday.
+
+As a result of this order,
+you may market your device subject to the general control
+provisions of the FD&C Act and the special controls identified in this order.
+
+If you have any questions concerning this classification order,
+please contact Janice Washington at 301-796-6207.
+
+Sincerely yours,
+
+Sally A. Hojvat -S
+
+Sally Hojvat,
+Ph.D. M.Sc +
+Director +
+Division of Microbiology Devices +
+Office of _In Vitro_ Diagnostics and Radiological Health +
+Center for Devices and Radiological Health

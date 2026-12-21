@@ -1,0 +1,225 @@
+// gudid-07332940000912
+// Topic: GUDIDRecord_07332940000912
+// Type: reference
+// Status: review
+:topic-id: gudid-07332940000912
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 61517, Xpert MTB/RIF, CEPHEID, MDR-TB/XDR-TB nucleic acid IVD kit, PEU, DEN130032, K143302, IVD
+:topic-summary: Describes the AccessGUDID device record for DI 07332940000912: Xpert MTB/RIF, version or model and catalog number GXMTB/RIF-US-10, from CEPHEID, a single-use, prescription-use 10-test nucleic acid IVD kit under GMDN term 61517, product code PEU and premarket submissions DEN130032 and K143302, in commercial distribution.
+:topic-notes: GUDID record, whole document, restructured by the user's conventions, exempt from size bounds as for the other GUDID records. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a 'Terms of Use' for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them. The record prints the labeler D-U-N-S number, kept as converted by decision. The retrieval date, December 18, 2026, is the date chosen by the user. The PDF prints no date; its metadata gives a creation date of December 1, 2026 (a browser print). The PDF includes the site banner 'NIH Websites Are Changing' (with its Executive Order 14434 text and links), kept by decision; this is a deviation from a record-only reproduction. The AccessGUDID page for this DI (https://accessgudid.nlm.nih.gov/devices/07332940000912) was read on December 18, 2026 and shows the same brand name, model, company, description, premarket numbers and public version. Converted with the tagged engine, exit status 0, no data-check items; the converter's own title line was replaced by the topic title. The fidelity check failed the in-order text gate (92.7% against 99%; content recall 100%) because the converter interleaved the banner, title and the two columns of the device identifier block on page 1; page 1 was therefore restructured to follow the layout of the PAXgene record (gudid-04053727611659): the banner is a one-column, two-row table, the logo and the device/notice line are separate, and the device identifier information is split into its two PDF columns with hard line breaks. Headings: 'DEVICE IDENTIFIER (DI) INFORMATION', 'DEVICE CHARACTERISTICS', 'DEVICE RECORD STATUS', 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS' (the PDF prints the words 'ADDITIONAL IDENTIFIERS' twice, kept as printed) and 'CUSTOMER CONTACT' are level 2, and 'GMDN' and the headings under the product, sterilization, storage, size and identifier groups are level 3. Left as printed: ligature characters in 'Definitions', 'Definition' and 'Identification'. The AccessGUDID logo is image-01; the small info icon is not reproduced. Name gap accepted by the user: the GUDID record (gudid-07332940000912) has no device name field; its brand name 'Xpert MTB/RIF' and its description 'Xpert MTB/RIF kit; 10 test kit' (DI 07332940000912, model GXMTB/RIF-US-10, CEPHEID) are taken to be the same device as the 'Xpert MTB/RIF' and 'Xpert MTB/RIF Assay' of the premarket documents. Identifier note: the GUDID record lists two premarket submissions, DEN130032 (De Novo) and K143302 (510(k)); the De Novo PDFs print K131706 and never print DEN130032. The FDA De Novo database page for DEN130032 (https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN130032, read on December 18, 2026) lists 'Related 510(k) Number: K131706', so the link between DEN130032 and K131706 rests on that page. No IFU was supplied for this DI. Ten index terms.
+:topic-related: dex-k143302, ext-fda-k143302-510k-summary, dex-k131706, ext-fda-den130032-denovo-classification-order
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 07332940000912: Xpert MTB/RIF, CEPHEID. Public Version Number 4, Public Version Date February 20, 2025, DI Record Publish Date January 29, 2018. Accessed December 18, 2026. https://accessgudid.nlm.nih.gov/devices/07332940000912
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-07332940000912]]
+= GUDIDRecord_07332940000912
+
+indexterm:[device identification, primary DI]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|===
+
+image:gudid/07332940000912/07332940000912-gudid-record-image-01.png["AccessGUDID
+logo",width=200]
+
+|===
+
+|DEVICE: Xpert MTB/RIF (07332940000912) | *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov].
+
+|===
+
+== DEVICE IDENTIFIER (DI) INFORMATION
+|===
+
+|[.underline]##Brand Name:## Xpert MTB/RIF +
+[.underline]##Version or Model:## GXMTB/RIF-US-10 +
+[.underline]##Commercial Distribution Status:## In Commercial Distribution +
+Catalog Number: GXMTB/RIF-US-10 +
+Company Name: CEPHEID +
+Device Description: Xpert MTB/RIF kit; 10 test kit
+|[.underline]##Primary DI Number:## 07332940000912 +
+[.underline]##Issuing Agency:## GS1 +
+Commercial Distribution End Date: +
+[.underline]##Device Count:## 1 +
+[.underline]##Labeler D-U-N-S® Number++*++:## 956711444 ++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]
+
+|===
+
+== DEVICE CHARACTERISTICS
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |Yes
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |Yes
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+=== GMDN
+
+GMDN *GMDN©* Term Code,
+Names and Definitions
+(++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]):
+*GMDN®* is a registered trademark of The GMDN Agency.
+All rights reserved.
+Used under licence from The GMDN Agency Ltd.
+
+indexterm:[device identification, GMDN]
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Definition |GMDN Term Status |Implantable ?
+
+|61517 |MDR-TB/XDR-TB nucleic acid IVD, kit, nucleic acid technique (NAT) |A collection of reagents and other associated materials intended to be used for the qualitative and/or quantitative detection of nucleic acid, including genes conferring resistance to antimicrobial drugs, from bacterial species of the Mycobacterium tuberculosis complex (M. tuberculosis, M. bovis, M. bovis Bacillus Calmette-Guerin, M. africanum, M. canetti, M. microti, M. caprae and M. pinnipedi) in a clinical specimen and/or culture isolate, as a marker for multi-drug resistant tuberculosis (MDR-TB) or extensively drug-resistant tuberculosis (XDR-TB), using a nucleic acid technique (NAT). |Active |false
+|===
+
+=== FDA PRODUCT CODE
+
+indexterm:[device identification, FDA product code]
+
+[cols="<12,<88",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|PEU |System, Nucleic Acid-Based, Mycobacterium Tuberculosis Complex, Resistance Marker, Direct Specimen
+|===
+
+=== FDA PREMARKET SUBMISSION
+
+indexterm:[device identification, premarket submission]
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|DEN130032 |000
+
+|K143302 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+=== STERILIZATION
+
+indexterm:[device identification, sterilization]
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+=== STORAGE AND HANDLING
+
+indexterm:[device identification, storage and handling]
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 28 Degrees Celsius
+|===
+
+=== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+indexterm:[device identification, record status and public version]
+
+[.underline]##Public Device Record Key:##
+09520b37-90cc-4328-b145-8891f3a588fe +
+[.underline]##Public Version Date:## February 20,
+2025 +
+[.underline]##Public Version Number:## 4 +
+[.underline]##DI Record Publish Date:## January 29,
+2018
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+=== PACKAGE DI
+
+indexterm:[device identification, package DI]
+
+[cols="<16,<17,<16,<19,<21,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+=== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+=== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+=== DIRECT MARKING (DM)
+
+indexterm:[device identification, direct marking]
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No +
+DM DI Different from Primary DI:
+No +
+DM DI Number:
+None
+
+=== PRODUCTION IDENTIFIER(S) IN UDI
+
+indexterm:[device identification, production identifiers]
+
+Lot or Batch Number:
+Yes +
+Serial Number:
+No +
+Expiration Date:
+Yes +
+Manufacturing Date:
+No +
+[.underline]##Donation Identification Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: 1 888 838 3222 +
+Email: techsupport@cepheid.com
