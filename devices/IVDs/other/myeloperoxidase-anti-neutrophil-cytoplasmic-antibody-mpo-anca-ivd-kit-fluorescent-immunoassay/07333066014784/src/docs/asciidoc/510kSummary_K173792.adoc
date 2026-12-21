@@ -1,0 +1,26 @@
+= 510(k) Summary K173792: EliA PR3S, MPOS and GBM Immunoassays
+:doctype: article
+:toc: left
+:toclevels: 3
+:source-highlighter: rouge
+:icons: font
+:author: IKE Network
+:table-caption!:
+:figure-caption!:
+:device-primary-di: 07333066014784
+:device-name: EliA MPOS Well
+:device-labeler: Phadia AB
+:device-gmdn-term: Myeloperoxidase anti-neutrophil cytoplasmic antibody (MPO-ANCA) IVD, kit, fluorescent immunoassay
+:document-type: 510(k) Summary
+:source-topic: ext-fda-k173792-510k-summary
+:topics: {generated}/topics-asciidoc
+:imagesdir: {topics}/images
+
+// Reconstruction assembly of one ingested source document (IKE-ASSEMBLY).
+// Name the DeX record's :src-*: attribute for this document to match this file name.
+// The topic carries its own numbering, so :sectnums: is deliberately not set.
+// :table-caption! and :figure-caption! stay here because the converted block titles may already read "Table N."
+// ext/ topic: allowed here because device assemblies are reconstructions. FDA clearance letter, Form FDA 3881 Indications for Use and Phadia's 510(k) Summary;
+// no copyright notice is stated in the document. Topic shared with the other EliA devices (the PDF is byte-identical); it covers EliA PR3S, MPOS and GBM immunoassays on the Phadia 2500/5000 instruments.
+
+include::{topics}/topics/ext/regulatory/elia-pr3s-mpos-gbm-510k-summary-k173792.adoc[leveloffset=+1]

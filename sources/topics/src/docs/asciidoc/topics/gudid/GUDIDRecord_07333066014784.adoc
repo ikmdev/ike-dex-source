@@ -1,0 +1,240 @@
+// gudid-07333066014784
+// Topic: GUDIDRecord_07333066014784
+// Type: reference
+// Status: review
+:topic-id: gudid-07333066014784
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 55067, EliA MPOS Well, DECC055370, Phadia AB, Myeloperoxidase anti-neutrophil cytoplasmic antibody (MPO-ANCA) IVD kit fluorescent immunoassay, MPO-ANCA, ANCA, MOB, Rx, K140225, K173792, package DI 07333066010823
+:topic-summary: Describes the AccessGUDID device record for DI 07333066014784: EliA MPOS Well, version or model and catalog number DECC055370, a prescription well product from Phadia AB stored at 2 to 8 degrees Celsius, under GMDN term 55067, product code MOB, premarket submissions K140225 and K173792, in commercial distribution.
+:topic-notes: GUDID record, whole document, converted from the PDF (3 pages, text layer present, tagged engine, OCR off so the two page-1 pictures stay pictures); exempt from size bounds as for the other GUDID records. HAND-CORRECTED by decision, NOT reproducible by re-running the converter: (1) the converter truncated two cells of the GMDN term 55067 row. The GMDN Term Name cell ended 'Myeloperoxidase anti-neutrophil cytoplasmic antibody (MPO-ANCA) IVD, kit,' and the missing end 'fluorescent immunoassay' was added; the GMDN Term Definition cell ended 'using a fluorescent' and the missing end 'immunoassay method.' was added (both printed on page 2 and present in the PDF text layer). (2) The four ligature characters the converter wrote (in 'Definitions' of the GMDN line, 'Definition' in the table header, 'fluorescent' in the definition and 'Identification' in the Donation Identification Number field) were replaced by plain letters. (3) Page 1, which the converter produced as one table cell with the two PDF columns of the Device Identifier block interleaved and no line breaks, was restructured to the layout of the other GUDID records in this library (gudid-04053727611659, gudid-07333066014630): the banner, the logo and the device/notice line are separate tables, the DI information is split into its two PDF columns with hard line breaks, the GMDN line follows the characteristics table, the headings are level 2 and 3, and the index terms use the 'device identification, ...' scheme. A re-conversion reintroduces the truncations, the ligatures and the interleaved block. One automatic correction by the converter, shown by a DATA-CHECK comment that was removed: the Package DI number printed across two lines on page 3 ('0733306601082' and '3') was joined into 07333066010823; it agrees with the printed digits and the user confirmed it. Left as printed or as converted by decision: the NIH banner text (including its Executive Order 14434 sentence), the heading 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' (the PDF runs the two words together, so it is doubled), the empty Package Type cell, the placeholder customer contact values (phone +469999999999, email xx@xx.xx), the blank Commercial Distribution End Date, the Notice box as plain text in the device line, and the AccessGUDID logo kept as image-01 and a tiny icon kept as image-02, which is not referenced. The converter's fidelity check failed the in-order text gate as converted (91.2% against 99.0%; content recall 99.6% against 99.5%) because page 1 is one block in which the banner, title and DI information read in a different order than the restructured AsciiDoc; its table, column, link and data-integrity gates pass. Source file: GUDID PDF created December 15, 2026 (file metadata, browser print), SHA-256 8c104542fcfae840c1f4fc4d373aa77b0f883a638e6f54a9aaedf9afe6c5cf80. The accessed date, December 18, 2026, is the date confirmed by the user (the same as the previous batch); the PDF prints no date. The PDF prints no URL and its metadata names none; the original AccessGUDID address for this record was not found in the document or its metadata and none was verified, so none is given here. NAME AND NUMBER CHECK, accepted by the user, each flag recorded: (1) the record is for one coated well product, brand name 'EliA MPOS Well' (device description 'EliA MPOS Well', version or model and catalog number DECC055370), while the 510(k) documents clear the 'EliA MPOS Immunoassay' (the K173792 FDA letter and Indications for Use form print 'EliA MPOs Immunoassay' with a lower-case s; the K140225 documents and the K173792 decision memorandum print 'EliA MPOS'); the wells themselves are named in the K173792 documents ('EliA MPOS Wells are coated with human MPO protein, 4 carriers (12 wells each)') and generically in K140225 ('EliA well, coated with antigen (human PR3 protein, human MPO protein, or human recombinant alpha3 chain of collagen IV)'). (2) The labeler is 'Phadia AB' in this record, in the K173792 FDA letter (sent in care of Phadia US Inc.) and as manufacturer in the K140225 summary, but 'Phadia US Inc.' is the applicant in both decision memoranda and in the K140225 letter. (3) GMDN term 55067 is a 'kit' term ('Myeloperoxidase anti-neutrophil cytoplasmic antibody (MPO-ANCA) IVD, kit, fluorescent immunoassay') while the record says Kit: No, Device Count 1 and For Single-Use: No; the 510(k) documents print no GMDN term. (4) The catalog number DECC055370 appears in none of the four premarket documents. K140225 and K173792 both cover this device: the record lists both numbers (supplement 000 each), K140225 is the original clearance on the Phadia 100 and 250 instruments, K173792 adds the previously cleared assays to the Phadia 2500/5000 platform and names K140225 as its predicate, and the product code MOB printed here appears in both (K140225 also lists MVJ and JJY, K173792 also lists MVJ, which the record does not list). The Package DI table lists package DI 07333066010823 (quantity per package 4, contains 07333066014784, in commercial distribution), which matches the four carriers per package in the K173792 device description. The four 510(k) topics ext-fda-k140225-decision-memo, ext-fda-k140225-510k-summary, ext-fda-k173792-decision-memo and ext-fda-k173792-510k-summary belong to another contributor and were neither changed nor re-converted here; the SHA-256 of the four source PDFs supplied with this device match the hashes stated in those topics, and they cover the three assays (and for K140225 the controls), not this well alone. No IFU exists for this DI and none is ingested. The record states no copyright for itself; the GMDN trademark notice is quoted in :topic-license:. The record links Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document. Ten index terms.
+:topic-related: ext-fda-k140225-decision-memo, ext-fda-k140225-510k-summary, ext-fda-k173792-decision-memo, ext-fda-k173792-510k-summary, gudid-07333066014777, gudid-07333066014630
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 07333066014784: EliA MPOS Well, Phadia AB. Public Version Number 4, Public Version Date May 08, 2026, DI Record Publish Date September 23, 2016, Version or Model DECC055370, Public Device Record Key d9cb53ab-5d4c-41ad-93e7-16065428f8fe. Accessed December 18, 2026.
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-07333066014784]]
+= GUDIDRecord_07333066014784
+
+indexterm:[device identification, primary DI]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|===
+
+image:gudid/07333066014784/07333066014784-gudid-record-image-01.png["Picture
+on page 1",width=200]
+
+|===
+
+|DEVICE: EliA MPOS Well (07333066014784) | *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov].
+
+|===
+
+
+== DEVICE IDENTIFIER (DI) INFORMATION
+|===
+
+|
+
+[.underline]##Brand Name:## EliA MPOS Well +
+[.underline]##Version or Model:## DECC055370 +
+[.underline]##Commercial Distribution Status:## In Commercial Distribution +
+Catalog Number: DECC055370 +
+Company Name: Phadia AB +
+Device Description: EliA MPOS Well
+
+| [.underline]##Primary DI Number:## 07333066014784 +
+[.underline]##Issuing Agency:## GS1 +
+Commercial Distribution End Date: +
+[.underline]##Device Count:## 1 +
+[.underline]##Labeler D-U-N-S® Number++*++:## 354019424 ++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]
+
+|===
+
+
+== DEVICE CHARACTERISTICS
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+=== GMDN
+
+GMDN *GMDN©* Term Code,
+Names and Definitions
+(++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]):
+*GMDN®* is a registered trademark of The GMDN Agency.
+All rights reserved.
+Used under licence from The GMDN Agency Ltd.
+
+indexterm:[device identification, GMDN]
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Definition |GMDN Term Status |Implantable ?
+
+|55067 |Myeloperoxidase anti-neutrophil cytoplasmic antibody (MPO-ANCA) IVD, kit, fluorescent immunoassay |A collection of reagents and other associated materials intended to be used for the qualitative and/or quantitative detection of anti-neutrophil cytoplasmic antibodies (ANCA) to myeloperoxidase (MPO) in a clinical specimen, using a fluorescent immunoassay method. |Active |false
+|===
+
+=== FDA PRODUCT CODE
+
+indexterm:[device identification, FDA product code]
+
+[cols="<16,<84",width=78%,options=header]
+|===
+|Product Code |Product Code Name
+
+|MOB |TEST SYSTEM, ANTINEUTROPHIL CYTOPLASMIC ANTIBODIES (ANCA)
+|===
+
+=== FDA PREMARKET SUBMISSION
+
+indexterm:[device identification, premarket submission]
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+|K140225 |000
+
+|K173792 |000
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+=== STERILIZATION
+
+indexterm:[device identification, sterilization]
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+=== STORAGE AND HANDLING
+
+indexterm:[device identification, storage and handling]
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Storage Environment Temperature: between 2 and 8 Degrees Celsius
+|===
+
+=== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+indexterm:[device identification, record status and public version]
+
+[.underline]##Public Device Record Key:##
+d9cb53ab-5d4c-41ad-93e7-16065428f8fe
+
+[.underline]##Public Version Date:## May 08,
+2026
+
+[.underline]##Public Version Number:## 4
+
+[.underline]##DI Record Publish Date:## September 23,
+2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+=== PACKAGE DI
+
+indexterm:[device identification, package DI]
+
+[cols="<16,<17,<16,<19,<21,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+|07333066010823 |4 |07333066014784 | |In Commercial Distribution |
+|===
+
+=== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+=== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+=== DIRECT MARKING (DM)
+
+indexterm:[device identification, direct marking]
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+=== PRODUCTION IDENTIFIER(S) IN UDI
+
+indexterm:[device identification, production identifiers]
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identification Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: +469999999999
+
+Email: xx@xx.xx
