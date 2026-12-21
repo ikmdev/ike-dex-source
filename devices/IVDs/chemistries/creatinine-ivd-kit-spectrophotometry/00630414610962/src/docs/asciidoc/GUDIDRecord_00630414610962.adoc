@@ -1,0 +1,25 @@
+= GUDID Device Record: ADVIA CHEM Ecre3 (00630414610962)
+:doctype: article
+:toc: left
+:toclevels: 3
+:source-highlighter: rouge
+:icons: font
+:author: IKE Network
+:table-caption!:
+:figure-caption!:
+:device-primary-di: 00630414610962
+:device-name: ADVIA CHEM Ecre3
+:device-labeler: Siemens Healthcare Diagnostics Inc.
+:device-gmdn-term: Creatinine IVD, kit, spectrophotometry
+:document-type: GUDID
+:source-topic: gudid-00630414610962
+:topics: {generated}/topics-asciidoc
+:imagesdir: {topics}/images
+
+// Reconstruction assembly of one ingested source document (IKE-ASSEMBLY).
+// The file name matches the name the DeX record will use in its :src-*: attributes, so the record's links resolve.
+// The record asserts no copyright for itself; the GMDN trademark notice is quoted in the topic's :topic-license:.
+// The topic carries its own numbering, so :sectnums: is deliberately not set.
+// No IFU assembly: the ADVIA Chemistry ECre3 IFUs (Rev. 02, two systems) are deferred and not ingested.
+
+include::{topics}/topics/gudid/GUDIDRecord_00630414610962.adoc[leveloffset=+1]

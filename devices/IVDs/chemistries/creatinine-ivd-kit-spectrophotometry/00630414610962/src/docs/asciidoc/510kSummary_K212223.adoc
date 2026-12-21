@@ -1,0 +1,24 @@
+= 510(k) Clearance Package K212223: Atellica CH Enzymatic Creatinine_3 (ECre3)
+:doctype: article
+:toc: left
+:toclevels: 3
+:source-highlighter: rouge
+:icons: font
+:author: IKE Network
+:table-caption!:
+:figure-caption!:
+:device-primary-di: 00630414610962
+:device-name: ADVIA CHEM Ecre3
+:device-labeler: Siemens Healthcare Diagnostics Inc.
+:device-gmdn-term: Creatinine IVD, kit, spectrophotometry
+:document-type: 510(k) Summary
+:source-topic: ext-fda-k212223-510k-summary
+:topics: {generated}/topics-asciidoc
+:imagesdir: {topics}/images
+
+// Reconstruction assembly of one ingested source document (IKE-ASSEMBLY).
+// ext/ topic: allowed here because device assemblies are reconstructions. The FDA letter, the Indications for Use form and the 510(k) Summary are one file; the converter's data-check items on it are decided (leave as converted, numbers unverified).
+// The topic carries its own numbering, so :sectnums: is deliberately not set.
+// No IFU assembly: the ADVIA Chemistry ECre3 IFUs (Rev. 02, two systems) are deferred and not ingested.
+
+include::{topics}/topics/ext/regulatory/atellica-ch-ecre3-510k-summary-k212223.adoc[leveloffset=+1]
