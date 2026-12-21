@@ -1,0 +1,94 @@
+// dex-k223046
+// Topic: 510kDecisionSum_K223046
+// Type: reference
+// Status: review
+:topic-id: dex-k223046
+:topic-type: reference
+:topic-status: review
+:topic-keywords: 510(k), K223046, Special 510(k), Xpert FII & FV, Cepheid, Factor II, Factor V Leiden, NPR, NPQ, OOI, GeneXpert Infinity Systems, predicate K082118, substantial equivalence
+:topic-summary: Whole-document DeX record of K223046: the FDA Special 510(k) Decision Summary for the Cepheid Xpert FII & FV test (product codes NPR, NPQ and OOI, 21 CFR 864.7280, Class II), a modification of the submitter's own K082118 device that adds the GeneXpert Infinity Systems as an instrument, with the review summary, modification description and conclusion.
+:topic-notes: DeX record, whole document, as converted except the corrections named below, exempt from size bounds per IKE-DEX-INGEST. Page 1 carries the detection signals ('SPECIAL 510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION', 'DECISION SUMMARY' and 'A 510(k) Number'); the number is printed 'K223046' (no colon after the section letters, as printed). File name 510kDecisionSum_K223046 follows the repository convention, not the DeXRecord_ name in IKE-DEX-INGEST. Sections I and II are level-2 headings and A to D level-3 headings, as printed. The PDF asserts no copyright, trademark-ownership or license terms. The retrieval date, December 18, 2026, is the date chosen by the user. The PDF's metadata gives a creation date of February 22, 2023 (Acrobat PDFMaker 22 for Word, Adobe PDF Library 22.3.86), title 'K223046', subject 'Xpert FII & FV' and keywords 'K223046'; the metadata author field names a person and is not reproduced. The document was fetched from the FDA review-document address in :topic-citation: and the downloaded file is byte-identical to the file ingested; the FDA 510(k) database page for K223046 was reachable and gives the device name 'Xpert® FII & FV', applicant Cepheid, decision date 02/15/2023. This is a Special 510(k) for a modification of the device cleared in K082118 (dex-k082118) to add the GeneXpert Infinity Systems; the GUDID record gudid-07332940000240 lists both K082118 and K223046. Converted with the tagged engine (the converter's own title line was replaced by the topic title); converter exit status 0, no data-check items, and the fidelity check passed. Formatting corrections, words unchanged: the picture on page 1 is the FDA logo (U.S. Food and Drug Administration) and is kept as image-01 with a description; items 2 and 3 of the review summary, which the converter had run into one list item, are separate list items; the lettered sub-items of item 5 are a nested list; the page 1 address block 'Food and Drug Administration, 10903 New Hampshire Avenue, Silver Spring, MD 20993-0002, www.fda.gov' (a page footer) and the footer 'K223046 - Page 2 of 2' are removed. The product-code table is the converter's four-column table with its header row as the first body row. Eight index terms, within the 5 to 15 range for DeX.
+:topic-related: gudid-07332940000240, dex-k082118, ext-fda-k223046-510k-summary, ext-fda-k082118-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Special 510(k) Substantial Equivalence Determination Decision Summary: K223046, Xpert FII & FV. Applicant: Cepheid. Document K223046, 2 pages, PDF created February 22, 2023. Accessed December 18, 2026. https://www.accessdata.fda.gov/cdrh_docs/reviews/K223046.pdf (FDA 510(k) database page: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K223046)
+:topic-license: No copyright notice is stated in the document, and no license or use terms are stated.
+
+[[dex-k223046]]
+= 510kDecisionSum_K223046
+
+image::dex/k223046/k223046-510k-decision-summary-image-01.jpg["U.S. Food and Drug Administration logo",width=255]
+
+[.text-center]
+*SPECIAL 510(k) SUBSTANTIAL EQUIVALENCE DETERMINATION* +
+*DECISION SUMMARY*
+
+indexterm:[decision summary, special 510(k)]
+
+== I Background Information:
+
+=== A 510(k) Number
+
+indexterm:[510(k) number, K223046]
+
+K223046
+
+=== B Applicant
+
+indexterm:[applicant, Cepheid]
+
+Cepheid®
+
+=== C Proprietary and Established Names
+
+indexterm:[proprietary name, Xpert FII & FV]
+
+Xpert® FII & FV
+
+=== D Regulatory Information
+
+indexterm:[product code, NPR]
+
+indexterm:[regulation, 21 CFR 864.7280]
+
+[cols="^25,^25,^25,^25",width=100%,options=noheader]
+|===
+|*Product Code(s)* |*Classification* |*Regulation Section* |*Panel*
+
+|NPR |Class II |21 CFR 864.7280 - Factor V Leiden DNA Mutation Detection Systems |PA - Pathology
+
+|NPQ |Class II |21 CFR 864.7280 - Factor V Leiden DNA mutation detection systems |PA - Pathology
+
+|OOI |Class II |21 CFR 862.2570 - Instrumentation for clinical multiplex test systems |CH - Clinical Chemistry
+|===
+
+== II Review Summary:
+
+indexterm:[review summary, special 510(k)]
+
+This 510(k) submission contains information/data on
+modifications made to the submitter's own CLASS II device
+requiring 510(k).
+The following items are present and acceptable.
+
+indexterm:[predicate device, K082118]
+
+. The name and 510(k) number of the SUBMITTER'S previously cleared device (K082118).
+. Submitter's statement that the *INDICATIONS FOR USE/INTENDED USE* of the modified device as described in its labeling *HAS NOT CHANGED* along with the proposed labeling which includes instructions for use, package labeling, and, if available, advertisements or promotional materials (labeling changes are permitted as long as they do not affect the intended use).
+. A description of the device *MODIFICATION(S)*, including clearly labeled diagrams, engineering drawings, photographs, user's and/or service manuals in sufficient detail to demonstrate that the *FUNDAMENTAL SCIENTIFIC TECHNOLOGY* of the modified device *has not changed. This change was for modification to an existing device (Xpert FII & FV) to incorporate its intended use on an additional instrument, the GeneXpert Infinity Systems. The modified design of Xpert FII & FV test has the same intended use and the same technological characteristics as the original design (K082118, the predicate device). The difference between the modified design of Xpert FII & FV test and the original design is the inclusion of the GeneXpert Infinity Systems. No changes have been made to the Xpert FII & FV cartridge components, reagents, and design. Assay parameters as defined in the Assay Definition File (ADF) which includes, PCR parameters, assay Ct cutoff values, algorithm for determining assay results and reportable results also remain unchanged*.
+. Comparison Information (i.e., similarities and differences) to the submitter's legally marketed predicate device including, labeling, intended use, and physical characteristics.
+. A Design Control Activities Summary which includes:
+.. Identification of Risk Analysis method(s) used to assess the impact of the modification on the device and its components, and the results of the analysis.
+.. Based on the Risk Analysis, an identification of the verification and/or validation activities required, including methods or tests used and acceptance criteria to be applied.
+
+The labeling for this modified subject device has been reviewed
+to verify that the indication/intended use for the device is
+unaffected by the modification.
+In addition,
+the submitter's description of the particular modification(s)
+and the comparative information between the modified and
+unmodified devices demonstrate that the fundamental scientific
+technology has not changed.
+The submitter has provided the design control information as
+specified in The New 510(k) Paradigm and on this basis,
+I recommend the device be determined substantially equivalent
+to the previously cleared (or their preamendment) device.
