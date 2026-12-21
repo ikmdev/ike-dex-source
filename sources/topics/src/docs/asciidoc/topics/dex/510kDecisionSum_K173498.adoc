@@ -394,7 +394,7 @@ required for a valid result.
 
 .2+h|Analyte .2+h|N .2+h|Mean Ct 2+h|Inter-Day 2+h|Inter-Run 2+h|Inter-Lot 2+h|Intra-Run/Lot 2+h|Total
 
-h|SD h|%CV h|SD h|%CV h|SD h|%CV h|SD h|%CV h|SD h|%CV
+^h|SD ^h|%CV h|SD h|%CV h|SD h|%CV h|SD h|%CV h|SD h|%CV
 
 |_Bordetella pertussis_ (FAM) |36 |22.5 |0.0 |0.0 |0.0 |0.0 |0.88 |3.9 |0.16 |0.7 |0.89 |4.0
 
@@ -830,7 +830,7 @@ presence of a high level of _B. pertussis_.
 .Table 11. Competitive Interference Results
 [caption="",cols="<15,^14,<18,^18,^18,^18",width=100%,options=noheader]
 |===
-2+^h|Baseline (Low Concentration) 2+^h|Competitive Interferent (High Concentration) .2+h|_Bordetella pertussis_ (IS481) (++#++Detected/++#++Total ) .2+h|_Bordetella parapertussis_ (IS1001) (++#++Detected/++#++Total)
+2+^h|Baseline (Low Concentration) 2+^h|Competitive Interferent (High Concentration) .2+^h|_Bordetella pertussis_ (IS481) (++#++Detected/++#++Total ) .2+h|_Bordetella parapertussis_ (IS1001) (++#++Detected/++#++Total)
 
 ^h|Species h|2 X LoD CFU/mL ^h|Species h|CFU/mL
 
@@ -1040,7 +1040,7 @@ Clinical Performance for _Bordetella pertussis_:
 .Table 12. Simplexa Bordetella Direct Assay performance for _B. pertussis_
 [caption="",cols="<27,^10,^11,^12,<14,^11,^16",width=96%,options=header]
 |===
-|Specimen Description 2+|PPA |95%CI 2+|NPA |95% CI
+|Specimen Description 2+|PPA |95%CI 2+<|NPA ^|95% CI
 
 |Prospective Banked (Frozen) |68/74 |91.9% |83.4% - 96.2% |1026/1039 |98.7% |97.9.% - 99.3%
 
@@ -1052,7 +1052,7 @@ Clinical Performance for _Bordetella parapertussis_:
 .Table 13. Simplexa Bordetella Direct Assay performance for _Bordetella parapertussis_
 [caption="",cols="<27,^10,<11,^12,^14,^11,^16",width=96%,options=header]
 |===
-|Specimen Description 2+|PPA |95%CI 2+|NPA |95% CI
+|Specimen Description 2+|PPA ^|95%CI 2+|NPA |95% CI
 
 |Prospective Banked (Frozen) |13/13 |100.0% |77.2% - 100.0% |1096/1100 |99.6% |99.1% - 99.9%
 

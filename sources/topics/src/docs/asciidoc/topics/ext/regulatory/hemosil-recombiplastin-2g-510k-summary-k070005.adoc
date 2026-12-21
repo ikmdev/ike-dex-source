@@ -196,17 +196,17 @@ RecombiPlasTin 2G versus the current HemosIL RecombiPlasTin:
 
 |ELECTRA .4+|PT (Seconds) |0.7637 |3.0427 |0.9789 |HemosIL RTF on ELECTRA
 
-|ACL Family |0.7910 |2.7860 |0.9885 |HemosIL RTF on ACL Family
+|ACL Family ^|0.7910 |2.7860 |0.9885 <|HemosIL RTF on ACL Family
 
-|ACL Futura/ ACL Advance |0.8075 |2.8899 |0.9913 |HemosIL RTF on ACL Advance
+|ACL Futura/ ACL Advance ^|0.8075 |2.8899 |0.9913 <|HemosIL RTF on ACL Advance
 
-|ACL TOP |0.8010 |2.7138 |0.9916 |HemosIL RTF on ACL TOP
+|ACL TOP ^|0.8010 |2.7138 |0.9916 <|HemosIL RTF on ACL TOP
 
 |ACL Family .3+|Fibrinogen (mg/dL) |0.9350 |6.1043 |0.9866 |Fibrinogen (PT-Fib based) on ACL Family
 
-|ACL Futura/ ACL Advance |0.9711 |10.933 |0.9783 |Fibrinogen (PT-Fib based) on ACL Advance
+|ACL Futura/ ACL Advance ^|0.9711 |10.933 |0.9783 <|Fibrinogen (PT-Fib based) on ACL Advance
 
-|ACL TOP |1.0129 |-3.6298 |0.9969 |Fibrinogen (PT-Fib based) on ACL TOP
+|ACL TOP ^|1.0129 |-3.6298 |0.9969 <|Fibrinogen (PT-Fib based) on ACL TOP
 |===
 
 [.text-center]
@@ -222,9 +222,9 @@ RecombiPlasTin:
 
 .3+|ACL TOP |PT (Sec.) |0.8137 |4.0035 |0.9934 .3+|HemosIL RTF on ACL TOP
 
-|PT INR |1.0838 |-0.1071 |0.9945
+|PT INR ^|1.0838 |-0.1071 |0.9945
 
-|Fibrinogen (mg/dL) |0.9805 |5.3466 |0.9946
+|Fibrinogen (mg/dL) ^|0.9805 |5.3466 |0.9946
 |===
 
 [cols="<14,<18,^12,^14,^12,<30",width=100%,options=header]
@@ -233,9 +233,9 @@ RecombiPlasTin:
 
 .3+|ACL 10000 |PT (Sec.) |0.7935 |2.1733 |0.9887 .3+|HemosIL RTF on ACL 10000
 
-|PT INR |0.9446 |0.0367 |0.9881
+|PT INR ^|0.9446 |0.0367 |0.9881
 
-|Fibrinogen (mg/dL) |0.9431 |7.5763 |0.9832
+|Fibrinogen (mg/dL) ^|0.9431 |7.5763 |0.9832
 |===
 
 [.text-center]

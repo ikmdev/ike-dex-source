@@ -638,7 +638,7 @@ respectively.
 |===
 <| 3+<h| 5+h|Number Neg[.underline]##ative/Total Number of Results##
 
-<| <h| <h| h| 2+h|Lot 2+h|Site/Instrument h|
+<| <h| <h| h| 2+h|Lot 2+h|Site/Instrument <h|
 
 h|Sample Type h|Panel Member h|Ct SD h|Ct %CV h|ID h|Percent Negative h|ID h|Percent Negative ^h|95% CI
 
@@ -648,7 +648,7 @@ h|Sample Type h|Panel Member h|Ct SD h|Ct %CV h|ID h|Percent Negative h|ID h|Per
 
 |3 |92.6 (50/54) |3 ^|80.4 (41/51) <|
 
-|All |90.6 (144/159) <|All ^|90.6 (144/159) |85.0-94.2
+|All |90.6 (144/159) <|All ^|90.6 (144/159) <|85.0-94.2
 
 .4+|HeLa cell line .4+|HPV 18 High Negative (23 cells/mL) .4+|0.95 .4+^|2.6 |1 |100.0 (54/54) |1 |100.0 (54/54) |
 
@@ -668,7 +668,7 @@ h|Sample Type h|Panel Member h|Ct SD h|Ct %CV h|ID h|Percent Negative h|ID h|Per
 
 .4+|Pooled negative clinical sample .4+|Negative <| | |1 |100.0 (51/51) |1 |100.0 (53/53) |
 
-|NA |NA |2 ^|100.0 (53/53) |2 |100.0 (54/54) <|
+|NA <|NA |2 ^|100.0 (53/53) |2 |100.0 (54/54) <|
 
 <| <| |3 ^|100.0 (54/54) |3 |100.0 (51/51) <|
 
@@ -681,7 +681,7 @@ h|Sample Type h|Panel Member h|Ct SD h|Ct %CV h|ID h|Percent Negative h|ID h|Per
 |===
 <| <h| 5+h|Number Positive/Total Number of Results
 
-2+<| 2+h|Lot 2+h|Site/Instrument h|
+2+<| 2+h|Lot 2+h|Site/Instrument <h|
 
 h|Sample Type h|Panel Member h|ID h|Percent Positive h|ID h|Percent Positive ^h|95% CI
 
@@ -703,9 +703,9 @@ h|Sample Type h|Panel Member h|ID h|Percent Positive h|ID h|Percent Positive ^h|
 
 <| <h| 5+h|Number Positive/Total Number of Results
 
-2+<| 2+h|Lot 2+h|Site/Instrument h|
+2+<| 2+h|Lot 2+h|Site/Instrument <h|
 
-2+<| 2+h|Lot 2+h|Site/Instrument h|
+2+<| 2+h|Lot 2+h|Site/Instrument <h|
 
 h|Sample Type h|Panel Member h|ID h|Percent Positive h|ID h|Percent Positive ^h|95% CI
 
@@ -809,9 +809,9 @@ ranged from 2.9% to 5.6%.
 .Table 7: Overall Mean, Standard Deviation, and Coefficients of Variation (%) for Cycle Threshold
 [caption="",cols="^10,^14,<4,<6,^6,<4,<5,<4,<6,<5,<6,<4,^6,<4,<6,<4,<5,<4",width=100%,options=noheader]
 |===
-<| 3+<h| 14+h|Stand De[.underline]##viation (SD) and Percent Coefficient of Variation (%CV)##
+<| 3+<h| 14+^h|Stand De[.underline]##viation (SD) and Percent Coefficient of Variation (%CV)##
 
-4+<| 2+h|Within Run 2+h|Between Run 2+^h|Between Operator 2+^h|Between Site 2+h|Between Lot 2+^h|Between Day 2+^h|Total
+4+<| 2+h|Within Run 2+h|Between Run 2+^h|Between Operator 2+^h|Between Site 2+^h|Between Lot 2+^h|Between Day 2+^h|Total
 
 h|Sample Type h|Panel Member h|N h|Mean h|SD h|CV h|SD h|CV ^h|SD h|CV ^h|SD h|CV h|SD h|CV ^h|SD h|CV h|SD h|CV
 
@@ -940,7 +940,7 @@ h|Lower h|Upper
 .Table 10: Variance Component Analysis Results for Contrived Specimens
 [caption="",cols="^10,^11,^7,<5,<5,<5,^5,<5,^5,<5,^5,<5,^5,<5,^5,<5,^5",width=100%,options=noheader]
 |===
-.2+<h|HPV Cell Lines (cells/mL) .2+h|Description .2+h|Mean Ct Score 2+^h|Between-Operator 2+^h|Between-Instrument 2+^h|Between-Reagent 2+^h|Between-Day 2+^h|Between-Run 2+h|Within-run 2+^h|Total
+.2+<h|HPV Cell Lines (cells/mL) .2+h|Description .2+h|Mean Ct Score 2+^h|Between-Operator 2+^h|Between-Instrument 2+^h|Between-Reagent 2+^h|Between-Day 2+^h|Between-Run 2+<h|Within-run 2+^h|Total
 
 <h|SD <h|% CV <h|SD ^h|% CV h|SD ^h|% CV <h|SD ^h|% CV <h|SD ^h|% CV <h|SD ^h|% CV <h|SD ^h|% CV
 
@@ -967,7 +967,7 @@ h|Lower h|Upper
 .Table 11: Variance Component Analysis Results for Pooled Clinical Specimens
 [caption="",cols="^9,<7,^6,^6,^6,^7,^6,^6,^6,^6,<5,^6,<5,^7,^6,^7",width=100%,options=noheader]
 |===
-.2+h|HPV Panel Member .2+h|Mean Ct. Score 2+h|Between-Operator 2+h|Between-Instrument 2+h|Between-Reagent Lot 2+h|Between-Day 2+h|Between-Run 2+^h|Within-Run 2+h|Total
+.2+h|HPV Panel Member .2+h|Mean Ct. Score 2+h|Between-Operator 2+h|Between-Instrument 2+h|Between-Reagent Lot 2+h|Between-Day 2+<h|Between-Run 2+^h|Within-Run 2+h|Total
 
 h|SD ^h|%CV h|SD h|%CV h|SD h|%CV h|SD h|%CV <h|SD h|%CV h|SD h|%CV ^h|SD h|%CV
 
@@ -2579,7 +2579,7 @@ image::ext/onclarity-hpv-assay-pma-ssed-p160037/p160037-pma-ssed-image-11.png["C
 |===
 .2+<h|_BD Onclarity HPV Results_ .2+h|_++>++ASC-US_ .2+h|_ASC-US_ 2+^h|_NILM_
 
-|_≥30_ |_25-29_
+<|_≥30_ <|_25-29_
 
 |_HPV 16/18_ |{plus} |{plus} | |
 

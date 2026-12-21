@@ -897,7 +897,7 @@ The results were calculated according to CLSI EP5-A2 and were as follows:
 
 [cols="<17,<7,^15,<6,^9,<6,^9,^7,^10,<6,^9",width=97%,options=noheader]
 |===
-.2+h|Panel Member .2+^h|N .2+<h|Mean Index 2+^h|Within-run 2+h|Between-run 2+h|Between-day 2+^h|Total Between
+.2+h|Panel Member .2+^h|N .2+<h|Mean Index 2+^h|Within-run 2+<h|Between-run 2+^h|Between-day 2+^h|Total Between
 
 h|SD ^h|CV (%) <h|SD ^h|CV (%) h|SD ^h|CV (%) <h|SD h|CV (%)
 
@@ -1608,11 +1608,11 @@ The results were as follows:
 |===
 .4+<| 2+h|Sample 1 2+h|Sample 2 2+h|Sample 3 2+^h|Sample 4 2+h|Sample 5 2+h|Sample 6
 
-2+h|N = 72 2+h|N = 72 2+h|N = 72 2+h|N = 72 2+h|N = 72 2+h|N = 72
+2+h|N = 72 2+h|N = 72 2+h|N = 72 2+<h|N = 72 2+h|N = 72 2+h|N = 72
 
-2+h|Mean (mIU/mL) 4.46 2+h|Mean (mIU/mL) 6.46 2+h|Mean (mIU/mL) 9.48 2+h|Mean (mIU/mL) 74.43 2+h|Mean (mIU/mL) 311.52 2+h|Mean (mIU/mL) 1109.32
+2+h|Mean (mIU/mL) 4.46 2+h|Mean (mIU/mL) 6.46 2+h|Mean (mIU/mL) 9.48 2+<h|Mean (mIU/mL) 74.43 2+h|Mean (mIU/mL) 311.52 2+h|Mean (mIU/mL) 1109.32
 
-h|SD h|%CV h|SD h|%CV h|SD h|%CV h|SD ^h|%CV h|SD h|%CV h|SD h|%CV
+h|SD h|%CV h|SD h|%CV h|SD h|%CV <h|SD ^h|%CV h|SD h|%CV h|SD h|%CV
 
 h|Within-RUN (Repeatability) |0.30 |6.7 |0.35 |5.4 |0.41 |4.4 |3.16 |4.2 |12.48 |4.0 |56.36 |5.1
 

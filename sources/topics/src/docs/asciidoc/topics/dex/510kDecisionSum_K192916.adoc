@@ -292,7 +292,7 @@ The results are summarized in the table below.
 |===
 .3+h|Sample .3+h|n .2+^h|Expected Result 8+^h|Obtained Result
 
-2+|NOVA 3+^|Manual results 3+^|Digital results
+2+<|NOVA 3+^|Manual results 3+^|Digital results
 
 <|neg/pos (grade) ^|% neg ^|% pos ^|++*++++*++ Grade |% neg ^|% pos ^|++*++++*++ Grade |% neg <|% pos
 
@@ -320,11 +320,11 @@ Grade++*++++*++ = Grade Range (0-4+)
 |===
 .4+h|[.underline]##Sample## .4+h|n .3+<h|Expected Results 12+h|Manual Reading
 
-4+|Site1 4+|Site 2 4+|Site 3
+4+|Site1 4+^|Site 2 4+|Site 3
 
 2+<|Reader 1 2+<|Reader 2 2+<|Reader 1 2+<|Reader 2 2+<|Reader 1 2+<|Reader 2
 
-|pos/ neg |% neg <|% pos <|% neg <|% pos <|% neg <|% pos <|% neg <|% pos <|% neg <|% pos <|% neg <|% pos
+|pos/ neg ^|% neg <|% pos <|% neg <|% pos <|% neg <|% pos <|% neg <|% pos <|% neg <|% pos <|% neg <|% pos
 
 h|1 |30 |pos |0 |100 |0 |100 |0 |100 |0 |100 |0 |100 |0 |100
 
@@ -356,11 +356,11 @@ Qualitative Agreement (digital reading):
 |===
 .4+h|[.underline]##Sample## .4+h|n .3+h|Expected Results 12+h|Digital Reading
 
-4+|Site1 4+|Site 2 4+|Site 3
+4+|Site1 4+^|Site 2 4+|Site 3
 
-2+|Reader 1 2+|Reader 2 2+|Reader 1 2+|Reader 2 2+|Reader 1 2+|Reader 2
+2+|Reader 1 2+^|Reader 2 2+|Reader 1 2+|Reader 2 2+|Reader 1 2+|Reader 2
 
-|pos/ neg |% neg <|% pos <|% neg <|% pos <|% neg <|% pos <|% neg <|% pos <|% neg <|% pos <|% neg |% pos
+|pos/ neg ^|% neg <|% pos <|% neg <|% pos <|% neg <|% pos <|% neg <|% pos <|% neg <|% pos <|% neg |% pos
 
 h|1 |30 |pos |0 |100 |0 |100 |0 |100 |0 |100 |0 |100 |0 |100
 
@@ -717,7 +717,7 @@ To assess clinical performance, a clinical study was performed on 766 clinically
 +
 [cols="<44,<7,^8,<9,^7,^11,^7,<8",width=94%,options=header]
 |===
-|Diagnosis ^|N 2+|NOVA View positive 2+|Manual positive 2+|Digital positive
+|Diagnosis ^|N 2+|NOVA View positive 2+^|Manual positive 2+|Digital positive
 
 h|Systemic Lupus Erythematosus (SLE) |391 <|223 |57% |188 |48% |188 |48%
 
@@ -826,7 +826,7 @@ Read=Reading;
 |===
 .2+h|Disease .2+h|N 3+^h|Site 1 3+^h|Site 2 3+^h|Site 3
 
-h|NOVA View h|Manual Read h|Digital Read h|NOVA View h|Manual Read h|Digital Read h|NOVA View h|Manual Read h|Digital Read
+^h|NOVA View ^h|Manual Read h|Digital Read h|NOVA View h|Manual Read h|Digital Read h|NOVA View h|Manual Read h|Digital Read
 
 h|SLE |100 |39% |33% |33% |43% |33% |34% |38% |32% |35%
 

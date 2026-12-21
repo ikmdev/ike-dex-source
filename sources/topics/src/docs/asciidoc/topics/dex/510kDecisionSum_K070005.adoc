@@ -240,45 +240,45 @@ from 0.0-11.8% CV for Fibrinogen study.
 
 .3+<|ACL TOP |Normal |80 |11.9 |0.8 |1.1 |2.2
 
-|Low Abnormal |80 |22.0 |0.8 |2.0 |3.1
+|Low Abnormal ^|80 |22.0 |0.8 |2.0 |3.1
 
-|High Abnormal |80 |34.0 |0.9 |2.9 |3.1
+|High Abnormal ^|80 |34.0 |0.9 |2.9 |3.1
 
 .3+<|ACL Advance |Normal |80 |12.5 |1.1 |0.7 |1.9
 
-|Low Abnormal |80 |23.8 |1.6 |0.5 |1.9
+|Low Abnormal ^|80 |23.8 |1.6 |0.5 |1.9
 
-|High Abnormal |80 |36.0 |1.8 |1.0 |2.4
+|High Abnormal ^|80 |36.0 |1.8 |1.0 |2.4
 
 .3+<|ACL 10000 |Normal |80 |11.7 |0.6 |0.5 |1.5
 
-|Low Abnormal |80 |21.6 |1.0 |1.0 |1.9
+|Low Abnormal ^|80 |21.6 |1.0 |1.0 |1.9
 
-|High Abnormal |80 |32.9 |1.1 |1.4 |2.6
+|High Abnormal ^|80 |32.9 |1.1 |1.4 |2.6
 
 .3+<|ACL 6000 |Normal |80 |10.4 |0.7 |0.8 |2.1
 
-|Low Abnormal |80 |20.2 |0.9 |0.9 |2.1
+|Low Abnormal ^|80 |20.2 |0.9 |0.9 |2.1
 
-|High Abnormal |80 |31.1 |1.3 |1.7 |2.1
+|High Abnormal ^|80 |31.1 |1.3 |1.7 |2.1
 
 .3+<|ACL 3000 |Normal |80 |10.8 |1.1 |0.6 |1.5
 
-|Low Abnormal |80 |20.5 |1.0 |1.1 |1.5
+|Low Abnormal ^|80 |20.5 |1.0 |1.1 |1.5
 
-|High Abnormal |80 |31.6 |1.3 |1.6 |2.0
+|High Abnormal ^|80 |31.6 |1.3 |1.6 |2.0
 
 .3+<|ACL 300 |Normal |80 |10.8 |1.1 |0.8 |1.4
 
-|Low Abnormal |80 |20.9 |1.4 |0.9 |1.8
+|Low Abnormal ^|80 |20.9 |1.4 |0.9 |1.8
 
-|High Abnormal |80 |32.1 |1.5 |1.5 |2.2
+|High Abnormal ^|80 |32.1 |1.5 |1.5 |2.2
 
 .3+<|E1600C (PT Only) |Normal |80 |12.2 |1.3 |0.9 |1.9
 
-|Low Abnormal |80 |21.1 |1.2 |1.7 |2.6
+|Low Abnormal ^|80 |21.1 |1.2 |1.7 |2.6
 
-|High Abnormal |80 |31.3 |1.3 |1.8 |3.4
+|High Abnormal ^|80 |31.3 |1.3 |1.8 |3.4
 |===
 +
 [cols="<16,<24,^8,^10,^14,^14,^14",width=87%,options=noheader]
@@ -289,27 +289,27 @@ from 0.0-11.8% CV for Fibrinogen study.
 
 .2+<|ACL TOP |Normal |80 |296 |1.4 |1.3 |2.4
 
-|Low Fibrinogen |80 |135 |2.9 |1.8 |3.6
+|Low Fibrinogen ^|80 |135 |2.9 |1.8 |3.6
 
 .2+<|ACL Advance |Normal |80 |229 |3.0 |0.0 |3.1
 
-|Low Fibrinogen |80 |157 |3.7 |0.0 |4.5
+|Low Fibrinogen ^|80 |157 |3.7 |0.0 |4.5
 
 .2+<|ACL 10000 |Normal |80 |319 |4.2 |2.3 |5.0
 
-|Low Fibrinogen |80 |149 |5.9 |0.0 |6.9
+|Low Fibrinogen ^|80 |149 |5.9 |0.0 |6.9
 
 .2+<|ACL 6000 |Normal |80 |292 |4.0 |2.2 |4.9
 
-|Low Fibrinogen |80 |134 |6.4 |3.2 |9.1
+|Low Fibrinogen ^|80 |134 |6.4 |3.2 |9.1
 
 .2+<|ACL 3000 |Normal |80 |297 |3.9 |3.8 |6.2
 
-|Low Fibrinogen |80 |128 |6.5 |9.8 |8.3
+|Low Fibrinogen ^|80 |128 |6.5 |9.8 |8.3
 
 .2+<|ACL 300 |Normal |80 |327 |4.6 |2.5 |7.4
 
-|Low Fibrinogen |80 |144 |5.7 |6.4 |11.8
+|Low Fibrinogen ^|80 |144 |5.7 |6.4 |11.8
 |===
 +
 Precision study results for PT and Fibrinogen are within
@@ -461,9 +461,9 @@ h|System h|Assay h|Slope h|Intercept h|r
 
 .3+<|ACL 10000 |PT (Sec.) |0.7935 |2.1733 |0.9887
 
-|PT INR |0.9446 |0.0367 |0.9881
+|PT INR ^|0.9446 |0.0367 |0.9881
 
-|Fibrinogen (mg/dL) |0.9431 |7.5763 |0.9832
+|Fibrinogen (mg/dL) ^|0.9431 |7.5763 |0.9832
 |===
 
 .. _Matrix comparison:_
@@ -477,7 +477,7 @@ The patient samples included 20 normal samples and 68 patients on OAT.
 |===
 .2+h|Parameter 3+^h|Fresh vs. Frozen
 
-h|Slope h|Intercept h|R^2^
+^h|Slope h|Intercept h|R^2^
 
 |INR |1.0120 |0.0077 |0.9844
 
