@@ -1,0 +1,184 @@
+// gudid-04560189282919
+// Topic: GUDIDRecord_04560189282919
+// Type: reference
+// Status: review
+:topic-id: gudid-04560189282919
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 35968, Tosoh Automated Glycohemoglobin Analyzer HLC-723G8, TOSOH CORPORATION, HbA1c analyser, LCP, PDJ, K200904, IVD
+:topic-summary: Describes the AccessGUDID device record for DI 04560189282919: Tosoh Automated Glycohemoglobin Analyzer HLC-723G8, version or model HLC-723G8, device count 1, from TOSOH CORPORATION, an in vitro diagnostic glycated haemoglobin (HbA1c) analyser under GMDN term 35968, product code LCP, in commercial distribution. The record prints no premarket submission number and marks the device exempt, which conflicts with the cleared 510(k) K200904.
+:topic-notes: GUDID record, whole document, as converted from the PDF with the tagged engine, exempt from size bounds as for the other GUDID records. Public version number 4, public version date April 01, 2024, DI record publish date September 24, 2016, as printed. The record has no catalog number and no device description ('No description.'), as printed. Two pictures (the AccessGUDID logo and a small icon) are kept as images; the OCR step did not read them. The AccessGUDID address was not fetched for this ingest: it follows the AccessGUDID pattern for the DI and should be checked. The retrieval date, December 15, 2026, is the file date chosen by the user. ERROR ON THE RECORD (kept as printed, as the user decided): the premarket submission table reads 'Premarket Submission Number Not Available/Not Released' and 'Device Exempt from Premarket Submission: Yes', but the device has a cleared 510(k), K200904 (dex-k200904), whose decision summary names this model, so the record is wrong on this point. The record prints the labeler D-U-N-S number and customer contact details, kept as converted.
+:topic-related: dex-k200904, ext-fda-k200904-510k-summary
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 04560189282919: Tosoh Automated Glycohemoglobin Analyzer HLC-723G8, TOSOH CORPORATION. Public Version Number 4, Public Version Date April 01, 2024, DI Record Publish Date September 24, 2016. Retrieved December 15, 2026. https://accessgudid.nlm.nih.gov/devices/04560189282919
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-04560189282919]]
+= GUDIDRecord_04560189282919
+
+indexterm:[device identification, primary DI]
+indexterm:[GUDID record, Tosoh HLC-723G8]
+indexterm:[GMDN term 35968, HbA1c analyser]
+indexterm:[product code LCP, glycosylated hemoglobin]
+indexterm:[premarket submission K200904, record error]
+
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/04560189282919/04560189282919-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: Tosoh Automated Glycohemoglobin *Notice:* Any discrepancies with this record compared to the label? Analyzer HLC-723G8 (04560189282919) If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/04560189282919/04560189282919-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## Tosoh Automated Glycohemoglobin Analyzer HLC- [.underline]##Primary DI Number:## 04560189282919 723G8 [.underline]##Issuing Agency:## GS1 [.underline]##Version or Model:## HLC-723G8 Commercial Distribution End Date: [.underline]##Commercial Distribution Status:## In Commercial Distribution [.underline]##Device Count:## 1 Catalog Number: [.underline]##Labeler D-U-N-S® Number++*++:## 690571724 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Company Name: TOSOH CORPORATION Device Description: No description.
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |No
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+
+|35968 |Glycated haemoglobin (HbA1C) analyser IVD |A mains electricity (AC-powered) laboratory instrument intended to be used for the quantitative measurement of glycated haemoglobin (HbA1c), also known as glycohaemoglobin, glycosylated haemoglobin or glucosylated haemoglobin, in a clinical specimen. It typically uses a separation technique that is based on charge diﬀerences (i.e., |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+[cols="<30,<70",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|LCP |Assay, Glycosylated Hemoglobin
+|===
+
+== FDA PREMARKET SUBMISSION
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+2+|Premarket Submission Number Not Available/Not Released
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## Yes
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|Special Storage Condition, Specify: Keep dry and store indoors
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+[.underline]##Public Device Record Key:## 8039555d-5f1e-4bbd-9880-30e0155ce25a
+
+[.underline]##Public Version Date:## April 01, 2024
+
+[.underline]##Public Version Number:## 4
+
+[.underline]##DI Record Publish Date:## September 24, 2016
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number: No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM), but Excepted: No
+
+DM DI Different from Primary DI: No
+
+DM DI Number: None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number: No
+
+Serial Number: Yes
+
+Expiration Date: No
+
+Manufacturing Date: No
+
+[.underline]##Donation Identiﬁcation Number:## No
+
+== CUSTOMER CONTACT
+
+Phone: 650-615-8134
+
+Email: Dave.Wurtz@Tosoh.com

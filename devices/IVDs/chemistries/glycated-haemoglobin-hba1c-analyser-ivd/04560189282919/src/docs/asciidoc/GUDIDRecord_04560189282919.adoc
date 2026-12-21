@@ -1,0 +1,25 @@
+= GUDID Device Record: Tosoh Automated Glycohemoglobin Analyzer HLC-723G8 (04560189282919)
+:doctype: article
+:toc: left
+:toclevels: 3
+:source-highlighter: rouge
+:icons: font
+:author: IKE Network
+:table-caption!:
+:figure-caption!:
+:device-primary-di: 04560189282919
+:device-name: Tosoh Automated Glycohemoglobin Analyzer HLC-723G8
+:device-labeler: TOSOH CORPORATION
+:device-gmdn-term: Glycated haemoglobin (HbA1C) analyser IVD
+:document-type: GUDID
+:source-topic: gudid-04560189282919
+:topics: {generated}/topics-asciidoc
+:imagesdir: {topics}/images
+
+// Reconstruction assembly of one ingested source document (IKE-ASSEMBLY).
+// The file name matches the name the DeX record will use in its :src-*: attributes, so the record's links resolve.
+// The record's premarket field is wrong (it names no 510(k) for a cleared device); see the topic's notes.
+// The topic carries its own numbering, so :sectnums: is deliberately not set.
+// No IFU assembly: the Tosoh operator's manuals (variant analysis mode, two versions) are deferred and not ingested.
+
+include::{topics}/topics/gudid/GUDIDRecord_04560189282919.adoc[leveloffset=+1]
