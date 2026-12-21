@@ -1,0 +1,27 @@
+= 510(k) Summary K042015: Glucose methods for ADVIA 1650
+:doctype: article
+:toc: left
+:toclevels: 3
+:source-highlighter: rouge
+:icons: font
+:author: IKE Network
+:table-caption!:
+:figure-caption!:
+:device-primary-di: 00630414595634
+:device-name: Atellica CH GluO
+:device-labeler: Siemens Healthcare Diagnostics Inc.
+:device-gmdn-term: Glucose IVD, kit, spectrophotometry
+:document-type: 510(k) Summary
+:source-topic: ext-fda-k042015-510k-summary
+:topics: {generated}/topics-asciidoc
+:imagesdir: {topics}/images
+
+// Reconstruction assembly of the 510(k) summary, FDA letter and Indications for Use of K042015 (scanned; numbers unverified).
+// Each file name is decided by the DeX record's :src-*: attributes. The topic carries its own numbering, so :sectnums: is not set.
+// ext/ topics: allowed here because device assemblies are reconstructions.
+
+include::{topics}/topics/ext/regulatory/ext-fda-k042015-510k-summary.adoc[leveloffset=+1]
+
+include::{topics}/topics/ext/regulatory/ext-fda-k042015-decision-letter.adoc[leveloffset=+1]
+
+include::{topics}/topics/ext/regulatory/ext-fda-k042015-indications-for-use.adoc[leveloffset=+1]
