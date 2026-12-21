@@ -1,0 +1,217 @@
+// gudid-10190302017794
+// Topic: GUDIDRecord_10190302017794
+// Type: reference
+// Status: review
+:topic-id: gudid-10190302017794
+:topic-type: reference
+:topic-status: review
+:topic-keywords: primary DI, GS1, GMDN, 61957, Ion Torrent Genexus Dx Integrated Sequencer, LIFE TECHNOLOGIES HOLDINGS PTE. LTD., nucleic acid sequence analyser, next-generation sequencing, NGS, laboratory instrument, PFF, PMA P240040, A53256, IVD
+:topic-summary: Describes the AccessGUDID device record for DI 10190302017794: Ion Torrent Genexus Dx Integrated Sequencer (version or model A53256) from LIFE TECHNOLOGIES HOLDINGS PTE. LTD., a prescription-use laboratory next-generation sequencing instrument under GMDN term 61957, FDA product code PFF, no premarket submission number released, not sterile, in commercial distribution.
+:topic-notes: GUDID record, whole document, as converted from the PDF, exempt from size bounds as for the other GUDID records. The record states no copyright for itself; its GMDN trademark notice is quoted in :topic-license:. The record links a 'Terms of Use' for the D-U-N-S number and GMDN terms, but the PDF does not reproduce them, and states no other use terms. The PDF prints no URL: https://accessgudid.nlm.nih.gov/devices/10190302017794 is the tracker's download address for the file and was not opened in this session. The retrieval date, December 15, 2026, is the date chosen by the user (the tracker's file date; the PDF's own creation stamp, a Chrome print, is the same day). Source PDF SHA-256 ab7f0e31c369309b3f5700a1a1d593770e752d8227b3104232164114e45e6e6c (3 pages; text layer present, not a scan; browser print of the AccessGUDID page, whose text shows the NIH banner). The NIH banner on page 1 ('NIH Websites Are Changing', Executive Order 14434) is part of the printed web page and is kept as printed. The record gives version or model A53256 but an empty Catalog Number, no device description ('No description.'), no storage and handling data, and no premarket submission number ('Premarket Submission Number Not Available/Not Released'). Premarket approval: the tracker names PMA P240040 for this device; the record does not. The two PMA documents held for it, the approval order and the SSED of P240040 (both for the Oncomine Dx Express Test), do not name catalog number or model A53256 anywhere; they name the Genexus Dx Integrated Sequencer only as the platform on which the assay is run, and the tracker says this is not a stand-alone sequencer submission. So P240040 is an assay-plus-instrument system approval, and the link between this record and P240040 rests on the tracker and on the instrument name, not on a number printed in the record. Those two documents are not ingested a second time: they are the same documents already ingested with the Oncomine Dx Express Test (DI 10190302017305) as ext-fda-p240040-pma-approval-order and ext-fda-p240040-pma-ssed, which this device's assemblies reuse (a word comparison of a fresh conversion of the two PDFs with those topics showed only the differences explained by their documented hand fixes and header lines); the user chose reuse. Files held for this device: P240040_pma_approval_order.pdf, SHA-256 515dd6bed71e106fac9397bc8c19692f51d6860c689a4f8761d33829422af24d, file date December 15, 2026, 6 pages, https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240040A.pdf; P240040_pma_ssed.pdf, SHA-256 1eeabcc242dafd8013fdf8725689ef34892f87dc710fd49cc7f796b09f5f4c96, file date December 15, 2026, 85 pages, https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240040B.pdf. The Ion Torrent Genexus Dx instructions for use are not part of this ingest. By decision, gudid-10190302017794 was added at the end of the :topic-related: line of ext-fda-p240040-pma-approval-order, ext-fda-p240040-pma-ssed and gudid-10190302017305 (three existing topics, header line only). Hand edits by decision, each checked against the page image: (1) the GMDN Term Definition cell on page 2, which the converter cut at 'It consists of a detector (e.g.,', was completed with the 34 words the PDF continues with ('fluorescent, luminescent or electrochemical) which detects signals ... automation of all procedural steps.'); (2) the four ligature characters (U+FB01) in 'Definitions' (GMDN heading), 'Definition' (table heading), 'Identification' and 'defined' were written as plain 'fi'. Left as converted by decision: the page-1 layout (the banner, logo, device title, DI information and the DEVICE CHARACTERISTICS heading are rows of one single-column table, and label and value pairs run together in paragraphs); the converter extracted 2 of the 3 pictures on page 1 (the AccessGUDID logo as image-01 and an 18-point icon as image-02; the flag icon is not kept). Printed oddity kept as printed: the heading 'ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS' is doubled, as the PDF runs the two words together. Fidelity checker: content recall 100.0%, in-order recall 92.4% (gate 99%; page 1, 211 of 252 words in order because of the banner and two-column reading order), 0 REVIEW and 0 Check comments; the user chose to leave it as converted. Seven index terms.
+:topic-related: ext-fda-p240040-pma-approval-order, ext-fda-p240040-pma-ssed, gudid-10190302017305
+:topic-provenance: external
+:topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 10190302017794: Ion Torrent Genexus Dx Integrated Sequencer, LIFE TECHNOLOGIES HOLDINGS PTE. LTD. (Version or Model A53256; Device Description: No description.). Public Version Number 1, Public Version Date October 21, 2025, DI Record Publish Date October 13, 2025. Retrieved December 15, 2026. https://accessgudid.nlm.nih.gov/devices/10190302017794
+:topic-license: No copyright notice for the record itself is stated. GMDN notice quoted from the record: "GMDN® is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd." The record refers to Terms of Use for the D-U-N-S number and GMDN terms; their text is not in the document, and no other use terms are stated.
+
+[[gudid-10190302017794]]
+= GUDIDRecord_10190302017794
+
+indexterm:[device identification, primary DI 10190302017794]
+
+indexterm:[brand name, Ion Torrent Genexus Dx Integrated Sequencer]
+
+indexterm:[GMDN term, nucleic acid sequence analyser IVD next-generation sequencing]
+
+indexterm:[labeler, Life Technologies Holdings Pte. Ltd.]
+
+[cols="<100",width=100%,options=header]
+|===
+|An official website of the United States government Here’s how you know
+
+|*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+
+|image:gudid/10190302017794/10190302017794-gudid-record-image-01.png["Picture on page 1",width=200]
+
+|DEVICE: Ion Torrent™ Genexus™ Dx Integrated Sequencer (10190302017794)
+
+*Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
+
+image:gudid/10190302017794/10190302017794-gudid-record-image-02.png["Picture on page 1",width=18]
+
+|DEVICE IDENTIFIER (DI) INFORMATION
+
+[.underline]##Brand Name:## Ion Torrent™ Genexus™ Dx Integrated Sequencer [.underline]##Primary DI Number:## 10190302017794
+
+[.underline]##Version or Model:## A53256
+
+[.underline]##Commercial Distribution Status:## In Commercial Distribution
+
+Catalog Number:
+
+[.underline]##Issuing Agency:## GS1
+
+Commercial Distribution End Date:
+
+[.underline]##Device Count:## 1
+
+Company Name: LIFE TECHNOLOGIES HOLDINGS PTE. LTD. [.underline]##Labeler D-U-N-S® Number++*++:## 628548377 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: No description.
+
+DEVICE CHARACTERISTICS
+
+GMDN *GMDN©* Term Code, Names and Definitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
+|===
+
+[cols="<61,<39",width=100%,options=noheader]
+|===
+|[.underline]##What MRI safety information does the labeling contain?## |Labeling does not contain MRI Safety Information
+
+|[.underline]##Device required to be labeled as containing natural rubber latex or dry natural rubber (21 CFR 801.437):## |No
+
+|[.underline]##Device labeled as "Not made with natural rubber latex":## |No
+
+|[.underline]##For Single-Use:## |No
+
+|Prescription Use (Rx): |Yes
+
+|Over the Counter (OTC): |No
+
+|[.underline]##Kit:## |No
+
+|[.underline]##Combination Product:## |No
+
+|[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
+|===
+
+[cols="<12,<18,<47,<12,<12",width=100%,options=header]
+|===
+|GMDN Term Code |GMDN Term Name |GMDN Term Definition |GMDN Term Status |Implantable ?
+
+|61957 |Nucleic acid sequence analyser IVD, next-generation sequencing (NGS) |A mains electricity (AC-powered) automated laboratory instrument intended to determine the sequence of nucleotides in a nucleic acid library ++[++pre-constructed from deoxyribonucleic acid (DNA) or ribonucleic acid (RNA)++]++ for genetic analysis of a clinical specimen, using a next-generation sequencing (NGS) technique. It consists of a detector (e.g., fluorescent, luminescent or electrochemical) which detects signals from incorporated nucleotides, as well as sample processing, data processing, and/or data display software. It operates with minimal technician input and complete automation of all procedural steps. |Active |false
+|===
+
+== FDA PRODUCT CODE
+
+indexterm:[product code, PFF high throughput DNA sequence analyzer]
+
+[cols="<26,<74",width=64%,options=header]
+|===
+|Product Code |Product Code Name
+
+|PFF |High Throughput Dna Sequence Analyzer
+|===
+
+== FDA PREMARKET SUBMISSION
+
+indexterm:[premarket submission, none released]
+
+[cols="<62,<38",width=64%,options=header]
+|===
+|FDA Premarket Submission Number |Supplement Number
+
+2+|Premarket Submission Number Not Available/Not Released
+|===
+
+[.underline]##Device Exempt from Premarket Submission:## No
+
+== STERILIZATION
+
+[.underline]##Device Packaged as Sterile:## No
+
+[.underline]##Requires Sterilization Prior to Use:## No
+
+[cols="<100",width=64%,options=header]
+|===
+|Sterilization Method
+
+|No Sterilization Methods Found
+|===
+
+== STORAGE AND HANDLING
+
+[cols="<100",width=64%,options=header]
+|===
+|Storage and Handling
+
+|No storage/handling found
+|===
+
+== CLINICALLY RELEVANT SIZE
+
+[cols="<100",width=64%,options=header]
+|===
+|Size Type Text
+
+|No Device Sizes
+|===
+
+== DEVICE RECORD STATUS
+
+indexterm:[public version, GUDID record version 1]
+
+[.underline]##Public Device Record Key:##
+a98ca73a-fc84-45e5-871d-7d97973ad3a4
+
+[.underline]##Public Version Date:## October 21,
+2025
+
+[.underline]##Public Version Number:## 1
+
+[.underline]##DI Record Publish Date:## October 13,
+2025
+
+== ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
+
+== PACKAGE DI
+
+[cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
+|===
+|Package DI Number |Quantity per Package |Contains DI Package |Package Discontinue Date |Package Status |Package Type
+
+6+|No Package DIs found
+|===
+
+== SECONDARY DI
+
+[cols="<42,<58",width=64%,options=header]
+|===
+|Issuing Agency |Secondary DI Number
+
+2+|No Secondary DIs found
+|===
+
+== UNIT OF USE DI
+
+Unit of Use DI Number:
+No Unit of Use DI Numbers Found
+
+== DIRECT MARKING (DM)
+
+Device Subject to Direct Marking (DM),
+but Excepted:
+No
+
+DM DI Different from Primary DI:
+No
+
+DM DI Number:
+None
+
+== PRODUCTION IDENTIFIER(S) IN UDI
+
+Lot or Batch Number:
+Yes
+
+Serial Number:
+No
+
+Expiration Date:
+Yes
+
+Manufacturing Date:
+No
+
+[.underline]##Donation Identification Number:## No
+
+== CUSTOMER CONTACT
+
+No Customer Contact currently defined

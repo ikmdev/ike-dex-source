@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0
+         http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <modelVersion>4.1.0</modelVersion>
+
+    <parent>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>10190302017794</artifactId>
+    <packaging>pom</packaging>
+
+    <name>10190302017794: Ion Torrent Genexus Dx Integrated Sequencer</name>
+    <description>Source documents for Life Technologies Holdings Pte. Ltd. Ion Torrent Genexus Dx Integrated Sequencer (GUDID record; PMA P240040 approval order and SSED, the Oncomine Dx Express Test submission that names this sequencer as its platform, reused from the topics ingested with device 10190302017305), rebuilt from the topic library. The DeX record is not yet authored.</description>
+
+    <properties>
+        <pdf.source.document>DeXRecord_10190302017794</pdf.source.document>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>${project.groupId}</groupId>
+            <artifactId>topics</artifactId>
+            <version>${project.version}</version>
+            <classifier>adoc</classifier>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>
