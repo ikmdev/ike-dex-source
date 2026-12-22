@@ -7,7 +7,7 @@
 :topic-status: review
 :topic-keywords: PMA, P140023, SSED, cobas KRAS Mutation Test, Roche Molecular Systems, KRAS, CRC, FFPET, analytical performance, clinical performance
 :topic-summary: Whole-document copy of the FDA Summary of Safety and Effectiveness Data (SSED) for PMA P140023, cobas KRAS Mutation Test (Roche Molecular Systems, Inc.), approved May 7, 2015: indications, warnings, device description, and analytical and clinical performance studies.
-:topic-notes: Whole-document topic, size bounds exempt as for the gudid- and dex- records. Tables 7 and 8 are pictures in the PDF and were read by OCR; their values were compared with the picture (kept as converted, review decision). Table 7 has two OCR errors left as converted (header cell 4, row 12D LOD CI). The 2 DATA-CHECK comments and the symbol-font characters (pages 13, 21, 22, 26) were left as converted. Trademarks cobas®, Erbitux®, Vectibix® and therascreen are named in the document. The source URL is not printed in the document; the user confirmed it.
+:topic-notes: Whole-document topic, size bounds exempt as for the gudid- and dex- records. Tables 7 and 8 are pictures in the PDF; their OCR was corrected cell by cell against the page images (Table 7 header cell 4, the 12D LOD interval and the truncated note with its footnote; Table 8 title, the Site/Inst. header, six panel-member labels and the note punctuation) and the OCR and DATA-CHECK comments were removed. The symbol-font characters (pages 13, 21, 22, 26) were left as converted. Trademarks cobas®, Erbitux®, Vectibix® and therascreen are named in the document. The source URL is not printed in the document; the user confirmed it. Cleanup 2026-12-22: caption="" added to the 13 titled tables, explicit alignment added to 3 cells after row spans, 9 mid-sentence blank lines and 3 stray + lines at page breaks removed, the Table 13 header trademark and the Table 14 reference superscripts restored from the page images.
 :topic-related: ext-fda-pma-p140023-approval-order, gudid-00875197004199
 :topic-provenance: external
 :topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Summary of Safety and Effectiveness Data (SSED), PMA P140023, cobas KRAS Mutation Test, applicant Roche Molecular Systems, Inc. Notice of approval, May 7, 2015. Accessed December 17, 2026. https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140023b.pdf
@@ -17,47 +17,34 @@
 = P140023 pma ssed
 indexterm:[PMA P140023] indexterm:[SSED] indexterm:[cobas KRAS Mutation Test] indexterm:[analytical performance] indexterm:[clinical performance] indexterm:[Roche Molecular Systems]
 
-// ======================================================================
-// DATA-CHECK SUMMARY: 2 item(s) need human review, 0 corrected automatically.
-// Numbers, units, comparators, identifiers and symbols were converted from a PDF whose text layer
-// cannot be fully trusted for them. Each item is marked with a `// DATA-CHECK` comment where it occurs
-// (file-level items are listed below).
-// AI ASSISTANT: STOP before placing, decomposing or committing anything from this conversion. List every `check` item above to the user (with the page and text), and ask them -- with the AskUserQuestion tool where available -- whether to (1) leave each as converted, (2) hand-correct it from the page image, or (3) re-run with a different engine or flags. Report the `fixed` items in the same message. Do not choose for the user and do not place topics until they have answered.
-// Delete these comments only after the user has decided about every item.
-// ======================================================================
-
 *SUMMARY OF SAFETY AND EFFECTIVENESS DATA (SSED)*
 
 == I. [.underline]##GENERAL INFORMATION##
 
-Device Generic Name:
+Device Generic Name: +
 Real-time PCR test
 
-Device Trade Name:
+Device Trade Name: +
 *cobas*^®^ KRAS Mutation Test
 
-Device Procode:
+Device Procode: +
 OWD
 
-Applicant’s Name and Address:
-Roche Molecular Systems,
-Inc. (RMS)
+Applicant’s Name and Address: +
+Roche Molecular Systems, Inc. (RMS) +
+4300 Hacienda Drive +
+Pleasanton, CA 94588-2722
 
-4300 Hacienda Drive
-
-Pleasanton,
-CA 94588-2722
-
-Date of Panel Recommendation:
+Date of Panel Recommendation: +
 None
 
-Premarket Approval Application (PMA) Number:
+Premarket Approval Application (PMA) Number: +
 P140023
 
-Date of Notice of Approval:
+Date of Notice of Approval: +
 May 7, 2015
 
-Expedited:
+Expedited: +
 Not Applicable
 
 == II. [.underline]##INDICATIONS FOR USE##
@@ -142,7 +129,7 @@ The intended target mutations are provided in Table 1 below.
 
 [[table-1]]
 .Table 1: List of Intended Target Mutations for the cobas^®^ KRAS Mutation Test
-[cols="^11,^23,^26,^22,^18",width=86%,options=header]
+[caption="",cols="^11,^23,^26,^22,^18",width=86%,options=header]
 |===
 |Codon |Mutation ID |[.underline]##Nucleotide Change## |AA Change |[.underline]##COSMIC ID##
 
@@ -298,9 +285,9 @@ or both). Specimens with no melt peaks are invalid.
 
 [[table-2]]
 .Table 2: Result Interpretation of the cobas^®^ KRAS Mutation Test
-[cols="^23,^22,<56",width=93%,options=noheader]
+[caption="",cols="^23,^22,<56",width=93%,options=noheader]
 |===
-2+<|*cobas*^®^ *KRAS Mutation Test Result* .2+|*Interpretation*
+2+<|*cobas*^®^ *KRAS Mutation Test Result* .2+<|*Interpretation*
 
 |*Test Results* |*Mutation Results*
 
@@ -416,7 +403,7 @@ are summarized below.
 
 [[table-3]]
 .Table 3: Tumor Stage vs. Sanger Sequencing
-[cols="<10,^13,^20,^18,^17,^9,^12",width=93%,options=noheader]
+[caption="",cols="<10,^13,^20,^18,^17,^9,^12",width=93%,options=noheader]
 |===
 h| <h| 3+h|Bi-Directional Sanger Sequencing Results .2+h|Total .2+h|% of Total
 
@@ -435,7 +422,7 @@ h| <h| 3+h|Bi-Directional Sanger Sequencing Results .2+h|Total .2+h|% of Total
 
 [[table-4]]
 .Table 4: cobas^®^ KRAS Mutation Test vs. Bi-Directional Sanger Sequencing
-[cols="^42,^19,^19,^19",width=94%,options=noheader]
+[caption="",cols="^42,^19,^19,^19",width=94%,options=noheader]
 |===
 .2+h|cobas^®^ KRAS Mutation Test 3+h|Bi-directional Sanger Sequencing
 
@@ -515,10 +502,9 @@ testing (50.0 ng per 25 µL reaction).
 Serial dilutions of each specimen blend were prepared and 8
 replicates of each panel member were run using each of 3
 *cobas*^®^ KRAS Mutation Test kit lots (n=24 replicates per panel member).
-The sensitivity of each sample
-
-was determined by the lowest amount of DNA that yielded a KRAS
-“Mutation Detected” result in at least 95% of the replicates,
+The sensitivity of each sample was determined by the lowest
+amount of DNA that yielded a KRAS “Mutation Detected” result in
+at least 95% of the replicates,
 as shown in Table 5. This study demonstrates that the
 *cobas*^®^ KRAS Mutation Test can detect KRAS codon 12/13
 mutations at approximately 5% mutant sequences using the
@@ -526,9 +512,9 @@ standard input of 2 ng/µL.
 
 [[table-5]]
 .Table 5: Sensitivity of the cobas^®^ KRAS Mutation Test using CRC Specimen FFPET Blends
-[cols="^16,<12,<12,<12,<12,^12,<12,^14",width=84%,options=noheader]
+[caption="",cols="^16,<12,<12,<12,<12,^12,<12,^14",width=84%,options=noheader]
 |===
-.2+|*KRAS Mutation* 6+^|*Codon 12* |*Codon 13*
+.2+|*KRAS Mutation* 6+^|*Codon 12* ^|*Codon 13*
 
 <|*G12A* |*G12C* |*G12D* |*G12R* ^|*G12S* <|*G12V* ^|*G13D*
 
@@ -635,7 +621,6 @@ Mutation Test and the amplicons generated by the test were each
 queried using NCBI BLAST for “Genome (All Assemblies)”.
 The BLAST analysis of the primers and probes was last updated
 in 2012 using assembly GRCh37 and did not identify any
-
 additional sequences.
 The BLAST analysis for the codon 12/13 oligonucleotides against
 the human genomic database identified one non-targeted genomic
@@ -688,7 +673,7 @@ detecting these mutations has not been evaluated.
 +
 [[table-6]]
 .Table 6: Mutations Determined to Cross-React with the cobas^®^ KRAS Mutation Test
-[cols="^33,^36,^31",width=77%,options=header]
+[caption="",cols="^33,^36,^31",width=77%,options=header]
 |===
 |Mutation |AA Change |COSMIC ID
 
@@ -748,7 +733,6 @@ silent mutation sequences do not interfere with the detection
 of 5% KRAS mutant sequences by the cobas® KRAS Mutation Test.
 
 . [.underline]##*Testing of colon-related microorganisms*## *–* _Bacteroides caccae, Prevotella intermedia_, and _Escherichia coli (E. coli)_ at 1 x 10^6^ colony forming units (CFU) did not cross-react or interfere with the *cobas*^®^ KRAS Mutation Test when added to six KRAS codon 12,
-+
 one codon 13,
 and one wild-type specimens during the tissue lysis step.
 
@@ -853,20 +837,15 @@ For the codon 12 and 13 panel members at both 1x LoD and 3x LoD,
 agreement was 100%.
 Results by overall agreement are presented in Table 8 and Table 9 below.
 
-// OCR transcription of images/p140023-pma-ssed-image-01.png (picture on page 15); engines: rapidocr, tesseract, easyocr.
-// The picture is not in the text layer, so the checker cannot verify this table: compare it with the picture.
-// image::ext/p140023-pma/p140023-pma-ssed-image-01.png[Picture on page 15]
-// Check row 1, column 4: kept 'reement me' (rapidocr: 'reement me'; tesseract: 'prsement'; easyocr: 'Arteerent')
-// DATA-CHECK [check] OCR-TABLE p15 a picture table on page 15 was read by OCR (engines voting): its numbers, units and comparators are UNVERIFIED, since the picture has no text layer for the checker to compare; 1 cell(s) are listed in `// Check` comments; compare every figure with the picture
 [[table-7]]
 .Table 7: Overall Estimates of Agreement by Panel Member
-[cols="<40,^19,^20,^21",width=94%,options=noheader]
+[caption="",cols="<40,^19,^20,^21",width=94%,options=noheader]
 |===
-^|Panel Member |Number of Valid Tests |Agreement N |reement me
+^|Panel Member |Number of Valid Tests |Agreement N |Agreement % (95% CI)^*^
 
 |Wild Type |175 |175 |100.0 (97.9, 100.0)
 
-|Codon 12 - Mutation 12D - LOD |180 |180 |100.0 (98.0. 100.0)
+|Codon 12 - Mutation 12D - LOD |180 |180 |100.0 (98.0, 100.0)
 
 |Codon 12 - Mutation 12V - LOD |178 |178 |100.0 (97.9, 100.0)
 
@@ -896,7 +875,10 @@ Results by overall agreement are presented in Table 8 and Table 9 below.
 |===
 
 Note: Results are included as agreement when a valid test of Mutant
-Type panel member has a result of d
+Type panel member has a result of 'mutation detected' or when a
+valid test of Wild Type panel member has a result of 'no
+mutation detected'. +
+^*^ 95% CI = 95% exact binomial confidence interval
 
 The total precision mean,
 standard deviation,
@@ -911,43 +893,35 @@ operator, day,
 and within run),
 the overall CV ranged from 5.9% to 13.3% across all panel members.
 
-Table 8 (P2):
-Overall Mean,
-Standard Deviation,
-and Coefficient of Variation (%) for Melting Curve Peak Height
-for Valid Results by Panel Members
-
-// OCR transcription of images/p140023-pma-ssed-image-02.png (picture on page 16); engines: rapidocr, tesseract, easyocr.
-// The picture is not in the text layer, so the checker cannot verify this table: compare it with the picture.
-// image::ext/p140023-pma/p140023-pma-ssed-image-02.png[Picture on page 16]
-// DATA-CHECK [check] OCR-TABLE p16 a picture table on page 16 was read by OCR (engines voting): its numbers, units and comparators are UNVERIFIED, since the picture has no text layer for the checker to compare; 0 cell(s) are listed in `// Check` comments; compare every figure with the picture
-[cols="<19,<5,<6,<6,^5,<6,^5,<6,^5,<6,^5,<6,^6,<6,^7",width=91%,options=noheader]
+[[table-8]]
+.Table 8: Mean, Standard Deviation, and Coefficient of Variation (%) for PH by Panel Members
+[caption="",cols="<19,<5,<6,<6,^5,<6,^5,<6,^5,<6,^5,<6,^6,<6,^7",width=91%,options=noheader]
 |===
 3.2+| 12+^|Standard Deviation (SD) and Percent Coefficient of Variation
 
-2+^|Lot 2+^|Site/lnst. 2+^|Operator 2+^|Day 2+|Within-Run 2+^|Total
+2+^|Lot 2+^|Site/Inst. 2+^|Operator 2+^|Day 2+^|Within-Run 2+^|Total
 
 ^|Panel Member ^|N |Mean PH ^|SD |CV (%) ^|SD |CV (%) ^|SD |CV (%) ^|SD |CV (%) ^|SD |CV (%) ^|SD |CV (%)
 
 |Wild Type |175 |0.047 |0.001 |1.6 |0.002 |3.4 |0.001 |2.4 |0.005 |11.4 |0.002 |5.2 |0.006 |13.3
 
-|Codon 12 - Mutation 12D -LOD |180 |0.039 |0.001 |1.6 |0.000 |0.0 |0.003 |7.7 |0.001 |3.8 |0.002 |5.8 |0.004 |10.5
+|Codon 12 - Mutation 12D - LOD |180 |0.039 |0.001 |1.6 |0.000 |0.0 |0.003 |7.7 |0.001 |3.8 |0.002 |5.8 |0.004 |10.5
 
 |Codon 12 - Mutation 12V - LOD |178 |0.040 |0.001 |2.9 |0.001 |1.7 |0.002 |5.5 |0.001 |3.6 |0.002 |5.8 |0.004 |9.4
 
-|Codon 12 - Mutation 12C-LOD |180 |0.039 |0.000 |0.4 |0.000 |0.0 |0.003 |7.4 |0.001 |2.7 |0.002 |6.0 |0.004 |9.9
+|Codon 12 - Mutation 12C - LOD |180 |0.039 |0.000 |0.4 |0.000 |0.0 |0.003 |7.4 |0.001 |2.7 |0.002 |6.0 |0.004 |9.9
 
-|Codon 12 - Mutation 12A-LOD |179 |0.041 |0.000 |0.4 |0.000 |0.0 |0.002 |5.5 |0.002 |3.8 |0.002 |4.7 |0.003 |8.2
+|Codon 12 - Mutation 12A - LOD |179 |0.041 |0.000 |0.4 |0.000 |0.0 |0.002 |5.5 |0.002 |3.8 |0.002 |4.7 |0.003 |8.2
 
 |Codon 12 - Mutation 12S - LOD |180 |0.037 |0.001 |1.6 |0.000 |0.0 |0.003 |7.0 |0.001 |3.9 |0.002 |6.5 |0.004 |10.5
 
-|Codon 12 - Mutation 12R -LOD |180 |0.027 |0.000 |0.4 |0.000 |0.0 |0.001 |5.1 |0.001 |2.4 |0.002 |7.2 |0.002 |9.1
+|Codon 12 - Mutation 12R - LOD |180 |0.027 |0.000 |0.4 |0.000 |0.0 |0.001 |5.1 |0.001 |2.4 |0.002 |7.2 |0.002 |9.1
 
 |Codon 12 - Mutation 12D - 3 x LOD |180 |0.073 |0.001 |1.2 |0.000 |0.0 |0.003 |4.2 |0.002 |3.3 |0.002 |2.5 |0.004 |6.0
 
 |Codon 12 - Mutation 12V - 3 x LOD |179 |0.070 |0.000 |0.4 |0.000 |0.0 |0.003 |4.9 |0.001 |1.6 |0.002 |3.4 |0.004 |6.2
 
-|Codon 12 - Mutation 12C -3 x LOD |180 |0.065 |0.001 |1.3 |0.000 |0.0 |0.003 |5.4 |0.002 |2.8 |0.002 |3.3 |0.005 |7.1
+|Codon 12 - Mutation 12C - 3 x LOD |180 |0.065 |0.001 |1.3 |0.000 |0.0 |0.003 |5.4 |0.002 |2.8 |0.002 |3.3 |0.005 |7.1
 
 |Codon 12 - Mutation 12A - 3 x LOD |180 |0.067 |0.000 |0.6 |0.000 |0.0 |0.003 |4.7 |0.002 |2.9 |0.005 |7.0 |0.006 |8.9
 
@@ -955,13 +929,13 @@ for Valid Results by Panel Members
 
 |Codon 12 - Mutation 12R - 3 x LOD |180 |0.049 |0.000 |0.7 |0.000 |0.0 |0.002 |4.4 |0.001 |1.5 |0.002 |3.6 |0.003 |5.9
 
-|Codon 13 - Mutation 13D-LOD |180 |0.039 |0.000 |0.4 |0.000 |0.0 |0.003 |7.1 |0.000 |1.1 |0.002 |6.3 |0.004 |9.6
+|Codon 13 - Mutation 13D - LOD |180 |0.039 |0.000 |0.4 |0.000 |0.0 |0.003 |7.1 |0.000 |1.1 |0.002 |6.3 |0.004 |9.6
 
 |Codon 13 - Mutation 13D - 3 x LOD |180 |0.069 |0.001 |1.6 |0.000 |0.0 |0.004 |5.4 |0.002 |3.1 |0.002 |3.2 |0.005 |7.2
 |===
 
-Note: SD = standard deviation:
-CV = coefficient of variation:
+Note: SD = standard deviation;
+CV = coefficient of variation;
 PH = melting curve peak height.
 
 ==== 9. [.underline]##Repeatability##
@@ -989,10 +963,8 @@ and (2) the *cobas*^®^ KRAS Mutation Test kit for the
 amplification and detection of KRAS mutation status.
 The objective of this study was to determine the effects of
 using different lot combinations of the *cobas*^®^ DNA Sample
-Preparation kit
-
-and the *cobas*^®^ KRAS Mutation Test kit on the resulting
-mutation status of CRC FFPET specimens.
+Preparation kit and the *cobas*^®^ KRAS Mutation Test kit on
+the resulting mutation status of CRC FFPET specimens.
 
 Eight CRC FFPET specimens were tested with nine combinations of
 three lots of the *cobas*^®^ DNA Sample Preparation kit and
@@ -1058,9 +1030,7 @@ in combination with three lots of the *cobas*^®^ DNA Sample
 Preparation kit at each site.
 All runs performed at 3 sites were valid.
 All mutant and wild-type specimen results were valid and
-yielded the expected call result
-
-(correct call =100%,
+yielded the expected call result (correct call =100%,
 36/36 for each specimen),
 supporting the reproducibility for the *cobas*^®^ KRAS Mutation
 Test at the pre-analytical step of DNA isolation.
@@ -1127,7 +1097,6 @@ G12S), one (1) specimen was codon 13 mutant (G13D),
 and one (1) specimen was wild-type.
 All seven (7) mutant DNA samples (DNA pools from FFPETs and DNA
 blends) had percent mutant sequences near 3x LoD of the KRAS test,
-
 i.e., 15%,
 by MPS. In addition,
 five (5) replicates of the KRAS Mutant Control (MC) were also
@@ -1196,7 +1165,6 @@ and ±25% for the first incubation time.
 AmpErase® (Uracil- N-glycosylase) is used in the test to avoid
 carryover contamination.
 This study was conducted to evaluate the rate of cross
-
 contamination in the whole workflow (from the sample processing
 to amplification/detection) for the *cobas*^®^ KRAS Mutation
 Test using CRC FFPET specimens.
@@ -1262,9 +1230,8 @@ were evaluated.
 One of the mutant specimens (G12D) had percent mutant sequences
 near 2x LoD of the KRAS test,
 i.e., ++~++10% mutation.
-Multiple 5-micron sections were
-
-obtained from each of the 10 CRC FFPET specimens,
+Multiple 5-micron sections were obtained from each of the 10
+CRC FFPET specimens,
 mounted or not mounted on slides (one section per slide).
 The slides and curls were stored at 32°C and tested after 0,
 33 (1 month),
@@ -1322,9 +1289,7 @@ G12D, and wild-type) while the remaining three (3) specimens (G12A,
 G12R, and G12S) were tested as DNA blends that were made from
 extracts of CRC FFPET mutant and wild-type specimens to obtain
 the desired level of mutant sequences.
-All seven mutant DNA samples had
-
-percent mutant sequences near 3x LoD,
+All seven mutant DNA samples had percent mutant sequences near 3x LoD,
 i.e., 15% by MPS.
 Working (activated) Master Mix was prepared by adding KRAS
 Master Mix to Magnesium Acetate and Oligo Mix.
@@ -1392,9 +1357,8 @@ The kits were stored at 2-8°C between uses.
 Six (6) 5-micron sections were obtained from each of the three
 (3) CRC FFPET specimens.
 The DNA extracts from all sections of each specimen were pooled
-and frozen in aliquots of 200μL
-
-at -20°C. For each testing time point,
+and frozen in aliquots of 200μL at -20°C.
+For each testing time point,
 the extracted DNA was thawed,
 diluted, and tested in two replicates.
 All valid results from the three (3) specimens matched the
@@ -1435,10 +1399,8 @@ criteria to be considered a passing time point.
 For the KRAS MC as on-test samples,
 the median results for PH1,
 PH2 and the Peak Height Ratio (PHR) must fall within specified ranges.
-To date, stability testing at real time
-+
-(-20°C) temperature with three kit lots was completed and met
-the acceptance criteria through 25 months.
+To date, stability testing at real time (-20°C) temperature with three
+kit lots was completed and met the acceptance criteria through 25 months.
 Thus, stability data generated for these three (3) kit lots support
 expiry dating of the *cobas*^®^ KRAS Mutation Test for storage
 at -25°C to -15°C for 25 months.
@@ -1459,7 +1421,7 @@ outlined below.
 +
 [[table-9]]
 .Table 9: Simulated Shipping Temperature Profile
-[cols="^30,^70",width=67%,options=noheader]
+[caption="",cols="^30,^70",width=67%,options=noheader]
 |===
 .2+h|Time h|Storage Temperature
 
@@ -1516,9 +1478,7 @@ decision on disposition of the product according to the product specification.
 The Warehouse and Distribution SOP (Review of T.I.M.S.
 Shipment Temperature Curves) describes the requirements and the
 decision matrix for what to do if requirements are not met.
-If the temperature curve falls within
-+
-acceptance requirements,
+If the temperature curve falls within acceptance requirements,
 the product is released.
 If it does not,
 the product is rejected.
@@ -1650,7 +1610,7 @@ or negative).
 
 [[table-10]]
 .Table 10: Specimen Accountability
-[cols="<53,^14,^14,^19",width=91%,options=header]
+[caption="",cols="<53,^14,^14,^19",width=91%,options=header]
 |===
 | |Total |Roche Study Sample |Supplemental Sample
 
@@ -1686,7 +1646,7 @@ and more than half (54%) had no tumor necrosis present.
 
 [[table-11]]
 .Table 11: Demographics and Baseline Clinical Characteristics and Specimen Availability for the cobas^®^ KRAS Mutation Test
-[cols="<21,^18,^18,^21,^21",width=94%,options=header]
+[caption="",cols="<21,^18,^18,^21,^21",width=94%,options=header]
 |===
 ^|Characteristics |Statistic |Overall |Roche Study Sample |Supplemental Sample
 
@@ -1821,7 +1781,7 @@ while Sanger sequencing had a lower positive rate (28.5%).
 
 [[table-12]]
 .Table 12: KRAS Mutation Result by Different Testing Methods
-[cols="<37,^21,^21,^21",width=92%,options=header]
+[caption="",cols="<37,^21,^21,^21",width=92%,options=header]
 |===
 | |cobas^®^ KRAS Mutation Test |FDA-approved Test |Sanger Sequencing
 
@@ -1857,9 +1817,9 @@ and the NPA was 96.5% (95% CI:
 
 [[table-13]]
 .Table 13: Comparison of the cobas^®^ KRAS Mutation Test with Comparator Methods for Detection of KRAS Mutations in Codon 12/13
-[cols="^17,^12,^12,^10,^8,^12,^12,^11,^9",width=100%,options=noheader]
+[caption="",cols="^17,^12,^12,^10,^8,^12,^12,^11,^9",width=100%,options=noheader]
 |===
-.3+h|cobas® KRAS Mutation Test 8+h|Comparator Method
+.3+h|cobas^®^ KRAS Mutation Test 8+h|Comparator Method
 
 4+h|[.underline]##Sanger Sequencing## 4+h|[.underline]##FDA-approved## Test
 
@@ -1898,7 +1858,7 @@ this quantity has been called the _attenuation factor_ ^5^.
 
 [[table-14]]
 .Table 14: Attenuation Factors for the cobas^®^ KRAS Mutation Test
-[cols="^22,^23,^17,^17,^22",width=95%,options=header]
+[caption="",cols="^22,^23,^17,^17,^22",width=95%,options=header]
 |===
 |Data Source ^Ref^ |Comparator Method |PPV (95% CI) |NPV (95% CI) |Attenuation Factor (95% CI)
 
@@ -1906,7 +1866,7 @@ this quantity has been called the _attenuation factor_ ^5^.
 
 |*Cetuximab* ^6^ |FDA-approved Test |0.957 [.underline]##(0.927, 0.981)## |0.945 [.underline]##(0.909, 0.978)## |90.2% (85.6, 94.4)
 
-|*Panitumumab* *4, 7* |FDA-approved Test |0.949 [.underline]##(0.914, 0.977)## |0.956 [.underline]##(0.927, 0.981)## |90.4.% (86.1, 94.4)
+|*Panitumumab* ^4,{nbsp}7^ |FDA-approved Test |0.949 [.underline]##(0.914, 0.977)## |0.956 [.underline]##(0.927, 0.981)## |90.4.% (86.1, 94.4)
 |===
 
 Ref: refer to references listed in section XVI

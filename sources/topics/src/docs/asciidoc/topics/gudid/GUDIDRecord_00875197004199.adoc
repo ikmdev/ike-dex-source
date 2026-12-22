@@ -7,16 +7,16 @@
 :topic-status: review
 :topic-keywords: primary DI, GS1, GMDN, KRAS, cobas, Roche, mutation test, IVD, CRC
 :topic-summary: Describes the AccessGUDID device record for DI 00875197004199: cobas® KRAS Mutation Test from Roche Molecular Systems, Inc., catalog 05852170190, version 1.0, GS1 issuing agency, in commercial distribution, device count 1.
-:topic-notes: GUDID record: whole document, verbatim as converted, exempt from size bounds per IKE-GUDID-INGEST. The converter flattened the page 1 DI block into one paragraph and added the title line; kept as converted (review decision). The GMDN text carries an "All rights reserved" statement, retained as printed.
+:topic-notes: GUDID record: whole document, verbatim as converted, exempt from size bounds per IKE-GUDID-INGEST. The converter flattened the page 1 DI block into one paragraph and added the title line; kept as converted (review decision). The GMDN text carries an "All rights reserved" statement, retained as printed. Cleanup 2026-12-22 (supersedes the page 1 remark above): page 1 was restructured to the layout of the other GUDID records (separate banner, logo and device/notice tables, the DI block split into its two PDF columns with hard line breaks, level 2 and 3 headings, index terms in the 'device identification, ...' scheme, title line replaced by the topic name, the tiny icon image-02 no longer referenced), four ligature characters were replaced by plain letters, and the GMDN row was compared with the PDF text layer and found complete.
 :topic-related: ext-fda-pma-p140023-approval-order, ext-fda-pma-p140023-ssed
 :topic-provenance: external
 :topic-citation: U.S. Food and Drug Administration and U.S. National Library of Medicine. AccessGUDID, device record for DI 00875197004199: cobas KRAS Mutation Test, Roche Molecular Systems, Inc. Public version 3, February 03, 2021. Accessed December 17, 2026. https://accessgudid.nlm.nih.gov/devices/00875197004199
 :topic-license: Public domain — US federal government work.
 
 [[gudid-00875197004199]]
-= AccessGUDID - DEVICE: cobas® KRAS Mutation Test (00875197004199)
-indexterm:[cobas KRAS Mutation Test] indexterm:[GUDID] indexterm:[DI 00875197004199] indexterm:[Roche Molecular Systems] indexterm:[KRAS mutation test] indexterm:[GMDN]
+= GUDIDRecord_00875197004199
 
+indexterm:[device identification, primary DI]
 
 [cols="<100",width=100%,options=header]
 |===
@@ -24,20 +24,40 @@ indexterm:[cobas KRAS Mutation Test] indexterm:[GUDID] indexterm:[DI 00875197004
 
 |*NIH Websites Are Changing* link:https://www.nih.gov/web-modernization[Get the Latest Updates and FAQs on the transition] Per link:https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/[Executive Order 14434], federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
 
-|image:gudid/00875197004199/00875197004199-gudid-record-image-01.png["Picture on page 1",width=200]
-
-|DEVICE: cobas® KRAS Mutation Test *Notice:* Any discrepancies with this record compared to the label? (00875197004199) If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov.]
-
-image:gudid/00875197004199/00875197004199-gudid-record-image-02.png["Picture on page 1",width=18]
-
-|DEVICE IDENTIFIER (DI) INFORMATION
-
-[.underline]##Brand Name:## cobas® KRAS Mutation Test [.underline]##Primary DI Number:## 00875197004199 [.underline]##Version or Model:## 1.0 [.underline]##Issuing Agency:## GS1 [.underline]##Commercial Distribution Status:## In Commercial Distribution Commercial Distribution End Date: Catalog Number: 05852170190 [.underline]##Device Count:## 1 Company Name: Roche Molecular Systems, Inc. [.underline]##Labeler D-U-N-S® Number++*++:## 071674100 link:https://accessgudid.nlm.nih.gov/terms[++*++Terms of Use] Device Description: No description.
-
-DEVICE CHARACTERISTICS
-
-GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]): *GMDN®* is a registered trademark of The GMDN Agency. All rights reserved. Used under licence from The GMDN Agency Ltd.
 |===
+
+image:gudid/00875197004199/00875197004199-gudid-record-image-01.png["Picture
+on page 1",width=200]
+
+|===
+
+|DEVICE: cobas® KRAS Mutation Test (00875197004199) | *Notice:* Any discrepancies with this record compared to the label? If so, send a picture of the label to mailto:GUDIDSupport@fda.hhs.gov[{empty}GUDIDSupport@fda.hhs.gov].
+
+|===
+
+
+== DEVICE IDENTIFIER (DI) INFORMATION
+|===
+
+|
+
+[.underline]##Brand Name:## cobas® KRAS Mutation Test +
+[.underline]##Version or Model:## 1.0 +
+[.underline]##Commercial Distribution Status:## In Commercial Distribution +
+Catalog Number: 05852170190 +
+Company Name: Roche Molecular Systems, Inc. +
+Device Description: No description.
+
+| [.underline]##Primary DI Number:## 00875197004199 +
+[.underline]##Issuing Agency:## GS1 +
+Commercial Distribution End Date: +
+[.underline]##Device Count:## 1 +
+[.underline]##Labeler D-U-N-S® Number++*++:## 071674100 ++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]
+
+|===
+
+
+== DEVICE CHARACTERISTICS
 
 [cols="<61,<39",width=100%,options=noheader]
 |===
@@ -60,14 +80,27 @@ GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.n
 |[.underline]##Human Cell, Tissue or Cellular or Tissue-Based Product (HCT/P):## |No
 |===
 
+=== GMDN
+
+GMDN *GMDN©* Term Code,
+Names and Definitions
+(++*++link:https://accessgudid.nlm.nih.gov/terms[Terms of Use]):
+*GMDN®* is a registered trademark of The GMDN Agency.
+All rights reserved.
+Used under licence from The GMDN Agency Ltd.
+
+indexterm:[device identification, GMDN]
+
 [cols="<12,<18,<47,<12,<12",width=100%,options=header]
 |===
-|GMDN Term Code |GMDN Term Name |GMDN Term Deﬁnition |GMDN Term Status |Implantable ?
+|GMDN Term Code |GMDN Term Name |GMDN Term Definition |GMDN Term Status |Implantable ?
 
 |58280 |KRAS gene mutation IVD, kit, nucleic acid technique (NAT) |A collection of reagents and other associated materials intended to be used for the qualitative detection of the KRAS (v-ki-ras2 kirsten rat sarcoma viral oncogene homolog) mutation status and/or to evaluate a clinical specimen to predict or monitor the response to treatment with epidermal growth factor receptor (EGFR) inhibitors by determining the KRAS mutation status of tumour tissue using a nucleic acid technique (NAT). |Active |false
 |===
 
-== FDA PRODUCT CODE
+=== FDA PRODUCT CODE
+
+indexterm:[device identification, FDA product code]
 
 [cols="<26,<74",width=64%,options=header]
 |===
@@ -76,7 +109,9 @@ GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.n
 |OWD |Somatic gene mutation detection system
 |===
 
-== FDA PREMARKET SUBMISSION
+=== FDA PREMARKET SUBMISSION
+
+indexterm:[device identification, premarket submission]
 
 [cols="<62,<38",width=64%,options=header]
 |===
@@ -87,7 +122,9 @@ GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.n
 
 [.underline]##Device Exempt from Premarket Submission:## No
 
-== STERILIZATION
+=== STERILIZATION
+
+indexterm:[device identification, sterilization]
 
 [.underline]##Device Packaged as Sterile:## No
 
@@ -100,7 +137,9 @@ GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.n
 |No Sterilization Methods Found
 |===
 
-== STORAGE AND HANDLING
+=== STORAGE AND HANDLING
+
+indexterm:[device identification, storage and handling]
 
 [cols="<100",width=64%,options=header]
 |===
@@ -109,7 +148,7 @@ GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.n
 |No storage/handling found
 |===
 
-== CLINICALLY RELEVANT SIZE
+=== CLINICALLY RELEVANT SIZE
 
 [cols="<100",width=64%,options=header]
 |===
@@ -119,6 +158,8 @@ GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.n
 |===
 
 == DEVICE RECORD STATUS
+
+indexterm:[device identification, record status and public version]
 
 [.underline]##Public Device Record Key:##
 3e9a0f7d-067f-47b6-a151-cd072351d04b
@@ -133,7 +174,9 @@ GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.n
 
 == ALTERNATIVE AND ADDITIONAL IDENTIFIERS ADDITIONAL IDENTIFIERS
 
-== PACKAGE DI
+=== PACKAGE DI
+
+indexterm:[device identification, package DI]
 
 [cols="<17,<18,<18,<22,<14,<12",width=100%,options=header]
 |===
@@ -142,7 +185,7 @@ GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.n
 6+|No Package DIs found
 |===
 
-== SECONDARY DI
+=== SECONDARY DI
 
 [cols="<42,<58",width=64%,options=header]
 |===
@@ -151,12 +194,14 @@ GMDN *GMDN©* Term Code, Names and Deﬁnitions (++*++link:https://accessgudid.n
 2+|No Secondary DIs found
 |===
 
-== UNIT OF USE DI
+=== UNIT OF USE DI
 
 Unit of Use DI Number:
 No Unit of Use DI Numbers Found
 
-== DIRECT MARKING (DM)
+=== DIRECT MARKING (DM)
+
+indexterm:[device identification, direct marking]
 
 Device Subject to Direct Marking (DM),
 but Excepted:
@@ -168,7 +213,9 @@ No
 DM DI Number:
 None
 
-== PRODUCTION IDENTIFIER(S) IN UDI
+=== PRODUCTION IDENTIFIER(S) IN UDI
+
+indexterm:[device identification, production identifiers]
 
 Lot or Batch Number:
 Yes
@@ -182,8 +229,8 @@ Yes
 Manufacturing Date:
 No
 
-[.underline]##Donation Identiﬁcation Number:## No
+[.underline]##Donation Identification Number:## No
 
 == CUSTOMER CONTACT
 
-No Customer Contact currently deﬁned
+No Customer Contact currently defined

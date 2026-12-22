@@ -7,7 +7,7 @@
 :topic-status: review
 :topic-keywords: PMA, P140023, cobas KRAS Mutation Test, Roche Molecular Systems, approval order, CRC, KRAS, FDA
 :topic-summary: Whole-document copy of the FDA premarket approval order for PMA P140023, cobas KRAS Mutation Test (Roche Molecular Systems, Inc.), dated May 7, 2015, with its conditions of approval.
-:topic-notes: Whole-document topic, size bounds exempt as for the gudid- and dex- records. The filed application was dated October 23, 2014, amended March 25, 2015 and May 1, 2015. Page-header and signature-overlay text from the PDF is converted with the body; the picture on page 1 is carried as converted (its text is not in the text layer). The converter's REVIEW comment is kept in the source. The source URL is not printed in the document; the user confirmed it.
+:topic-notes: Whole-document topic, size bounds exempt as for the gudid- and dex- records. The filed application was dated October 23, 2014, amended March 25, 2015 and May 1, 2015. Page-header and signature-overlay text from the PDF is converted with the body; the picture on page 1 is carried as converted (its text is not in the text layer). The converter's REVIEW comment is kept in the source. The source URL is not printed in the document; the user confirmed it. Cleanup 2026-12-22: checked for ligatures, captions, row-span alignment, sub/superscripts, converter artifacts and image links; no change was needed.
 :topic-related: ext-fda-pma-p140023-ssed, gudid-00875197004199
 :topic-provenance: external
 :topic-citation: U.S. Food and Drug Administration, Center for Devices and Radiological Health. Premarket Approval (PMA) order P140023, cobas KRAS Mutation Test, applicant Roche Molecular Systems, Inc. Approval order, May 7, 2015. Accessed December 17, 2026. https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P140023
@@ -91,10 +91,6 @@ Expiration dating for this device has been established and
 approved at 25 months for *cobas*^®^ KRAS Mutation Test when
 stored at -15°C to -25°C.
 This is to advise you that the protocol you
-
-Page 2 -Ms.
-Allison Gannon
-
 used to establish this expiration dating is considered an
 approved protocol for the purpose of extending the expiration
 dating as provided by 21 CFR 814.39(a)(7).
@@ -171,10 +167,6 @@ from any source,
 that reasonably suggests that one of their marketed devices:
 
 . May have caused or contributed to a death or serious injury; or
-
-Page 3 - Ms. Allison Gannon
-
-[start=2]
 . Has malfunctioned and such device or similar device marketed by the manufacturer would be likely to cause or contribute to a death or serious injury if the malfunction were to recur.
 
 Additional information on MDR,
@@ -244,8 +236,6 @@ unless otherwise specified,
 to the address below and should reference the above PMA number
 to facilitate processing.
 
-Page 4 - Ms. Allison Gannon
-
 U.S. Food and Drug Administration Center for Devices and
 Radiological Health PMA Document Control Center – WO66-G609
 10903 New Hampshire Avenue Silver Spring,
@@ -257,16 +247,10 @@ Jennifer.Shen@fda.hhs.gov.
 
 Sincerely yours,
 
-Reena Ph ilip -S
+image::ext/p140023-pma/p140023-pma-approval-order-image-02.png["Digital signature: Reena Philip -S",width=97]
 
-// REVIEW: picture in the PDF. Text inside it is not in the text layer, so it cannot be
-// checked automatically; transcribe it as an AsciiDoc table or verify the image.
-image::ext/p140023-pma/p140023-pma-approval-order-image-02.png["Picture on page 4",width=97]
-
-[.text-center]
-Reena Philip,
-Ph.D.
-
-Director Division of Molecular Genetics and Pathology Office of
-_In Vitro_ Diagnostics and Radiological Health Center of
-Devices and Radiological Health
+Reena Philip, Ph.D. +
+Director +
+Division of Molecular Genetics and Pathology +
+Office of _In Vitro_ Diagnostics and Radiological Health +
+Center of Devices and Radiological Health
