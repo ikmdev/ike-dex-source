@@ -1,0 +1,968 @@
+= DeX Record: Aspartate Aminotransferase2 1200 Tests (Alinity)
+:toc: left
+:toclevels: 4
+:sectnums:
+:source-highlighter: none
+:record-name: Aspartate Aminotransferase2 1200 Tests
+:primary-author: Elizabeth Zarrilli
+:reviewer: Amy Altman, PhD
+:review-date: 12/10/2026
+:src-gudid: GUDIDRecord_00380740158057.adoc
+:src-gudid-id: gudid-00380740158057
+:src-ifu: alinity-c-ast2-ifu.adoc
+
+[abstract]
+DeX record for the Abbott Ireland Alinity Aspartate Aminotransferase2 1200 Tests.
+Each table represents a Semantic of the DeX record and lists a data element, its data type, its value in the record for this device, and its source.
+
+[[record-metadata]]
+== Record Metadata
+
+Primary Author::
+{primary-author}
+
+Reviewer::
+{reviewer}
+
+Reviewer Sign-off Date::
+{review-date}
+
+== Record Structure
+
+The record has two scopes:
+
+Device Scope::
+The following Semantics reference the device Concept:
++
+* GUDID Device Concept
+** Description Semantic(s)
+** Identifier Semantic(s)
+** Stated Definition(s)
+* Device Company Semantic
+* Indication for Use Semantic
+* Regulatory Classification Semantic
+* Test Performed Semantic(s)
+
+Test Performed Scope::
+There is a _Test Performed Semantic_ for each test performed by the device, unique at the Specimen/Analyte level.
+Every Semantic in this scope references a test performed.
+This device has *two* tests performed,
+so it has two Results Description Semantics.
+Results are reported in two units of measure (U/L and µkat/L),
+so each test also has six Limit Metrics Semantics (limit of detection, limit of blank, and limit of quantitation, each in both units),
+two Measuring Range Semantics (one per unit),
+and two Population Reference Range Semantics (Adults, one per unit),
+for a total of twelve Limit Metrics Semantics, four Measuring Range Semantics, and four Population Reference Range Semantics.
+
+[listing]
+----
+DeX Record: Aspartate Aminotransferase2 1200 Tests
+│
+└── DEVICE (Aspartate Aminotransferase2 1200 Tests [00380740158057])
+    ├── Description Semantic(s)
+    ├── Identifier Semantic(s)
+    ├── Stated Definition Semantic(s)
+    ├── Device Company Semantic
+    ├── Indication for Use Semantic
+    ├── Regulatory Classification Semantic
+    ├── Test Performed Semantic 1 (Aspartate Aminotransferase / Serum)
+    │   ├── Results Description Semantic
+    │   ├── Limit Metrics Semantic (x6: LoD, LoB, LoQ in two units)
+    │   ├── Measuring Range Semantic (x2)
+    │   └── Population Reference Range Semantic (x2)
+    └── Test Performed Semantic 2 (Aspartate Aminotransferase / Plasma)
+        ├── Results Description Semantic
+        ├── Limit Metrics Semantic (x6: LoD, LoB, LoQ in two units)
+        ├── Measuring Range Semantic (x2)
+        └── Population Reference Range Semantic (x2)
+----
+
+[[sources]]
+== Sources
+
+Each Source cell in the tables below links to the source document,
+transformed into Asciidoc format,
+which is stored in the same folder as this record.
+LOINC and SNOMED CT values are additionally cited by the terminology release listed below.
+This device is exempt from premarket notification, so there is no 510(k) Decision Summary for the device.
+
+GUDID::
+U.S. Food and Drug Administration and U.S. National Library of Medicine.
+AccessGUDID, device record for DI 00380740158057: Alinity 04T8620, ABBOTT IRELAND.
+Accessed December 4, 2026.
+https://accessgudid.nlm.nih.gov/devices/00380740158057 +
+Document: xref:{src-gudid}#{src-gudid-id}[{src-gudid}]
+
+Package Insert (IFU)::
+Abbott Laboratories.
+Aspartate Aminotransferase2 (AST2) Instructions for Use, reagent kit 04T86 (catalogs 04T8620 and 04T8630) for the Alinity c system, document G93264R03, revised July 2021, 7 pages, English.
+Retrieved December 4, 2026, from file AST2.pdf; the document names the Abbott Core Laboratory site as its source, and its exact address is unconfirmed. +
+https://www.corelaboratory.abbott +
+Document: xref:{src-ifu}[{src-ifu}]
+
+FDA Product Classification Database::
+U.S. Food and Drug Administration.
+Product Classification Database, product code CIT (nadh oxidation/nad reduction, ast/sgot), device class.
+Accessed December 3, 2026.
+https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm?ID=CIT
+
+LOINC::
+Regenstrief Institute.
+LOINC (Logical Observation Identifiers Names and Codes), Version 2.83, released August 19, 2026.
+Accessed December 3, 2026.
+https://loinc.org/downloads/
+
+SNOMED CT::
+SNOMED International.
+SNOMED CT International Edition, October 2026 Release (effective 20261001; package SnomedCT_InternationalRF2_PRODUCTION_20261001T120000Z).
+Accessed December 3, 2026.
+https://www.nlm.nih.gov/healthit/snomedct/international.html
+
+[[device]]
+== Device
+
+[[device-concept]]
+=== GUDID Device Concept
+
+[[description-semantics]]
+==== Description Semantics
+.Description Semantic 1: Fully Qualified Name
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Language for Description
+| Component Display Field
+| k:uuid=02018e5a-46ba-5297-92f1-6931b9f98a12,06d905ea-c647-3af9-bfe5-2514e135b558,45021920-9567-11e5-8994-feff819cdc9f[English]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Text
+| String
+| Alinity 04T8620
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Case Significance
+| Component Display Field
+| k:uuid=ecea41a2-f596-3d98-99d1-771b667e55b8[Insensitive]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Type
+| Component Display Field
+| k:uuid=00791270-77c9-32b6-b34f-d932569bd2bf,5e1fe940-8faf-11db-b606-0800200c9a66[Fully Qualified Name]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+.Description Semantic 2: Regular Name
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Language for Description
+| Component Display Field
+| k:uuid=02018e5a-46ba-5297-92f1-6931b9f98a12,06d905ea-c647-3af9-bfe5-2514e135b558,45021920-9567-11e5-8994-feff819cdc9f[English]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Text
+| String
+| Aspartate Aminotransferase2 1200 Tests
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Case Significance
+| Component Display Field
+| k:uuid=ecea41a2-f596-3d98-99d1-771b667e55b8[Insensitive]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Type
+| Component Display Field
+| k:uuid=8bfba944-3965-3946-9bcb-1e80a5da63a2,d6fad981-7df6-3388-94d8-238cc0465a79[Regular Name Description Type]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+[[identifier-semantics]]
+==== Identifier Semantics
+
+.Identifier Semantic 1: GS1 Primary DI
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Identifier Source
+| Component Display Field
+| k:uuid=bd5c11e4-b0eb-4971-b5bf-7d1ccc778a73[GS1]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Identifier Value
+| String
+| 00380740158057
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+[[device-company-semantic]]
+=== Device Company Semantic
+
+.Device Company Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Device Labeler
+| Component Display Field
+| k:uuid=bb2a8964-1f11-4cb8-8f14-bfb282a470b5[ABBOTT IRELAND]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+[[indication-for-use-semantic]]
+=== Indication for Use Semantic
+
+.Indication for Use Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Indication for Use
+| String
+| The Aspartate Aminotransferase2 assay is used for the quantitation of aspartate aminotransferase (AST) in human serum or plasma on the Alinity c system.
+The Aspartate Aminotransferase2 assay is to be used as an aid in the diagnosis and treatment of certain liver diseases.
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+[[regulatory-classification-semantic]]
+=== Regulatory Classification Semantic
+
+.Regulatory Classification Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| CLIA Complexity
+| Component Display Field
+| k:uuid=1f0c761c-ce62-49d2-92d3-36c7ba4d80d2[Moderate Complexity Test]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Prescription Status
+| Component Display Field
+| k:uuid=b424f8ba-81b2-49a4-8907-ddc376d44f29[Prescription Required]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Device Class
+| Component Display Field
+| k:uuid=c6565a03-1223-4f41-902a-837f307c1865[Class II]
+| FDA Product Classification Database
+|===
+
+[[tests-performed]]
+== Tests Performed
+
+IMPORTANT: This device has *two* tests performed, one per specimen type (serum and plasma) for the aspartate aminotransferase analyte.
+Each _Test Performed Semantic_ below is followed by the Semantics that apply to *that* test performed only:
+Results Description, Limit Metrics, Measuring Range, Population Reference Range.
+Results are reported in two units of measure (U/L and µkat/L),
+so each test has a Limit Metrics Semantic for each limit type in each unit,
+a Measuring Range Semantic for each unit,
+and a Population Reference Range Semantic for each unit.
+
+[[test-performed-1]]
+=== Test Performed 1: Aspartate Aminotransferase / Serum
+
+[[test-performed-1-specimen]]
+==== Test Performed Semantic
+
+.Test Performed Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Test Performed LOINC Code
+| Component ID Display Set
+| k:uuid=99099b8e-344f-5857-b68a-76f83ff7f597[Aspartate aminotransferase [Enzymatic activity/volume\] in Serum or Plasma by No addition of P-5'-P [LOINC: 88112-8\]]
+| LOINC Version 2.83
+
+| Analyte
+| Component ID Display Set
+| k:uuid=73310c1b-ce55-4d59-b2f3-ef73a84b8483[aspartate aminotransferase]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Target
+| Component ID Display Set
+| k:uuid=6b24f4bf-d757-453c-a6ec-d086f61da9ab[aspartate aminotransferase]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Instrument
+| Component ID Display Set
+|
+* k:uuid=b73fce1e-308a-5886-a5e1-5ed0b80c36bd[Alinity ci-series System Control Module (00380740137410)]
+* k:uuid=8cb8c9cb-b6b6-50b6-865b-aebc478ecc4c[Alinity c Processing Module (00380740137380)]
+* k:uuid=6019f98a-860d-5ea4-91af-9ae18ea3b1fb[Alinity c AST2 Assay File (00380740186388)]
+| xref:{src-gudid}#{src-gudid-id}[GUDID] +
+xref:{src-ifu}[Package Insert (IFU)]
+
+| Specimen
+| Component ID Display Set
+| k:sctid=119364003[Serum specimen (specimen)]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Example UCUM Units
+| Component ID Display Set
+|
+* k:sctid=258947003[U/L]
+* k:uuid=c459b710-231c-487c-bf9d-6aba127a235c[µkat/L]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-1-results-description]]
+==== Allowed Results Semantic
+
+.Allowed Results Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Allowed Results Set
+| Component ID Display Set
+|
+* k:sctid=258947003[U/L]
+* k:uuid=c459b710-231c-487c-bf9d-6aba127a235c[µkat/L]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-1-limit-metrics]]
+==== Limit Metrics Semantic
+
+.Limit Metrics Semantic (Limit Metric 1: LoD, U/L)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 4
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258947003[U/L]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=651b040d-0155-4089-9589-e31a831f82c7[LoD]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+.Limit Metrics Semantic (Limit Metric 2: LoD, µkat/L)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 0.07
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:uuid=c459b710-231c-487c-bf9d-6aba127a235c[µkat/L]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=651b040d-0155-4089-9589-e31a831f82c7[LoD]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+.Limit Metrics Semantic (Limit Metric 3: LoB, U/L)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 2
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258947003[U/L]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=43cb7e60-5f9b-4b46-beee-3f38fc45f762[LoB]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+.Limit Metrics Semantic (Limit Metric 4: LoB, µkat/L)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 0.03
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:uuid=c459b710-231c-487c-bf9d-6aba127a235c[µkat/L]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=43cb7e60-5f9b-4b46-beee-3f38fc45f762[LoB]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+.Limit Metrics Semantic (Limit Metric 5: LoQ, U/L)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 5
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258947003[U/L]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=d0ef707f-79a4-4eaa-a449-5277a46e99be[LoQ]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+.Limit Metrics Semantic (Limit Metric 6: LoQ, µkat/L)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 0.08
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:uuid=c459b710-231c-487c-bf9d-6aba127a235c[µkat/L]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=d0ef707f-79a4-4eaa-a449-5277a46e99be[LoQ]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+[[test-performed-1-measuring-range]]
+==== Measuring Range Semantic
+
+.Measuring Range Semantic 1: U/L
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Minimum Value
+| Float
+| 4
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Maximum Value
+| Float
+| 4001
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Minimum Value Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Maximum Value Operator
+| Component Display Field
+| k:uuid=6dfacbd5-8344-5794-9fda-bec95b2aa6c9[less than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258947003[U/L]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+.Measuring Range Semantic 2: µkat/L
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Minimum Value
+| Float
+| 0.07
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Maximum Value
+| Float
+| 66.7
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Minimum Value Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Maximum Value Operator
+| Component Display Field
+| k:uuid=6dfacbd5-8344-5794-9fda-bec95b2aa6c9[less than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:uuid=c459b710-231c-487c-bf9d-6aba127a235c[µkat/L]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+[[test-performed-1-population-reference-range]]
+==== Population Reference Range Semantic
+
+.Population Reference Range Semantic 1: Adults (U/L)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Population
+| String
+| Adults
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min
+| Float
+| 11
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max
+| Float
+| 34
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max Operator
+| Component Display Field
+| k:uuid=6f96e8cf-5568-5e49-8a90-aa6c65125ee9[less than]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258947003[U/L]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Interpretation
+| Component Display Field
+| k:sctid=280413001[Normal result]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+.Population Reference Range Semantic 2: Adults (µkat/L)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Population
+| String
+| Adults
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min
+| Float
+| 0.18
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max
+| Float
+| 0.57
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max Operator
+| Component Display Field
+| k:uuid=6f96e8cf-5568-5e49-8a90-aa6c65125ee9[less than]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:uuid=c459b710-231c-487c-bf9d-6aba127a235c[µkat/L]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Interpretation
+| Component Display Field
+| k:sctid=280413001[Normal result]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-2]]
+=== Test Performed 2: Aspartate Aminotransferase / Plasma
+
+[[test-performed-2-specimen]]
+==== Test Performed Semantic
+
+.Test Performed Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Test Performed LOINC Code
+| Component ID Display Set
+| k:uuid=99099b8e-344f-5857-b68a-76f83ff7f597[Aspartate aminotransferase [Enzymatic activity/volume\] in Serum or Plasma by No addition of P-5'-P [LOINC: 88112-8\]]
+| LOINC Version 2.83
+
+| Analyte
+| Component ID Display Set
+| k:uuid=73310c1b-ce55-4d59-b2f3-ef73a84b8483[aspartate aminotransferase]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Target
+| Component ID Display Set
+| k:uuid=6b24f4bf-d757-453c-a6ec-d086f61da9ab[aspartate aminotransferase]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Instrument
+| Component ID Display Set
+|
+* k:uuid=b73fce1e-308a-5886-a5e1-5ed0b80c36bd[Alinity ci-series System Control Module (00380740137410)]
+* k:uuid=8cb8c9cb-b6b6-50b6-865b-aebc478ecc4c[Alinity c Processing Module (00380740137380)]
+* k:uuid=6019f98a-860d-5ea4-91af-9ae18ea3b1fb[Alinity c AST2 Assay File (00380740186388)]
+| xref:{src-gudid}#{src-gudid-id}[GUDID] +
+xref:{src-ifu}[Package Insert (IFU)]
+
+| Specimen
+| Component ID Display Set
+| k:sctid=119361006[Plasma specimen (specimen)]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Example UCUM Units
+| Component ID Display Set
+|
+* k:sctid=258947003[U/L]
+* k:uuid=c459b710-231c-487c-bf9d-6aba127a235c[µkat/L]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-2-results-description]]
+==== Allowed Results Semantic
+
+.Allowed Results Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Allowed Results Set
+| Component ID Display Set
+|
+* k:sctid=258947003[U/L]
+* k:uuid=c459b710-231c-487c-bf9d-6aba127a235c[µkat/L]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-2-limit-metrics]]
+==== Limit Metrics Semantic
+
+.Limit Metrics Semantic (Limit Metric 1: LoD, U/L)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 4
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258947003[U/L]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=651b040d-0155-4089-9589-e31a831f82c7[LoD]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+.Limit Metrics Semantic (Limit Metric 2: LoD, µkat/L)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 0.07
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:uuid=c459b710-231c-487c-bf9d-6aba127a235c[µkat/L]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=651b040d-0155-4089-9589-e31a831f82c7[LoD]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+.Limit Metrics Semantic (Limit Metric 3: LoB, U/L)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 2
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258947003[U/L]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=43cb7e60-5f9b-4b46-beee-3f38fc45f762[LoB]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+.Limit Metrics Semantic (Limit Metric 4: LoB, µkat/L)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 0.03
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:uuid=c459b710-231c-487c-bf9d-6aba127a235c[µkat/L]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=43cb7e60-5f9b-4b46-beee-3f38fc45f762[LoB]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+.Limit Metrics Semantic (Limit Metric 5: LoQ, U/L)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 5
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258947003[U/L]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=d0ef707f-79a4-4eaa-a449-5277a46e99be[LoQ]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+.Limit Metrics Semantic (Limit Metric 6: LoQ, µkat/L)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 0.08
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:uuid=c459b710-231c-487c-bf9d-6aba127a235c[µkat/L]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=d0ef707f-79a4-4eaa-a449-5277a46e99be[LoQ]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+[[test-performed-2-measuring-range]]
+==== Measuring Range Semantic
+
+.Measuring Range Semantic 1: U/L
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Minimum Value
+| Float
+| 4
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Maximum Value
+| Float
+| 4001
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Minimum Value Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Maximum Value Operator
+| Component Display Field
+| k:uuid=6dfacbd5-8344-5794-9fda-bec95b2aa6c9[less than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258947003[U/L]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+.Measuring Range Semantic 2: µkat/L
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Minimum Value
+| Float
+| 0.07
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Maximum Value
+| Float
+| 66.7
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Minimum Value Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Maximum Value Operator
+| Component Display Field
+| k:uuid=6dfacbd5-8344-5794-9fda-bec95b2aa6c9[less than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:uuid=c459b710-231c-487c-bf9d-6aba127a235c[µkat/L]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+[[test-performed-2-population-reference-range]]
+==== Population Reference Range Semantic
+
+.Population Reference Range Semantic 1: Adults (U/L)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Population
+| String
+| Adults
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min
+| Float
+| 11
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max
+| Float
+| 34
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max Operator
+| Component Display Field
+| k:uuid=6f96e8cf-5568-5e49-8a90-aa6c65125ee9[less than]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258947003[U/L]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Interpretation
+| Component Display Field
+| k:sctid=280413001[Normal result]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+.Population Reference Range Semantic 2: Adults (µkat/L)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Population
+| String
+| Adults
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min
+| Float
+| 0.18
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max
+| Float
+| 0.57
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max Operator
+| Component Display Field
+| k:uuid=6f96e8cf-5568-5e49-8a90-aa6c65125ee9[less than]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:uuid=c459b710-231c-487c-bf9d-6aba127a235c[µkat/L]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Interpretation
+| Component Display Field
+| k:sctid=280413001[Normal result]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
