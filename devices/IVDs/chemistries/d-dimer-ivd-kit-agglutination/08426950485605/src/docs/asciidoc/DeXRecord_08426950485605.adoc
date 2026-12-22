@@ -1,0 +1,552 @@
+= DeX Record: HemosIL D-Dimer HS 500
+:toc: left
+:toclevels: 4
+:sectnums:
+:source-highlighter: none
+:record-name: HemosIL D-Dimer HS 500
+:primary-author: Elizabeth Zarrilli
+:reviewer: Amy Altman, PhD
+:review-date: 12/15/2026
+:src-gudid: GUDIDRecord_08426950485605.adoc
+:src-gudid-id: gudid-08426950485605
+:src-510k: 510kDecisionSum_K172903.adoc
+:src-510k-id: dex-k172903
+:src-510k-k090264: 510kDecisionSum_K090264.adoc
+:src-510k-k090264-id: dex-k090264
+
+[abstract]
+DeX record for the Instrumentation Laboratory HemosIL D-Dimer HS 500.
+Each table represents a Semantic of the DeX record and lists a data element, its data type, its value in the record for this device, and its source.
+
+[[record-metadata]]
+== Record Metadata
+
+Primary Author::
+{primary-author}
+
+Reviewer::
+{reviewer}
+
+Reviewer Sign-off Date::
+{review-date}
+
+== Record Structure
+
+The record has two scopes:
+
+Device Scope::
+The following Semantics reference the device Concept:
++
+* GUDID Device Concept
+** Description Semantic(s)
+** Identifier Semantic(s)
+** Stated Definition(s)
+* Device Company Semantic
+* Indication for Use Semantic
+* Predicate Device Semantic
+* Regulatory Classification Semantic
+* Test Performed Semantic(s)
+
+Test Performed Scope::
+There is a _Test Performed Semantic_ for each test performed by the device, unique at the Specimen/Analyte level.
+Every Semantic in this scope references a test performed, therefore there will be one of each Semantic per test performed by the device as they are dependent on the test performed.
+This device has *one* test performed, quantitative D-dimer on a citrated plasma specimen,
+so it has one Results Description Semantic, one Limit Metrics Semantic (limit of detection), three Device Performance Semantics
+(sensitivity, specificity, and negative predictive value), one Measuring Range Semantic, and one Population Reference Range Semantic.
+
+[listing]
+----
+DeX Record: HemosIL D-Dimer HS 500
+│
+└── DEVICE (HemosIL D-Dimer HS 500 [08426950485605])
+    ├── Description Semantic(s)
+    ├── Identifier Semantic(s)
+    ├── Stated Definition Semantic(s)
+    ├── Device Company Semantic
+    ├── Indication for Use Semantic
+    ├── Predicate Device Semantic
+    ├── Regulatory Classification Semantic
+    └── Test Performed Semantic 1 (D-Dimer / Citrated Plasma)
+        ├── Results Description Semantic
+        ├── Limit Metrics Semantic
+        ├── Device Performance Semantic (x3)
+        ├── Measuring Range Semantic
+        └── Population Reference Range Semantic
+----
+
+[[sources]]
+== Sources
+
+Each Source cell in the tables below links to the source document,
+transformed into Asciidoc format,
+which is stored in the same folder as this record.
+LOINC and SNOMED CT values are additionally cited by the terminology release listed below.
+
+GUDID::
+U.S. Food and Drug Administration and U.S. National Library of Medicine.
+AccessGUDID, device record for DI 08426950485605: HemosIL D-Dimer HS 500 00020500100, INSTRUMENTATION LABORATORY COMPANY.
+Accessed December 1, 2026.
+https://accessgudid.nlm.nih.gov/devices/08426950485605 +
+Document: xref:{src-gudid}#{src-gudid-id}[{src-gudid}]
+
+510(k) Decision Summary::
+U.S. Food and Drug Administration, Center for Devices and Radiological Health.
+510(k) Substantial Equivalence Determination Decision Summary: K172903, HemosIL D-Dimer HS 500.
+Applicant: Instrumentation Laboratory Co.
+https://www.accessdata.fda.gov/cdrh_docs/reviews/K172903.pdf +
+Document: xref:{src-510k}#{src-510k-id}[{src-510k}]
+
+510(k) Decision Summary (K090264)::
+U.S. Food and Drug Administration, Center for Devices and Radiological Health.
+510(k) Substantial Equivalence Determination Decision Summary: K090264, HemosIL D-Dimer HS 500.
+Applicant: Instrumentation Laboratory.
+Retrieved December 1, 2026.
+https://www.accessdata.fda.gov/cdrh_docs/pdf9/K090264.pdf +
+Document: xref:{src-510k-k090264}#{src-510k-k090264-id}[{src-510k-k090264}]
+
+LOINC::
+Regenstrief Institute.
+LOINC (Logical Observation Identifiers Names and Codes), Version 2.83, released August 19, 2026.
+Accessed December 15, 2026.
+https://loinc.org/downloads/
+
+SNOMED CT::
+SNOMED International.
+SNOMED CT International Edition, October 2026 Release (effective 20261001; package SnomedCT_InternationalRF2_PRODUCTION_20261001T120000Z).
+Accessed December 15, 2026.
+https://www.nlm.nih.gov/healthit/snomedct/international.html
+
+[[device]]
+== Device
+
+[[device-concept]]
+=== GUDID Device Concept
+
+[[description-semantics]]
+==== Description Semantics
+.Description Semantic 1: Fully Qualified Name
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Language for Description
+| Component Display Field
+| k:uuid=02018e5a-46ba-5297-92f1-6931b9f98a12,06d905ea-c647-3af9-bfe5-2514e135b558,45021920-9567-11e5-8994-feff819cdc9f[English]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Text
+| String
+| HemosIL D-Dimer HS 500 00020500100
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Case Significance
+| Component Display Field
+| k:uuid=ecea41a2-f596-3d98-99d1-771b667e55b8[Insensitive]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Type
+| Component Display Field
+| k:uuid=00791270-77c9-32b6-b34f-d932569bd2bf,5e1fe940-8faf-11db-b606-0800200c9a66[Fully Qualified Name]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+.Description Semantic 2: Regular Name
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Language for Description
+| Component Display Field
+| k:uuid=02018e5a-46ba-5297-92f1-6931b9f98a12,06d905ea-c647-3af9-bfe5-2514e135b558,45021920-9567-11e5-8994-feff819cdc9f[English]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Text
+| String
+| HemosIL D-Dimer HS 500
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Case Significance
+| Component Display Field
+| k:uuid=ecea41a2-f596-3d98-99d1-771b667e55b8[Insensitive]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Type
+| Component Display Field
+| k:uuid=8bfba944-3965-3946-9bcb-1e80a5da63a2,d6fad981-7df6-3388-94d8-238cc0465a79[Regular Name Description Type]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+[[identifier-semantics]]
+==== Identifier Semantics
+
+.Identifier Semantic 1: GS1 Primary DI
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Identifier Source
+| Component Display Field
+| k:uuid=bd5c11e4-b0eb-4971-b5bf-7d1ccc778a73[GS1]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Identifier Value
+| String
+| 08426950485605
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+[[device-company-semantic]]
+=== Device Company Semantic
+
+.Device Company Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Device Labeler
+| Component Display Field
+| k:uuid=8e5d5b74-0c52-4bbf-8305-f82cc2ce7650[INSTRUMENTATION LABORATORY COMPANY]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+[[indication-for-use-semantic]]
+=== Indication for Use Semantic
+
+.Indication for Use Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Indication for Use
+| String
+| Hemosl-L D-Dimer HS 500 is an automated latex enhanced immunoassay for the quantitative determination of D-Dimer in human citrated plasma on the ACL TOP® Family Systems for use, in conjunction with a clinical pretest probability (PTP) assessment model to exclude venous thromboembolism (VTh) in outpatients suspected of deep venous thrombosis (DVT) and pulmonary embolism (PE).
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+|===
+
+[[predicate-device-semantic]]
+=== Predicate Device Semantic
+
+.Predicate Device Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Predicate Device Name
+| Component ID Display Set
+| k:uuid=3be68d35-c40a-5708-ba68-a38a9f6f2c63[HemosIL D-Dimer HS 500 [08426950485605\]]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+[[regulatory-classification-semantic]]
+=== Regulatory Classification Semantic
+
+.Regulatory Classification Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| CLIA Complexity
+| Component Display Field
+| k:uuid=1f0c761c-ce62-49d2-92d3-36c7ba4d80d2[Moderate Complexity Test]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Prescription Status
+| Component Display Field
+| k:uuid=b424f8ba-81b2-49a4-8907-ddc376d44f29[Prescription Required]
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Device Class
+| Component Display Field
+| k:uuid=c6565a03-1223-4f41-902a-837f307c1865[Class II]
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+|===
+
+[[tests-performed]]
+== Tests Performed
+
+IMPORTANT: This device has *one* test performed Semantic, for D-dimer on a citrated plasma specimen.
+Each _Test Performed Semantic_ below is followed by the Semantics that apply to *that* test performed only.
+
+[[test-performed-1]]
+=== Test Performed 1: D-Dimer / Citrated Plasma
+
+[[test-performed-1-specimen]]
+==== Test Performed Semantic
+
+.Test Performed Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Test Performed LOINC Code
+| Component ID Display Set
+|
+* k:uuid=f491cad8-93d2-582f-b3bc-61fa7c9441a2[Fibrin D-dimer FEU [Mass/volume] in Platelet poor plasma [LOINC: 48065-7\]]
+* k:uuid=1318a7ba-82b9-571a-8f8b-181ea87121b1[Fibrin D-dimer [Mass/volume] in Platelet poor plasma by Immunoassay.FEU [LOINC: 48067-3\]]
+| LOINC Version 2.83
+
+| Analyte
+| Component ID Display Set
+| k:uuid=8563388f-3916-4026-9e5b-d12315c2207d[D-Dimer]
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Target
+| Component ID Display Set
+| k:uuid=2716870a-f8f1-432d-8431-853623f1673e[D-Dimer domain included in fibrin soluble derivatives]
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Instrument
+| Component ID Display Set
+|
+* k:uuid=6d90caab-958a-516c-b291-b3fa6601aa67[ACL TOP 350 CTS (08426950784081)]
+* k:uuid=b3ebeb43-2f56-541c-8adf-76e7ee1f57ca[ACL TOP 550 CTS (08426950729242)]
+* k:uuid=a7111a22-7779-59ee-a3c0-a3420e42571b[ACL TOP 750 CTS (08426950784067)]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Specimen
+| Component ID Display Set
+| k:sctid=708048008[Plasma specimen with citrate (specimen)]
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)] +
+SNOMED CT International Edition, October 2026
+
+| Example UCUM Units
+| Component ID Display Set
+| k:sctid=699549001[Nanogram per milliliter fibrinogen equivalent unit]
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-1-results-description]]
+==== Allowed Results Semantic
+
+.Allowed Results Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Allowed Results Set
+| Component ID Display Set
+| k:sctid=699549001[Nanogram per milliliter fibrinogen equivalent unit]
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-1-limit-metrics]]
+==== Limit Metrics Semantic
+
+.Limit Metrics Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 203
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=699549001[Nanogram per milliliter fibrinogen equivalent unit]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=651b040d-0155-4089-9589-e31a831f82c7[LoD]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+[[test-performed-1-device-performance]]
+==== Device Performance Semantic
+
+.Device Performance Semantic (Performance Metric 1: Sensitivity)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Performance Metric
+| Component Display Field
+| k:uuid=b4567d03-228f-4508-aaf1-0401d245b6a1[Sensitivity]
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Performance Metric Value
+| Float
+| 100
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=415067009[Percentage]
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)] +
+SNOMED CT International Edition, October 2026
+
+| Confidence Level
+| Float
+| 95
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Interval Lower Value
+| Float
+| 95.2
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Interval Upper Value
+| Float
+| 100
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+|===
+
+.Device Performance Semantic (Performance Metric 2: Specificity)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Performance Metric
+| Component Display Field
+| k:uuid=8990ee0d-14db-4b86-94fd-67f94478353b[Specificity]
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Performance Metric Value
+| Float
+| 42.3
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=415067009[Percentage]
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)] +
+SNOMED CT International Edition, October 2026
+
+| Confidence Level
+| Float
+| 95
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Interval Lower Value
+| Float
+| 35.7
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Interval Upper Value
+| Float
+| 49.1
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+|===
+
+.Device Performance Semantic (Performance Metric 3: Negative Predictive Value)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Performance Metric
+| Component Display Field
+| k:uuid=9c47a6b3-3532-43cb-8098-def824917951[Negative Predictive Value]
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Performance Metric Value
+| Float
+| 100
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=415067009[Percentage]
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)] +
+SNOMED CT International Edition, October 2026
+
+| Confidence Level
+| Float
+| 95
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Interval Lower Value
+| Float
+| 96.1
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Interval Upper Value
+| Float
+| 100
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+|===
+
+[[test-performed-1-measuring-range]]
+==== Measuring Range Semantic
+
+.Measuring Range Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Minimum Value
+| Float
+| 215
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Maximum Value
+| Float
+| 128000
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)]
+
+| Minimum Value Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Maximum Value Operator
+| Component Display Field
+| k:uuid=6dfacbd5-8344-5794-9fda-bec95b2aa6c9[less than or equal to]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=699549001[Nanogram per milliliter fibrinogen equivalent unit]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-1-population-reference-range]]
+==== Population Reference Range Semantic
+
+.Population Reference Range Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Population
+| String
+| Patient (person)
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Reference Range Min
+| Float
+| 500
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Reference Range Max
+| Float
+| 500
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Reference Range Min Operator
+| Component Display Field
+| k:uuid=6dfacbd5-8344-5794-9fda-bec95b2aa6c9[less than or equal to]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Reference Range Max Operator
+| Component Display Field
+| k:uuid=6dfacbd5-8344-5794-9fda-bec95b2aa6c9[less than or equal to]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=699549001[Nanogram per milliliter fibrinogen equivalent unit]
+| xref:{src-510k-k090264}#{src-510k-k090264-id}[510(k) Decision Summary (K090264)] +
+SNOMED CT International Edition, October 2026
+
+| Interpretation
+| Component ID Display Set
+| k:sctid=280413001[Normal result]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+|===
