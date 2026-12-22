@@ -1,0 +1,774 @@
+= DeX Record: Flowflex Plus COVID-19 + Flu A/B Home Test (Flowflex Plus)
+:toc: left
+:toclevels: 4
+:sectnums:
+:source-highlighter: none
+:record-name: Flowflex Plus COVID-19 + Flu A/B Home Test
+:primary-author: Elizabeth Zarrilli
+:reviewer: Amy Altman, PhD
+:review-date: 12/15/2026
+:src-gudid: GUDIDRecord_00810107290002.adoc
+:src-gudid-id: gudid-00810107290002
+:src-510k: 510kDecisionSum_K250377.adoc
+:src-510k-id: dex-k250377
+:src-ifu: flowflex-plus-ifu.adoc
+
+[abstract]
+DeX record for the ACON Laboratories Flowflex Plus COVID-19 + Flu A/B Home Test.
+Each table represents a Semantic of the DeX record and lists a data element, its data type, its value in the record for this device, and its source.
+
+[[record-metadata]]
+== Record Metadata
+
+Primary Author::
+{primary-author}
+
+Reviewer::
+{reviewer}
+
+Reviewer Sign-off Date::
+{review-date}
+
+== Record Structure
+
+The record has two scopes:
+
+Device Scope::
+The following Semantics reference the device Concept:
++
+* GUDID Device Concept
+** Description Semantic(s)
+** Identifier Semantic(s)
+** Stated Definition(s)
+* Device Company Semantic
+* Indication for Use Semantic
+* Predicate Device Semantic
+* Regulatory Classification Semantic
+* Test Performed Semantic(s)
+
+Test Performed Scope::
+There is a _Test Performed Semantic_ for each test performed by the device, unique at the Specimen/Analyte level.
+Every Semantic in this scope references a test performed, therefore there will be one of each Semantic per test performed by the device as they are dependent on the test performed.
+This device has *three* tests performed,
+so it has three Results Description Semantics, three Limit Metrics Semantics (one limit of detection each), three Device Performance Semantic sets, and so on.
+
+[listing]
+----
+DeX Record: Flowflex Plus COVID-19 + Flu A/B Home Test
+│
+└── DEVICE (Flowflex Plus COVID-19 + Flu A/B Home Test [00810107290002])
+    ├── Description Semantic(s)
+    ├── Identifier Semantic(s)
+    ├── Stated Definition Semantic(s)
+    ├── Device Company Semantic
+    ├── Indication for Use Semantic
+    ├── Predicate Device Semantic
+    ├── Regulatory Classification Semantic
+    ├── Test Performed Semantic 1 (SARS-CoV-2 / Anterior Nasal Swab)
+    │   ├── Results Description Semantic
+    │   ├── Limit Metrics Semantic
+    │   └── Device Performance Semantic
+    ├── Test Performed Semantic 2 (Influenza A / Anterior Nasal Swab)
+    │   ├── Results Description Semantic
+    │   ├── Limit Metrics Semantic
+    │   └── Device Performance Semantic
+    └── Test Performed Semantic 3 (Influenza B / Anterior Nasal Swab)
+        ├── Results Description Semantic
+        ├── Limit Metrics Semantic
+        └── Device Performance Semantic
+----
+
+[[sources]]
+== Sources
+
+Each Source cell in the tables below links to the source document,
+transformed into Asciidoc format,
+which is stored in the same folder as this record.
+LOINC and SNOMED CT values are additionally cited by the terminology release listed below.
+
+GUDID::
+U.S. Food and Drug Administration and U.S. National Library of Medicine.
+AccessGUDID, device record for DI 00810107290002: Flowflex Plus COVID-19 + Flu A/B Home Test, Acon Laboratories, Inc.
+Accessed December 1, 2026.
+https://accessgudid.nlm.nih.gov/devices/00810107290002 +
+Document: xref:{src-gudid}#{src-gudid-id}[{src-gudid}]
+
+510(k) Decision Summary::
+U.S. Food and Drug Administration, Center for Devices and Radiological Health.
+510(k) Substantial Equivalence Determination Decision Summary: K250377, Flowflex Plus COVID-19 + Flu A/B Home Test.
+Applicant: ACON Laboratories, Inc.
+Accessed December 1, 2026.
+https://www.accessdata.fda.gov/cdrh_docs/reviews/K250377.pdf +
+Document: xref:{src-510k}#{src-510k-id}[{src-510k}]
+
+Package Insert (IFU)::
+ACON Laboratories, Inc.
+COVID-19 + Flu A/B Home Test Package Insert (Flowflex Plus COVID-19 + Flu A/B Home Test), REF L03A-R0645, L03A-R0745, L03A-R0845 and L03A-R0945, document 1151623303, effective March 26, 2026.
+Retrieved December 1, 2026, from file Flowflex_Plus_COVID-19_Flu_AB_Home_Test_IFU_Package_Insert_1151623303_Eff2026-03-26.pdf.
+https://flowflexcovid.com/wp-content/uploads/2026/06/510K-Flowflex-Plus-HPI.pdf +
+Document: xref:{src-ifu}[{src-ifu}]
+
+LOINC::
+Regenstrief Institute.
+LOINC (Logical Observation Identifiers Names and Codes), Version 2.83, released August 19, 2026.
+Accessed December 8, 2026.
+https://loinc.org/downloads/
+
+SNOMED CT::
+SNOMED International.
+SNOMED CT International Edition, October 2026 Release (effective 20261001; package SnomedCT_InternationalRF2_PRODUCTION_20261001T120000Z).
+Accessed December 8, 2026.
+https://www.nlm.nih.gov/healthit/snomedct/international.html
+
+[[device]]
+== Device
+
+[[device-concept]]
+=== GUDID Device Concept
+
+[[description-semantics]]
+==== Description Semantics
+.Description Semantic 1: Fully Qualified Name
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Language for Description
+| Component Display Field
+| k:uuid=02018e5a-46ba-5297-92f1-6931b9f98a12,06d905ea-c647-3af9-bfe5-2514e135b558,45021920-9567-11e5-8994-feff819cdc9f[English]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Text
+| String
+| Flowflex Plus COVID-19 + Flu A/B Home Test L03A-R0745
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Case Significance
+| Component Display Field
+| k:uuid=ecea41a2-f596-3d98-99d1-771b667e55b8[Insensitive]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Type
+| Component Display Field
+| k:uuid=00791270-77c9-32b6-b34f-d932569bd2bf,5e1fe940-8faf-11db-b606-0800200c9a66[Fully Qualified Name]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+.Description Semantic 2: Regular Name
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Language for Description
+| Component Display Field
+| k:uuid=02018e5a-46ba-5297-92f1-6931b9f98a12,06d905ea-c647-3af9-bfe5-2514e135b558,45021920-9567-11e5-8994-feff819cdc9f[English]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Text
+| String
+| Flowflex Plus COVID-19 + Flu A/B Home Test
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Case Significance
+| Component Display Field
+| k:uuid=ecea41a2-f596-3d98-99d1-771b667e55b8[Insensitive]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Type
+| Component Display Field
+| k:uuid=8bfba944-3965-3946-9bcb-1e80a5da63a2,d6fad981-7df6-3388-94d8-238cc0465a79[Regular Name Description Type]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+[[identifier-semantics]]
+==== Identifier Semantics
+
+.Identifier Semantic 1: GS1 Primary DI
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Identifier Source
+| Component Display Field
+| k:uuid=bd5c11e4-b0eb-4971-b5bf-7d1ccc778a73[GS1]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Identifier Value
+| String
+| 00810107290002
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+.Identifier Semantic 2: FDA Premarket Submission Number
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Identifier Source
+| Component Display Field
+| k:uuid=8c0fd617-7cd8-4498-8aca-428c5361890b[FDA Premarket Submission Number]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| FDA Submission / Clearance Number
+| String
+| K250377
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+[[device-company-semantic]]
+=== Device Company Semantic
+
+.Device Company Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Device Labeler
+| Component Display Field
+| k:uuid=1f77082f-db29-448a-83c3-ad49c0d89f65[Acon Laboratories, Inc.]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+[[indication-for-use-semantic]]
+=== Indication for Use Semantic
+
+.Indication for Use Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Indication for Use
+| String
+| The Flowflex Plus COVID-19 + Flu A/B Home Test is a lateral flow immunoassay intended for the qualitative detection and differentiation of SARS-CoV-2, influenza A, and influenza B protein antigens directly in anterior nasal swab samples from individuals with signs and symptoms of respiratory tract infection.
+Symptoms of respiratory infections due to SARS-CoV-2 and influenza can be similar.
+
+This test is for non-prescription home use with self-collected anterior nares nasal swab specimens from individuals aged 14 years or older, or with adult-collected anterior nasal swab specimens from individuals two (2) years or older.
+
+All negative results are presumptive and should be confirmed with an FDA-cleared molecular assay when determined to be appropriate by a healthcare provider. Negative results do not rule out infection with influenza, SARS-CoV-2 or other pathogens.
+
+Individuals who test negative and experience continued or worsening respiratory symptoms, such as fever, cough and/or shortness of breath should therefore seek follow-up care from their healthcare provider.
+
+Positive results do not rule out co-infection with other respiratory pathogens and therefore do not substitute for a visit to a healthcare provider or appropriate follow-up.
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+[[predicate-device-semantic]]
+=== Predicate Device Semantic
+
+.Predicate Device Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Predicate Device Name
+| Component ID Display Set
+| k:uuid=2139e277-9ebb-558e-8c53-f8f990d91bde[QuickFinder COVID-19/Flu Antigen Self Test / QuickFinder COVID-19/Flu Antigen Pro Test [08809115900432\]]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+[[regulatory-classification-semantic]]
+=== Regulatory Classification Semantic
+
+.Regulatory Classification Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| CLIA Complexity
+| Component Display Field
+| k:uuid=b10b443c-1848-4c4b-9016-60e9bbc7a1c4[Waived Test]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Prescription Status
+| Component Display Field
+| k:uuid=7de25bc3-ef80-4c48-b5bb-4c4b4b874652[Over the Counter]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Device Class
+| Component Display Field
+| k:uuid=c6565a03-1223-4f41-902a-837f307c1865[Class II]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+[[tests-performed]]
+== Tests Performed
+
+IMPORTANT: This device has *three* test performed Semantics, one per analyte (SARS-CoV-2, influenza A, and influenza B) on the anterior nasal swab specimen.
+Each _Test Performed Semantic_ below is followed by the Semantics that apply to *that* test performed only.
+
+[[test-performed-1]]
+=== Test Performed 1: SARS-CoV-2 / Anterior Nasal Swab
+
+[[test-performed-1-specimen]]
+==== Test Performed Semantic
+
+.Test Performed Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Test Performed LOINC Code
+| Component ID Display Set
+| k:uuid=2bf6e69f-bb05-5567-b937-d637ed2260c6[Influenza virus A and B and SARS-CoV-2 (COVID-19) Ag panel - Upper respiratory specimen by Rapid immunoassay [LOINC: 97099-6\]]
+| LOINC Version 2.83
+
+| Analyte
+| Component ID Display Set
+| k:uuid=d1ad2287-dda1-47b3-b167-37dbbb973b58[SARS-CoV-2]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Target
+| Component ID Display Set
+| k:uuid=38897a74-6239-4777-9d87-86bf7d81751c[Protein antigen from SARS-CoV-2]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Specimen
+| Component ID Display Set
+| k:sctid=697989009[Swab from anterior naris (specimen)]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+
+| Example UCUM Units
+| Component ID Display Set
+| k:sctid=385432009[Not Applicable]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-1-results-description]]
+==== Allowed Results Semantic
+
+.Allowed Results Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Allowed Results Set
+| Component ID Display Set
+|
+* k:sctid=260373001[Detected]
+* k:sctid=260415000[Not Detected]
+* k:sctid=455371000124106[Invalid result]
+* k:sctid=125154007[Specimen unsatisfactory for evaluation]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-1-limit-metrics]]
+==== Limit Metrics Semantic
+
+.Limit Metrics Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 1270
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Example UCUM Units
+| Component Display Field
+| k:uuid=5791683c-78de-477f-98c9-aacffe491fb0[TCID50/mL]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=651b040d-0155-4089-9589-e31a831f82c7[LoD]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+[[test-performed-1-device-performance]]
+==== Device Performance Semantic
+
+.Device Performance Semantic (Performance Metric 1: Sensitivity)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Performance Metric
+| Component Display Field
+| k:uuid=b4567d03-228f-4508-aaf1-0401d245b6a1[Sensitivity]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Performance Metric Value
+| Float
+| 90.4
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=415067009[Percentage]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+
+| Confidence Level
+| Float
+| 95
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Interval Lower Value
+| Float
+| 85.1
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Interval Upper Value
+| Float
+| 94.3
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+.Device Performance Semantic (Performance Metric 2: Specificity)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Performance Metric
+| Component Display Field
+| k:uuid=8990ee0d-14db-4b86-94fd-67f94478353b[Specificity]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Performance Metric Value
+| Float
+| 99.3
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=415067009[Percentage]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+
+| Confidence Level
+| Float
+| 95
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Interval Lower Value
+| Float
+| 98.4
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Interval Upper Value
+| Float
+| 99.9
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+[[test-performed-2]]
+=== Test Performed 2: Influenza A / Anterior Nasal Swab
+
+[[test-performed-2-specimen]]
+==== Test Performed Semantic
+
+.Test Performed Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Test Performed LOINC Code
+| Component ID Display Set
+| k:uuid=2bf6e69f-bb05-5567-b937-d637ed2260c6[Influenza virus A and B and SARS-CoV-2 (COVID-19) Ag panel - Upper respiratory specimen by Rapid immunoassay [LOINC: 97099-6\]]
+| LOINC Version 2.83
+
+| Analyte
+| Component ID Display Set
+| k:uuid=15b096b6-df9a-4570-b0cd-a73ab4a17e62[Influenza A]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Target
+| Component ID Display Set
+| k:uuid=5cdcd490-d113-42e9-adc8-c803764c372d[Protein antigen from Influenza A]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Specimen
+| Component ID Display Set
+| k:sctid=697989009[Swab from anterior naris (specimen)]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+
+| Example UCUM Units
+| Component ID Display Set
+| k:sctid=385432009[Not Applicable]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-2-results-description]]
+==== Allowed Results Semantic
+
+.Allowed Results Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Allowed Results Set
+| Component ID Display Set
+|
+* k:sctid=260373001[Detected]
+* k:sctid=260415000[Not Detected]
+* k:sctid=455371000124106[Invalid result]
+* k:sctid=125154007[Specimen unsatisfactory for evaluation]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-2-limit-metrics]]
+==== Limit Metrics Semantic
+
+.Limit Metrics Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 1870
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Example UCUM Units
+| Component Display Field
+| k:uuid=5791683c-78de-477f-98c9-aacffe491fb0[TCID50/mL]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=651b040d-0155-4089-9589-e31a831f82c7[LoD]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+[[test-performed-2-device-performance]]
+==== Device Performance Semantic
+
+.Device Performance Semantic (Performance Metric 1: Sensitivity)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Performance Metric
+| Component Display Field
+| k:uuid=b4567d03-228f-4508-aaf1-0401d245b6a1[Sensitivity]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Performance Metric Value
+| Float
+| 91.6
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=415067009[Percentage]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+
+| Confidence Level
+| Float
+| 95
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Interval Lower Value
+| Float
+| 83.4
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Interval Upper Value
+| Float
+| 96.5
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+.Device Performance Semantic (Performance Metric 2: Specificity)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Performance Metric
+| Component Display Field
+| k:uuid=8990ee0d-14db-4b86-94fd-67f94478353b[Specificity]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Performance Metric Value
+| Float
+| 99.8
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=415067009[Percentage]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+
+| Confidence Level
+| Float
+| 95
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Interval Lower Value
+| Float
+| 99.1
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Interval Upper Value
+| Float
+| 100
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+[[test-performed-3]]
+=== Test Performed 3: Influenza B / Anterior Nasal Swab
+
+[[test-performed-3-specimen]]
+==== Test Performed Semantic
+
+.Test Performed Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Test Performed LOINC Code
+| Component ID Display Set
+| k:uuid=2bf6e69f-bb05-5567-b937-d637ed2260c6[Influenza virus A and B and SARS-CoV-2 (COVID-19) Ag panel - Upper respiratory specimen by Rapid immunoassay [LOINC: 97099-6\]]
+| LOINC Version 2.83
+
+| Analyte
+| Component ID Display Set
+| k:uuid=73472010-f7b2-4f4b-a01c-3f047ba50643[Influenza B]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Target
+| Component ID Display Set
+| k:uuid=bfad79cf-577e-4c6e-99c4-e62273e7719f[Protein antigen from Influenza B]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Specimen
+| Component ID Display Set
+| k:sctid=697989009[Swab from anterior naris (specimen)]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+
+| Example UCUM Units
+| Component ID Display Set
+| k:sctid=385432009[Not Applicable]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-3-results-description]]
+==== Allowed Results Semantic
+
+.Allowed Results Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Allowed Results Set
+| Component ID Display Set
+|
+* k:sctid=260373001[Detected]
+* k:sctid=260415000[Not Detected]
+* k:sctid=455371000124106[Invalid result]
+* k:sctid=125154007[Specimen unsatisfactory for evaluation]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-3-limit-metrics]]
+==== Limit Metrics Semantic
+
+.Limit Metrics Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 18.6
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Example UCUM Units
+| Component Display Field
+| k:uuid=5791683c-78de-477f-98c9-aacffe491fb0[TCID50/mL]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=651b040d-0155-4089-9589-e31a831f82c7[LoD]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+[[test-performed-3-device-performance]]
+==== Device Performance Semantic
+
+.Device Performance Semantic (Performance Metric 1: Sensitivity)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Performance Metric
+| Component Display Field
+| k:uuid=b4567d03-228f-4508-aaf1-0401d245b6a1[Sensitivity]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Performance Metric Value
+| Float
+| 93.6
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=415067009[Percentage]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+
+| Confidence Level
+| Float
+| 95
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Interval Lower Value
+| Float
+| 82.5
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Interval Upper Value
+| Float
+| 98.7
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+.Device Performance Semantic (Performance Metric 2: Specificity)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Performance Metric
+| Component Display Field
+| k:uuid=8990ee0d-14db-4b86-94fd-67f94478353b[Specificity]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Performance Metric Value
+| Float
+| 99.7
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=415067009[Percentage]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+
+| Confidence Level
+| Float
+| 95
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Interval Lower Value
+| Float
+| 98.9
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Interval Upper Value
+| Float
+| 99.9
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
