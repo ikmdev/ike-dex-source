@@ -1,0 +1,573 @@
+= DeX Record: LIAISON® CMV IgG
+:toc: left
+:toclevels: 4
+:sectnums:
+:source-highlighter: none
+:record-name: LIAISON® CMV IgG
+:primary-author: Elizabeth Zarrilli
+:reviewer: Amy Altman, PhD
+:review-date: 12/15/2026
+:src-gudid: GUDIDRecord_08056771101905.adoc
+:src-gudid-id: gudid-08056771101905
+:src-510k: 510kDecisionSum_K162969.adoc
+:src-510k-id: dex-k162969
+:src-510k-summary: 510kSummary_K162969.adoc
+:src-510k-summary-id: ext-fda-k162969-510k-summary
+
+[abstract]
+DeX record for the DiaSorin LIAISON® CMV IgG.
+Each table represents a Semantic of the DeX record and lists a data element, its data type, its value in the record for this device, and its source.
+
+[[record-metadata]]
+== Record Metadata
+
+Primary Author::
+{primary-author}
+
+Reviewer::
+{reviewer}
+
+Reviewer Sign-off Date::
+{review-date}
+
+== Record Structure
+
+The record has two scopes:
+
+Device Scope::
+The following Semantics reference the device Concept:
++
+* GUDID Device Concept
+** Description Semantic(s)
+** Identifier Semantic(s)
+** Stated Definition(s)
+* Device Company Semantic
+* Indication for Use Semantic
+* Predicate Device Semantic
+* Regulatory Classification Semantic
+* Test Performed Semantic(s)
+
+Test Performed Scope::
+There is a _Test Performed Semantic_ for each test performed by the device, unique at the Specimen/Analyte level.
+Every Semantic in this scope references a test performed, therefore there will be one of each Semantic per test performed by the device as they are dependent on the test performed.
+This device has *one* test performed, qualitative IgG antibody detection to human cytomegalovirus on a serum specimen,
+so it has one Associated Devices Semantic, one Results Description Semantic, two Device Performance Semantics (sensitivity and specificity),
+and three Population Reference Range Semantics (negative, equivocal, and positive).
+
+[listing]
+----
+DeX Record: LIAISON® CMV IgG
+│
+└── DEVICE (LIAISON® CMV IgG [08056771101905])
+    ├── Description Semantic(s)
+    ├── Identifier Semantic(s)
+    ├── Stated Definition Semantic(s)
+    ├── Device Company Semantic
+    ├── Indication for Use Semantic
+    ├── Predicate Device Semantic
+    ├── Regulatory Classification Semantic
+    └── Test Performed Semantic 1 (CMV IgG / Serum)
+        ├── Associated Devices Semantic
+        ├── Results Description Semantic
+        ├── Device Performance Semantic
+        └── Population Reference Range Semantic (x3)
+----
+
+[[sources]]
+== Sources
+
+Each Source cell in the tables below links to the source document,
+transformed into Asciidoc format,
+which is stored in the same folder as this record.
+LOINC and SNOMED CT values are additionally cited by the terminology release listed below.
+
+GUDID::
+U.S. Food and Drug Administration and U.S. National Library of Medicine.
+AccessGUDID, device record for DI 08056771101905: LIAISON CMV IgG, DIASORIN SPA.
+Accessed December 10, 2026.
+https://accessgudid.nlm.nih.gov/devices/08056771101905 +
+Document: xref:{src-gudid}#{src-gudid-id}[{src-gudid}]
+
+510(k) Decision Summary::
+U.S. Food and Drug Administration, Center for Devices and Radiological Health.
+SPECIAL 510(k): Device Modification, OIR Decision Summary, Document Number K162969: LIAISON CMV IgG; previously cleared device K040290.
+Submitter: DiaSorin (the applicant named in the attached 510(k) summary).
+Retrieved December 1, 2026.
+https://www.accessdata.fda.gov/cdrh_docs/reviews/K162969.pdf +
+Document: xref:{src-510k}#{src-510k-id}[{src-510k}]
+
+510(k) Summary::
+U.S. Food and Drug Administration (clearance letter); DiaSorin Incorporated (510(k) summary).
+510(k) Summary, K162969, LIAISON CMV IgG and LIAISON CMV IgG Serum Control Set.
+Retrieved December 1, 2026.
+https://www.accessdata.fda.gov/cdrh_docs/reviews/K162969.pdf +
+Document: xref:{src-510k-summary}#{src-510k-summary-id}[{src-510k-summary}]
+
+LOINC::
+Regenstrief Institute.
+LOINC (Logical Observation Identifiers Names and Codes), Version 2.83, released August 19, 2026.
+Accessed December 10, 2026.
+https://loinc.org/downloads/
+
+SNOMED CT::
+SNOMED International.
+SNOMED CT International Edition, October 2026 Release (effective 20261001; package SnomedCT_InternationalRF2_PRODUCTION_20261001T120000Z).
+Accessed December 10, 2026.
+https://www.nlm.nih.gov/healthit/snomedct/international.html
+
+[[device]]
+== Device
+
+[[device-concept]]
+=== GUDID Device Concept
+
+[[description-semantics]]
+==== Description Semantics
+.Description Semantic 1: Fully Qualified Name
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Language for Description
+| Component Display Field
+| k:uuid=02018e5a-46ba-5297-92f1-6931b9f98a12,06d905ea-c647-3af9-bfe5-2514e135b558,45021920-9567-11e5-8994-feff819cdc9f[English]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Text
+| String
+| LIAISON® CMV IgG 310740
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Case Significance
+| Component Display Field
+| k:uuid=ecea41a2-f596-3d98-99d1-771b667e55b8[Insensitive]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Type
+| Component Display Field
+| k:uuid=00791270-77c9-32b6-b34f-d932569bd2bf,5e1fe940-8faf-11db-b606-0800200c9a66[Fully Qualified Name]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+.Description Semantic 2: Regular Name
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Language for Description
+| Component Display Field
+| k:uuid=02018e5a-46ba-5297-92f1-6931b9f98a12,06d905ea-c647-3af9-bfe5-2514e135b558,45021920-9567-11e5-8994-feff819cdc9f[English]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Text
+| String
+| LIAISON® CMV IgG
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Case Significance
+| Component Display Field
+| k:uuid=ecea41a2-f596-3d98-99d1-771b667e55b8[Insensitive]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Type
+| Component Display Field
+| k:uuid=8bfba944-3965-3946-9bcb-1e80a5da63a2,d6fad981-7df6-3388-94d8-238cc0465a79[Regular Name Description Type]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+[[identifier-semantics]]
+==== Identifier Semantics
+
+.Identifier Semantic 1: GS1 Primary DI
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Identifier Source
+| Component Display Field
+| k:uuid=bd5c11e4-b0eb-4971-b5bf-7d1ccc778a73[GS1]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Identifier Value
+| String
+| 08056771101905
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+.Identifier Semantic 2: FDA Premarket Submission Number
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Identifier Source
+| Component Display Field
+| k:uuid=8c0fd617-7cd8-4498-8aca-428c5361890b[FDA Premarket Submission Number]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| FDA Submission / Clearance Number
+| String
+| K162969
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+[[device-company-semantic]]
+=== Device Company Semantic
+
+.Device Company Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Device Labeler
+| Component Display Field
+| k:uuid=7234af39-970d-446d-81fe-362626859588[DIASORIN SPA]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+[[indication-for-use-semantic]]
+=== Indication for Use Semantic
+
+.Indication for Use Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Indication for Use
+| String
+| The LIAISON® CMV IgG assay uses chemiluminescent immunoassay (CLIA) technology on the LIAISON® Analyzer family* for the qualitative determination of IgG antibodies to human cytomegalovirus (hCMV) in human serum. It is intended to be used as an aid in the determination of serological status to CMV.
+
+The DiaSorin LIAISON® CMV IgG Serum Control Set is intended for use as assayed quality control samples to monitor the performance of the LIAISON® CMV IgG assay on the LIAISON® Analyzer family*. The performance characteristics of the LIAISON® CMV IgG controls have not been established for any other assay or instrument platforms different from the LIAISON® and LIAISON® XL.
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+xref:{src-510k-summary}#{src-510k-summary-id}[510(k) Summary]
+|===
+
+[[predicate-device-semantic]]
+=== Predicate Device Semantic
+
+.Predicate Device Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Predicate Device Name
+| Component ID Display Set
+| k:uuid=c31513f0-98f2-4b93-bce7-d0686c5a8dd3[DiaSorin LIAISON® CMV IgG]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+[[regulatory-classification-semantic]]
+=== Regulatory Classification Semantic
+
+.Regulatory Classification Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| CLIA Complexity
+| Component Display Field
+| k:uuid=1f0c761c-ce62-49d2-92d3-36c7ba4d80d2[Moderate Complexity Test]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Prescription Status
+| Component Display Field
+| k:uuid=b424f8ba-81b2-49a4-8907-ddc376d44f29[Prescription Required]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Device Class
+| Component Display Field
+| k:uuid=c6565a03-1223-4f41-902a-837f307c1865[Class II]
+| xref:{src-510k-summary}#{src-510k-summary-id}[510(k) Summary]
+|===
+
+[[tests-performed]]
+== Tests Performed
+
+IMPORTANT: This device has *one* test performed Semantic, for IgG antibodies to human cytomegalovirus (hCMV) on a serum specimen.
+Each _Test Performed Semantic_ below is followed by the Semantics that apply to *that* test performed only.
+
+[[test-performed-1]]
+=== Test Performed 1: CMV IgG / Serum
+
+[[test-performed-1-specimen]]
+==== Test Performed Semantic
+
+.Test Performed Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Test Performed LOINC Code
+| Component ID Display Set
+| k:uuid=b2516b79-f463-5014-b8c9-79f36f4acc4e[Cytomegalovirus IgG Ab [Presence] in Serum or Plasma by Immunoassay [LOINC: 13949-3\]]
+| LOINC Version 2.83
+
+| Analyte
+| Component ID Display Set
+| k:uuid=1140e7f6-ec9a-4153-9782-a5c99eb80ae7[IgG antibodies to human cytomegalovirus (Analyte)]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Target
+| Component ID Display Set
+| k:uuid=c40d0c91-5253-4b7f-bdb7-6b7d05988f03[IgG antibodies to human cytomegalovirus (Target)]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Instrument
+| Component ID Display Set
+|
+* k:uuid=c2b4255b-e525-5fb0-a43a-b39c8c6170e0[LIAISON Analyzer (08056771101455)]
+* k:uuid=139e055e-2e03-54e4-9456-fafc13bf2a7a[LIAISON® XL (08056771102148)]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Specimen
+| Component ID Display Set
+| k:sctid=119364003[Serum specimen (specimen)]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+
+| Example UCUM Units
+| Component ID Display Set
+| k:sctid=258948008[Unit/milliliter]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-1-associated-devices]]
+==== Associated Devices Semantic
+
+.Associated Devices Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Associated Devices
+| Component ID Display Set
+| k:uuid=b05c534f-4010-5083-89e2-f5ad1bfc62ad[LIAISON® CMV IgG Serum Control Set (08056771102933)]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+[[test-performed-1-results-description]]
+==== Allowed Results Semantic
+
+.Allowed Results Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Allowed Results Set
+| Component ID Display Set
+|
+* k:sctid=42425007[Equivocal]
+* k:sctid=260385009[Negative]
+* k:sctid=10828004[Positive]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-1-device-performance]]
+==== Device Performance Semantic
+
+.Device Performance Semantic (Performance Metric 1: Sensitivity)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Performance Metric
+| Component Display Field
+| k:uuid=b4567d03-228f-4508-aaf1-0401d245b6a1[Sensitivity]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Performance Metric Value
+| Float
+| 100
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=415067009[Percentage]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+
+| Confidence Level
+| Float
+| 95
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Interval Lower Value
+| Float
+| 97.95
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Interval Upper Value
+| Float
+| 100
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+.Device Performance Semantic (Performance Metric 2: Specificity)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Performance Metric
+| Component Display Field
+| k:uuid=8990ee0d-14db-4b86-94fd-67f94478353b[Specificity]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Performance Metric Value
+| Float
+| 96.13
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=415067009[Percentage]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+
+| Confidence Level
+| Float
+| 95
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Interval Lower Value
+| Float
+| 91.92
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Interval Upper Value
+| Float
+| 98.84
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+|===
+
+[[test-performed-1-population-reference-range]]
+==== Population Reference Range Semantic
+
+.Population Reference Range Semantic 1: Negative
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Population
+| String
+| Patient (person)
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Reference Range Min
+| Float
+| 0
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Reference Range Max
+| Float
+| 0.6
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Reference Range Min Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Reference Range Max Operator
+| Component Display Field
+| k:uuid=6f96e8cf-5568-5e49-8a90-aa6c65125ee9[less than]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258948008[Unit/milliliter]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+
+| Interpretation
+| Component ID Display Set
+| k:sctid=260385009[Negative]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+|===
+
+.Population Reference Range Semantic 2: Equivocal
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Population
+| String
+| Patient (person)
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Reference Range Min
+| Float
+| 0.6
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Reference Range Max
+| Float
+| 0.69
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Reference Range Min Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Reference Range Max Operator
+| Component Display Field
+| k:uuid=6dfacbd5-8344-5794-9fda-bec95b2aa6c9[less than or equal to]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258948008[Unit/milliliter]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+
+| Interpretation
+| Component ID Display Set
+| k:sctid=42425007[Equivocal]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+|===
+
+.Population Reference Range Semantic 3: Positive
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Population
+| String
+| Patient (person)
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Reference Range Min
+| Float
+| 0.7
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Reference Range Max
+| Float
+| 0.7
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Reference Range Min Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Reference Range Max Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258948008[Unit/milliliter]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+
+| Interpretation
+| Component ID Display Set
+| k:sctid=10828004[Positive]
+| xref:{src-510k}#{src-510k-id}[510(k) Decision Summary] +
+SNOMED CT International Edition, October 2026
+|===
