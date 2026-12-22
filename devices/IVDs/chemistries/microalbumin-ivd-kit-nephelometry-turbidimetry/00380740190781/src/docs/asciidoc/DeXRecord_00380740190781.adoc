@@ -1,0 +1,1037 @@
+= DeX Record: Microalbumin 640 Tests (Alinity)
+:toc: left
+:toclevels: 4
+:sectnums:
+:source-highlighter: none
+:record-name: Microalbumin 640 Tests
+:primary-author: Elizabeth Zarrilli
+:reviewer: Amy Altman, PhD
+:review-date: 12/14/2026
+:src-gudid: GUDIDRecord_00380740190781.adoc
+:src-gudid-id: gudid-00380740190781
+:src-ifu: alinity-c-microalbumin-ifu.adoc
+
+[abstract]
+DeX record for the Abbott Ireland Alinity Microalbumin 640 Tests.
+Each table represents a Semantic of the DeX record and lists a data element, its data type, its value in the record for this device, and its source.
+
+[[record-metadata]]
+== Record Metadata
+
+Primary Author::
+{primary-author}
+
+Reviewer::
+{reviewer}
+
+Reviewer Sign-off Date::
+{review-date}
+
+== Record Structure
+
+The record has two scopes:
+
+Device Scope::
+The following Semantics reference the device Concept:
++
+* GUDID Device Concept
+** Description Semantic(s)
+** Identifier Semantic(s)
+** Stated Definition(s)
+* Device Company Semantic
+* Indication for Use Semantic
+* Regulatory Classification Semantic
+* Test Performed Semantic(s)
+
+Test Performed Scope::
+There is a _Test Performed Semantic_ for each test performed by the device, unique at the Specimen/Analyte level.
+Every Semantic in this scope references a test performed.
+This device has *three* tests performed (spot, timed, and 24 hour urine collections),
+so it has three Results Description Semantics.
+Limits and the measuring range are recorded in µg/mL (the mg/L values are a scaled form of the same measurements and are not recorded separately),
+so each test also has three Limit Metrics Semantics (limit of detection, limit of blank, and limit of quantitation)
+and one Measuring Range Semantic,
+for a total of nine Limit Metrics Semantics and three Measuring Range Semantics.
+The timed and 24 hour urine tests also have three Population Reference Range Semantics each
+(normal, microalbuminuria, and albuminuria),
+for a total of six Population Reference Range Semantics.
+The spot urine test has no Population Reference Range Semantics.
+
+[listing]
+----
+DeX Record: Microalbumin 640 Tests
+│
+└── DEVICE (Microalbumin 640 Tests [00380740190781])
+    ├── Description Semantic(s)
+    ├── Identifier Semantic(s)
+    ├── Stated Definition Semantic(s)
+    ├── Device Company Semantic
+    ├── Indication for Use Semantic
+    ├── Regulatory Classification Semantic
+    ├── Test Performed Semantic 1 (Microalbumin / Spot Urine)
+    │   ├── Results Description Semantic
+    │   ├── Limit Metrics Semantic (x3: LoD, LoB, LoQ)
+    │   └── Measuring Range Semantic
+    ├── Test Performed Semantic 2 (Microalbumin / Timed Urine)
+    │   ├── Results Description Semantic
+    │   ├── Limit Metrics Semantic (x3: LoD, LoB, LoQ)
+    │   ├── Measuring Range Semantic
+    │   └── Population Reference Range Semantic (x3)
+    └── Test Performed Semantic 3 (Microalbumin / 24 Hour Urine)
+        ├── Results Description Semantic
+        ├── Limit Metrics Semantic (x3: LoD, LoB, LoQ)
+        ├── Measuring Range Semantic
+        └── Population Reference Range Semantic (x3)
+----
+
+[[sources]]
+== Sources
+
+Each Source cell in the tables below links to the source document,
+transformed into Asciidoc format,
+which is stored in the same folder as this record.
+LOINC and SNOMED CT values are additionally cited by the terminology release listed below.
+This device is exempt from premarket notification, so there is no 510(k) Decision Summary for the device.
+
+GUDID::
+U.S. Food and Drug Administration and U.S. National Library of Medicine.
+AccessGUDID, device record for DI 00380740190781: Alinity 08P0424, ABBOTT IRELAND.
+Accessed December 4, 2026.
+https://accessgudid.nlm.nih.gov/devices/00380740190781 +
+Document: xref:{src-gudid}#{src-gudid-id}[{src-gudid}]
+
+Package Insert (IFU)::
+Abbott Ireland, Diagnostics Division (manufacturer), and Abbott Laboratories.
+Microalbumin (uAlb) Package Insert for the Alinity c system, document H15651R01, created November 2020, list number 08P0424.
+Retrieved December 4, 2026, from file Microalbumin.pdf; the document names the Abbott Core Laboratory site as its source, and its exact address is unconfirmed. +
+https://www.corelaboratory.abbott +
+Document: xref:{src-ifu}[{src-ifu}]
+
+FDA Product Classification Database::
+U.S. Food and Drug Administration.
+Product Classification Database, product code JIQ (turbidimetric method, protein or albumin (urinary, non-quant.)), device class.
+Accessed December 7, 2026.
+https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm?ID=JIQ
+
+LOINC::
+Regenstrief Institute.
+LOINC (Logical Observation Identifiers Names and Codes), Version 2.83, released August 19, 2026.
+Accessed December 7, 2026.
+https://loinc.org/downloads/
+
+SNOMED CT::
+SNOMED International.
+SNOMED CT International Edition, October 2026 Release (effective 20261001; package SnomedCT_InternationalRF2_PRODUCTION_20261001T120000Z).
+Accessed December 7, 2026.
+https://www.nlm.nih.gov/healthit/snomedct/international.html
+
+[[device]]
+== Device
+
+[[device-concept]]
+=== GUDID Device Concept
+
+[[description-semantics]]
+==== Description Semantics
+.Description Semantic 1: Fully Qualified Name
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Language for Description
+| Component Display Field
+| k:uuid=02018e5a-46ba-5297-92f1-6931b9f98a12,06d905ea-c647-3af9-bfe5-2514e135b558,45021920-9567-11e5-8994-feff819cdc9f[English]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Text
+| String
+| Alinity 08P0424
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Case Significance
+| Component Display Field
+| k:uuid=ecea41a2-f596-3d98-99d1-771b667e55b8[Insensitive]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Type
+| Component Display Field
+| k:uuid=00791270-77c9-32b6-b34f-d932569bd2bf,5e1fe940-8faf-11db-b606-0800200c9a66[Fully Qualified Name]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+.Description Semantic 2: Regular Name
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Language for Description
+| Component Display Field
+| k:uuid=02018e5a-46ba-5297-92f1-6931b9f98a12,06d905ea-c647-3af9-bfe5-2514e135b558,45021920-9567-11e5-8994-feff819cdc9f[English]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Text
+| String
+| Microalbumin 640 Tests
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Case Significance
+| Component Display Field
+| k:uuid=ecea41a2-f596-3d98-99d1-771b667e55b8[Insensitive]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Description Type
+| Component Display Field
+| k:uuid=8bfba944-3965-3946-9bcb-1e80a5da63a2,d6fad981-7df6-3388-94d8-238cc0465a79[Regular Name Description Type]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+[[identifier-semantics]]
+==== Identifier Semantics
+
+.Identifier Semantic 1: GS1 Primary DI
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Identifier Source
+| Component Display Field
+| k:uuid=bd5c11e4-b0eb-4971-b5bf-7d1ccc778a73[GS1]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Identifier Value
+| String
+| 00380740190781
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+[[device-company-semantic]]
+=== Device Company Semantic
+
+.Device Company Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Device Labeler
+| Component Display Field
+| k:uuid=bb2a8964-1f11-4cb8-8f14-bfb282a470b5[ABBOTT IRELAND]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+|===
+
+[[indication-for-use-semantic]]
+=== Indication for Use Semantic
+
+.Indication for Use Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Indication for Use
+| String
+| The Microalbumin assay is used for the quantitative measurement of albumin in human urine on the Alinity c system.
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+[[regulatory-classification-semantic]]
+=== Regulatory Classification Semantic
+
+.Regulatory Classification Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| CLIA Complexity
+| Component Display Field
+| k:uuid=1f0c761c-ce62-49d2-92d3-36c7ba4d80d2[Moderate Complexity Test]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Prescription Status
+| Component Display Field
+| k:uuid=b424f8ba-81b2-49a4-8907-ddc376d44f29[Prescription Required]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Device Class
+| Component Display Field
+| k:uuid=3fc148fd-c1a1-4b41-b378-c3c2aa24909d[Class I]
+| FDA Product Classification Database
+|===
+
+[[tests-performed]]
+== Tests Performed
+
+IMPORTANT: This device has *three* tests performed, one per urine collection type (spot, timed, and 24 hour) for the microalbumin analyte.
+Each _Test Performed Semantic_ below is followed by the Semantics that apply to *that* test performed only:
+Results Description, Limit Metrics, Measuring Range, and (for the timed and 24 hour collections) Population Reference Range.
+Limits and the measuring range are recorded in µg/mL,
+so each test has a Limit Metrics Semantic for each limit type and one Measuring Range Semantic.
+
+[[test-performed-1]]
+=== Test Performed 1: Microalbumin / Spot Urine
+
+[[test-performed-1-specimen]]
+==== Test Performed Semantic
+
+.Test Performed Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Test Performed LOINC Code
+| Component ID Display Set
+| k:uuid=7a33acb9-5da3-5a8e-a0ea-7c05e56faf02[Microalbumin [Mass/volume\] in Urine [LOINC: 14957-5\]]
+| LOINC Version 2.83
+
+| Analyte
+| Component ID Display Set
+| k:uuid=0103182c-9457-447b-b239-8188d9e6108c[Microalbumin (Analyte)]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Target
+| Component ID Display Set
+| k:uuid=53d22976-3e62-4da1-8b89-9ae580737230[Microalbumin (Target)]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Instrument
+| Component ID Display Set
+|
+* k:uuid=b73fce1e-308a-5886-a5e1-5ed0b80c36bd[Alinity ci-series System Control Module (00380740137410)]
+* k:uuid=8cb8c9cb-b6b6-50b6-865b-aebc478ecc4c[Alinity c Processing Module (00380740137380)]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Specimen
+| Component ID Display Set
+| k:sctid=278020009[Spot urine specimen (specimen)]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Example UCUM Units
+| Component ID Display Set
+|
+* k:sctid=258801007[µg/mL]
+* k:sctid=258796002[mg/L]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-1-results-description]]
+==== Allowed Results Semantic
+
+.Allowed Results Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Allowed Results Set
+| Component ID Display Set
+|
+* k:sctid=258801007[µg/mL]
+* k:sctid=258796002[mg/L]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-1-limit-metrics]]
+==== Limit Metrics Semantic
+
+.Limit Metrics Semantic (Limit Metric 1: LoD)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 0.4
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258801007[µg/mL]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=651b040d-0155-4089-9589-e31a831f82c7[LoD]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+.Limit Metrics Semantic (Limit Metric 2: LoB)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 0.2
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258801007[µg/mL]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=43cb7e60-5f9b-4b46-beee-3f38fc45f762[LoB]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+.Limit Metrics Semantic (Limit Metric 3: LoQ)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 1.3
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258801007[µg/mL]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=d0ef707f-79a4-4eaa-a449-5277a46e99be[LoQ]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+[[test-performed-1-measuring-range]]
+==== Measuring Range Semantic
+
+.Measuring Range Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Minimum Value
+| Float
+| 5
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Maximum Value
+| Float
+| 500
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Minimum Value Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Maximum Value Operator
+| Component Display Field
+| k:uuid=6dfacbd5-8344-5794-9fda-bec95b2aa6c9[less than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258801007[µg/mL]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-2]]
+=== Test Performed 2: Microalbumin / Timed Urine
+
+[[test-performed-2-specimen]]
+==== Test Performed Semantic
+
+.Test Performed Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Test Performed LOINC Code
+| Component ID Display Set
+|
+* k:uuid=1f64fd61-d0ec-5651-b1f8-9fd036eab67d[Microalbumin [Mass/time\] in Urine collected for unspecified duration [LOINC: 49023-5\]]
+* k:uuid=f08ae638-d6b2-5980-b64c-7cf72db64806[Microalbumin [Mass/volume\] in Urine collected for unspecified duration [LOINC: 100158-5\]]
+| LOINC Version 2.83
+
+| Analyte
+| Component ID Display Set
+| k:uuid=0103182c-9457-447b-b239-8188d9e6108c[Microalbumin (Analyte)]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Target
+| Component ID Display Set
+| k:uuid=53d22976-3e62-4da1-8b89-9ae580737230[Microalbumin (Target)]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Instrument
+| Component ID Display Set
+|
+* k:uuid=b73fce1e-308a-5886-a5e1-5ed0b80c36bd[Alinity ci-series System Control Module (00380740137410)]
+* k:uuid=8cb8c9cb-b6b6-50b6-865b-aebc478ecc4c[Alinity c Processing Module (00380740137380)]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Specimen
+| Component ID Display Set
+| k:sctid=409821005[Timed urine specimen (specimen)]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Example UCUM Units
+| Component ID Display Set
+|
+* k:sctid=258837002[µg/min]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-2-results-description]]
+==== Allowed Results Semantic
+
+.Allowed Results Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Allowed Results Set
+| Component ID Display Set
+|
+* k:sctid=258837002[µg/min]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-2-limit-metrics]]
+==== Limit Metrics Semantic
+
+.Limit Metrics Semantic (Limit Metric 1: LoD)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 0.4
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258801007[µg/mL]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=651b040d-0155-4089-9589-e31a831f82c7[LoD]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+.Limit Metrics Semantic (Limit Metric 2: LoB)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 0.2
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258801007[µg/mL]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=43cb7e60-5f9b-4b46-beee-3f38fc45f762[LoB]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+.Limit Metrics Semantic (Limit Metric 3: LoQ)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 1.3
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258801007[µg/mL]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=d0ef707f-79a4-4eaa-a449-5277a46e99be[LoQ]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+[[test-performed-2-measuring-range]]
+==== Measuring Range Semantic
+
+.Measuring Range Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Minimum Value
+| Float
+| 5
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Maximum Value
+| Float
+| 500
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Minimum Value Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Maximum Value Operator
+| Component Display Field
+| k:uuid=6dfacbd5-8344-5794-9fda-bec95b2aa6c9[less than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258801007[µg/mL]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-2-population-reference-range]]
+==== Population Reference Range Semantic
+
+.Population Reference Range Semantic 1: Adult (Normal result)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Population
+| String
+| Adult
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min
+| Float
+| 0
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max
+| Float
+| 20
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max Operator
+| Component Display Field
+| k:uuid=6f96e8cf-5568-5e49-8a90-aa6c65125ee9[less than]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258837002[µg/min]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Interpretation
+| Component ID Display Set
+| k:sctid=280413001[Normal result]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+.Population Reference Range Semantic 2: Adult (Microalbuminuria)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Population
+| String
+| Adult
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min
+| Float
+| 20
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max
+| Float
+| 199
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max Operator
+| Component Display Field
+| k:uuid=6dfacbd5-8344-5794-9fda-bec95b2aa6c9[less than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258837002[µg/min]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Interpretation
+| Component ID Display Set
+| k:sctid=312975006[Microalbuminuria]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+.Population Reference Range Semantic 3: Adult (Albuminuria)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Population
+| String
+| Adult
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min
+| Float
+| 200
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max
+| Float
+| 200
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258837002[µg/min]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Interpretation
+| Component ID Display Set
+| k:sctid=274769005[Albuminuria]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-3]]
+=== Test Performed 3: Microalbumin / 24 Hour Urine
+
+[[test-performed-3-specimen]]
+==== Test Performed Semantic
+
+.Test Performed Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Test Performed LOINC Code
+| Component ID Display Set
+|
+* k:uuid=64a0ba31-4c76-5dd6-8e3f-999be0effd7d[Microalbumin [Mass/time\] in 24 hour Urine [LOINC: 14956-7\]]
+* k:uuid=bbbba413-c424-5347-bb1e-b6ac6970c35b[Microalbumin [Mass/volume\] in 24 hour Urine [LOINC: 30003-8\]]
+| LOINC Version 2.83
+
+| Analyte
+| Component ID Display Set
+| k:uuid=0103182c-9457-447b-b239-8188d9e6108c[Microalbumin (Analyte)]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Target
+| Component ID Display Set
+| k:uuid=53d22976-3e62-4da1-8b89-9ae580737230[Microalbumin (Target)]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Instrument
+| Component ID Display Set
+|
+* k:uuid=b73fce1e-308a-5886-a5e1-5ed0b80c36bd[Alinity ci-series System Control Module (00380740137410)]
+* k:uuid=8cb8c9cb-b6b6-50b6-865b-aebc478ecc4c[Alinity c Processing Module (00380740137380)]
+| xref:{src-gudid}#{src-gudid-id}[GUDID]
+
+| Specimen
+| Component ID Display Set
+| k:sctid=276833005[24 hour urine specimen (specimen)]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Example UCUM Units
+| Component ID Display Set
+|
+* k:sctid=258840002[µg/24 hours]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-3-results-description]]
+==== Allowed Results Semantic
+
+.Allowed Results Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Allowed Results Set
+| Component ID Display Set
+|
+* k:sctid=258840002[µg/24 hours]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-3-limit-metrics]]
+==== Limit Metrics Semantic
+
+.Limit Metrics Semantic (Limit Metric 1: LoD)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 0.4
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258801007[µg/mL]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=651b040d-0155-4089-9589-e31a831f82c7[LoD]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+.Limit Metrics Semantic (Limit Metric 2: LoB)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 0.2
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258801007[µg/mL]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=43cb7e60-5f9b-4b46-beee-3f38fc45f762[LoB]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+.Limit Metrics Semantic (Limit Metric 3: LoQ)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Limit Value
+| Float
+| 1.3
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258801007[µg/mL]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Limit Metric Type
+| Component Display Field
+| k:uuid=d0ef707f-79a4-4eaa-a449-5277a46e99be[LoQ]
+| xref:{src-ifu}[Package Insert (IFU)]
+|===
+
+[[test-performed-3-measuring-range]]
+==== Measuring Range Semantic
+
+.Measuring Range Semantic
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Minimum Value
+| Float
+| 5
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Maximum Value
+| Float
+| 500
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Minimum Value Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Maximum Value Operator
+| Component Display Field
+| k:uuid=6dfacbd5-8344-5794-9fda-bec95b2aa6c9[less than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258801007[µg/mL]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+[[test-performed-3-population-reference-range]]
+==== Population Reference Range Semantic
+
+.Population Reference Range Semantic 1: Adult (Normal result)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Population
+| String
+| Adult
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min
+| Float
+| 0
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max
+| Float
+| 30
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max Operator
+| Component Display Field
+| k:uuid=6f96e8cf-5568-5e49-8a90-aa6c65125ee9[less than]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258836006[mg/24 hours]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Interpretation
+| Component ID Display Set
+| k:sctid=280413001[Normal result]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+.Population Reference Range Semantic 2: Adult (Microalbuminuria)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Population
+| String
+| Adult
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min
+| Float
+| 30
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max
+| Float
+| 299
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max Operator
+| Component Display Field
+| k:uuid=6dfacbd5-8344-5794-9fda-bec95b2aa6c9[less than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258836006[mg/24 hours]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Interpretation
+| Component ID Display Set
+| k:sctid=312975006[Microalbuminuria]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
+
+.Population Reference Range Semantic 3: Adult (Albuminuria)
+[cols="2,2,5a,2",options="header"]
+|===
+| Data Element | Data Type | Value | Source
+
+| Population
+| String
+| Adult
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min
+| Float
+| 300
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max
+| Float
+| 300
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Min Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Reference Range Max Operator
+| Component Display Field
+| k:uuid=c1baba19-e918-5d2c-8fa4-b0ad93e03186[greater than or equal to]
+| xref:{src-ifu}[Package Insert (IFU)]
+
+| Example UCUM Units
+| Component Display Field
+| k:sctid=258836006[mg/24 hours]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+
+| Interpretation
+| Component ID Display Set
+| k:sctid=274769005[Albuminuria]
+| xref:{src-ifu}[Package Insert (IFU)] +
+SNOMED CT International Edition, October 2026
+|===
